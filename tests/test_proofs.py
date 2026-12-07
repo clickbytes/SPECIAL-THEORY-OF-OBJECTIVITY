@@ -171,3 +171,11 @@ def test_h10_kination_tail_holds_beyond_the_numerical_end():
         return (f[1] + b[1] + (f[2] + b[2]) * dN) / (f[0] + b[0]) / 4
     predicted, direct = mean_quarter(1e10), mean_quarter(1e16)
     assert abs(predicted - direct) < 1e-4 * abs(direct)       # the analytic tail from 1e10 matches integration to 1e16
+
+
+def test_cutoff_bound_holds_for_the_quartic_potential():
+    phi0 = (4 * 0.045) ** 0.25
+    def recollapses(L):
+        return all(selfconsistency._h10_half(L, d, phi0, 0.05, quartic=1.0) is not None for d in (1, -1))
+    assert recollapses(0.985) and not recollapses(0.99)               # edge between 0.985 and 0.99 (0.9863)
+    assert selfconsistency.h10_quartic_root(120, 0.96, 0.98) < 0.985  # H11: the root stays below the edge
