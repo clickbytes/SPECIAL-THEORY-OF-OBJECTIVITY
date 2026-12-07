@@ -269,6 +269,15 @@ ALL.append(h8_inequality)
 # Symbolic part: in exact kination the field is phi = phi_c + s ln(t_c - t) and the friction and acceleration
 # terms each scale as (t_c - t)^-2, while V'(phi) for V = phi^n grows only as a power of ln: the potential is
 # negligible, so kination is self-consistent. Numerical part: a closed dust universe with V = m^2 phi^2 / 2.
+# CORRECTION (same day): Kaloper and Padilla 2014 (after their eq. 30, read) already note that for w = +1 "the
+# divergence is at most logarithmic" and cut it off at the Planck density, where it is finite. With that cutoff
+# H9 does not exclude a rolling scalar; it prices it: in the example below the scalar adds 0.976 to the integral
+# per decade of collapse in a, against -4.53 from all the dust of the collapse, so it overtakes the dust about
+# 4.3 decades below a = 0.1. A history with H at turnaround ~ H0 reaches the Planck density about 20 decades of a
+# below the onset of kination, so there the scalar dominates <T> by a factor of about 4 and the history with
+# Lambda_res ~ 0 is not self-consistent. Whether a self-consistent one with a large positive Lambda_res exists
+# (it would oppose the collapse) is not computed. Standing: a scalar that drives the collapse is disfavoured,
+# not excluded.
 
 def h9_kination_self_consistent():
     tau, s, n, c = sp.symbols("tau s n c", positive=True)       # tau = t_c - t > 0
