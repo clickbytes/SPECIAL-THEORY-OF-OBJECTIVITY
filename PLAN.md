@@ -35,7 +35,7 @@ Each step is a branch; the release pipeline publishes whatever passes. Two decis
 2. **Read N6's inputs in full.** Zhang et al. 2024 (arXiv:2406.18719) and Lange et al. 2021 (arXiv:2010.06620) are used from abstracts and search summaries. Expected outcome, written before reading: the numbers stand; the Th/Sr ratio's systematic budget may differ from its statistical one.
 3. **An inflaton that starts potential-dominated** (the last open case of H10). Expected outcome: going back from the turnaround, kinetic domination at the bang is generic, so the sign change of H10 survives unless the bang is replaced (a no-boundary start would remove the divergence at the bang and leave only the crunch's).
 4. **The quantum edge beyond E6b.** A relativistic bound state, or a field in a box, with the stress integral computed. Expected outcome: von Laue's condition holds for any stationary, isolated system with finite stress, and fails on a torus (no isolation), where radiation reads no mass, as P3 already says.
-5. **R11.** One more search for a qualification of Kaloper and Padilla's k ≤ 0 sentence.
+5. **R11.** *Done (2026-12-07): their group's 2017 paper requires compact sections; H5 and H6 add that k > 0 is needed for ordinary fluids, whatever the topology.*
 6. **The pipeline.** Measured on run 47911399307: the whole build takes about 2.5 minutes, of which installing TeX takes 87 s and the PDF 3 s. Most of the waiting seen on 2026-12-07 was the queue of pushes, not the build. Low priority; a cache of the TeX packages would save about a minute.
 
 
