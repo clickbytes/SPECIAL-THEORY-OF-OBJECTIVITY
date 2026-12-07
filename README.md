@@ -1,0 +1,92 @@
+# Objectivity: the General Theory of Objectivity
+
+**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics; what is proposed is how the pieces are put together. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
+
+Author: Paweł Potępa (clickbytes). The research behind it lives in five sibling repositories, pinned here as submodules under [`related/`](related/).
+
+## The principle
+
+> A statement about the world is **objective** exactly when it stays the same under every admissible change of description at once.
+
+Einstein's relativity is this principle for one kind of change, the change of coordinates. The proposal is that there are five, and that they belong together:
+
+| # | Change of description | What stays the same | Where it is worked out |
+|---|---|---|---|
+| 1 | coordinates | intervals, causal order | general relativity |
+| 2 | units (a common scale of all masses and lengths) | ratios of masses, of rates, of lengths | time-matters, direction D3 |
+| 3 | the reference clock | ratios of rates between processes | time-matters, direction D5 |
+| 4 | the labelling of a history | the order of records | time-matters, direction D1 |
+| 5 | the renormalisation scale | physical amplitudes; the flow itself | SEED and its fork DESSERT |
+
+## The central object
+
+One quantity appears in all of it: the **trace of the energy-momentum tensor**, T = T^μ_μ, which measures how far matter is from having no scale of its own.
+
+- For matter at rest, T = −ρc²: the density of rest energy, that is, of Compton ticks (proved, [T1](proofs/trace.py)).
+- For radiation and for anything without rest mass, T = 0 (proved, T1, T3).
+- For a field, T is exactly its mass term: −m²φ² at conformal coupling (proved, T2).
+- In quantum theory T also contains the β-functions (the trace anomaly). Imported, not proved here.
+- If the space-time average of curvature vanishes, the cosmological constant is Λ = κ⟨T⟩/4 (proved as a conditional, T4; the premise is an assumption taken from the literature).
+
+## The postulates
+
+| | Postulate | Standing |
+|---|---|---|
+| O1 | There are two invariant structures: the causal one (light cones), which matter does not carry, and the breaking of scale T, which matter does carry. | T1 to T3 proved here; that clock rates can be assigned to matter and causal structure cannot is imported from time-matters (D3-001, D3-003) |
+| O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | proposal; D1 and D2 below show what it means in the early universe |
+| O3 | Scale is broken from two sources: classically by masses (from the Higgs value v and the strong scale Λ_QCD), and by quantum running (β-functions). | the classical half is the model of [`proofs/scale.py`](proofs/scale.py); the quantum half is imported |
+| O4 | Foundation: the Higgs self-coupling and its β-function vanish at the Planck scale (F1, F2). | **postulate.** Known from Shaposhnikov and Wetterich 2009. D3 and D4 below say what it gives |
+| O5 | Closure: the vacuum curvature is fixed by the history of matter, Λ = κ⟨T⟩/4. | conditional (T4, T5); the premise is not derived |
+| O6 | Observability: time carried by matter can be seen only where scale is broken differently for different kinds of matter. | **proved** in the two-origin model (S1 to S4) |
+
+## What is proved in this repository
+
+`python -m pytest -q` runs all of it (13 tests; needs `numpy`, `sympy`, `pytest`).
+
+| Id | Statement | Kind |
+|---|---|---|
+| S1 | A common change of the two mass scales multiplies every mass by one factor; every ratio is unchanged. | symbolic |
+| S2 | For masses m = aΛ + bv, d ln(m_A/m_B) = (f_A − f_B) d ln(v/Λ), f the Higgs-made fraction of the mass. One number, v/Λ, carries everything two kinds of clock can compare. | symbolic |
+| S3 | A body whose mass depends on position falls at rest with a = −c² ∂ ln m; two kinds differ by −c² (f_A − f_B) ∂ ln(v/Λ). Clocks and free fall test the same number. | symbolic |
+| S4 | The matrix of rates of kinds i under conditions j has minors (a₁b₂ − a₂b₁)(Λ₁v₂ − Λ₂v₁): the kinds share one time exactly when they have one composition or v/Λ is constant. | symbolic |
+| T1 | Perfect fluid: trace = −ρ + 3p; −ρ for dust, 0 for radiation. | symbolic |
+| T2 | Massive scalar on shell: trace = (6ξ − 1)(∂φ)² + (6ξ − 2)m²φ²; −m²φ² at ξ = 1/6. | symbolic |
+| T3 | Maxwell field in n dimensions: trace = (1 − n/4)F²; zero in n = 4. | symbolic |
+| T4 | Trace of Einstein's equations: −R + 4Λ = κT; with ⟨R⟩ = 0 assumed, Λ = κ⟨T⟩/4. | symbolic, conditional |
+| T5 | The Friedmann equations satisfy T4's identity. | symbolic |
+| D1 | Radiation era: t = √(90/(32π³g)) M_Pl/T² = 2.34 × 10⁻⁷ s (GeV/T)² for g = 106.75. | symbolic + arithmetic |
+| D2 | With v = 0 Higgs-made masses vanish; the only rate left is d ln T/dt = −1/(2t). | symbolic |
+| D3 | Standard Model alone: λ(M_Pl) = 0 at a top pole mass of 170.97 GeV, where β_λ(M_Pl) = +1.3 × 10⁻⁴; at the measured 172.57 GeV, λ(M_Pl) = −0.0103. | numerical, three loops |
+| D4 | With a scalar and a heavy neutrino, F1 and F2 are two equations in two free couplings with a non-singular Jacobian (det −8.5 × 10⁻⁴, condition number 101): they fix couplings and predict no observable. | numerical |
+
+### What the proofs change
+
+- **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
+- **O4 predicts less than it seemed.** In the Standard Model alone F1 gives a top mass (SEED's row E1) and F2 then fails by a small, non-zero amount (D3). With new fields, F1 and F2 can always be met by choosing two couplings (D4). The foundation becomes a prediction only with a third, independent condition.
+- **One number from the conversation is corrected.** The epoch at which the Standard Model's λ crosses zero (T = 4.5 × 10¹⁰ GeV) is 1.2 × 10⁻²⁸ s, not 10⁻²⁷ s (D1).
+
+## What is not proved, and may be wrong
+
+- **That the five changes of description are one kind of thing.** Coordinates, units and the reference clock are relabellings of one physical situation. A renormalisation scale is a choice inside one theory, and the labelling of a history in D1 is a different freedom again. Unless one definition of "admissible" covers all five, the principle is a list. This is the first thing to settle, and it is open.
+- **The quantum half of O3 and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
+- **O2 as a definition of duration**: no proof that integrated scale breaking is the duration any clock measures, beyond the dust case.
+- **O5's premise** ⟨R⟩ = 0 and whether the average exists.
+- **The hierarchy v/M_Pl**: an input everywhere; new heavy fields make it worse (naturalness).
+- **Dynamics of general relativity, the limiting speed, three dimensions**: none of the sibling projects derives them.
+- **An arrow of time from the irreversibility of renormalisation-group flow**: the a-theorem orders theories by scale, not states by time; as stated it inherits its asymmetry from the expansion.
+
+## Layout
+
+| Path | What it holds |
+|---|---|
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4): each proposition is a function that fails if the statement is false |
+| [`tests/`](tests/) | the same propositions as a test suite |
+| [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
+| [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
+| [`drafts/`](drafts/) | four issue drafts for time-matters, not filed |
+
+After a clone: `git submodule update --init`, then `pip install numpy sympy pytest` and `python -m pytest -q`.
+
+## Rules
+
+Assumed and derived are kept apart. A negative result is kept. Nothing is called new without a literature search that is described. No parameter is introduced only to fit an expected result. A number in this file comes from a proposition in `proofs/`.

@@ -1,0 +1,43 @@
+STATUS of the pieces:
+  F1 lambda(M_Pl) = 0: hypothesis; about 2 sigma from the measured top in the pure Standard Model
+  F2 beta_lambda(M_Pl) = 0: met almost by itself in the Standard Model; with S it needs N
+  F3 CPT mirror: hypothesis (Boyle, Finn and Turok 2018), not used numerically here
+  F4 Lambda from the history of matter: hypothesis (Kaloper and Padilla 2014), structural only
+  S and N one-loop terms: derived here from the Coleman-Weinberg potential; thresholds as steps
+  E_Omega relic abundance: NOT implemented: the next step
+
+=== Example 1: Standard Model, the top mass that makes lambda(M_Pl) = 0 ===
+input : m_t=170.972  M_h=125.2  alpha_s=0.118  M_W=80.3692  m_nu=0.050 eV
+output at M_Pl: lambda=-4.21e-17  beta_lambda=+1.34e-04  y_t=0.3718
+   F1: lambda(M_Pl)         -4.21e-17   met
+   F2: beta_lambda(M_Pl)    +1.34e-04   not met
+
+=== Example 2: measured top + scalar at 1 TeV + seesaw neutrino, both conditions ===
+input : m_t=172.570  M_h=125.2  alpha_s=0.118  M_W=80.3692  m_nu=0.050 eV
+        S: M_S=1e+03 GeV  kappa=0.3046  lambda_S=0.1
+        N: y_N=0.5713  M_N=1.979e+14 GeV  (seesaw)
+output at M_Pl: lambda=-2.41e-19  beta_lambda=+4.66e-19  y_t=0.3894  kappa=0.713  lambda_S=0.394  y_N=0.596
+   F1: lambda(M_Pl)         -2.41e-19   met
+   F2: beta_lambda(M_Pl)    +4.66e-19   met
+
+STRUCTURE (bare scalings from alpha, beta, alpha_G):
+  alpha                                      0.007297
+  beta = m_e/m_p                             0.0005446
+  alpha_G                                    5.906e-39
+  atom radius (m)                            5.292e-11
+  largest planet mass (kg)                   2.297e+27
+  largest planet radius (m)                  5.882e+07
+  star mass (kg)                             3.685e+30
+  white dwarf radius (m)                     5.025e+06
+  neutron star radius (m)                    2737
+  luminous black-hole limit (M_sun, King)    5e+10
+
+CLOCK:
+  electron tick (Hz)                         1.236e+20
+  proton tick (Hz)                           2.269e+23
+  epsilon = Lambda l_P^2                     2.85e-122
+  clock cap 3 pi/epsilon                     3.307e+122
+  matter ticks so far                        1.08e+121
+  v/M_Pl (clock switch)                      2.018e-17
+
+Not implemented: E_Omega (relic abundance of S). With it, M_S would be an output too.
