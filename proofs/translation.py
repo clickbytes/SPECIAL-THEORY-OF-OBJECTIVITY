@@ -246,6 +246,33 @@ def e6c_isolation_is_the_condition():
     return True
 
 
+def e6d_dirac_hydrogen_reads_its_energy():
+    """E6d. The relativistic bound clock: the Dirac electron in a Coulomb field, ground state 1s1/2. On shell the
+    Dirac field has T^mu_mu = m psibar psi, and the Coulomb field is traceless (the QED trace anomaly and the
+    nucleus's recoil are left out; the nucleus is an external source). So the electron's ticks per unit time are
+    m <beta>. Solving the radial equations, G' = G/r + (E + m + Z alpha/r) F and F' = -F/r - (E - m + Z alpha/r) G,
+    with G = r^g e^(-lam r), F = c G, gives g = sqrt(1 - (Z alpha)^2), E = m g and <beta> = (1 - c^2)/(1 + c^2) = g.
+    Hence m <beta> = E exactly, to all orders in Z alpha: the clock reads its energy, binding included. This is the
+    relativistic virial theorem of the Dirac-Coulomb problem (known); E6b is its non-relativistic limit."""
+    Za, m, r = sp.symbols("Zalpha m r", positive=True)
+    g, lam, c, E = sp.symbols("g lambda c E")
+    G = r ** g * sp.exp(-lam * r)
+    F = c * G
+    eq1 = sp.expand(sp.simplify((sp.diff(G, r) - G / r - (E + m + Za / r) * F) / G * r))
+    eq2 = sp.expand(sp.simplify((sp.diff(F, r) + F / r + (E - m + Za / r) * G) / G * r))
+    eqs = [sp.Poly(eq1, r).coeffs(), sp.Poly(eq2, r).coeffs()]
+    sol = sp.solve(eqs[0] + eqs[1], [g, lam, c, E], dict=True)
+    good = [s for s in sol if s[g].subs(Za, sp.Rational(1, 10)).is_positive and s[lam].subs({Za: sp.Rational(1, 10), m: 1}).is_positive]
+    assert good, sol
+    s = good[0]
+    gamma = sp.sqrt(1 - Za ** 2)
+    assert sp.simplify(s[g] - gamma) == 0 and sp.simplify(s[E] - m * gamma) == 0
+    beta = (1 - s[c] ** 2) / (1 + s[c] ** 2)                       # same radial profile for G and F
+    assert sp.simplify(m * beta - s[E]) == 0
+    assert sp.series(s[E], Za, 0, 4).removeO() == m - m * Za ** 2 / 2   # E6b's -m (Z alpha)^2 / 2 as the limit
+    return True
+
+
 def e1c_units_any_metric():
     """E1b for any metric. With g' = Omega^2 g and Omega constant: (i) g'^-1 = Omega^-2 g^-1 for every
     invertible symmetric 4x4 matrix (checked on a general one, ten independent entries); (ii) derivatives
@@ -283,7 +310,7 @@ def e6_bound_clock_reads_total_mass():
     return True
 
 
-ALL = [e6c_isolation_is_the_condition, e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+ALL = [e6d_dirac_hydrogen_reads_its_energy, e6c_isolation_is_the_condition, e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":
