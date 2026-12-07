@@ -151,8 +151,11 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
 | [`drafts/`](drafts/) | four issue drafts for time-matters, filed as issues #34 to #37 |
 | [TRANSLATION.md](TRANSLATION.md), [REVIEW.md](REVIEW.md) | the dictionary Einstein ↔ objectivity with its edge cases; the self-review |
+| [`tools/`](tools/), [`.github/workflows/`](.github/workflows/) | the release: `build_document.py` assembles this page, TRANSLATION, BRIDGES, PLAN and REVIEW into one document; the workflow `proofs` runs the suite on every push; the workflow `document` runs it again and, only if it passes, builds the document as PDF, HTML and Markdown and publishes it |
 
-After a clone: `git submodule update --init`, then `pip install numpy sympy pytest` and `python -m pytest -q`.
+After a clone: `git submodule update --init`, then `pip install -r requirements.txt` and `python -m pytest -q`.
+
+**The document.** Every push to `main` whose proofs pass replaces the pre-release [document-latest](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/releases/tag/document-latest) with the theory as one PDF, HTML and Markdown file, stamped with the commit and the number of passing tests. A tag `v*` makes a fixed release. To build the Markdown locally: `python tools/build_document.py` (writes `build/objectivity.md`).
 
 ## Rules
 

@@ -179,3 +179,18 @@ def test_cutoff_bound_holds_for_the_quartic_potential():
         return all(selfconsistency._h10_half(L, d, phi0, 0.05, quartic=1.0) is not None for d in (1, -1))
     assert recollapses(0.985) and not recollapses(0.99)               # edge between 0.985 and 0.99 (0.9863)
     assert selfconsistency.h10_quartic_root(120, 0.96, 0.98) < 0.985  # H11: the root stays below the edge
+
+
+def test_release_document_assembles_with_resolved_links():
+    import re
+    import sys
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+    import build_document
+    doc = build_document.build(sha="0" * 40, tests="1", date="2026-01-01")
+    for _, anchor in build_document.CHAPTERS:
+        assert "{#%s}" % anchor in doc                                   # every chapter is in, once
+        assert doc.count("{#%s}" % anchor) == 1
+    for target in re.findall(r"\]\(([^)\s]+)\)", doc):
+        assert target.startswith(("#", "https://", "http://", "mailto:")), target   # no relative links left
+    internal = set(re.findall(r"\]\(#([^)]+)\)", doc))
+    assert internal <= {a for _, a in build_document.CHAPTERS} | set(re.findall(r"\{#([^}]+)\}", doc)), internal
