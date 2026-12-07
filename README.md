@@ -26,7 +26,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 - For radiation and for anything without rest mass, T = 0 (proved, T1, T3).
 - For a field, T is exactly its mass term: −m²φ² at conformal coupling (proved, T2).
 - In quantum theory T also contains the β-functions (the trace anomaly; derived at one loop in A1 to A3).
-- If the space-time average of curvature vanishes, the cosmological constant is Λ = κ⟨T⟩/4 (proved as a conditional, T4). The premise follows in global vacuum-energy sequestering (C1); the local version adds a free constant (C5). Which of the two the theory takes is the open choice of O5. With the global one, space must be closed (H5, H6), the residual Λ is negative for ordinary matter (C3, H7) and below 0.42 % of the observed Λ (H8).
+- If the space-time average of curvature vanishes, the cosmological constant is Λ = κ⟨T⟩/4 (proved as a conditional, T4). The premise follows in global vacuum-energy sequestering (C1); the local version adds a free constant (C5). Which of the two the theory takes is the open choice of O5. With the global one, space must be closed (H5, H6), the residual Λ is negative for fluids (C3, H7), positive with a light scalar rolling into the singularities and a Planck cutoff (H10), and in either case below 0.42 % of the observed Λ (H8).
 
 ## The principle as a selection rule
 
@@ -63,7 +63,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | D3 | Standard Model alone: λ(M_Pl) = 0 at a top pole mass of 170.97 GeV, where β_λ(M_Pl) = +1.3 × 10⁻⁴; at the measured 172.57 GeV, λ(M_Pl) = −0.0103. | numerical, three loops |
 | C1 | Under vacuum-energy sequestering (Kaloper and Padilla 2014, read in full) the premise of T4 is a consequence: the trace of their field equation averages to ⟨R⟩ = 0, and Λ = κ⟨T⟩/4. | symbolic |
 | C2 | A constant vacuum energy drops out of the sequestered source exactly. | symbolic |
-| C3 | **Ours (the reading).** With P1: Λ_res = −(κħ/4) Φ/V₄, Φ the total Compton phase of all matter in the history and V₄ its 4-volume. For a homogeneous average, ordinary matter and radiation can only make Λ_res ≤ 0 (known: Avelino 2014); averaging over collapsing cells instead can give a positive value (Lombriser 2019). | symbolic |
+| C3 | **Ours (the reading).** With P1: Λ_res = −(κħ/4) Φ/V₄, Φ the total Compton phase of all matter in the history and V₄ its 4-volume. For a homogeneous average of fluids, ordinary matter and radiation can only make Λ_res ≤ 0 (known: Avelino 2014); a light scalar rolling into the singularities can make it positive (H10); averaging over collapsing cells instead can give a positive value (Lombriser 2019). | symbolic |
 | C4 | **Known (Lombriser 2019, arXiv:1901.08588, read in full; reproduced as a gate: his 81 % with factor ½ is twice ours).** Averaged over the history so far (flat ΛCDM), \|Λ_res\|/Λ_obs = (Ω_m/4Ω_Λ)·t₀/∫a³dt = 0.41. | numerical |
 | G1 | In sequestering matter couples to λ²g, so every mass of every kind scales by the same λ; every ratio, v/Λ_QCD included, is independent of λ. | symbolic |
 | G2 | Hence λ has no composition-dependent charge: the Eötvös parameter of any pair vanishes identically, and λ escapes N2 to N5. | symbolic |
