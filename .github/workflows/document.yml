@@ -42,7 +42,7 @@ jobs:
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q --no-install-recommends pandoc texlive-xetex texlive-latex-recommended \
-            texlive-latex-extra texlive-fonts-recommended lmodern fonts-dejavu fonts-noto-core fonts-noto-mono
+            texlive-latex-extra texlive-plain-generic texlive-fonts-recommended lmodern fonts-dejavu fonts-noto-core fonts-noto-mono
 
       - name: Assemble the Markdown
         run: python tools/build_document.py --sha "$GITHUB_SHA" --tests "${{ steps.tests.outputs.passed }}"
