@@ -9,7 +9,7 @@ This page is the dictionary between the two theories. Every statement of one has
 | Einstein (general relativity) | Objectivity | Standing |
 |---|---|---|
 | A quantity is physical if it does not depend on the coordinates. | A quantity is objective if it does not depend on any of the five changes of description. GR's criterion is the first of the five. | definition |
-| A solution with constants G, Λ and masses mᵢ. | A class of solutions related by a common change of units. Only the dimensionless invariants (Λ t², G m², m_A/m_B, …) are objective. | **proved** for the Friedmann case (E1); in general Buckingham's theorem (B2) |
+| A solution with constants G, Λ and masses mᵢ. | A class of solutions related by a common change of units. Only the dimensionless invariants (Λ t², G m², m_A/m_B, …) are objective. | **proved**: the Friedmann case worked through (E1), the field equation for a general diagonal metric (E1b); the counting is Buckingham's theorem (B2) |
 | The metric g. | The causal class of g, plus a scale. The causal class is objective; a single scale is locally absolute and carries no local content (F1). | **proved** (F1, F2) |
 | Free fall along a geodesic. | Free fall with a = −c²∇ ln m (S3). If m(x) is the same function for every body, this is a geodesic of Ω²g (E2): a universal scale variation is a change of description. | **proved** (S3, E2) |
 | The equivalence principle (universality of free fall). | The statement that every scale ratio between kinds of matter is constant: f_A − f_B never multiplies a varying ln(v/Λ_QCD). Violation is O6. | **proved** in the two-origin model (S2, S3, E2); bounded by MICROSCOPE (N2) |
@@ -59,7 +59,7 @@ Here the translation does not fail; it **stops**. Neither theory, as stated, say
 
 Every row of section 1 is consistent with every other, by these checks:
 
-- E1 and F1: a single scale is a change of units. Its invariants are dimensionless, both locally (F1) and globally (E1).
+- E1, E1b and F1: a single scale is a change of units. Its invariants are dimensionless, both locally (F1) and globally (E1, E1b).
 - E2 and S3: the free-fall law of S3 reduces to geodesic motion exactly when f_A = f_B. This is the same condition under which S4's rate matrix has rank one: one common time.
 - E3, P1 and P3: proper time, Compton phase and the trace are one quantity in three units, and all three vanish on null curves.
 - E4, C1 and C5: GR's free Λ, the local form and the global form are one equation with ΔΛ free, ΔΛ free, and ΔΛ = 0.

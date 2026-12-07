@@ -10,6 +10,10 @@ E1  Change 2 acts on GR as a map between solutions. If a(t) solves the Friedmann
     Lambda / Omega^2). The dimensionless invariants (here Lambda t_c^2 and the ratio of the turnaround
     terms) are the same. So the objective content of a GR solution is its set of dimensionless invariants;
     this is GR read through change 2.
+E1b The same for any metric: a constant rescaling leaves R_mu_nu and G_mu_nu unchanged (checked on a
+    4-dimensional diagonal metric with four arbitrary functions of two coordinates), so Einstein's equation
+    maps to itself with Lambda -> Lambda / Omega^2: change 2 is a symmetry of GR's solution space once its
+    constants are rescaled with it.
 E2  A universal position-dependent mass is a metric. The action of a body with m(x) = m0 Omega(x) in
     the metric g is identical to the action of a body with constant mass m0 in g~ = Omega^2 g. So a
     universal scale variation is not observable: it is a change of description (a local change of units),
@@ -88,7 +92,42 @@ def e4_gr_lambda_is_local_sequestering():
     return True
 
 
-ALL = [e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+def _ricci(g, X):
+    n = len(X)
+    ginv = g.inv()
+    Gam = [[[sum(ginv[a, d] * (sp.diff(g[d, b], X[c]) + sp.diff(g[d, c], X[b]) - sp.diff(g[b, c], X[d]))
+                  for d in range(n)) / 2 for c in range(n)] for b in range(n)] for a in range(n)]
+    Ric = sp.zeros(n, n)
+    for b in range(n):
+        for c in range(n):
+            Ric[b, c] = sp.simplify(sum(sp.diff(Gam[a][b][c], X[a]) - sp.diff(Gam[a][b][a], X[c])
+                                        + sum(Gam[a][a][d] * Gam[d][b][c] - Gam[a][c][d] * Gam[d][b][a]
+                                              for d in range(n)) for a in range(n)))
+    return Ric
+
+
+def e1b_units_general():
+    """E1 for any metric of the class below: a constant rescaling g -> Omega^2 g leaves the Ricci tensor
+    R_mu_nu unchanged, so G_mu_nu is unchanged and Einstein's equation G + Lambda g = kappa T maps to itself
+    with Lambda -> Lambda / Omega^2 and kappa T_mu_nu unchanged. Checked on a 4-dimensional diagonal metric
+    with four arbitrary functions of (t, x)."""
+    t, x, y, z, Om = sp.symbols("t x y z Omega", positive=True)
+    X = [t, x, y, z]
+    fs = [sp.Function(n)(t, x) for n in ("A", "B", "C", "D")]
+    g = sp.diag(-fs[0], fs[1], fs[2], fs[3])
+    R1 = _ricci(g, X)
+    R2 = _ricci(Om ** 2 * g, X)
+    assert sp.simplify(R2 - R1) == sp.zeros(4, 4)
+    # G = Ric - (1/2) R g with R = g^-1 Ric: R scales as 1/Omega^2, R g is unchanged
+    Rs1 = sum((g.inv() * R1)[i, i] for i in range(4))
+    Rs2 = sum(((Om ** 2 * g).inv() * R2)[i, i] for i in range(4))
+    assert sp.simplify(Rs2 * Om ** 2 - Rs1) == 0
+    L = sp.symbols("Lambda")
+    assert sp.simplify((L / Om ** 2) * (Om ** 2 * g) - L * g) == sp.zeros(4, 4)
+    return True
+
+
+ALL = [e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":
