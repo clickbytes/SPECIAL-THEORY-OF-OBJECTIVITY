@@ -18,6 +18,7 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 9. Radiation | `research/radiation` | H4: radiation changes u* by at most 0.09 % for a turnaround not before today |
 | 11. Flat and open excluded | `research/flat-excluded` | H5 (exact): flat, one fluid, −1 < w < 1/3 gives x = 2(1−w)/(1−3w) > 1; H6: open dust x > 2. Contradicts KP 2014's existence claim for k ≤ 0; closure needs k > 0 |
 | 12. Local sequestering | `research/local-sequestering` | C5: the local version adds a free ΔΛ = κ²⟨R⟩/4; every prediction of O5 assumes ΔΛ = 0. The principle does not decide the fork (a flux constant is not absolute) |
+| 13. Positive Λ | `research/positive-lambda` | H7: with ΔΛ = 0 a positive residual Λ needs matter with p > ρ/3 at turnaround (89 % of the dust for w = 1/2); exactly stiff matter makes the average diverge. Today's acceleration is not the residual Λ in the global version |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
 ## Next (prepared 2026-12-07)

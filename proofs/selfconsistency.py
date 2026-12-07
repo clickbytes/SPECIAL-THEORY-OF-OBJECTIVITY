@@ -187,3 +187,41 @@ def x_flat_numeric(w):
     I3 = quad(lambda th: math.sin(th) ** 6 * dt(th), 0, math.pi / 2, limit=400)[0]
     rho = quad(lambda th: 3 * math.sin(th) ** (-6 * w) * dt(th), 0, math.pi / 2, limit=400)[0] / I3
     return 3 / ((1 - 3 * w) * rho / 4)
+
+
+# --- H7: what a positive residual Lambda needs in the global version (2026-12-07) --------------------------
+# Closed space, dust plus a fluid with 1/3 < w < 1, turnaround a = 1, k = 1. s = rho_w / rho_dust at turnaround.
+# Lambda changes sign where <T> = 0, i.e. int a^3 (-rho_d + (3w - 1) rho_w) dt = 0 on the Lambda = 0 history.
+
+def _sign_balance(s, w):
+    kd = 3 / (1 + s)                                   # kappa rho_d(1); Lambda = 0, H(1) = 0
+    def H2(a):
+        return kd / 3 * (a ** -3 + s * a ** (-3 * (1 + w))) - 1 / a ** 2
+    def dt(th):
+        a = math.sin(th) ** 2
+        return 2 * math.sin(th) * math.cos(th) / (a * math.sqrt(max(H2(a), 1e-300)))
+    dust = quad(dt, 0, math.pi / 2, limit=400)[0]                                    # int rho_d a^3 dt / rho_d(1)
+    other = quad(lambda th: math.sin(th) ** (-6 * w) * dt(th), 0, math.pi / 2, limit=400)[0]   # int rho_w a^3 / rho_w(1)
+    return (3 * w - 1) * s * other - dust
+
+
+def stiff_share_for_zero_lambda(w):
+    """Share s* of the w-fluid at turnaround above which the residual Lambda is positive."""
+    return brentq(lambda s: _sign_balance(s, w), 1e-12, 1e3, xtol=1e-14)
+
+
+def h7_stiff_average_diverges():
+    """For w = 1 near the bang (stiff matter dominates): a^3 = c t, kappa rho = 1/(3 t^2), so rho a^3 ∝ 1/t and
+    the 4-volume integral of T = 2 rho diverges logarithmically (noted by Avelino 2014 after his eq. 10)."""
+    t, c, eps = sp.symbols("t c epsilon", positive=True)
+    a3 = c * t
+    H = sp.diff(a3, t) / (3 * a3)
+    kap_rho = 3 * H ** 2
+    assert sp.simplify(kap_rho - 1 / (3 * t ** 2)) == 0
+    integrand = sp.simplify(kap_rho * a3)                  # ∝ 1/t
+    I = sp.integrate(integrand, (t, eps, 1))
+    assert sp.limit(I, eps, 0) == sp.oo
+    return True
+
+
+ALL.append(h7_stiff_average_diverges)
