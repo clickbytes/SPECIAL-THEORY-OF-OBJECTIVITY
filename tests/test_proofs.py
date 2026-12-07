@@ -197,10 +197,10 @@ def test_release_document_assembles_with_resolved_links():
 
 
 def test_nuclear_clock_passes_n5():
-    eps = core_numbers.n6_ratio_precision()
-    n5 = [r for r in core_numbers.n5_epochs() if "drift" in r[0]][0][2]
+    eps = cn.n6_ratio_precision()
+    n5 = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
     assert 1.0e-12 < eps < 1.1e-12                                       # Zhang et al. 2024
-    assert 2.9 < core_numbers.n6_drift_bound(eps, 1.0) / n5 < 3.1        # a repeat ~3 years later reaches N5
-    floor = core_numbers.n6_alpha_floor()
+    assert 2.9 < cn.n6_drift_bound(eps, 1.0) / n5 < 3.1        # a repeat ~3 years later reaches N5
+    floor = cn.n6_alpha_floor()
     assert 35 < n5 / floor < 41                                          # alpha-limited: ~38 times below N5
-    assert core_numbers.n6_drift_bound(1e-15, 1.0) < floor / 9           # at 1e-15 the clock is no longer the limit
+    assert cn.n6_drift_bound(1e-15, 1.0) < floor / 9           # at 1e-15 the clock is no longer the limit
