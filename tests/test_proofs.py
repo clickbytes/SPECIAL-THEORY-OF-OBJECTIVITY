@@ -12,10 +12,11 @@ import closure  # noqa: E402
 import desert  # noqa: E402
 import duration  # noqa: E402
 import scale  # noqa: E402
+import synthesis  # noqa: E402
 import trace  # noqa: E402
 
 
-@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL, ids=lambda f: f.__name__)
+@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL + synthesis.ALL, ids=lambda f: f.__name__)
 def test_symbolic(prop):
     assert prop()
 
