@@ -85,6 +85,8 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 
 **Flat and open excluded (H5, H6), 2026-12-07.** Kaloper and Padilla 2014 (arXiv:1406.0711, read in full) write the self-consistency condition as their eq. (45), Λ_eff = −(1 − 3w)∫dt a³ρ / (4∫dt a³): the same as ours. For k ≤ 0 and −1 < w < 1/3 they show a recollapse exists for each Λ_eff < 0 and then state that the combination solving (45) "as we see exists". It does not. For k = 0 the solutions form one family under rescaling, so the ratio x = |Λ|/(κ⟨−T⟩/4) is a pure number: with a³ = sin^p(Ωt), p = 2/(1+w), and the Wallis ratio ∫sin^{p−2}/∫sin^p = p/(p−1), x = 2(1 − w)/(1 − 3w). That equals 1 only at w = −1 (H5, symbolic; checked numerically at four w). For k < 0 and dust, x > 2 for every Λ (H6). Closure therefore *requires* k > 0 for any single ordinary fluid. Their paper's own conclusion ("we now require the universe to be spatially closed") stands, now as a necessity rather than one option among compact spaces. A compact flat space (a torus) is excluded too.
 
+**The fork in sequestering (C5), 2026-12-07.** The local formulation (Kaloper, Padilla, Stefanyszyn and Zahariade, arXiv:1505.01492, read in full) adds a term ΔΛ = κ²⟨R⟩/4 fixed by ratios of 4-form fluxes. It is "a priori completely arbitrary, and must be fitted to observations"; with ΔΛ > 0 the universe may expand forever. Every result of sections 6 and 8 except C2 assumes ΔΛ = 0: the global version, or the local one at that value. The theory now has a fork it must settle: **with ΔΛ = 0**, O5 predicts (closed space, a future collapse, today's acceleration a transient, Λ_res ≤ 0 from ordinary matter); **with ΔΛ free**, O5 cancels vacuum energy and predicts nothing about Λ. The principle can decide between them only if ΔΛ counts as an absolute structure. It does not in Giulini's sense: a flux constant differs between solutions, so it is not fixed. So the principle does not decide, and the choice is recorded as open.
+
 ## 9. Standing of each proposition after the bridges
 
 | Proposition | Novelty |
@@ -103,7 +105,8 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 | H1 | ours (a corollary; Avelino treats closed models only) |
 | H2, H3 | known (Avelino 2014), reproduced as a gate |
 | H4 | ours (radiation with dust; Avelino has one fluid at a time) |
-| H5, H6 | ours; H5 contradicts a sentence of Kaloper and Padilla 2014 (existence for k ≤ 0). To be checked against their later papers before it is called a correction in public |
+| C5 | bridge (KPSZ 2016) |
+| H5, H6 | ours (global version, or ΔΛ = 0); H5 contradicts a sentence of Kaloper and Padilla 2014 (existence for k ≤ 0). To be checked against their later papers before it is called a correction in public |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
 
