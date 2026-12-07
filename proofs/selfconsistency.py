@@ -373,7 +373,7 @@ def h10_root(rho_cut, lo, hi, phi0=0.3, phidot0=0.05):
 
 # --- H11: what is objective at the singular ends (2026-12-07) ----------------------------------------------
 # By change 5 (B7) a value that moves with the regulator is not objective; what does not move is. H10's root
-# rises with ln(rho_cut): +0.884 (1e120), +0.916 (1e240), +0.930 (1e480 within the bracket below the edge), but
+# rises with ln(rho_cut): +0.884 (1e120), +0.916 (1e240); at 1e480 the root search near the edge was not reliable;
 # it cannot pass the largest Lambda for which the history still recollapses (the edge, ~0.985 here): beyond it
 # there is no crunch and no finite 4-volume. So the cutoff-independent statement is the bound
 #     Lambda_res(cutoff) < Lambda_edge  for every cutoff,
