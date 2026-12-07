@@ -225,3 +225,36 @@ def h7_stiff_average_diverges():
 
 
 ALL.append(h7_stiff_average_diverges)
+
+
+# --- H8: the measured curvature bounds the residual Lambda (2026-12-07) -----------------------------------
+# Planck 2018 VI (arXiv:1807.06209v4, read for this number on 2026-12-07), eq. (47b):
+#     Omega_K = 0.0007 +- 0.0019 (68 %, TT,TE,EE+lowE+lensing+BAO).
+# Closed space means Omega_K < 0; at two standard deviations Omega_K >= 0.0007 - 2 * 0.0019 = -0.0031.
+# Assumption (stated, not derived): the transient dark energy has decayed before the turnaround, so that dust,
+# curvature and Lambda_res govern it (H3, with radiation negligible by H4), and the turnaround lies in the future.
+# Then |Lambda_res| / 3 = u* k / a_max^2 < u* k / a_0^2 = u* (-Omega_K) H0^2, and with Lambda_obs = 3 Omega_L H0^2
+#     |Lambda_res| / Lambda_obs < u* (-Omega_K) / Omega_L.
+
+PLANCK_OMEGA_K = (0.0007, 0.0019)
+PLANCK_OMEGA_L = 0.685
+
+
+def h8_bound(n_sigma=2.0):
+    ok_min = PLANCK_OMEGA_K[0] - n_sigma * PLANCK_OMEGA_K[1]
+    u = h3_selfconsistent_u()
+    return u * (-ok_min) / PLANCK_OMEGA_L, ok_min
+
+
+def h8_inequality():
+    u, k, amax, a0, H0, OL = sp.symbols("u k a_max a_0 H_0 Omega_L", positive=True)
+    lam_res = 3 * u * k / amax ** 2
+    OK = -k / (a0 ** 2 * H0 ** 2)
+    ratio = lam_res / (3 * OL * H0 ** 2)
+    bound = u * (-OK) / OL
+    # bound / ratio = (a_max / a_0)^2 > 1 when a_max > a_0
+    assert sp.simplify(bound / ratio - (amax / a0) ** 2) == 0
+    return True
+
+
+ALL.append(h8_inequality)
