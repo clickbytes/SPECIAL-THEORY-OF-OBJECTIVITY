@@ -33,15 +33,15 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 | | Postulate | Standing |
 |---|---|---|
 | O1 | There are two invariant structures: the causal one (light cones), which matter does not carry, and the breaking of scale T, which matter does carry. | T1 to T3 proved here; that clock rates can be assigned to matter and causal structure cannot is imported from time-matters (D3-001, D3-003) |
-| O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | proposal; D1 and D2 below show what it means in the early universe |
-| O3 | Scale is broken from two sources: classically by masses (from the Higgs value v and the strong scale Λ_QCD), and by quantum running (β-functions). | the classical half is the model of [`proofs/scale.py`](proofs/scale.py); the quantum half is imported |
+| O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | proposal. **Corrected by A3:** above the electroweak transition rest masses vanish but T does not (it is set by the β-functions), so the early universe is not an epoch without a clock of matter, only without the classical one |
+| O3 | Scale is broken from two sources: classically by masses (from the Higgs value v and the strong scale Λ_QCD), and by quantum running (β-functions). | **proved in a one-scale model** (A1, A2): the strong-scale mass is entirely the anomaly term; the Higgs-made mass is the classical term |
 | O4 | Foundation: the Higgs self-coupling and its β-function vanish at the Planck scale (F1, F2). | **postulate.** Known from Shaposhnikov and Wetterich 2009. D3 and D4 below say what it gives |
 | O5 | Closure: the vacuum curvature is fixed by the history of matter, Λ = κ⟨T⟩/4. | conditional (T4, T5); the premise is not derived |
 | O6 | Observability: time carried by matter can be seen only where scale is broken differently for different kinds of matter. | **proved** in the two-origin model (S1 to S4) |
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it (24 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
+`python -m pytest -q` runs all of it (27 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
 
 | Id | Statement | Kind |
 |---|---|---|
@@ -55,8 +55,11 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 | T4 | Trace of Einstein's equations: −R + 4Λ = κT; with ⟨R⟩ = 0 assumed, Λ = κ⟨T⟩/4. | symbolic, conditional |
 | T5 | The Friedmann equations satisfy T4's identity. | symbolic |
 | D1 | Radiation era: t = √(90/(32π³g)) M_Pl/T² = 2.34 × 10⁻⁷ s (GeV/T)² for g = 106.75. | symbolic + arithmetic |
-| D2 | With v = 0 Higgs-made masses vanish; the only rate left is d ln T/dt = −1/(2t). | symbolic |
+| D2 | With v = 0 Higgs-made masses vanish, and the classical rate left is d ln T/dt = −1/(2t). (A3: the running still breaks scale.) | symbolic |
 | D3 | Standard Model alone: λ(M_Pl) = 0 at a top pole mass of 170.97 GeV, where β_λ(M_Pl) = +1.3 × 10⁻⁴; at the measured 172.57 GeV, λ(M_Pl) = −0.0103. | numerical, three loops |
+| A1 | If a mass comes from dimensional transmutation, M = −β(g) ∂M/∂g: all of it is the β-function term of the trace. | symbolic |
+| A2 | For m = aΛ + bv the anomaly term returns aΛ and the classical mass term bv: the two origins of S2 are the quantum and classical parts of the trace (O3). | symbolic |
+| A3 | A plasma with p = T⁴F(g(T)) has trace ε − 3p = T⁴ β(g) F′(g): without rest masses scale is still broken, at the rate of the running. | symbolic |
 | N1 | Our two-origin model is the dilaton framework of Damour and Donoghue 2010 with α fixed and every fermion mass following v: f_A − f_B equals their charge difference (their Table 1 reproduced to 0.2 %). | symbolic + gate |
 | N2 | MICROSCOPE: the ratio v/Λ_QCD follows the Newtonian potential at a rate below 2.5 × 10⁻¹² per unit potential. | numerical |
 | N4 | A 2 % shift of v/Λ since recombination with a field excursion of one reduced Planck mass needs its universal coupling below 1.2 × 10⁻¹⁰, a cancellation to 7 × 10⁻⁸. | numerical, conditional |
@@ -68,12 +71,13 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 - **O6 has a refutable form (N2, N5).** Non-universal scale breaking today is below 2.5 × 10⁻¹² per unit potential (free fall), 8.4 × 10⁻¹⁷ per year (clocks). A larger shift in the early universe is allowed only if it switches off by z ≈ 4 and its field has a universal coupling tuned to about 10⁻⁷ (N4). A measurement above these numbers, or a recombination shift without the switch-off, ends O6 as stated.
 - **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
 - **O4 predicts less than it seemed.** In the Standard Model alone F1 gives a top mass (SEED's row E1) and F2 then fails by a small, non-zero amount (D3). With new fields, F1 and F2 can always be met by choosing two couplings (D4). The foundation becomes a prediction only with a third, independent condition.
+- **The "desert without ticking" is corrected (A3).** With v = 0 the classical clock stops, but an interacting plasma still breaks scale through running: ε − 3p ∝ β. Only a free gas or a theory at a fixed point is traceless.
 - **One number from the conversation is corrected.** The epoch at which the Standard Model's λ crosses zero (T = 4.5 × 10¹⁰ GeV) is 1.2 × 10⁻²⁸ s, not 10⁻²⁷ s (D1).
 
 ## What is not proved, and may be wrong
 
 - **That the principle has content.** The bridges show the five changes of description share one shape (a group acting on descriptions; the objective statements are constant on its orbits), and that units and the renormalisation scale are one change (B6, B7). But any theory can be rewritten to be invariant: invariance says something only together with a statement of which structures are fixed and which are dynamical. That statement ("no scale is fixed") is not yet formulated. See [BRIDGES.md](BRIDGES.md), section 2.
-- **The quantum half of O3 and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
+- **The anomaly beyond one loop and one scale** (A1 to A3 use the one-loop flow and a single coupling), and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
 - **O2 as a definition of duration**: no proof that integrated scale breaking is the duration any clock measures, beyond the dust case.
 - **O5's premise** ⟨R⟩ = 0 and whether the average exists.
 - **The hierarchy v/M_Pl**: an input everywhere; new heavy fields make it worse (naturalness).
@@ -84,7 +88,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 | Path | What it holds |
 |---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5): each proposition is a function that fails if the statement is false |
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3): each proposition is a function that fails if the statement is false |
 | [`tests/`](tests/) | the same propositions as a test suite |
 | [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
