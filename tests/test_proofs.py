@@ -155,3 +155,19 @@ def test_quartic_potential_same_pattern():
     low = selfconsistency.h10_quartic_root(10, -2.0, -1.5)
     high = selfconsistency.h10_quartic_root(120, 0.96, 0.98)
     assert -1.95 < low < -1.6 and 0.96 < high < 0.98
+
+
+def test_h10_kination_tail_holds_beyond_the_numerical_end():
+    import math
+    def mean_quarter(rho_num, rho_cut=1e16, L=0.5):
+        old = selfconsistency._H10_RHO_NUM
+        selfconsistency._H10_RHO_NUM = rho_num
+        try:
+            f = selfconsistency._h10_half(L, 1, 0.3, 0.05)
+            b = selfconsistency._h10_half(L, -1, 0.3, 0.05)
+        finally:
+            selfconsistency._H10_RHO_NUM = old
+        dN = (math.log(rho_cut) - math.log(rho_num)) / 6
+        return (f[1] + b[1] + (f[2] + b[2]) * dN) / (f[0] + b[0]) / 4
+    predicted, direct = mean_quarter(1e10), mean_quarter(1e16)
+    assert abs(predicted - direct) < 1e-4 * abs(direct)       # the analytic tail from 1e10 matches integration to 1e16
