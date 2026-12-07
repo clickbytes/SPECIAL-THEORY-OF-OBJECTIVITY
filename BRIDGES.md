@@ -125,7 +125,7 @@ The magnitude stays tiny: with H8's argument, |Λ_res|/Λ_obs < 0.884 × 0.0031 
 | H4 | ours (radiation with dust; Avelino has one fluid at a time) |
 | C5 | bridge (KPSZ 2016) |
 | H8 | ours, under the stated assumption; the curvature is Planck's |
-| H10 | ours; two potentials (m²φ²/2 with m = 0.3 to 10, and λφ⁴/4) and one initial state; the analytic tail beyond 10¹⁰ checked against direct integration to 10¹⁶ |
+| H10 | ours; three potentials (m²φ²/2 with m = 0.3 to 10, λφ⁴/4, and V₀e^(−φ)) and one initial state; the analytic tail beyond 10¹⁰ checked against direct integration to 10¹⁶ |
 | H9 | ours, corrected: the logarithm and the Planck cutoff are in KP 2014; the price (scalar overtakes dust after ~4 decades) is ours; Avelino has the linear case without a cutoff. That kination is the late-time attractor of a collapse for non-ekpyrotic potentials is known in the bouncing-cosmology literature (not read here) |
 | H7 | the thresholds are ours; the logarithm at w = 1 is in KP 2014 (with a Planck cutoff) and Avelino 2014 |
 | H5, H6 | ours (global version, or ΔΛ = 0); H5 contradicts a sentence of Kaloper and Padilla 2014 (existence for k ≤ 0). Search of 2026-12-07: one web search for the statement, and D'Amico, Kaloper, Padilla, Stefanyszyn, Westphal and Zahariade, "An étude on global vacuum energy sequester", arXiv:1705.08950 (2017), read in full. They restate that the constraint selects "spatially compact sections" with a Bang and a Crunch, and that "infinite universes are solutions too", with vanishing matter scales. Neither says that a finite flat or open history has no solution. Not found as prior art; still to be checked against KP's own replies |

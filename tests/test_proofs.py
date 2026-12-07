@@ -240,3 +240,10 @@ def test_decay_products_set_a_minimum_coupling():
 def test_gravitational_decay_is_far_too_slow():
     assert cn.n11_shortfall_decades(cn.n7_h_rec()) > 100
     assert cn.n11_shortfall_decades(0.1) > 90
+
+
+def test_exponential_potential_same_pattern():
+    low = selfconsistency.h10_exponential_root(10, -2.6, -2.0)
+    high = selfconsistency.h10_exponential_root(120, 0.0, 0.5)
+    edge = selfconsistency.h10_exponential_edge()
+    assert -2.55 < low < -2.4 and 0.1 < high < 0.16 and high < edge < 0.96   # H10's sign change and H11's bound
