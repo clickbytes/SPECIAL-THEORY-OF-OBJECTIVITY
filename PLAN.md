@@ -17,6 +17,7 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 8. Self-consistent histories | `research/selfconsistency` | H1: no flat dust history reproduces its own Λ (x = 2 exactly). H2, H3: closed ones do, u* = 0.938; prior art Avelino 2014 (read in full, now a gate) |
 | 9. Radiation | `research/radiation` | H4: radiation changes u* by at most 0.09 % for a turnaround not before today |
 | 11. Flat and open excluded | `research/flat-excluded` | H5 (exact): flat, one fluid, −1 < w < 1/3 gives x = 2(1−w)/(1−3w) > 1; H6: open dust x > 2. Contradicts KP 2014's existence claim for k ≤ 0; closure needs k > 0 |
+| 12. Local sequestering | `research/local-sequestering` | C5: the local version adds a free ΔΛ = κ²⟨R⟩/4; every prediction of O5 assumes ΔΛ = 0. The principle does not decide the fork (a flux constant is not absolute) |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
 ## Next (prepared 2026-12-07)

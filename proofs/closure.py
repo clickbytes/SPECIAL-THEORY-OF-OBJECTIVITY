@@ -100,7 +100,19 @@ def c4_gate_lombriser():
     return True
 
 
-ALL = [c4_gate_lombriser, c1_mean_curvature_vanishes, c2_vacuum_drops_out, c3_lambda_counts_ticks]
+def c5_local_version_adds_a_free_constant():
+    M, R, T, Tbar, D, Lam = sp.symbols("M R T Tbar DeltaLambda Lambda", real=True)
+    # local version, their eq. (10): M^2 G = T - (Tbar/4) g - DeltaLambda g; trace (tr G = -R):
+    trace = sp.Eq(-M ** 2 * R, T - Tbar - 4 * D)
+    R_avg = sp.solve(trace, R)[0].subs(T, Tbar)               # average both sides: <T> = Tbar
+    assert sp.simplify(D - M ** 2 * R_avg / 4) == 0          # their eq. (9): DeltaLambda = kappa^2 <R> / 4
+    Lam_eff = sp.solve(sp.Eq(-R + 4 * Lam - T / M ** 2, -R - (T - Tbar - 4 * D) / M ** 2), Lam)[0]
+    assert sp.simplify(Lam_eff - (Tbar / (4 * M ** 2) + D / M ** 2)) == 0
+    assert sp.simplify(R_avg.subs(D, 0)) == 0                # <R> = 0  <=>  DeltaLambda = 0: the global version
+    return True
+
+
+ALL = [c5_local_version_adds_a_free_constant, c4_gate_lombriser, c1_mean_curvature_vanishes, c2_vacuum_drops_out, c3_lambda_counts_ticks]
 
 if __name__ == "__main__":
     for f in ALL:
