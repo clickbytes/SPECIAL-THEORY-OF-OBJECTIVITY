@@ -93,7 +93,14 @@ def c4_order_of_magnitude(Om=0.315, OL=0.685):
     return t0, I, ratio
 
 
-ALL = [c1_mean_curvature_vanishes, c2_vacuum_drops_out, c3_lambda_counts_ticks]
+def c4_gate_lombriser():
+    """Lombriser's homogeneous figure, 81% with the factor 1/2, is twice C4."""
+    _, _, r = c4_order_of_magnitude()
+    assert abs(2 * r - 0.81) < 0.01, 2 * r
+    return True
+
+
+ALL = [c4_gate_lombriser, c1_mean_curvature_vanishes, c2_vacuum_drops_out, c3_lambda_counts_ticks]
 
 if __name__ == "__main__":
     for f in ALL:

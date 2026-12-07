@@ -71,7 +71,7 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 - **C3 (ours).** P1 turns ⟨T⟩ into the Compton phase of all matter: Λ_res = −(κħ/4)Φ/V₄. The sign follows from T1: any source with p ≤ ρ/3 gives T ≤ 0.
 - **C4 (ours).** Averaged over the history so far, |Λ_res|/Λ_obs = 0.41 (t₀H₀ = 0.951, H₀∫a³dt = 0.268).
 
-**What it decides.** O5 stops being a postulate inside sequestering. O2 and O5 together give a statement that connects the clock of matter to the vacuum curvature: Λ is set by how much all matter has ticked, per unit 4-volume. The magnitude is right to within a factor of order one over the history so far; the sign is opposite to the observed dark energy, so in this theory the present acceleration is not the residual Λ. **Novelty:** the relation Λ ∝ ⟨T⟩ is Kaloper and Padilla's; reading ⟨T⟩ as Compton phase (C3) and the ratio 0.41 (C4) are ours and were not searched for as prior art.
+**What it decides.** O5 stops being a postulate inside sequestering. O2 and O5 together give a statement that connects the clock of matter to the vacuum curvature: Λ is set by how much all matter has ticked, per unit 4-volume. The magnitude is right to within a factor of order one over the history so far; the sign is opposite to the observed dark energy, so in this theory the present acceleration is not the residual Λ. **Novelty, after a search on 2026-12-07:** the relation Λ ∝ ⟨T⟩ is Kaloper and Padilla's; the negative sign for homogeneous fluids with w < 1/3 is Avelino's (arXiv:1410.4555); the size is Lombriser's (arXiv:1901.08588, read in full: "an immediate collapse at the current epoch would account for 81% of the observed value" with the factor ½ of his framework, i.e. 0.41 with ¼; now a test). Lombriser also shows that averaging over isolated collapsing cells rather than the homogeneous background gives a positive Ω_Λ = 0.704, so C3's sign holds for the homogeneous average only. Ours is only the reading of ⟨T⟩ as the Compton phase of all matter.
 
 ## 7. Synthesis: sequestering and the selection rule (2026-12-07, ours)
 
@@ -94,7 +94,8 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 | N1 | known (DD), re-derived as a mapping; N2 to N5 arithmetic on published bounds |
 | A1 to A3 | known (trace anomaly; interaction measure), re-derived at one loop |
 | C1, C2 | known (Kaloper and Padilla), re-derived |
-| C3, C4 | ours; no literature search yet |
+| C3 | the reading is ours; the sign (homogeneous) is Avelino's |
+| C4 | known (Lombriser 2019), reproduced as a gate |
 | H1 | ours (a corollary; Avelino treats closed models only) |
 | H2, H3 | known (Avelino 2014), reproduced as a gate |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
