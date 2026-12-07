@@ -99,6 +99,8 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 2. The sign statement of C3 holds for fluids, not for a light scalar that reaches the singularities.
 3. The residual Λ of global sequestering acquires a logarithmic dependence on the Planck cutoff, through the stiff ends of the history.
 
+**What the principle says about the cutoff (a reading, 2026-12-07).** The fifth change of description is the change of the renormalisation scale. B7 showed that a quantity that moves when the regulator moves (with everything physical held fixed) is not objective. H10's residual Λ moves with ln ρ_cut. If the cutoff is a regulator, a stand-in for unknown physics at the Planck density, then by the principle H10's sign is not yet an objective statement: it becomes one only when the bang and crunch are described by physics rather than cut off. If the cutoff is physical (classical gravity really ends there), the sign is objective and positive. The principle thus turns H10 into a demand: global sequestering needs a description of the singular ends before its residual Λ has a sign.
+
 The magnitude stays tiny: with H8's argument, |Λ_res|/Λ_obs < 0.884 × 0.0031 / (3 × 0.685) ≈ 0.13 %.
 
 ## 9. Standing of each proposition after the bridges
