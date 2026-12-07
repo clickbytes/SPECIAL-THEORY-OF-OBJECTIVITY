@@ -25,8 +25,8 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 - For matter at rest, T = −ρc²: the density of rest energy, that is, of Compton ticks (proved, [T1](proofs/trace.py)).
 - For radiation and for anything without rest mass, T = 0 (proved, T1, T3).
 - For a field, T is exactly its mass term: −m²φ² at conformal coupling (proved, T2).
-- In quantum theory T also contains the β-functions (the trace anomaly). Imported, not proved here.
-- If the space-time average of curvature vanishes, the cosmological constant is Λ = κ⟨T⟩/4 (proved as a conditional, T4; the premise is an assumption taken from the literature).
+- In quantum theory T also contains the β-functions (the trace anomaly; derived at one loop in A1 to A3).
+- If the space-time average of curvature vanishes, the cosmological constant is Λ = κ⟨T⟩/4 (proved as a conditional, T4). The premise follows in global vacuum-energy sequestering (C1); the local version adds a free constant (C5). Which of the two the theory takes is the open choice of O5. With the global one, space must be closed (H5, H6), the residual Λ is negative for ordinary matter (C3, H7) and below 0.42 % of the observed Λ (H8).
 
 ## The principle as a selection rule
 
