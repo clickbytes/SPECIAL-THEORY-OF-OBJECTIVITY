@@ -70,6 +70,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | G3 | **Ours.** Of the two fixed ratios of F3, sequestering makes the overall one (m/M_Pl) historical and leaves v/Λ_QCD untouched: one absolute ratio is left, exactly the one O6 can see. | symbolic |
 | H1 | **Ours.** In flat space a dust history with the residual Λ it produces is never self-consistent: \|Λ\| comes out as twice κ⟨ρ⟩/4 for every Λ. | symbolic |
 | H3 | **Known (Avelino 2014, arXiv:1410.4555, read in full), reproduced as a gate for constant w.** With closed space a self-consistent dust history exists: at maximum expansion \|Λ\|/3 = 0.938 k/a²_max (matter term 1.938, curvature −1). Within this theory space must be closed. | numerical |
+| H4 | **Ours.** Radiation (T = 0) does not enter ⟨T⟩ but lengthens the history; with a_eq/a_max ≤ 1/3400 it moves u* by 0.09 % (less than 10⁻³ of itself). The closed self-consistent history is insensitive to radiation. | numerical |
 | F1 | Any positive density can be set to 1 by a change of coordinates (Jacobian = ρ): one scale alone is a locally absolute structure, without local content. | symbolic |
 | F2 | A ratio of two scales is a scalar: invariant under common changes of units, pulled back by coordinates; a non-constant ratio cannot be made constant. | symbolic |
 | F3 | With ħ, c, G, v, Λ_QCD the dimension matrix has rank 3: exactly two dimensionless ratios, v/M_Pl and Λ_QCD/M_Pl, are fixed constants of the Standard Model with gravity. | symbolic |

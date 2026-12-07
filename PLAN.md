@@ -8,8 +8,22 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 |---|---|---|
 | 0. Statement and first proofs | `main` | the principle, O1 to O6, propositions S, T, D |
 | 1. Bridges for the five changes of description | `research/bridges` | B1 to B7; the five share one shape (a group and its orbits); changes 2 and 5 are one change; S2 and S3 are known physics; invariance alone has no content (see [BRIDGES.md](BRIDGES.md)) |
-
 | 2. Numbers for the core | `research/core-numbers` | N1 to N5: our f_A − f_B is Damour–Donoghue's charge difference (gate 0.2 %); MICROSCOPE bounds d ln(v/Λ)/dU < 2.5 × 10⁻¹²; a few-percent shift at recombination must fall by > 3,000 by z ≈ 4 and needs its universal coupling tuned to ~10⁻⁷. The fork's first row is taken: a window remains, at a stated price |
+| 3. The trace anomaly | `research/trace-anomaly` | A1 to A3: M = −β ∂M/∂g; both origins of mass sit in the trace; a plasma has ε − 3p = T⁴βF′(g) ≠ 0, so "the desert does not tick" was wrong |
+| 4. Duration | `research/duration` | P1 to P3: ∫(−T) d⁴x = Σ mᵢτᵢ for classical point matter, any motion; massless matter gives 0. O2 is a theorem there |
+| 5. Absolute structures (bridge 3) | `research/next-plan` | F1 to F3 (Giulini 2007 in full): one scale is locally absolute, a ratio is not; the SM with gravity fixes exactly two ratios. Outcome: the first row of the table below, "one fixed scale, M_Pl" |
+| 6. Closure (bridge 6) | `research/closure` | C1 to C4 (Kaloper–Padilla in full): ⟨R⟩ = 0 follows; Λ = −(κħ/4) Φ/V₄ (Compton phase of all matter); 0.41 of Λ_obs over the history so far. C4 later found to be Lombriser's figure (gate) |
+| 7. Synthesis | `research/synthesis` | G1 to G3: sequestering makes m/M_Pl historical and universal (no equivalence-principle signal); one absolute ratio, v/Λ_QCD, is left: the one O6 bounds |
+| 8. Self-consistent histories | `research/selfconsistency` | H1: no flat dust history reproduces its own Λ (x = 2 exactly). H2, H3: closed ones do, u* = 0.938; prior art Avelino 2014 (read in full, now a gate) |
+| 9. Radiation | `research/radiation` | H4: radiation changes u* by at most 0.09 % for a turnaround not before today |
+| 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
+
+## Next (prepared 2026-12-07)
+
+1. **Which average.** The sign of the residual Λ depends on whether ⟨T⟩ is taken over the homogeneous background (negative: Avelino; our C3) or over isolated collapsing cells (positive Ω_Λ = 0.704: Lombriser). Test both against the principle: is the cell partition a change of description (then it may not matter, and the two must agree) or a physical structure (then the principle has to say which is objective)? Expected outcome, written before the work: the 4-volume average of a scalar is invariant under all five changes; the cell-wise one is too, provided the cells are defined by the dynamics (bound or not), so the principle does not decide, and the choice is physics, not description.
+2. **A transient dark energy in H3.** Add a component with w > 1/3 near turnaround (Avelino: Λ > 0 there) or a quintessence, and ask what fraction is needed for today's acceleration. Then compare the curvature with Planck 2018 with BAO, Ω_K = 0.0007 ± 0.0019 (1σ, as quoted in secondary sources; read the Planck paper itself before use).
+3. **Prior art still unread:** Kaloper and Padilla 2014 (arXiv:1406.0711), Kaloper, Padilla, Stefanyszyn and Zahariade 2016 (arXiv:1505.01492), Kaloper, Padilla and Stefanyszyn 2016 (arXiv:1604.04000). Needed before G3 and the Compton-phase reading of C3 may be called ours.
+4. **A dynamics of v/Λ_QCD** priced by N4, the one remaining demand of the selection rule (G3).
 
 ## Next: bridges still missing
 
@@ -18,12 +32,12 @@ Each is a reading first, then a re-derivation. None needs a new instrument.
 | # | Bridge | From | To (established) | First step | Decides |
 |---|---|---|---|---|---|
 | ~~2~~ | ~~Numbers for the core~~ (done) | S2, S3 | equivalence-principle and clock bounds | read Damour and Donoghue 2010 and Uzan 2011 in full; write f_X for titanium, platinum, and for the clock pairs actually compared; put the MICROSCOPE bound and the clock bounds into S2 and S3 | a numerical bound on the variation and the gradient of v/Λ_QCD. The same table closes mass-confusion's first iteration (Q-0002 with Q-0007) |
-| 3 | **Fixed against dynamical structure** | point (b) of BRIDGES.md | general covariance and background independence (Giulini 2007 in full; Anderson's absolute objects) | list every structure the theory uses and mark it fixed or dynamical; state "no scale is fixed" as a condition on that list | whether the principle has content, and what form its own derivations must take |
+| ~~3~~ | ~~Fixed against dynamical structure~~ (done, F1 to F3) | point (b) of BRIDGES.md | general covariance and background independence (Giulini 2007 in full; Anderson's absolute objects) | list every structure the theory uses and mark it fixed or dynamical; state "no scale is fixed" as a condition on that list | whether the principle has content, and what form its own derivations must take |
 | ~~4~~ | ~~The trace beyond classical fields~~ (done at one loop, A1 to A3) | T2, B6, B7 | the trace anomaly (the trace contains the β-functions) | read one textbook derivation; re-derive for QCD at one loop that the trace of the gluon field is proportional to β(g) F²; connect to Λ of B6 | the quantum half of O3, and time-matters D3-015 for fields |
 | ~~5~~ | ~~Duration as accumulated scale breaking~~ (done for classical point matter, P1 to P3) | O2, T1, B4 | proper time of a massive particle; the Compton clock | for a gas of free particles show that the integral of −T along the flow counts Compton ticks, including pressure; find where it fails | whether O2 is a theorem, a definition, or false |
 | ~~6~~ | ~~The closure premise~~ (done, C1 to C4) | T4 | vacuum energy sequestering (Kaloper and Padilla 2014 in full) | find what ⟨R⟩ = 0 follows from there and whether the averages exist in a universe that expands for ever | whether O5 stays a postulate |
 
-## The next iteration (prepared 2026-12-07, branch `research/next-plan`)
+## The iteration that was prepared for bridge 3 (kept; done as step 5)
 
 **Bridge 3: fixed against dynamical structure.** Of the bridges, only this one decides whether the principle has content (BRIDGES.md, section 2(b)); bridges 2, 4 and 5 gave the core numbers and proofs it will rest on.
 
