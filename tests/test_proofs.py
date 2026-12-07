@@ -228,3 +228,10 @@ def test_a_decaying_field_has_a_lifetime_window():
     assert 3.5e5 < shortest < 3.9e5 and 7.5e8 < longest < 8.5e8           # years, for Delta = 1e-2 at m = H_rec
     quasar = cn.QUASAR_MU / (1 - cn.P_HIGGS_FRACTION)
     assert max(cn.n9_amplitude_at(2.0), cn.n9_amplitude_at(4.2)) < quasar   # the quasar epoch is passed
+
+
+def test_decay_products_set_a_minimum_coupling():
+    d = cn.n10_min_coupling()
+    assert 0.025 < d < 0.027
+    _, cancellation = cn.n4_tuning(1e-2, 1e-2 / d)
+    assert 3.5e-8 < cancellation < 4.2e-8                              # the universal coupling must cancel to ~4e-8

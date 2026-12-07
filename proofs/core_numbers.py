@@ -304,6 +304,31 @@ def n9_amplitude_at(z, delta=1e-2):
     return delta * ((1 + z) / (1 + Z_REC)) ** 1.5 * math.exp(-(_age(z) - trec) / tau_max / 2)
 
 
+
+# --- N10: the decay products of N9's field (2026-12-07) ------------------------------------------------------
+# The oscillating field of N9 behaves as matter until it decays after recombination, into something
+# invisible. Poulin, Serpico and Lesgourgues 2016 (arXiv:1606.02073, abstract and sec. 4.1 read): "no more than
+# 3.8 % of the DM could have decayed in the time between recombination and today" (Planck TT,TE,EE, 95 % CL,
+# decay rates 0.3 to 1e3 per Gyr, which covers N9's window except its shortest end). With
+# ln(v/Lambda_QCD) = d phi / M_Pl (reduced Planck mass), a shift Delta needs phi_rec = Delta M_Pl / d, and the
+# field's energy at recombination is rho_phi = m^2 phi_rec^2 / 2 against rho_tot = 3 H_rec^2 M_Pl^2. As a
+# fraction of the dark matter (64 % of the total at z = 1100; Omega_b = 0.0493, Planck 2018):
+#     f = (m/H_rec)^2 Delta^2 / (6 d^2 * 0.64) < 0.038   =>   d > 0.026 (m/H_rec) for Delta = 1e-2.
+# Then N4 (with d_q = Delta/Delta_phi = d) requires the universal coupling to cancel to 3.9e-8 or better.
+# So the full price of a percent-level shift since recombination is: a field with lifetime 0.37 Myr to
+# 0.8 Gyr (N9), coupled with d > 0.026 (N10), whose universal coupling cancels to about 4e-8 (N4).
+# No expected outcome was written beforehand.
+OMEGA_B = 0.0493
+DCDM_FRACTION_MAX = 0.038           # Poulin, Serpico, Lesgourgues 2016, 95 % CL, CMB only
+
+
+def n10_min_coupling(delta=1e-2, m_over_hrec=1.0):
+    zp = 1 + Z_REC
+    om_rec = OMEGA_M * zp ** 3 / (OMEGA_M * zp ** 3 + OMEGA_R * zp ** 4)
+    dm_share = om_rec * (OMEGA_M - OMEGA_B) / OMEGA_M
+    return delta * m_over_hrec / math.sqrt(6 * dm_share * DCDM_FRACTION_MAX)
+
+
 ALL = [n1_mapping, n8_attractor_roots]
 
 if __name__ == "__main__":
