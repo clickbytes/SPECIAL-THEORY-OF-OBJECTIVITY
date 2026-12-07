@@ -114,7 +114,7 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 | C5 | bridge (KPSZ 2016) |
 | H8 | ours, under the stated assumption; the curvature is Planck's |
 | H9 | ours, corrected: the logarithm and the Planck cutoff are in KP 2014; the price (scalar overtakes dust after ~4 decades) is ours; Avelino has the linear case without a cutoff. That kination is the late-time attractor of a collapse for non-ekpyrotic potentials is known in the bouncing-cosmology literature (not read here) |
-| H7 | the thresholds are ours; the divergence at w = 1 is Avelino's remark |
+| H7 | the thresholds are ours; the logarithm at w = 1 is in KP 2014 (with a Planck cutoff) and Avelino 2014 |
 | H5, H6 | ours (global version, or ΔΛ = 0); H5 contradicts a sentence of Kaloper and Padilla 2014 (existence for k ≤ 0). Search of 2026-12-07: one web search for the statement, and D'Amico, Kaloper, Padilla, Stefanyszyn, Westphal and Zahariade, "An étude on global vacuum energy sequester", arXiv:1705.08950 (2017), read in full. They restate that the constraint selects "spatially compact sections" with a Bang and a Crunch, and that "infinite universes are solutions too", with vanishing matter scales. Neither says that a finite flat or open history has no solution. Not found as prior art; still to be checked against KP's own replies |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
