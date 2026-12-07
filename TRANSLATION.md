@@ -1,0 +1,67 @@
+# Translation: Einstein ↔ Objectivity
+
+General relativity is the principle of objectivity for one change of description, the change of coordinates. It keeps the constants G, Λ and every particle mass fixed. The theory of objectivity adds four more changes: units, reference clock, labelling of a history, and renormalisation scale.
+
+This page is the dictionary between the two theories. Every statement of one has a reading in the other, and the page marks where that reading stops. Each row names the proposition that carries it; the propositions are in [`proofs/translation.py`](proofs/translation.py) (E1 to E4) and the files the rows cite. Kinds of entry are kept apart: **proved** (a proposition fails if the statement is false), **identity** (true by definition, recorded for the dictionary), **imported**, **postulate** and **open**.
+
+## 1. The dictionary
+
+| Einstein (general relativity) | Objectivity | Standing |
+|---|---|---|
+| A quantity is physical if it does not depend on the coordinates. | A quantity is objective if it does not depend on any of the five changes of description. GR's criterion is the first of the five. | definition |
+| A solution with constants G, Λ and masses mᵢ. | A class of solutions related by a common change of units. Only the dimensionless invariants (Λ t², G m², m_A/m_B, …) are objective. | **proved** for the Friedmann case (E1); in general Buckingham's theorem (B2) |
+| The metric g. | The causal class of g, plus a scale. The causal class is objective; a single scale is locally absolute and carries no local content (F1). | **proved** (F1, F2) |
+| Free fall along a geodesic. | Free fall with a = −c²∇ ln m (S3). If m(x) is the same function for every body, this is a geodesic of Ω²g (E2): a universal scale variation is a change of description. | **proved** (S3, E2) |
+| The equivalence principle (universality of free fall). | The statement that every scale ratio between kinds of matter is constant: f_A − f_B never multiplies a varying ln(v/Λ_QCD). Violation is O6. | **proved** in the two-origin model (S2, S3, E2); bounded by MICROSCOPE (N2) |
+| Proper time τ along a worldline. | Accumulated scale breaking: ∫(−T)d⁴x = Σ mᵢτᵢ = ħΦ, where Φ is the Compton phase. One tick = h/(mc²). | **proved** for classical point matter (P1, P2); the conversion is an identity (E3) |
+| Null worldlines have τ = 0. | Matter with T = 0 carries no duration (O2). Light orders events (causal class) but does not tick. | **proved** (P3, T1, T3) |
+| The energy-momentum tensor T_μν. | Only its trace T is the "clock" part. The traceless part is what the causal class responds to. | **proved** for fluids, scalars and Maxwell (T1 to T3); quantum part from the anomaly (A1 to A3) |
+| Λ, a constant of nature. | Λ = κ⟨T⟩/4 + ΔΛ. GR with any Λ is local sequestering with ΔΛ = Λ − κ⟨T⟩/4 (E4). The global form (ΔΛ = 0) is GR with one extra global equation. | **proved** (E4, C1, C5); the choice of form is **open** |
+| Spatial curvature k, a free initial condition. | In the global form k > 0 is required (H5, H6). Its size bounds the residual Λ (H8). | **proved** under the global form |
+| G (or M_Pl), a constant. | The unit. Every mass is read as m/M_Pl. Under sequestering this ratio is set by the history (G1 to G3). | **proved** (F3, G1 to G3) |
+| v, Λ_QCD, the masses of the Standard Model: constants. | Ratios v/M_Pl and Λ_QCD/M_Pl, which the selection rule asks to be fields. GR is the sector where they are frozen. | the rule is a **postulate** (F4); its observable part is O6 |
+| Coordinate time t in cosmology. | A label (change 4). Only the order of records and ratios of rates are objective. | **imported** (time-matters D1, D5) |
+| The renormalisation scale μ: not part of GR. | Change 5. A quantity that moves with the regulator (everything physical fixed) is not objective (B7). | **proved** (B6, B7) |
+
+## 2. Where the translation is exact
+
+The two theories make the same predictions wherever both of these hold:
+
+1. the ratios v/M_Pl and Λ_QCD/M_Pl are constant in space and time (no O6 signal);
+2. Λ is treated as a measured constant (O5 in its local form, or GR).
+
+Under (1), E2 shows that any remaining universal variation of scale is absorbed into the metric. Under (2), E4 shows that the field equations coincide. Every test of GR so far is therefore also a test that the theory of objectivity passes, provided the bounds of N2 and N5 hold.
+
+## 3. Where the two theories differ
+
+| Difference | What objectivity says | What GR says | How to tell them apart |
+|---|---|---|---|
+| Composition-dependent variation of scale | possible; it is the theory's only observable new content (O6) | excluded (strong equivalence principle) | free fall (η < 2.5 × 10⁻¹² per unit potential, N2), clock ratios (N5) |
+| The value of Λ | fixed by the history in the global form | free | a measured Ω_K ≥ 0 or a dark energy still constant at the turnaround ends the global form (H5, H8) |
+| The fate of the universe | finite: a crunch, in the global form | any | the same tests |
+| The meaning of time at T = 0 | no classical duration; the quantum clock is the running (A3) | proper time is defined for massive observers only; same conclusion for null curves | none: the readings agree |
+
+## 4. Edge cases and unknown regions
+
+Here the translation does not fail; it **stops**. Neither theory, as stated, says what happens. Each row says why and what would be needed.
+
+| Region | What happens to the translation | Standing |
+|---|---|---|
+| **Singularities** (bang, crunch, black-hole interiors) | T and ⟨T⟩ are integrated up to a cutoff. For matter stiffer than radiation near the singularity the integral grows like ln(1/a) (H7, H9). The sign of the residual Λ then depends on the cutoff (H10). By change 5, a result that moves with a regulator is not objective, so H10's sign is a demand on physics beyond the cutoff, not a prediction. GR itself is incomplete there (singularity theorems). | **open**: the theory is silent until the singular ends are described by physics |
+| **The Planck regime** (ρ ≳ ρ_Pl) | Both the metric description and the unit M_Pl lose their meaning. O4 (λ = β_λ = 0 at M_Pl) is a postulate about this boundary, not a description of it. | **postulate** (O4), otherwise open |
+| **Conformal matter** (radiation, massless fields, a theory at a fixed point) | T = 0 classically, so there is no duration carried by this matter (P3). GR agrees: null curves have no proper time. With interactions the anomaly restores T ∝ β (A3). | **proved** (classical, one loop) |
+| **Quantum states of fields** | P1 is proved for classical point matter only. Whether ⟨T⟩ in a quantum state counts ticks is not shown. | **open** |
+| **Bound clocks** (atoms, nuclei) | That a bound system's clock reads the sum of its parts' phases is not shown; the binding energy enters T. | **open** |
+| **Infinite universes** | The 4-volume average is not defined. The global form excludes them (matter scales vanish, D'Amico et al. 2017); the local form allows them, with ΔΛ free. | **proved** as a dichotomy (C5); which holds is **open** |
+| **Horizons** | The causal class is the same in both theories; nothing in the five changes alters it. Thermodynamic statements (Hawking temperature, which breaks scale) are not yet translated. | **open** |
+
+## 5. Coherence check
+
+Every row of section 1 is consistent with every other, by these checks:
+
+- E1 and F1: a single scale is a change of units. Its invariants are dimensionless, both locally (F1) and globally (E1).
+- E2 and S3: the free-fall law of S3 reduces to geodesic motion exactly when f_A = f_B. This is the same condition under which S4's rate matrix has rank one: one common time.
+- E3, P1 and P3: proper time, Compton phase and the trace are one quantity in three units, and all three vanish on null curves.
+- E4, C1 and C5: GR's free Λ, the local form and the global form are one equation with ΔΛ free, ΔΛ free, and ΔΛ = 0.
+
+A contradiction between rows would be a defect of the theory; none is known. The review of the repository as a whole is [REVIEW.md](REVIEW.md).

@@ -1,0 +1,40 @@
+# Review
+
+A self-review of the repository, written so that a reader can see what was checked and what was found. Each finding has a state. Findings are never deleted; a fixed one stays, marked fixed.
+
+## Round 1 (2026-12-07)
+
+Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `proofs/` against its row. Method: read each statement against the code that proves it and against the other statements; run the suite.
+
+### Coherence
+
+| # | Finding | Severity | State |
+|---|---|---|---|
+| R1 | README gave the test count as 43; the suite has more. The count edits after 43 had silently not applied. | wrong number | fixed: the count is now stated by the suite itself (see README) |
+| R2 | The README table lacked H2 (the cycloid) and N3 (the spatial gradients), which the code proves. | omission | fixed |
+| R3 | "What the proofs change", the closure paragraph, said the sign of Λ depends only on the averaging (Avelino against Lombriser). After C5 and H10 the sign also depends on the matter content (fluids against a rolling scalar) and on the cutoff. Lombriser's positive value lies in the ΔΛ-free branch. | contradiction between sections | fixed |
+| R4 | "What is not proved", H8's assumption, listed the options left for the transient and still implied that a scalar was out. H10 allows it. | contradiction | fixed |
+| R5 | The Layout section listed `selfconsistency.py` as H1 to H3 and `closure.py` as C1 to C4. They now hold H1 to H10 and C1 to C5, and `translation.py` was missing. | stale | fixed |
+| R6 | `drafts/` was described as "not filed"; the four drafts were filed as time-matters issues #34 to #37. | stale | fixed |
+| R7 | H9 was first stated as an exclusion, then as "disfavoured", then withdrawn by H10, all on one day. All three wordings are kept in git history and marked in BRIDGES.md. The lesson: the cutoff that Kaloper and Padilla state was not read before the claim was made. | process | recorded; rule added below |
+| R8 | H3 and C4 were first labelled "ours" and later found in Avelino 2014 and Lombriser 2019. | novelty claimed before the search | fixed at the time; rule below |
+
+### Content
+
+| # | Finding | Severity | State |
+|---|---|---|---|
+| R9 | E3 (proper time = phase × ħ/(mc²)) is an identity, not a theorem; its content is P1. | labelling | TRANSLATION.md marks it as identity |
+| R10 | H10 uses one potential (m²φ²/2) and one light mass. The analytic tail assumes kination continues to the cutoff; that was checked at a density of 10¹⁰ (kinetic fraction above 0.9997) but not beyond. | limited scope | open, in PLAN.md |
+| R11 | H5 contradicts a sentence of Kaloper and Padilla 2014. One web search and one later paper (D'Amico et al. 2017) were read; KP's own later replies were not. | claim against the literature | open |
+| R12 | O5's form (global or local) is a choice the author has not made. Many results (H1 to H10) hold only in the global form. The README says so in the O5 row and in "What is not proved". | dependence on an open choice | stated; decision belongs to the author |
+| R13 | The principle's "five changes" are not independent: B7 shows that changes 2 and 5 are one change once a regulator exists. The README still lists five. | presentation | open: either list four with a note, or keep five and say that two coincide |
+| R14 | Singularities: several results (H7, H9, H10) depend on a cutoff. The principle itself (change 5) says such results are not objective until the cutoff is replaced by physics. TRANSLATION.md section 4 now states this as the theory's own edge. | edge of validity | stated |
+
+### Rules added by this review
+
+- Read every limit, cutoff or regularisation the source states before claiming an exclusion (from R7).
+- Search for prior art before writing "ours", not after (from R8; the rule already in the README is "nothing is called new without a described search", and it was broken twice).
+
+## How to review again
+
+Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.
