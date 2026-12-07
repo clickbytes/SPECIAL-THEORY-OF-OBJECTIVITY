@@ -110,3 +110,8 @@ def test_positive_lambda_needs_stiff_matter():
     s = [selfconsistency.stiff_share_for_zero_lambda(w) for w in (0.4, 0.5, 0.7, 0.9)]
     assert all(x > y for x, y in zip(s, s[1:]))                    # stiffer: less of it needed
     assert abs(s[1] - 0.893) < 0.005                                # w = 1/2: 89 % of the dust at turnaround
+
+
+def test_curvature_bounds_residual_lambda():
+    r, ok = selfconsistency.h8_bound(2.0)
+    assert abs(ok + 0.0031) < 1e-9 and abs(r - 0.0042) < 0.0002

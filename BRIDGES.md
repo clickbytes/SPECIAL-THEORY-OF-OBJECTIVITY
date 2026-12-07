@@ -89,6 +89,8 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 
 **What a positive Λ needs (H7).** With ΔΛ = 0, ⟨T⟩ > 0 is needed for Λ > 0, so the 4-volume-weighted history must be dominated by matter with p > ρ/3. In a closed dust history the share of a fluid of state w at turnaround that makes Λ = 0 is 2.8, 0.89, 0.20 and 0.020 of the dust for w = 0.4, 0.5, 0.7 and 0.9. It falls to zero as w → 1, where the average diverges (Avelino notes this). Today's matter has p ≪ ρ/3, so in the global version today's acceleration cannot be a residual Λ. It must be a transient that turns over before the turnaround, as Kaloper and Padilla say. That is now quantified.
 
+**The curvature bound (H8).** Planck 2018 VI (arXiv:1807.06209v4, eq. 47b, read for this number) gives Ω_K = 0.0007 ± 0.0019 at 68 % with lensing and BAO, so Ω_K ≥ −0.0031 at 2σ. Under the global choice space is closed (Ω_K < 0), and H3 at the turnaround gives |Λ_res| = 3u* k/a²_max < 3u*(−Ω_K)H₀². Hence |Λ_res|/Λ_obs < 0.0042. The assumption is that the transient dark energy has decayed before the turnaround and the turnaround lies in the future. C4 (0.41 over the history so far) is not in tension with this: the future 4-volume, near the turnaround, dominates the average and dilutes it.
+
 ## 9. Standing of each proposition after the bridges
 
 | Proposition | Novelty |
@@ -108,6 +110,7 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 | H2, H3 | known (Avelino 2014), reproduced as a gate |
 | H4 | ours (radiation with dust; Avelino has one fluid at a time) |
 | C5 | bridge (KPSZ 2016) |
+| H8 | ours, under the stated assumption; the curvature is Planck's |
 | H7 | the thresholds are ours; the divergence at w = 1 is Avelino's remark |
 | H5, H6 | ours (global version, or ΔΛ = 0); H5 contradicts a sentence of Kaloper and Padilla 2014 (existence for k ≤ 0). Search of 2026-12-07: one web search for the statement, and D'Amico, Kaloper, Padilla, Stefanyszyn, Westphal and Zahariade, "An étude on global vacuum energy sequester", arXiv:1705.08950 (2017), read in full. They restate that the constraint selects "spatially compact sections" with a Bang and a Crunch, and that "infinite universes are solutions too", with vanishing matter scales. Neither says that a finite flat or open history has no solution. Not found as prior art; still to be checked against KP's own replies |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
