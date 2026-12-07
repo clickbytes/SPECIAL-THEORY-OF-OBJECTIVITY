@@ -123,6 +123,8 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - N6's main input read in the paper itself: the ratio and its error are as used, but the error is statistical; the systematics are announced for later. The README now states the condition.
 
+- E6d added: ground state only, external nucleus, trace anomaly left out; stated so in its row. The expectation (PLAN after v0.1.0, step 4) was committed before the computation.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
