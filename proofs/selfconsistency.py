@@ -338,9 +338,11 @@ ALL.append(h9_kination_self_consistent)
 _H10_RHO_NUM = 1e10
 
 
-def _h10_half(L, direction, phi0, phidot0, m=1.0, quartic=None):
+def _h10_half(L, direction, phi0, phidot0, m=1.0, quartic=None, potential=None):
     from scipy.integrate import solve_ivp
-    if quartic is None:
+    if potential is not None:
+        V, Vp = potential
+    elif quartic is None:
         V, Vp = (lambda p: 0.5 * m * m * p * p), (lambda p: m * m * p)
     else:
         V, Vp = (lambda p: quartic * p ** 4 / 4), (lambda p: quartic * p ** 3)
@@ -442,3 +444,24 @@ def h12_bounce_is_a_cutoff_at_four_rho_c():
 
 
 ALL.append(h12_bounce_is_a_cutoff_at_four_rho_c)
+
+
+
+def h10_exponential_root(decades, lo, hi, lam=1.0, v0=0.045, phidot0=0.05):
+    """H10 with V = v0 exp(-lam phi), lam^2 < 6, phi0 = 0 so that V(phi0) = 0.045 as in the other cases."""
+    pot = (lambda p: v0 * math.exp(-lam * p), lambda p: -lam * v0 * math.exp(-lam * p))
+    def mis(L):
+        f, b = _h10_half(L, 1, 0.0, phidot0, potential=pot), _h10_half(L, -1, 0.0, phidot0, potential=pot)
+        dN = (decades * math.log(10) - math.log(_H10_RHO_NUM)) / 6
+        return (f[1] + b[1] + (f[2] + b[2]) * dN) / (f[0] + b[0]) / 4 - L
+    return brentq(mis, lo, hi, xtol=1e-6)
+
+
+def h10_exponential_edge(lam=1.0, v0=0.045, phidot0=0.05, lo=0.95, hi=0.98, n=18):
+    pot = (lambda p: v0 * math.exp(-lam * p), lambda p: -lam * v0 * math.exp(-lam * p))
+    ok = lambda L: all(_h10_half(L, d, 0.0, phidot0, potential=pot) is not None for d in (1, -1))
+    assert ok(lo) and not ok(hi)
+    for _ in range(n):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if ok(mid) else (lo, mid)
+    return lo
