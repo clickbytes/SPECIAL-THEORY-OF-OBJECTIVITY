@@ -66,5 +66,6 @@ Every row of section 1 is consistent with every other, by these checks:
 - E4, C1 and C5: GR's free Λ, the local form and the global form are one equation with ΔΛ free, ΔΛ free, and ΔΛ = 0.
 - E6, P1 and A1, A2: a bound clock reads its total mass (E6). For a hadron that mass is almost all the anomaly term (A1), and the two-origin split of S2 is the split of that total (A2). So the clock that O6 compares between kinds of matter is the same quantity that E6 integrates and that A1 and A2 decompose.
 - E5 and E1: the Hawking lifetime in ticks is a ratio of masses to the fourth power, so it is invariant under E1's change of units, as every objective statement must be.
+- H11, B7 and change 5: the bound of H11 is what remains when the regulator is varied over all values. That is the test change 5 puts on every statement, applied to the theory's own result. The bound is in units of the turnaround curvature, a ratio, so it is also invariant under E1.
 
 A contradiction between rows would be a defect of the theory; none is known. The review of the repository as a whole is [REVIEW.md](REVIEW.md).
