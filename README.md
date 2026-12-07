@@ -30,7 +30,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 ## The principle as a selection rule
 
-Read with the notion of absolute structure (a field that is not dynamical, or whose solutions are all locally equivalent): **an objective theory contains no absolute structure except the causal class.** F1 shows that one scale is always locally absolute, so the rule can only concern ratios of scales; F3 counts the ratios that the Standard Model with gravity holds fixed: v/M_Pl and Λ_QCD/M_Pl. The rule asks that they be fields. Its observable consequence is O6, bounded by N2 to N5.
+Read with the notion of absolute structure (a field that is not dynamical, or whose solutions are all locally equivalent): **an objective theory contains no absolute structure except the causal class.** F1 shows that one scale is always locally absolute, so the rule can only concern ratios of scales; F3 counts the ratios that the Standard Model with gravity holds fixed: v/M_Pl and Λ_QCD/M_Pl. The rule asks that they be fields. Its observable consequence is O6, bounded by N2 to N5. Under sequestering half of the rule is met: the overall ratio m/M_Pl becomes a quantity fixed by the whole history, universally, so without any composition-dependent signal (G1 to G3). The ratio left absolute is v/Λ_QCD, the one O6 bounds.
 
 ## The postulates
 
@@ -45,7 +45,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it (37 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
+`python -m pytest -q` runs all of it (40 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
 
 | Id | Statement | Kind |
 |---|---|---|
@@ -65,6 +65,9 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | C2 | A constant vacuum energy drops out of the sequestered source exactly. | symbolic |
 | C3 | **Ours.** With P1: Λ_res = −(κħ/4) Φ/V₄, Φ the total Compton phase of all matter in the history and V₄ its 4-volume. Ordinary matter and radiation (p ≤ ρ/3) can only make Λ_res ≤ 0. | symbolic |
 | C4 | **Ours, order of magnitude.** Averaged over the history so far (flat ΛCDM), \|Λ_res\|/Λ_obs = (Ω_m/4Ω_Λ)·t₀/∫a³dt = 0.41. | numerical |
+| G1 | In sequestering matter couples to λ²g, so every mass of every kind scales by the same λ; every ratio, v/Λ_QCD included, is independent of λ. | symbolic |
+| G2 | Hence λ has no composition-dependent charge: the Eötvös parameter of any pair vanishes identically, and λ escapes N2 to N5. | symbolic |
+| G3 | **Ours.** Of the two fixed ratios of F3, sequestering makes the overall one (m/M_Pl) historical and leaves v/Λ_QCD untouched: one absolute ratio is left, exactly the one O6 can see. | symbolic |
 | F1 | Any positive density can be set to 1 by a change of coordinates (Jacobian = ρ): one scale alone is a locally absolute structure, without local content. | symbolic |
 | F2 | A ratio of two scales is a scalar: invariant under common changes of units, pulled back by coordinates; a non-constant ratio cannot be made constant. | symbolic |
 | F3 | With ħ, c, G, v, Λ_QCD the dimension matrix has rank 3: exactly two dimensionless ratios, v/M_Pl and Λ_QCD/M_Pl, are fixed constants of the Standard Model with gravity. | symbolic |
@@ -103,7 +106,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 | Path | What it holds |
 |---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3), `closure.py` (C1 to C4): each proposition is a function that fails if the statement is false |
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3), `closure.py` (C1 to C4), `synthesis.py` (G1 to G3): each proposition is a function that fails if the statement is false |
 | [`tests/`](tests/) | the same propositions as a test suite |
 | [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
