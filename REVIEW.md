@@ -68,6 +68,12 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 
 - R22: README's "What is not proved" said no transient was found and, in the next sentence, that H10's scalar is allowed, which reads as if H10 were the transient. It is not: H10's field is subdominant at the turnaround. Clarified.
 
+## State at the end of 2026-12-07
+
+- **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 22 findings were raised; 20 are fixed or recorded. Two are open: R11 (H5 against Kaloper and Padilla's later replies) and R12 (the choice of O5's form, which is the author's).
+- **Universal translation.** Einstein's theory is this theory with changes 2 to 5 frozen. The map is proved where it is exact (E1 to E1c, E2 for matter, E4) and where it differs (O6; the global O5). Its edges are classified: settled (conformal matter, bound clocks, the Hawking lifetime), objective only as a bound (singular ends, H11), and silent (the Planck regime, general quantum states, black-hole interiors).
+- **Weakest points.** Results at the singular ends rest on one potential and a cutoff. E5 rests on the crudest evaporation law. The principle's selection rule is not refutable by a null result (Kretschmann). The frame equivalence behind E2 may fail quantum mechanically.
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.
