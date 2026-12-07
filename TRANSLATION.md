@@ -37,7 +37,7 @@ Under (1), E2 shows that any remaining universal variation of scale is absorbed 
 
 | Difference | What objectivity says | What GR says | How to tell them apart |
 |---|---|---|---|
-| Composition-dependent variation of scale | possible; it is the theory's only observable new content (O6) | excluded (Einstein equivalence principle: universality of free fall and local position invariance) | free fall (η < 2.5 × 10⁻¹² per unit potential, N2), clock ratios (N5); next, the ²²⁹Th nuclear clock, whose frequency moves with v/Λ_QCD about 10⁴ times faster than an atomic clock's (K_q = −1.19 × 10⁴, Fadeev, Berengut and Flambaum 2021) |
+| Composition-dependent variation of scale | possible; it is the theory's only observable new content (O6). A free field cannot carry it across cosmic time above about 2 × 10⁻⁶ (N7) | excluded (Einstein equivalence principle: universality of free fall and local position invariance) | free fall (η < 2.5 × 10⁻¹² per unit potential, N2), clock ratios (N5); next, the ²²⁹Th nuclear clock, whose frequency moves with v/Λ_QCD about 10⁴ times faster than an atomic clock's (K_q = −1.19 × 10⁴, Fadeev, Berengut and Flambaum 2021) |
 | The value of Λ | fixed by the history in the global form | free | a measured Ω_K ≥ 0 or a dark energy still constant at the turnaround ends the global form (H5, H8) |
 | The fate of the universe | finite: a crunch, in the global form | any | the same tests |
 | The meaning of time at T = 0 | no classical duration; the quantum clock is the running (A3) | proper time is defined for massive observers only; same conclusion for null curves | none: the readings agree |
@@ -67,5 +67,6 @@ Every row of section 1 is consistent with every other, by these checks:
 - E6, P1 and A1, A2: a bound clock reads its total mass (E6). For a hadron that mass is almost all the anomaly term (A1), and the two-origin split of S2 is the split of that total (A2). So the clock that O6 compares between kinds of matter is the same quantity that E6 integrates and that A1 and A2 decompose.
 - E5 and E1: the Hawking lifetime in ticks is a ratio of masses to the fourth power, so it is invariant under E1's change of units, as every objective statement must be. E5b and E5c keep this: the emission coefficient g and the entropy S are pure numbers, so Φ = S²/(64π²g) is invariant too.
 - H11, B7 and change 5: the bound of H11 is what remains when the regulator is varied over all values. That is the test change 5 puts on every statement, applied to the theory's own result. The bound is in units of the turnaround curvature, a ratio, so it is also invariant under E1.
+- C6 and change 4: cutting a history into cells is a labelling of the history. C6 shows that the 4-volume average, and so Λ in the global form, does not depend on it. Other averaging rules do, so change 4 selects this rule.
 
 A contradiction between rows would be a defect of the theory; none is known. The review of the repository as a whole is [REVIEW.md](REVIEW.md).

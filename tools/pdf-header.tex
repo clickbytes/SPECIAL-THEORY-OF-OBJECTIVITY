@@ -7,3 +7,11 @@
 \usepackage{xurl}
 \setlength{\emergencystretch}{3em}
 \sloppy
+% glyphs that DejaVu Serif lacks
+\usepackage{newunicodechar}
+\newfontfamily\symbolfallback{DejaVu Sans}
+\newunicodechar{≳}{{\symbolfallback ≳}}
+\newunicodechar{≲}{{\symbolfallback ≲}}
+\newunicodechar{≷}{{\symbolfallback ≷}}
+\newunicodechar{≪}{{\symbolfallback ≪}}
+\newunicodechar{≫}{{\symbolfallback ≫}}

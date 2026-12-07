@@ -136,3 +136,29 @@ if __name__ == "__main__":
         print(f.__name__, "proved" if f() else "FAILED")
     t0, I, r = c4_order_of_magnitude()
     print("C4 t0 H0 = %.4f, H0 * integral a^3 dt = %.4f, |Lambda_res|/Lambda_obs (history so far) = %.3f" % (t0, I, r))
+
+
+def c6_only_the_four_volume_average_is_objective():
+    """C6 (PLAN, "which average"). Split a history into cells i with 4-volumes V_i and cell
+    averages t_i = <T>_i. (i) The 4-volume average of the whole is sum V_i t_i / sum V_i for every partition, so a
+    partition is a change of description and cannot change Lambda = kappa <T>/4. (ii) Any other rule, for
+    example the plain mean of the cell averages, changes when one cell is split into two parts with
+    different averages: it depends on the partition, and by the principle it is not objective.
+    So a cell-wise result that differs from the homogeneous one comes from a different history (an
+    inhomogeneous collapse has its own <T> and V_4) or from a different theory (a constraint imposed cell by
+    cell, which is the free branch of C5), never from the averaging itself."""
+    V1, V2a, V2b, t1, t2a, t2b = sp.symbols("V1 V2a V2b t1 t2a t2b", positive=True)
+    V2 = V2a + V2b
+    t2 = (V2a * t2a + V2b * t2b) / V2                       # the average of cell 2 before it is split
+    whole_2 = (V1 * t1 + V2 * t2) / (V1 + V2)               # two cells
+    whole_3 = (V1 * t1 + V2a * t2a + V2b * t2b) / (V1 + V2a + V2b)   # cell 2 split into two
+    assert sp.simplify(whole_2 - whole_3) == 0              # (i) the 4-volume average does not see the split
+    mean_2 = (t1 + t2) / 2
+    mean_3 = (t1 + t2a + t2b) / 3
+    diff = sp.simplify(mean_2 - mean_3)
+    sample = {V1: 1, V2a: 1, V2b: 1, t1: 1, t2a: 2, t2b: 5}
+    assert diff.subs(sample) != 0                           # (ii) the plain mean does
+    return True
+
+
+ALL.append(c6_only_the_four_volume_average_is_objective)
