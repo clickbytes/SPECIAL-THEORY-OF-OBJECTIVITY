@@ -23,6 +23,36 @@ CHAPTERS = [  # (file, anchor)
     ("REVIEW.md", "ch-review"),
 ]
 LINK = re.compile(r"\]\(([^)\s]+)\)")
+SEPARATOR = re.compile(r"^\|(\s*:?-+:?\s*\|)+\s*$")
+
+
+def _cells(row):
+    return [c.strip() for c in re.split(r"(?<!\\)\|", row.strip())[1:-1]]
+
+
+def weight_tables(text, total=100, floor=9):
+    """Give each pipe table relative column widths from its content (pandoc reads them from the dashes of
+    the separator row), so that a short Id column does not take as much room as a long statement."""
+    lines = text.split("\n")
+    for i, line in enumerate(lines):
+        if not SEPARATOR.match(line) or i == 0 or not lines[i - 1].lstrip().startswith("|"):
+            continue
+        rows = [lines[i - 1]]
+        j = i + 1
+        while j < len(lines) and lines[j].lstrip().startswith("|"):
+            rows.append(lines[j])
+            j += 1
+        n = len(_cells(line))
+        lengths = [0.0] * n
+        for r in rows:
+            for k, c in enumerate(_cells(r)[:n]):
+                lengths[k] += min(len(c), 400)
+        s = sum(lengths) or 1.0
+        widths = [max(floor, round(total * x / s)) for x in lengths]
+        aligns = [(c.startswith(":"), c.endswith(":")) for c in _cells(line)]
+        parts = [(":" if a[0] else "") + "-" * w + (":" if a[1] else "") for w, a in zip(widths, aligns)]
+        lines[i] = "|" + "|".join(parts) + "|"
+    return "\n".join(lines)
 
 
 def _read(name):
@@ -55,7 +85,7 @@ def rewrite_links(text, sha):
 
 
 def chapter(name, anchor, sha):
-    text = rewrite_links(_read(name), sha)
+    text = weight_tables(rewrite_links(_read(name), sha))
     lines = text.split("\n")
     for i, line in enumerate(lines):                            # give the first heading a stable anchor
         if line.startswith("# "):
