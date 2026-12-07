@@ -79,7 +79,7 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 
 ## 8. Self-consistent histories (2026-12-07, ours)
 
-[`proofs/selfconsistency.py`](proofs/selfconsistency.py). Under sequestering the residual Λ is the average of the history it shapes. For dust: flat space gives x = |Λ|/(κ⟨ρ⟩/4) = 2 for every Λ (H1, exact), so no flat history closes on itself; a closed cycloid with Λ = 0 gives x = 0 (H2); in between, closed space with Λ < 0 reaches x = 1 at a unique point, u* = (|Λ|/3)/(k/a²_max) = 0.938 (H3). Kaloper and Padilla mention a "spatially closed" universe as one possibility; that the simplest history *requires* it, with this ratio, is ours and not searched for.
+[`proofs/selfconsistency.py`](proofs/selfconsistency.py). Under sequestering the residual Λ is the average of the history it shapes. For dust: flat space gives x = |Λ|/(κ⟨ρ⟩/4) = 2 for every Λ (H1, exact), so no flat history closes on itself; a closed cycloid with Λ = 0 gives x = 0 (H2); in between, closed space with Λ < 0 reaches x = 1 at a unique point, u* = (|Λ|/3)/(k/a²_max) = 0.938 (H3). **Prior art found and read in full:** P. P. Avelino, "Vacuum energy sequestering and cosmic dynamics", arXiv:1410.4555 (2014), computes closed self-consistent histories for one fluid of constant w; his Fig. 5 is our ratio as a function of w, with analytic limits 3 and −2/3. `avelino_ratio(w)` reproduces that curve (monotonic; 2.69 at w = −0.3, 0.938 at w = 0, 0 at w = 1/3, −0.649 at w = 0.9) and is a test. H3 is therefore *known*; only H1 (the exact flat value x = 2) and the reading through O2 are ours.
 
 ## 9. Standing of each proposition after the bridges
 
@@ -95,7 +95,8 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 | A1 to A3 | known (trace anomaly; interaction measure), re-derived at one loop |
 | C1, C2 | known (Kaloper and Padilla), re-derived |
 | C3, C4 | ours; no literature search yet |
-| H1 to H3 | ours; no literature search yet |
+| H1 | ours (a corollary; Avelino treats closed models only) |
+| H2, H3 | known (Avelino 2014), reproduced as a gate |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
 

@@ -12,6 +12,11 @@ H2  Closed space (k = +1), dust, Lambda = 0 (the cycloid): x = 0, also inconsist
 H3  Closed space, dust and Lambda < 0: x runs continuously from 0 (Lambda -> 0) to 2 (curvature
     negligible), so a self-consistent history exists. Normalising the turnaround to a = 1, with
     u = |Lambda|/3 in units of the curvature term k/a_max^2, it is found numerically below.
+PRIOR ART: closed self-consistent histories for one fluid of constant w were computed by P. P. Avelino,
+"Vacuum energy sequestering and cosmic dynamics", arXiv:1410.4555 (2014), read in full on 2026-12-07; his
+Fig. 5 plots (Lambda/3)/(-k/a_max^2) against w with the analytic limits 3 (w -> -1/3) and -2/3 (w -> 1).
+`avelino_ratio(w)` below reproduces that curve as a gate; H3 is his result at w = 0. What is ours is only H1
+(the exact flat value x = 2, which he does not state for closed-only models) and the reading through O2.
 So within this theory (sequestering + dust), **space must be closed**, and at the moment of maximum
 expansion the vacuum term and the curvature term stand in a fixed ratio u*. Radiation, a transient dark
 energy and inflation are not included; the statement is about the simplest history only.
@@ -76,3 +81,29 @@ if __name__ == "__main__":
         print("   u = %-6g x = %.4f" % (u, x_of_u(u)))
     us = h3_selfconsistent_u()
     print("H3 self-consistent closed history: u* = |Lambda|/3 / (k/a_max^2) = %.4f" % us)
+
+
+# --- Gate against Avelino 2014 (arXiv:1410.4555, read in full 2026-12-07) -------------------------------
+# Closed universe, one fluid rho = C a^-3(1+w), Lambda = <T>/4 with T = (3w - 1) rho (units kappa = 1).
+# Turnaround a = 1, k = 1, l = Lambda/3 (signed): kappa C = 3 (1 - l).  Avelino's Fig. 5 plots
+# (Lambda/3) / (-k/a_max^2) = -l, with the analytic limits 3 (w -> -1/3+) and -2/3 (w -> 1-), and l = 0 at w = 1/3.
+
+def _fluid_residual(l, w):
+    kC = 3 * (1 - l)
+    def H2(a):
+        return kC / 3 * a ** (-3 * (1 + w)) + l - 1 / a ** 2
+    def dt(th):
+        a = math.sin(th) ** 2
+        return 2 * math.sin(th) * math.cos(th) / (a * math.sqrt(max(H2(a), 1e-300)))
+    I3 = quad(lambda th: math.sin(th) ** 6 * dt(th), 0, math.pi / 2, limit=400)[0]
+    # <kappa rho> = int kappa rho a^3 dt / int a^3 dt, with kappa rho a^3 = kC a^(-3w) and a = sin^2(th)
+    rho_avg = quad(lambda th: kC * math.sin(th) ** (-6 * w) * dt(th), 0, math.pi / 2, limit=400)[0] / I3
+    return 3 * l - (3 * w - 1) / 4 * rho_avg
+
+
+def avelino_ratio(w):
+    """-l = (Lambda/3)/(-k/a_max^2) for the self-consistent closed history of a fluid with constant w."""
+    if abs(w - 1 / 3) < 1e-12:
+        return 0.0
+    lo, hi = (-50.0, -1e-9) if w < 1 / 3 else (1e-9, 0.999)
+    return -brentq(lambda l: _fluid_residual(l, w), lo, hi, xtol=1e-12)

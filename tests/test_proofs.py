@@ -81,3 +81,11 @@ def test_selfconsistent_history_is_closed():
     assert abs(selfconsistency.x_of_u(1e3) - 2) < 0.01              # curvature negligible: flat value 2
     u = selfconsistency.h3_selfconsistent_u()
     assert abs(u - 0.938) < 0.002
+
+
+def test_gate_avelino_2014():
+    r = [selfconsistency.avelino_ratio(w) for w in (-0.3, -0.1, 0.0, 0.2, 0.5, 0.9)]
+    assert all(x > y for x, y in zip(r, r[1:]))                   # monotonic, as his Fig. 5
+    assert 2.5 < r[0] < 3.0 and -0.667 < r[-1] < -0.6               # towards his limits 3 and -2/3
+    assert abs(selfconsistency.avelino_ratio(0.0) - 0.938) < 0.002   # = H3
+    assert selfconsistency.avelino_ratio(1 / 3) == 0.0

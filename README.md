@@ -45,7 +45,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it (42 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
+`python -m pytest -q` runs all of it (43 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
 
 | Id | Statement | Kind |
 |---|---|---|
@@ -69,7 +69,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | G2 | Hence λ has no composition-dependent charge: the Eötvös parameter of any pair vanishes identically, and λ escapes N2 to N5. | symbolic |
 | G3 | **Ours.** Of the two fixed ratios of F3, sequestering makes the overall one (m/M_Pl) historical and leaves v/Λ_QCD untouched: one absolute ratio is left, exactly the one O6 can see. | symbolic |
 | H1 | **Ours.** In flat space a dust history with the residual Λ it produces is never self-consistent: \|Λ\| comes out as twice κ⟨ρ⟩/4 for every Λ. | symbolic |
-| H3 | **Ours.** With closed space a self-consistent dust history exists and is unique: at maximum expansion \|Λ\|/3 = 0.938 k/a²_max (matter term 1.938, curvature −1). Within this theory space must be closed. | numerical |
+| H3 | **Known (Avelino 2014, arXiv:1410.4555, read in full), reproduced as a gate for constant w.** With closed space a self-consistent dust history exists: at maximum expansion \|Λ\|/3 = 0.938 k/a²_max (matter term 1.938, curvature −1). Within this theory space must be closed. | numerical |
 | F1 | Any positive density can be set to 1 by a change of coordinates (Jacobian = ρ): one scale alone is a locally absolute structure, without local content. | symbolic |
 | F2 | A ratio of two scales is a scalar: invariant under common changes of units, pulled back by coordinates; a non-constant ratio cannot be made constant. | symbolic |
 | F3 | With ħ, c, G, v, Λ_QCD the dimension matrix has rank 3: exactly two dimensionless ratios, v/M_Pl and Λ_QCD/M_Pl, are fixed constants of the Standard Model with gravity. | symbolic |
@@ -91,7 +91,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 - **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
 - **O4 predicts less than it seemed.** In the Standard Model alone F1 gives a top mass (SEED's row E1) and F2 then fails by a small, non-zero amount (D3). With new fields, F1 and F2 can always be met by choosing two couplings (D4). The foundation becomes a prediction only with a third, independent condition.
 - **First derivation of our own (C3, C4).** Under sequestering, the cosmological constant is minus the Compton phase of all matter per unit 4-volume, times κħ/4. For the history so far its size is 0.41 of the observed Λ, the same order: the coincidence "matter ticks ≈ 1/(Λ l_P²)" (mass-confusion C-0002) becomes a consequence. Its sign is negative: the observed positive dark energy must then be a transient or a source with p > ρ/3, a refutable statement once the dark-energy equation of state is measured over time.
-- **Second derivation of our own (H1 to H3): space must be closed.** A history must produce the Λ that shapes it. With dust this fails for flat space for every Λ, and has exactly one solution for closed space. Refutable: a measurement establishing flat or open spatial geometry, beyond the share that radiation and a transient dark energy (not yet included) could change, would end O5 with O2 in this form.
+- **Space must be closed (H1 to H3; the closed solutions are Avelino's, 2014).** A history must produce the Λ that shapes it. With dust this fails for flat space for every Λ, and has exactly one solution for closed space. Refutable: a measurement establishing flat or open spatial geometry, beyond the share that radiation and a transient dark energy (not yet included) could change, would end O5 with O2 in this form.
 - **The "desert without ticking" is corrected (A3).** With v = 0 the classical clock stops, but an interacting plasma still breaks scale through running: ε − 3p ∝ β. Only a free gas or a theory at a fixed point is traceless.
 - **One number from the conversation is corrected.** The epoch at which the Standard Model's λ crosses zero (T = 4.5 × 10¹⁰ GeV) is 1.2 × 10⁻²⁸ s, not 10⁻²⁷ s (D1).
 
