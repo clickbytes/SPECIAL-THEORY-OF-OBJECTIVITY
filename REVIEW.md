@@ -51,6 +51,12 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 
 - E6 added: the "bound clocks" edge moves from open to proved for stationary classical systems, using a known theorem (von Laue), labelled known from the start.
 
+## Round 3 (2026-12-07)
+
+- Section 5 of TRANSLATION.md extended with E5 and E6. E6 ties three earlier results together: P1 (duration as mass times proper time), A1 and A2 (where the mass comes from), and S2 (what O6 compares). No contradiction was found.
+- The edge-case table now has three kinds of rows. Proved: conformal matter; bound clocks (classical, stationary); horizons (the lifetime). Imported: the quantum form of E6; frame equivalence. Open: singularities, the Planck regime, quantum states in general, black-hole interiors. Singularities are the deepest edge: by change 5 the principle itself says that results there are not objective until the cutoff is replaced by physics.
+- Every Id in the README table still has a proof (automatic check passes).
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.
