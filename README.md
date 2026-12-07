@@ -18,6 +18,8 @@ Einstein's relativity is this principle for one kind of change, the change of co
 | 4 | the labelling of a history | the order of records | time-matters, direction D1 |
 | 5 | the renormalisation scale | physical amplitudes; the flow itself | SEED and its fork DESSERT |
 
+Changes 2 and 5 coincide once a regulator is present: a change of units with the regulator held fixed alters v/Λ_QCD (B7). They are listed apart because they are worked out in different projects and because they differ where no regulator is needed (classical physics).
+
 ## The central object
 
 One quantity appears in all of it: the **trace of the energy-momentum tensor**, T = T^μ_μ, which measures how far matter is from having no scale of its own.
@@ -81,7 +83,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | H10 | **Ours.** The full self-consistent solve for closed dust plus a light rolling scalar (V = m²φ²/2, m of the order of the curvature scale), with Kaloper and Padilla's Planck cutoff. **A self-consistent history exists, and its residual Λ is positive once the cutoff is high**: Λ_res = −1.70 k/a²_max for a cutoff of 10¹⁰ times the turnaround density, crossing zero near 10²⁶, and +0.884 at 10¹²⁰, almost independent of the field's initial speed. A rolling scalar is allowed, and it reverses the sign of C3. The residual becomes logarithmically sensitive to the cutoff. | numerical |
 | E1 | A common change of units maps GR solutions to GR solutions with rescaled constants; only dimensionless invariants are objective (Friedmann case, worked through). | symbolic |
 | E1b | The same for any metric: a constant rescaling leaves R_μν and G_μν unchanged, so Einstein's equation maps to itself with Λ → Λ/Ω² (checked on a general diagonal 4-metric of two coordinates). | symbolic |
-| E2 | A mass varying in space in the same way for every body is a metric Ω²g: the actions are identical. Only a composition-dependent variation is beyond GR (O6). | symbolic |
+| E2 | A mass varying in space in the same way for every body is, for matter, a metric Ω²g: the matter actions are identical. Only a composition-dependent variation is invisible to every choice of metric (O6). | symbolic |
 | E3 | Proper time = Compton phase × ħ/(mc²): an identity, recorded for the dictionary (content in P1). | identity |
 | E4 | Every GR solution with constant Λ is a local-sequestering solution with ΔΛ = Λ − κ⟨T⟩/4; the global form is GR plus Λ = κ⟨T⟩/4. | symbolic |
 | F1 | Any positive density can be set to 1 by a change of coordinates (Jacobian = ρ): one scale alone is a locally absolute structure, without local content. | symbolic |
