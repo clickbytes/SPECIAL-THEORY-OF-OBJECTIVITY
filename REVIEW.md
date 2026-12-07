@@ -61,6 +61,11 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 
 - H11 added: the principle (change 5) applied to its own edge. It turns a cutoff-dependent value into a cutoff-independent bound. The numerics near the edge are fragile (the 4-volume grows without bound there); the test checks only the ordering r(10¹²⁰) < r(10²⁴⁰) < edge.
 
+## Round 4 (2026-12-07)
+
+- R20: TRANSLATION.md section 3 named the strong equivalence principle as what excludes a composition-dependent variation; the principle that does so is the Einstein equivalence principle (universality of free fall and local position invariance). Fixed.
+- R21: the introduction of section 4 said that neither theory says what happens in any of its rows, while three rows are proved. Fixed: the introduction now separates settled rows from those where the translation stops.
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.
