@@ -41,7 +41,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it (13 tests; needs `numpy`, `sympy`, `pytest`).
+`python -m pytest -q` runs all of it (20 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
 
 | Id | Statement | Kind |
 |---|---|---|
@@ -67,7 +67,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 ## What is not proved, and may be wrong
 
-- **That the five changes of description are one kind of thing.** Coordinates, units and the reference clock are relabellings of one physical situation. A renormalisation scale is a choice inside one theory, and the labelling of a history in D1 is a different freedom again. Unless one definition of "admissible" covers all five, the principle is a list. This is the first thing to settle, and it is open.
+- **That the principle has content.** The bridges show the five changes of description share one shape (a group acting on descriptions; the objective statements are constant on its orbits), and that units and the renormalisation scale are one change (B6, B7). But any theory can be rewritten to be invariant: invariance says something only together with a statement of which structures are fixed and which are dynamical. That statement ("no scale is fixed") is not yet formulated. See [BRIDGES.md](BRIDGES.md), section 2.
 - **The quantum half of O3 and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
 - **O2 as a definition of duration**: no proof that integrated scale breaking is the duration any clock measures, beyond the dust case.
 - **O5's premise** ⟨R⟩ = 0 and whether the average exists.
@@ -79,7 +79,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 | Path | What it holds |
 |---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4): each proposition is a function that fails if the statement is false |
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7): each proposition is a function that fails if the statement is false |
 | [`tests/`](tests/) | the same propositions as a test suite |
 | [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
