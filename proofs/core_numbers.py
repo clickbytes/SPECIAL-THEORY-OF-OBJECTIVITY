@@ -269,6 +269,41 @@ def n8_attractor_roots():
     return True
 
 
+
+# --- N9: a field that decays (2026-12-07) --------------------------------------------------------------------
+# PLAN step 4, third case, after N8. A free oscillating field (m >= H_rec) that also decays at rate Gamma has
+# amplitude A_rec (a_rec/a)^(3/2) exp(-Gamma (t - t_rec)/2). A shift Delta ~ A_rec since recombination is then
+# compatible with today's drift bound if
+#     Gamma > 2/(t0 - t_rec) * ln(m Delta / (drift (1+z_rec)^1.5)),
+# and the field must still be there at recombination, Gamma < ~1/t_rec. For Delta = 1e-2 at m = H_rec the
+# lifetime must lie between about 3.7e5 years and 8.0e8 years; the quasar epoch (z = 2 to 4.2) then sees at most
+# 1.3e-6, below its bound of 5.3e-6. An estimate: flat Lambda-CDM ages, no back-reaction of the field on the
+# expansion, and the decay products not checked (their energy depends on the coupling d of the field to
+# ln(v/Lambda_QCD), which N2 bounds only in combination with the universal coupling, N4). No expected outcome
+# was written beforehand; PLAN.md only named the question. The window exists; the products are the open part.
+
+def _age(z):
+    from scipy.integrate import quad
+    ol = 1 - OMEGA_M - OMEGA_R
+    h = lambda x: H0_PER_YEAR * math.sqrt(OMEGA_M * (1 + x) ** 3 + OMEGA_R * (1 + x) ** 4 + ol)
+    return quad(lambda x: 1 / ((1 + x) * h(x)), z, math.inf, limit=200)[0]
+
+
+def n9_lifetime_window(delta=1e-2, m=None, drift_bound=None):
+    m = n7_h_rec() if m is None else m
+    if drift_bound is None:
+        drift_bound = [r for r in n5_epochs() if "drift" in r[0]][0][2]
+    t0, trec = _age(0.0), _age(Z_REC)
+    gamma_min = 2 / (t0 - trec) * math.log(m * delta / (drift_bound * (1 + Z_REC) ** 1.5))
+    return trec, 1 / gamma_min                                   # (shortest, longest) lifetime in years
+
+
+def n9_amplitude_at(z, delta=1e-2):
+    t0, trec = _age(0.0), _age(Z_REC)
+    _, tau_max = n9_lifetime_window(delta)
+    return delta * ((1 + z) / (1 + Z_REC)) ** 1.5 * math.exp(-(_age(z) - trec) / tau_max / 2)
+
+
 ALL = [n1_mapping, n8_attractor_roots]
 
 if __name__ == "__main__":
