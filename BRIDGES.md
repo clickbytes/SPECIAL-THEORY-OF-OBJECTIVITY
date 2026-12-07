@@ -62,7 +62,18 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 
 **What it decides.** Of the three outcomes written in PLAN.md before the work, the first holds: exactly one dimensionful scale (M_Pl) is fixed once units are chosen, and the principle's content is the demand that the two ratios be fields. The second (a second fixed scale) does not occur. The third (no workable definition) holds in part: Geroch's example shows Definition 7 can misclassify, so the selection rule is applied here only to scalar ratios, where it is unproblematic. **The principle is a selection rule that cannot be refuted by a null result; O6 is the refutable part.**
 
-## 6. Standing of each proposition after the bridges
+## 6. Bridge 6: the closure premise, and the first derivation (2026-12-07)
+
+[`proofs/closure.py`](proofs/closure.py). Kaloper and Padilla 2014, arXiv:1309.6562, Phys. Rev. Lett. 112, 091304, **read in full**. Their eq. (3), M²_Pl G^μ_ν = T^μ_ν − ¼δ^μ_ν⟨T⟩, with ⟨·⟩ the 4-volume average over the whole history, finite only for a universe finite in space-time; "the universe will collapse in the future" is their stated consequence.
+
+- **C1 (bridge).** Averaging the trace of eq. (3) gives ⟨R⟩ = 0; the premise that T4 had to assume is a theorem inside sequestering, and Λ = κ⟨T⟩/4 follows.
+- **C2 (bridge).** A constant vacuum energy drops out exactly.
+- **C3 (ours).** P1 turns ⟨T⟩ into the Compton phase of all matter: Λ_res = −(κħ/4)Φ/V₄. The sign follows from T1: any source with p ≤ ρ/3 gives T ≤ 0.
+- **C4 (ours).** Averaged over the history so far, |Λ_res|/Λ_obs = 0.41 (t₀H₀ = 0.951, H₀∫a³dt = 0.268).
+
+**What it decides.** O5 stops being a postulate inside sequestering. O2 and O5 together give a statement that connects the clock of matter to the vacuum curvature: Λ is set by how much all matter has ticked, per unit 4-volume. The magnitude is right to within a factor of order one over the history so far; the sign is opposite to the observed dark energy, so in this theory the present acceleration is not the residual Λ. **Novelty:** the relation Λ ∝ ⟨T⟩ is Kaloper and Padilla's; reading ⟨T⟩ as Compton phase (C3) and the ratio 0.41 (C4) are ours and were not searched for as prior art.
+
+## 7. Standing of each proposition after the bridges
 
 | Proposition | Novelty |
 |---|---|
@@ -74,6 +85,8 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 | D4 | a remark; no search made |
 | N1 | known (DD), re-derived as a mapping; N2 to N5 arithmetic on published bounds |
 | A1 to A3 | known (trace anomaly; interaction measure), re-derived at one loop |
+| C1, C2 | known (Kaloper and Padilla), re-derived |
+| C3, C4 | ours; no literature search yet |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
 
 Nothing in this repository is marked *new*.

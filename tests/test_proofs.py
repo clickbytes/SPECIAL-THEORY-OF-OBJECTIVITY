@@ -8,13 +8,14 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import absolute  # noqa: E402
 import anomaly  # noqa: E402
 import bridges  # noqa: E402
+import closure  # noqa: E402
 import desert  # noqa: E402
 import duration  # noqa: E402
 import scale  # noqa: E402
 import trace  # noqa: E402
 
 
-@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL, ids=lambda f: f.__name__)
+@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL, ids=lambda f: f.__name__)
 def test_symbolic(prop):
     assert prop()
 
@@ -65,3 +66,9 @@ def test_epochs_order():
 def test_tuning_price():
     g, c = cn.n4_tuning(0.02, 1.0)
     assert g < 2e-10 and c < 1e-7
+
+
+def test_closure_order_of_magnitude():
+    t0, I, r = closure.c4_order_of_magnitude()
+    assert abs(t0 - 0.951) < 0.002          # the age of flat Lambda-CDM in units of 1/H0
+    assert 0.3 < r < 0.5                     # |Lambda_res| / Lambda_obs, history so far

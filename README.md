@@ -40,12 +40,12 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | **a theorem for classical point matter** (P1 to P3: ∫(−T) d⁴x = Σ mᵢτᵢ, for any motion). Corrected by A3: above the electroweak transition rest masses vanish but T does not, so the early universe has the quantum clock, not the classical one. Open for fields in a quantum state |
 | O3 | Scale is broken from two sources: classically by masses (from the Higgs value v and the strong scale Λ_QCD), and by quantum running (β-functions). | **proved in a one-scale model** (A1, A2): the strong-scale mass is entirely the anomaly term; the Higgs-made mass is the classical term |
 | O4 | Foundation: the Higgs self-coupling and its β-function vanish at the Planck scale (F1, F2). | **postulate.** Known from Shaposhnikov and Wetterich 2009. D3 and D4 below say what it gives |
-| O5 | Closure: the vacuum curvature is fixed by the history of matter, Λ = κ⟨T⟩/4. | conditional (T4, T5); the premise is not derived |
+| O5 | Closure: the vacuum curvature is fixed by the history of matter, Λ = κ⟨T⟩/4. | **derived under sequestering** (C1: ⟨R⟩ = 0 follows); with O2 it becomes C3: Λ counts the Compton phase of all matter per unit 4-volume, with a minus sign. Sequestering itself (a finite history, a future collapse) is imported, not derived |
 | O6 | Observability: time carried by matter can be seen only where scale is broken differently for different kinds of matter. | **proved** in the two-origin model (S1 to S4) |
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it (33 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
+`python -m pytest -q` runs all of it (37 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
 
 | Id | Statement | Kind |
 |---|---|---|
@@ -61,6 +61,10 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | D1 | Radiation era: t = √(90/(32π³g)) M_Pl/T² = 2.34 × 10⁻⁷ s (GeV/T)² for g = 106.75. | symbolic + arithmetic |
 | D2 | With v = 0 Higgs-made masses vanish, and the classical rate left is d ln T/dt = −1/(2t). (A3: the running still breaks scale.) | symbolic |
 | D3 | Standard Model alone: λ(M_Pl) = 0 at a top pole mass of 170.97 GeV, where β_λ(M_Pl) = +1.3 × 10⁻⁴; at the measured 172.57 GeV, λ(M_Pl) = −0.0103. | numerical, three loops |
+| C1 | Under vacuum-energy sequestering (Kaloper and Padilla 2014, read in full) the premise of T4 is a consequence: the trace of their field equation averages to ⟨R⟩ = 0, and Λ = κ⟨T⟩/4. | symbolic |
+| C2 | A constant vacuum energy drops out of the sequestered source exactly. | symbolic |
+| C3 | **Ours.** With P1: Λ_res = −(κħ/4) Φ/V₄, Φ the total Compton phase of all matter in the history and V₄ its 4-volume. Ordinary matter and radiation (p ≤ ρ/3) can only make Λ_res ≤ 0. | symbolic |
+| C4 | **Ours, order of magnitude.** Averaged over the history so far (flat ΛCDM), \|Λ_res\|/Λ_obs = (Ω_m/4Ω_Λ)·t₀/∫a³dt = 0.41. | numerical |
 | F1 | Any positive density can be set to 1 by a change of coordinates (Jacobian = ρ): one scale alone is a locally absolute structure, without local content. | symbolic |
 | F2 | A ratio of two scales is a scalar: invariant under common changes of units, pulled back by coordinates; a non-constant ratio cannot be made constant. | symbolic |
 | F3 | With ħ, c, G, v, Λ_QCD the dimension matrix has rank 3: exactly two dimensionless ratios, v/M_Pl and Λ_QCD/M_Pl, are fixed constants of the Standard Model with gravity. | symbolic |
@@ -81,6 +85,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 - **O6 has a refutable form (N2, N5).** Non-universal scale breaking today is below 2.5 × 10⁻¹² per unit potential (free fall), 8.4 × 10⁻¹⁷ per year (clocks). A larger shift in the early universe is allowed only if it switches off by z ≈ 4 and its field has a universal coupling tuned to about 10⁻⁷ (N4). A measurement above these numbers, or a recombination shift without the switch-off, ends O6 as stated.
 - **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
 - **O4 predicts less than it seemed.** In the Standard Model alone F1 gives a top mass (SEED's row E1) and F2 then fails by a small, non-zero amount (D3). With new fields, F1 and F2 can always be met by choosing two couplings (D4). The foundation becomes a prediction only with a third, independent condition.
+- **First derivation of our own (C3, C4).** Under sequestering, the cosmological constant is minus the Compton phase of all matter per unit 4-volume, times κħ/4. For the history so far its size is 0.41 of the observed Λ, the same order: the coincidence "matter ticks ≈ 1/(Λ l_P²)" (mass-confusion C-0002) becomes a consequence. Its sign is negative: the observed positive dark energy must then be a transient or a source with p > ρ/3, a refutable statement once the dark-energy equation of state is measured over time.
 - **The "desert without ticking" is corrected (A3).** With v = 0 the classical clock stops, but an interacting plasma still breaks scale through running: ε − 3p ∝ β. Only a free gas or a theory at a fixed point is traceless.
 - **One number from the conversation is corrected.** The epoch at which the Standard Model's λ crosses zero (T = 4.5 × 10¹⁰ GeV) is 1.2 × 10⁻²⁸ s, not 10⁻²⁷ s (D1).
 
@@ -89,7 +94,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 - **That the principle has content (partly settled by F1 to F3).** In the language of absolute structures (Anderson, Friedman; Giulini 2007, read in full), a single scale is locally absolute (F1) and only ratios of scales can be dynamical (F2). Stated as a selection rule, "no absolute structure except the causal class", the principle requires v/M_Pl and Λ_QCD/M_Pl to be values of fields: a definite demand on the theory's content. But the demand cannot be refuted by a null result, since a field may couple arbitrarily weakly (Kretschmann's objection in a new place). What is refutable is O6 with its numbers (N2, N5).
 - **The anomaly beyond one loop and one scale** (A1 to A3 use the one-loop flow and a single coupling), and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
 - **O2 for quantum fields and bound clocks**: P1 to P3 prove it for classical point matter in any motion; not for a field in a quantum state, nor that a bound clock reads the sum of its parts.
-- **O5's premise** ⟨R⟩ = 0 and whether the average exists.
+- **Sequestering itself**: C1 to C4 hold inside Kaloper and Padilla's reformulation, which needs a history finite in space-time (a future collapse). Whether the world is like that is not shown; the sign in C3 says the positive dark energy seen today cannot be the residual of ordinary matter.
 - **The hierarchy v/M_Pl**: an input everywhere; new heavy fields make it worse (naturalness).
 - **Dynamics of general relativity, the limiting speed, three dimensions**: none of the sibling projects derives them.
 - **An arrow of time from the irreversibility of renormalisation-group flow**: the a-theorem orders theories by scale, not states by time; as stated it inherits its asymmetry from the expansion.
@@ -98,7 +103,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 | Path | What it holds |
 |---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3): each proposition is a function that fails if the statement is false |
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3), `closure.py` (C1 to C4): each proposition is a function that fails if the statement is false |
 | [`tests/`](tests/) | the same propositions as a test suite |
 | [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
