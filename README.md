@@ -129,6 +129,19 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 - **Einstein is recovered, and the edges are named (E1 to E6, H11).** General relativity is this theory with the scale ratios frozen and Λ measured. Every test of GR is passed wherever N2 and N5 hold. The theory departs from GR in one observable (O6) and, in its global form, one equation for Λ. At singularities the principle allows only a bound, not a value (H11).
 - **O6 has a refutable form (N2, N5).** Non-universal scale breaking today is below 2.5 × 10⁻¹² per unit potential (free fall), 8.4 × 10⁻¹⁷ per year (clocks). The sharpest coming test is the ²²⁹Th nuclear clock: its frequency responds to v/Λ_QCD with K_q = −1.19 × 10⁴ (Fadeev, Berengut and Flambaum 2021, read), so at equal precision it is about 10⁴ times more sensitive than an atomic clock, mixed with α through K_α = −0.82 × 10⁴. A larger shift in the early universe is allowed only if it switches off by z ≈ 4 and its field has a universal coupling tuned to about 10⁻⁷ (N4). A measurement above these numbers, or a recombination shift without the switch-off, ends O6 as stated.
+
+  **O6, the falsifier in one table** (2σ unless stated; each number is computed in `proofs/core_numbers.py`):
+
+  | Where | What is bounded | Bound | Id |
+  |---|---|---|---|
+  | free fall, Ti–Pt (MICROSCOPE) | d ln(v/Λ_QCD) per unit potential | 2.5 × 10⁻¹² | N2 |
+  | clocks, Yb⁺ against Cs | drift of ln(v/Λ_QCD) today | 8.4 × 10⁻¹⁷ per year | N5 |
+  | ²²⁹Th against ⁸⁷Sr (coming) | the same drift | reaches N5 with a repeat ~3 years after the 2024 measurement; at 10⁻¹⁵, limited by α to 2.2 × 10⁻¹⁸ per year | N6 |
+  | quasar H₂, z = 2 to 4.2 (3σ) | total shift | 5.3 × 10⁻⁶ | N5 |
+  | CMB with BAO, z ≈ 1100 | total shift (m_e alone varied) | 1.9 × 10⁻² | N5 |
+  | any free field | shift since recombination | about 2 × 10⁻⁶ | N7 |
+  | a decaying field | shift of 10⁻² since recombination | allowed for lifetimes 0.37 Myr to 0.8 Gyr, coupling d > 0.026, universal coupling cancelled to about 4 × 10⁻⁸ | N9, N10, N4 |
+
 - **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
 - **O4 predicts less than it seemed.** In the Standard Model alone F1 gives a top mass (SEED's row E1) and F2 then fails by a small, non-zero amount (D3). With new fields, F1 and F2 can always be met by choosing two couplings (D4). The foundation becomes a prediction only with a third, independent condition.
 - **The closure, read through the clock (C3).** Under sequestering the cosmological constant is minus the Compton phase of all matter per unit 4-volume, times κħ/4, plus whatever the stiff ends of the history contribute. Its size over the history so far, 0.41 of the observed Λ, reproduces Lombriser's homogeneous estimate (C4), so the coincidence "matter ticks ≈ 1/(Λ l_P²)" (mass-confusion C-0002) is a known consequence of averaging the trace. The sign depends on three things. Fluids give a negative residual (Avelino; H7). A light scalar rolling into the singularities gives a positive one at a Planck cutoff (H10). Lombriser's positive value belongs to the branch where Λ is free (C5). What is ours is the reading of ⟨T⟩ as Compton phase, and H10.

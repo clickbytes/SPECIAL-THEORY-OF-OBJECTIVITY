@@ -24,7 +24,7 @@ CHAPTERS = [  # (file, anchor)
     ("REVIEW.md", "ch-review"),
 ]
 LINK = re.compile(r"\]\(([^)\s]+)\)")
-SEPARATOR = re.compile(r"^\|(\s*:?-+:?\s*\|)+\s*$")
+SEPARATOR = re.compile(r"^\s*\|(\s*:?-+:?\s*\|)+\s*$")
 
 
 def _cells(row):
@@ -52,7 +52,8 @@ def weight_tables(text, total=100, floor=9):
         widths = [max(floor, round(total * x / s)) for x in lengths]
         aligns = [(c.startswith(":"), c.endswith(":")) for c in _cells(line)]
         parts = [(":" if a[0] else "") + "-" * w + (":" if a[1] else "") for w, a in zip(widths, aligns)]
-        lines[i] = "|" + "|".join(parts) + "|"
+        indent = line[: len(line) - len(line.lstrip())]
+        lines[i] = indent + "|" + "|".join(parts) + "|"
     return "\n".join(lines)
 
 
