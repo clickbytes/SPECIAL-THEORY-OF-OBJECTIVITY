@@ -89,6 +89,7 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - A release pipeline was added: the proofs run on every push, and only if they pass is the theory published as one document (PDF, HTML, Markdown) in the pre-release `document-latest`. A test checks that the assembled document has no relative link left.
 - N6 computed from three read sources and one abstract. The Sr clock's own sensitivity to X_q is neglected; that is stated in the code. The α floor uses the 2σ bound on the drift of α from the same Yb⁺ comparison that gives N5.
+- R27: DECISION-O5.md, as first pushed, gave the refuting measurement as "Ω_K < 0". Closed space has Ω_K < 0 (Ω_K = −k/(aH)²), so that is the opposite sign. Fixed in the next commit: Ω_K > 0 beyond errors refutes the global form. H8 and TRANSLATION.md had the sign right.
 - R26, process: commit `96c372e` was pushed with the N6 test failing. The local chain `pytest | tail -1 && git commit` ignores pytest's exit code, because a pipe returns the status of its last command. Fixed in `e5557b9`. Rule: run with `set -o pipefail`. The new pipeline is the second guard: the workflow `document` publishes nothing for a commit whose proofs fail.
 
 ## State at the end of 2026-12-07

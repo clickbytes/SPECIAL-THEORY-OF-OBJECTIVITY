@@ -14,13 +14,13 @@ O5 says that the vacuum curvature is fixed by the history of matter. Vacuum-ener
 | Today's acceleration | almost all of it must be a transient that decays before the turnaround (H8: the constant part is below 0.42 % of the observed Λ) | may be ΔΛ itself |
 | The sign of the constant part | fixed by the history: negative for fluids (C3, Avelino 2014); positive with a light scalar and a high cutoff (H10) | free |
 | What the principle can say at the singular ends | a cutoff-independent bound (H11) | nothing is needed: ΔΛ absorbs it |
-| Refuted by | a measured Ω_K < 0 beyond errors (k ≤ 0); a dark energy that stays constant (w = −1) for good; a universe that does not recollapse | nothing cosmological; only O6 (N2, N5, N6) can refute the theory |
+| Refuted by | a measured Ω_K > 0 beyond errors (open space, k < 0; Ω_K = −k/(aH)², so closed space has Ω_K < 0); a dark energy that stays constant (w = −1) for good; a universe that does not recollapse | nothing cosmological; only O6 (N2, N5, N6) can refute the theory |
 | Status of O5 | a prediction | a cancellation without a prediction |
-| Results that depend on it | H1 to H11, C3, C4 | E1 to E7, O6 with N2 to N6, the cancellation C1 |
+| Results that count as predictions | H1 to H11, C3, C4, and everything in the other column | E1 to E7, O6 with N2 to N6, the cancellation C1 |
 
 ## What each choice commits the theory to
 
-- **Global.** The theory makes two cosmological bets beyond GR: space is closed, and the present acceleration ends. Both are open to measurement now (Ω_K, w(z)). A single robust detection of k ≤ 0 would end the theory in this form. The current data allow it: Ω_K = 0.0007 ± 0.0019 (Planck 2018 with BAO). Whether recent claims of an evolving dark energy favour it has not been checked here; those papers have not been read.
+- **Global.** The theory makes two cosmological bets beyond GR: space is closed, and the present acceleration ends. Both are open to measurement now (Ω_K, w(z)). A robust detection of Ω_K > 0 (open space) would end the theory in this form; a flat universe can only be approached, never confirmed, so the test is one-sided. The current data allow it: Ω_K = 0.0007 ± 0.0019 (Planck 2018 with BAO). Whether recent claims of an evolving dark energy favour it has not been checked here; those papers have not been read.
 - **Local.** The theory keeps every result that does not need ΔΛ = 0: the whole translation to Einstein (E1 to E7), duration as accumulated scale breaking (P1 to P3), the trace anomaly (A1 to A3), and its one observable, O6 (N2 to N6). It gives up the claim to explain the value of Λ.
 
 ## Recommendation (Claude's, not the author's)
