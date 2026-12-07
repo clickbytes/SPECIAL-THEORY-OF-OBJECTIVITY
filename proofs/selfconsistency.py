@@ -465,3 +465,32 @@ def h10_exponential_edge(lam=1.0, v0=0.045, phidot0=0.05, lo=0.95, hi=0.98, n=18
         mid = (lo + hi) / 2
         lo, hi = (mid, hi) if ok(mid) else (lo, mid)
     return lo
+
+
+
+# --- H13: the bang end is kinetic for any share of potential energy at the turnaround (2026-12-07) ----------
+# PLAN (after v0.1.0) step 3. Expected outcome, written in PLAN.md before computing: going back from the
+# turnaround, kinetic domination at the bang is generic. Checked for m^2 phi^2/2 with Lambda = 0, phi_dot = 0 at
+# the turnaround and up to 88 % of the turnaround density in the potential: at a density of 1e10 the kinetic
+# fraction is above 0.9998 in every case. Slow roll attracts forward in time and so repels backward. A history
+# that is potential-dominated at its start, as Kaloper and Padilla assume, must start exactly on the slow-roll
+# trajectory or without a singular bang (a no-boundary start, say). Otherwise H10's logarithm at the bang is
+# present. The expectation holds.
+
+def h13_kinetic_fraction_at_bang(phi0, L=0.0, phidot0=0.0, m=1.0, rho_end=1e10):
+    from scipy.integrate import solve_ivp
+    V, Vp = (lambda p: 0.5 * m * m * p * p), (lambda p: m * m * p)
+    D = 3.0 - 0.5 * phidot0 ** 2 - V(phi0) - L
+    assert D > 0
+    def rhs(t, y):
+        a, ad, ph, pd = y
+        K, rd, v = 0.5 * pd * pd, D / a ** 3, V(ph)
+        return [ad, -a * (rd + K + v + 3 * (K - v)) / 6 + a * L / 3, pd, -3 * ad / a * pd - Vp(ph)]
+    def ev(t, y):
+        a, ad, ph, pd = y
+        return math.log(D / a ** 3 + 0.5 * pd * pd + V(ph)) - math.log(rho_end)
+    ev.terminal = True
+    s = solve_ivp(rhs, [0, -200], [1, 0, phi0, phidot0], events=ev, rtol=1e-10, atol=1e-14, method="LSODA")
+    assert s.status == 1
+    a, ad, ph, pd = s.y[:, -1]
+    return 0.5 * pd * pd / (D / a ** 3 + 0.5 * pd * pd + V(ph))

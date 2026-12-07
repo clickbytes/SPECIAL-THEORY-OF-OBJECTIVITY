@@ -292,3 +292,8 @@ def test_prose_numbers_match_the_proofs():
     for text, docs in expected.items():
         for doc in docs:
             assert text in doc, text
+
+
+def test_bang_end_is_kinetic_whatever_the_potential_share():
+    for phi0 in (0.3, 1.5, 2.3):                                       # up to 88 % potential at the turnaround
+        assert selfconsistency.h13_kinetic_fraction_at_bang(phi0) > 0.9995

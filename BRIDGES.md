@@ -132,6 +132,7 @@ The magnitude stays tiny: with H8's argument, |Λ_res|/Λ_obs < 0.884 × 0.0031 
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
 | H11 | ours: the principle (change 5) applied to its own singular ends; numerical, two potentials |
+| H13 | ours, numerical; that slow roll is a forward attractor is known |
 | H12 | the bounce model is imported (loop quantum cosmology); that it acts as a cutoff at exactly 4ρ_c is ours as a calculation, and no search was made |
 | C6 | ours as a statement; the identity itself (a volume-weighted mean) is elementary |
 | E1 to E7 | E1 to E1c, E3, E7: elementary; E2: known (Dicke 1962); E4: follows from KPSZ 2016; E5, E5b: elementary with an imported evaporation law; E5c: elementary, not found stated in one search; E6: known (von Laue); E6b: known (quantum virial theorem) |
