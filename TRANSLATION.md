@@ -14,6 +14,7 @@ This page is the dictionary between the two theories. Every statement of one has
 | Free fall along a geodesic. | Free fall with a = −c²∇ ln m (S3). If m(x) is the same function for every body, this is a geodesic of Ω²g (E2): matter cannot tell a universal scale variation from a change of metric. The gravitational side is then a scalar-tensor theory, whose Jordan and Einstein frames are two descriptions of one theory. | **proved** for the matter action (S3, E2); the frame equivalence is **imported** |
 | The equivalence principle (universality of free fall). | The statement that every scale ratio between kinds of matter is constant: f_A − f_B never multiplies a varying ln(v/Λ_QCD). Violation is O6. | **proved** in the two-origin model (S2, S3, E2); bounded by MICROSCOPE (N2) |
 | Proper time τ along a worldline. | Accumulated scale breaking: ∫(−T)d⁴x = Σ mᵢτᵢ = ħΦ, where Φ is the Compton phase. One tick = h/(mc²). | **proved** for classical point matter (P1, P2); the conversion is an identity (E3) |
+| A black hole evaporates in a time t_ev ∝ G²M³/(ħc⁴). | It lives 3840π (M₀/m_Pl)⁴ Compton ticks: the objective (unit-free) form of the lifetime. | **proved** from the imported loss law (E5) |
 | Null worldlines have τ = 0. | Matter with T = 0 carries no duration (O2). Light orders events (causal class) but does not tick. | **proved** (P3, T1, T3) |
 | The energy-momentum tensor T_μν. | Only its trace T is the "clock" part. The traceless part is what the causal class responds to. | **proved** for fluids, scalars and Maxwell (T1 to T3); quantum part from the anomaly (A1 to A3) |
 | Λ, a constant of nature. | Λ = κ⟨T⟩/4 + ΔΛ. GR with any Λ is local sequestering with ΔΛ = Λ − κ⟨T⟩/4 (E4). The global form (ΔΛ = 0) is GR with one extra global equation. | **proved** (E4, C1, C5); the choice of form is **open** |
@@ -53,7 +54,7 @@ Here the translation does not fail; it **stops**. Neither theory, as stated, say
 | **Quantum states of fields** | P1 is proved for classical point matter only. Whether ⟨T⟩ in a quantum state counts ticks is not shown. | **open** |
 | **Bound clocks** (atoms, nuclei) | That a bound system's clock reads the sum of its parts' phases is not shown; the binding energy enters T. | **open** |
 | **Infinite universes** | The 4-volume average is not defined. The global form excludes them (matter scales vanish, D'Amico et al. 2017); the local form allows them, with ΔΛ free. | **proved** as a dichotomy (C5); which holds is **open** |
-| **Horizons** | The causal class is the same in both theories; nothing in the five changes alters it. Thermodynamic statements (Hawking temperature, which breaks scale) are not yet translated. | **open** |
+| **Horizons** | The causal class is the same in both theories; nothing in the five changes alters it. The Hawking lifetime translates into a pure number: a hole lives 3840π (M₀/m_Pl)⁴ of its own Compton ticks (E5), about 8 × 10¹⁵⁵ for a solar mass. Its radiation is massless and carries no duration (O2). The interior singularity is the edge of the row above. | **proved** given the imported evaporation law (photons only, no greybody factors); the interior is **open** |
 
 ## 5. Coherence check
 
