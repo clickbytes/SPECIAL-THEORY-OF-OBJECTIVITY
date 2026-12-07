@@ -176,7 +176,9 @@ def e5c_lifetime_is_entropy_squared():
     """E5c. Imported: the Bekenstein-Hawking entropy S = k_B c^3 A / (4 G hbar), A = 16 pi G^2 M^2 / c^4 for a
     Schwarzschild hole, i.e. S/k_B = 4 pi (M/m_Pl)^2. It is a pure number, so it needs no translation. With
     E5b, the lifetime in the hole's own ticks is Phi = S^2 / (64 pi^2 g) (S in units of k_B), and with the
-    photon-only g of E5, Phi = 240 S^2 / pi. The relation is not claimed as new: no search was made."""
+    photon-only g of E5, Phi = 240 S^2 / pi. In Planck times the lifetime scales as S^(3/2), which is standard;
+    in the hole's own Compton ticks it scales as S^2. One search (2026-12-07) found the ingredients but no
+    source stating the S^2 form. It is an elementary consequence and is not called new."""
     M, G, hbar, c, g = sp.symbols("M G hbar c g", positive=True)
     A = 16 * sp.pi * G ** 2 * M ** 2 / c ** 4
     S = c ** 3 * A / (4 * G * hbar)

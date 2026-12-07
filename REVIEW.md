@@ -78,7 +78,7 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - R24: PLAN step 2 expected an enhanced sensitivity of the ²²⁹Th clock to v/Λ_QCD. The first paper read (arXiv:2407.17526) gives enhancements for α and α_s only, not for m_q/Λ_QCD. The expectation is kept as written and marked not yet supported. A later search found K_q ≈ 10⁴ to 1.5 × 10⁵ in Flambaum's papers. Fadeev, Berengut and Flambaum 2021 was then read: K_q = −1.19 × 10⁴ for ²²⁹Th, with m_q in units of Λ_QCD. The expectation is now supported at the level of the coefficient. The bound itself waits for a measured drift, and it mixes in the α term (K_α = −0.82 × 10⁴). State: settled as far as it goes.
 
-- E5b and E5c added after round 5. E5c uses the Bekenstein–Hawking formula as an import and makes no claim of novelty, because no search for the relation Φ ∝ S² was made (rule of round 1).
+- E5b and E5c added after round 5. E5c uses the Bekenstein–Hawking formula as an import and makes no claim of novelty. One search was then made: the S^(3/2) law in Planck times is standard; the S² form in Compton ticks was not found stated, but it is elementary, so it is still not called new.
 
 ## State at the end of 2026-12-07
 
