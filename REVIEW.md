@@ -85,6 +85,11 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - The README section on general relativity was re-read against TRANSLATION.md after E5b, E5c, H11 and the ²²⁹Th coefficient, and brought into line with them. The automatic check passes: every Id, E5b, E5c and E7 included, has a proof. E7, until then a docstring without a proof or a README row, now has both. H11 checked for the quartic potential: root 0.9707 at 10¹²⁰, edge 0.9863; the bound holds (now a test). At the end of the round the suite has 71 tests.
 - R25: the README's section on GR cited E1 to E6 after E7 existed, and claimed the ²²⁹Th clock is "10⁴ times more sensitive" without the condition "at equal fractional precision". Fixed.
 
+## Round 7 (2026-12-07, evening): the release and N6
+
+- A release pipeline was added: the proofs run on every push, and only if they pass is the theory published as one document (PDF, HTML, Markdown) in the pre-release `document-latest`. A test checks that the assembled document has no relative link left.
+- N6 computed from three read sources and one abstract. The Sr clock's own sensitivity to X_q is neglected; that is stated in the code. The α floor uses the 2σ bound on the drift of α from the same Yb⁺ comparison that gives N5.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 25 findings were raised (R1 to R25); 23 are fixed, settled or recorded. Two are open: R11 (H5 against a 2014 sentence of Kaloper and Padilla; their 2015 paper assumes closed space and does not bear on it) and R12 (the choice of O5's form, which is the author's).
