@@ -231,6 +231,21 @@ def e6b_quantum_bound_clock_hydrogen():
     return True
 
 
+def e6c_isolation_is_the_condition():
+    """E6c. What E6 needs is isolation, not only stationarity. Radiation filling a periodic box (a 3-torus) of
+    volume V is stationary and divergence-free, T^ij = p delta^ij with p = rho/3, yet the stresses integrate to
+    3pV = rho V, not zero: von Laue's step, integrating d_k(T^ik x^j), needs the flux through the boundary to
+    vanish, and on a torus x^j is not periodic. The integral of -T is then rho V - 3pV = 0: the box of light
+    reads no mass, as P3 says light carries no duration. So E6 and P3 agree, and E6's condition is isolation."""
+    rho, V = sp.symbols("rho V", positive=True)
+    p = rho / 3
+    stress_trace_integral = 3 * p * V
+    assert sp.simplify(stress_trace_integral - rho * V) == 0            # not zero: no von Laue
+    minus_T_integral = rho * V - stress_trace_integral                   # -T = rho - 3p, integrated
+    assert sp.simplify(minus_T_integral) == 0                            # no ticks: P3
+    return True
+
+
 def e1c_units_any_metric():
     """E1b for any metric. With g' = Omega^2 g and Omega constant: (i) g'^-1 = Omega^-2 g^-1 for every
     invertible symmetric 4x4 matrix (checked on a general one, ten independent entries); (ii) derivatives
@@ -268,7 +283,7 @@ def e6_bound_clock_reads_total_mass():
     return True
 
 
-ALL = [e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+ALL = [e6c_isolation_is_the_condition, e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":
