@@ -209,6 +209,28 @@ def e7_gr_is_the_frozen_sector():
     return True
 
 
+def e6b_quantum_bound_clock_hydrogen():
+    """E6b. E6 for a quantum bound state, in the simplest case. Non-relativistic hydrogen, an energy eigenstate,
+    the Coulomb field's stress counted as the interaction energy and the self-energies of the point charges
+    left out. The spatial trace of the stress then integrates to sum p^2/m + (Coulomb field) = 2<K> + <V>. For
+    any eigenstate <[H, r.p]> = 0 gives 2<K> = <r . grad V> = -<V> for V ~ 1/r (the quantum virial theorem,
+    known), so the integral vanishes, and the integral of -T is E + sum m c^2 = M c^2, as in E6. Checked here
+    on explicit wave functions (n, l) = (1,0), (2,0), (2,1), (3,2), in atomic units: <K> = 1/(2n^2),
+    <V> = -1/n^2. Not covered: relativistic and radiative corrections (the Lamb shift), and the proton, whose
+    mass is almost all field energy (A1)."""
+    from sympy.physics.hydrogen import R_nl
+    r = sp.symbols("r", positive=True)
+    for n, l in ((1, 0), (2, 0), (2, 1), (3, 2)):
+        R = R_nl(n, l, r, 1)
+        assert sp.simplify(sp.integrate(R ** 2 * r ** 2, (r, 0, sp.oo)) - 1) == 0
+        KR = -sp.diff(r ** 2 * sp.diff(R, r), r) / (2 * r ** 2) + l * (l + 1) * R / (2 * r ** 2)
+        K = sp.integrate(sp.simplify(R * KR * r ** 2), (r, 0, sp.oo))
+        V = sp.integrate(-R ** 2 * r, (r, 0, sp.oo))
+        assert sp.simplify(2 * K + V) == 0                                 # the stresses integrate to zero
+        assert sp.simplify(K + V + sp.Rational(1, 2) / n ** 2) == 0      # and K + V is the Bohr energy
+    return True
+
+
 def e1c_units_any_metric():
     """E1b for any metric. With g' = Omega^2 g and Omega constant: (i) g'^-1 = Omega^-2 g^-1 for every
     invertible symmetric 4x4 matrix (checked on a general one, ten independent entries); (ii) derivatives
@@ -246,7 +268,7 @@ def e6_bound_clock_reads_total_mass():
     return True
 
 
-ALL = [e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+ALL = [e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":

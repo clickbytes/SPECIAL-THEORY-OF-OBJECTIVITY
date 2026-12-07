@@ -97,9 +97,15 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - N8 added. The expectation (N4's price) was incomplete; the result is recorded as found. The attractor's equation is imported with its nonlinear term dropped, and the bound for it is an estimate (one value of β).
 - R26, process: commit `96c372e` was pushed with the N6 test failing. The local chain `pytest | tail -1 && git commit` ignores pytest's exit code, because a pipe returns the status of its last command. Fixed in `e5557b9`. Rule: run with `set -o pipefail`. The new pipeline is the second guard: the workflow `document` publishes nothing for a commit whose proofs fail.
 
+## Round 8 (2026-12-07, evening): coherence after N6 to N8, C6, H12, E6b
+
+- O6's chain now reads in one line: N2 and N5 bound the drift today; N6 says the nuclear clock will tighten it by up to 38 times; N7 and N8 turn the drift bound into a bound on any shift since recombination for free and linearly damped fields (about 2 × 10⁻⁶ and 2.4 × 10⁻⁴). No row contradicts another. N4's tuned coupling is not the whole price of a percent-level shift; N8 adds a dissipation channel.
+- O5's chain: C6 fixes the averaging rule by change 4; H11 and H12 make the singular ends a bound with a physical cutoff; DECISION-O5.md lays out the one choice left. No row contradicts another.
+- The translation's quantum edge moved by one case (E6b). The general quantum field case is still open.
+
 ## State at the end of 2026-12-07
 
-- **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 25 findings were raised (R1 to R25); 23 are fixed, settled or recorded. Two are open: R11 (H5 against a 2014 sentence of Kaloper and Padilla; their 2015 paper assumes closed space and does not bear on it) and R12 (the choice of O5's form, which is the author's).
+- **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 25 are fixed, settled or recorded. Two are open: R11 (H5 against a 2014 sentence of Kaloper and Padilla; their 2015 paper assumes closed space and does not bear on it) and R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
 - **Universal translation.** Einstein's theory is this theory with changes 2 to 5 frozen. The map is proved where it is exact (E1 to E1c, E2 for matter, E4) and where it differs (O6; the global O5). Its edges are classified: settled (conformal matter, bound clocks, the Hawking lifetime), objective only as a bound (singular ends, H11), and silent (the Planck regime, general quantum states, black-hole interiors).
 - **Weakest points.** Results at the singular ends rest on two potentials, one initial state and a cutoff (the bound of H11 removes the cutoff, not the rest). E5's number rests on the crudest evaporation law; its scaling does not (E5b), and a mass-dependent emission coefficient is not treated. The principle's selection rule is not refutable by a null result (Kretschmann). The frame equivalence behind E2 may fail quantum mechanically.
 

@@ -15,6 +15,7 @@ import subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO_URL = "https://github.com/clickbytes/THEORY-OF-OBJECTIVITY"
 CHAPTERS = [  # (file, anchor)
+    ("SUMMARY.md", "ch-summary"),
     ("README.md", "ch-readme"),
     ("TRANSLATION.md", "ch-translation"),
     ("DECISION-O5.md", "ch-decision-o5"),
