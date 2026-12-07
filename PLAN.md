@@ -27,7 +27,17 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 19. Edges of the translation | `research/bound-clocks`, `research/horizon`, `research/cutoff-bound` | E5 (Hawking lifetime in ticks), E6 (bound clocks read the total mass), H11 (at the singular ends the objective content is a bound); review rounds 3 and 4 |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
-## Next (prepared 2026-12-07, after the translation)
+## Next (prepared 2026-12-07, after v0.1.0)
+
+Each step is a branch; the release pipeline publishes whatever passes. Two decisions are the author's and come first.
+
+1. **Two decisions for the author.** (a) The form of O5 ([DECISION-O5.md](DECISION-O5.md)). (b) Whether the theory states that the shift of v/Λ_QCD since recombination is below about 2 × 10⁻⁶ unless a hidden sector decays the field (N7 to N11). Nothing below waits on them.
+2. **Read N6's inputs in full.** Zhang et al. 2024 (arXiv:2406.18719) and Lange et al. 2021 (arXiv:2010.06620) are used from abstracts and search summaries. Expected outcome, written before reading: the numbers stand; the Th/Sr ratio's systematic budget may differ from its statistical one.
+3. **An inflaton that starts potential-dominated** (the last open case of H10). Expected outcome: going back from the turnaround, kinetic domination at the bang is generic, so the sign change of H10 survives unless the bang is replaced (a no-boundary start would remove the divergence at the bang and leave only the crunch's).
+4. **The quantum edge beyond E6b.** A relativistic bound state, or a field in a box, with the stress integral computed. Expected outcome: von Laue's condition holds for any stationary, isolated system with finite stress, and fails on a torus (no isolation), where radiation reads no mass, as P3 already says.
+5. **R11.** One more search for a qualification of Kaloper and Padilla's k ≤ 0 sentence.
+6. **The pipeline.** The document build spends most of its time installing TeX. Cache it, or use a TeX image.
+
 
 The next iteration, in order. Each step is a branch.
 
