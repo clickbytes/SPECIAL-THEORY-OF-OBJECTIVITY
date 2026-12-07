@@ -97,3 +97,10 @@ def test_radiation_barely_moves_closure():
     real = selfconsistency.u_star_with_radiation(1 / 3400)
     assert abs(base - 0.938) < 0.002 and abs(real - base) / base < 1e-3
     assert selfconsistency.u_star_with_radiation(1.0) < 0.3      # radiation-dominated turnaround: much less closure
+
+
+def test_flat_and_open_never_close():
+    for w in (-0.5, -0.2, 0.0, 0.2):                                 # H5, numerically
+        assert abs(selfconsistency.x_flat_numeric(w) - 2 * (1 - w) / (1 - 3 * w)) < 1e-3
+    xs = [selfconsistency.x_open_dust(u) for u in (1.01, 2, 10, 1e3)] # H6: open dust, x > 2 > 1
+    assert all(x > 2 for x in xs) and all(a > b for a, b in zip(xs, xs[1:]))

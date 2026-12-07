@@ -16,13 +16,14 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 7. Synthesis | `research/synthesis` | G1 to G3: sequestering makes m/M_Pl historical and universal (no equivalence-principle signal); one absolute ratio, v/Λ_QCD, is left: the one O6 bounds |
 | 8. Self-consistent histories | `research/selfconsistency` | H1: no flat dust history reproduces its own Λ (x = 2 exactly). H2, H3: closed ones do, u* = 0.938; prior art Avelino 2014 (read in full, now a gate) |
 | 9. Radiation | `research/radiation` | H4: radiation changes u* by at most 0.09 % for a turnaround not before today |
+| 11. Flat and open excluded | `research/flat-excluded` | H5 (exact): flat, one fluid, −1 < w < 1/3 gives x = 2(1−w)/(1−3w) > 1; H6: open dust x > 2. Contradicts KP 2014's existence claim for k ≤ 0; closure needs k > 0 |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
 ## Next (prepared 2026-12-07)
 
 1. **Which average.** The sign of the residual Λ depends on whether ⟨T⟩ is taken over the homogeneous background (negative: Avelino; our C3) or over isolated collapsing cells (positive Ω_Λ = 0.704: Lombriser). Test both against the principle: is the cell partition a change of description (then it may not matter, and the two must agree) or a physical structure (then the principle has to say which is objective)? Expected outcome, written before the work: the 4-volume average of a scalar is invariant under all five changes; the cell-wise one is too, provided the cells are defined by the dynamics (bound or not), so the principle does not decide, and the choice is physics, not description.
 2. **A transient dark energy in H3.** Add a component with w > 1/3 near turnaround (Avelino: Λ > 0 there) or a quintessence, and ask what fraction is needed for today's acceleration. Then compare the curvature with Planck 2018 with BAO, Ω_K = 0.0007 ± 0.0019 (1σ, as quoted in secondary sources; read the Planck paper itself before use).
-3. **Prior art still unread:** Kaloper and Padilla 2014 (arXiv:1406.0711), Kaloper, Padilla, Stefanyszyn and Zahariade 2016 (arXiv:1505.01492), Kaloper, Padilla and Stefanyszyn 2016 (arXiv:1604.04000). Needed before G3 and the Compton-phase reading of C3 may be called ours.
+3. **Prior art still unread** (KP 2014, arXiv:1406.0711, now read in full: it holds the sign rule w ≷ 1/3 and the need for compact space; H5 contradicts its k ≤ 0 existence sentence): Kaloper, Padilla, Stefanyszyn and Zahariade 2016 (arXiv:1505.01492), Kaloper, Padilla and Stefanyszyn 2016 (arXiv:1604.04000). Needed before G3 and the Compton-phase reading of C3 may be called ours.
 4. **A dynamics of v/Λ_QCD** priced by N4, the one remaining demand of the selection rule (G3).
 
 ## Next: bridges still missing
