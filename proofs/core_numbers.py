@@ -174,6 +174,9 @@ def n5_epochs(n_sigma=2.0):
 TH_KQ = -1.19e4                 # d ln f / d ln X_q, X_q = m_q / Lambda_QCD; Fadeev, Berengut, Flambaum 2021, Table 1
 TH_KALPHA = -0.82e4             # d ln f / d ln alpha, same table
 TH_SR_RATIO = (4.707072615078, 5e-12)   # f(229mTh)/f(87Sr), Zhang et al. 2024, Nature 633, arXiv:2406.18719
+# Read in the paper (2026-12-07): "4.707 072 615 078(5) nu_Sr for 229Th nuclei embedded in a CaF2 host crystal at
+# 150(1) K. Systematic uncertainty of this frequency ratio will be explored in future studies." So 1.06e-12 is not
+# a full uncertainty; N6's "about 3 years" assumes the systematics of a repeat stay at or below it.
 CLOCK_ALPHA_DRIFT = (1.0e-18, 1.1e-18)  # d ln alpha / dt per year, Lange et al. 2021, arXiv:2010.06620
 # With fixed Yukawa couplings, d ln X_q = d ln(v/Lambda_QCD). The Sr optical clock's own sensitivity to X_q is
 # neglected (an electronic transition; of order 1e-2 or less against 1e4).
