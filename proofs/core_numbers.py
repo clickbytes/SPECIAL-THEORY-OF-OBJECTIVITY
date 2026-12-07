@@ -212,7 +212,7 @@ def n6_alpha_floor(n_sigma=2.0):
 # So a free field cannot carry a shift since recombination above about 2e-6. A shift of order 1e-2, the
 # level CMB data test, needs a field whose motion stops, faster than Hubble friction stops it; N4 prices
 # such a field. The expectation holds.
-H0_PER_YEAR = 67.4 / 977.8e9 * 1e0   # 67.4 km/s/Mpc in 1/yr (1 km/s/Mpc = 1/977.8 Gyr^-1)
+H0_PER_YEAR = 67.4 / 977.8e9          # 67.4 km/s/Mpc in 1/yr (1 km/s/Mpc = 1/(977.8 Gyr)); Planck 2018
 OMEGA_M, OMEGA_R, Z_REC = 0.315, 9.1e-5, 1100.0
 
 
