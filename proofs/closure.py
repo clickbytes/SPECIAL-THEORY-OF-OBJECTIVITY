@@ -26,6 +26,23 @@ C4  (ours, order of magnitude) Averaging only over the history so far (a flat La
     (1.1e121) are close to the inverse of Lambda l_P^2 (3.3e122), recorded in mass-confusion as C-0002,
     is what sequestering plus O2 predicts, up to the factor computed here and the unknown future of the
     history. Not a prediction of the value: the average over the future is not known.
+
+PRIOR ART (found and read in full on 2026-12-07):
+- L. Lombriser, "On the cosmological constant problem", arXiv:1901.08588 (2019). In a related framework
+  (variation with respect to M_Pl^2, giving Lambda = <T>/(2 M_Pl^2), twice the sequestering fraction) he states
+  for a homogeneous universe that "an immediate collapse at the current epoch would account for 81% of the
+  observed value". With the sequestering factor 1/4 that is 0.41: C4 reproduces it (gate c4_gate_lombriser).
+  He then averages over isolated collapsing cells and obtains a positive Omega_Lambda = 0.704, in a framework
+  with a free classical Lambda (his eq. 8), i.e. on the free side of C5.
+- P. P. Avelino, arXiv:1410.4555 (2014): Lambda < 0 for w < 1/3 in closed sequestered histories; the sign
+  rule is also in Kaloper and Padilla 2014. H10 (selfconsistency.py) shows a light rolling scalar can make the
+  residual positive. What stays ours: reading <T> as the Compton phase of all matter (via P1).
+
+C5  (bridge; the fork) Kaloper, Padilla, Stefanyszyn and Zahariade, "A manifestly local theory of vacuum
+    energy sequestering", arXiv:1505.01492, Phys. Rev. Lett. 116, 051302 (2016), read in full on 2026-12-07.
+    Their eqs. (9), (10): Lambda = <T>/4 + DeltaLambda, DeltaLambda = kappa^2 <R>/4, fixed by ratios of
+    4-form fluxes, "a priori completely arbitrary, and must be fitted to observations". C1 is the case
+    DeltaLambda = 0. C3 and H1 to H10 assume DeltaLambda = 0.
 """
 import math
 

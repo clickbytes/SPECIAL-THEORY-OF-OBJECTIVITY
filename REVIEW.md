@@ -57,6 +57,8 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 - The edge-case table now has three kinds of rows. Proved: conformal matter; bound clocks (classical, stationary); horizons (the lifetime). Imported: the quantum form of E6; frame equivalence. Open: singularities, the Planck regime, quantum states in general, black-hole interiors. Singularities are the deepest edge: by change 5 the principle itself says that results there are not objective until the cutoff is replaced by physics.
 - Every Id in the README table still has a proof (automatic check passes).
 
+- R19, the cause of R1 and of several lost edits: the working tree has CRLF line endings (core.autocrlf = true). Scripted replacements whose search text contained a newline matched nothing, and nothing reported it. The following were found missing and restored: the PRIOR ART and C5 notes in `closure.py`; the corrected docstring of E2 (R16); item 0 of PLAN.md (the fork proposed to the owner) and its translation items; the "Relation to general relativity" section of the README. Rule: normalise line endings before a scripted edit, and assert that the search text was found.
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.
