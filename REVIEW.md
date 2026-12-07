@@ -94,6 +94,7 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - C6 added: the expectation written in PLAN.md before the work ("the principle does not decide") was half wrong, and is kept as written. The principle fixes the averaging rule; it does not fix the history.
 - N7 added with its expectation written in the code before the numbers, in the same commit, so the order is not documented. Regime (a) is exact and tested; (b) and (c) are order-of-magnitude estimates and are labelled so.
 - The first published PDF (from `26165ee`, 34 pages) was checked page by page for pages 1 to 4. Table columns were equal width, so long statements were squeezed beside one-word Ids; the builder now weights columns by content. Three glyphs (≳, ≷, ≪) were missing from the PDF font and now fall back to DejaVu Sans.
+- N8 added. The expectation (N4's price) was incomplete; the result is recorded as found. The attractor's equation is imported with its nonlinear term dropped, and the bound for it is an estimate (one value of β).
 - R26, process: commit `96c372e` was pushed with the N6 test failing. The local chain `pytest | tail -1 && git commit` ignores pytest's exit code, because a pipe returns the status of its last command. Fixed in `e5557b9`. Rule: run with `set -o pipefail`. The new pipeline is the second guard: the workflow `document` publishes nothing for a commit whose proofs fail.
 
 ## State at the end of 2026-12-07

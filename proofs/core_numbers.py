@@ -40,6 +40,8 @@ N4  A cosmological shift. If ln(v/Lambda) changed by Delta between recombination
 """
 import math
 
+import sympy as sp
+
 # --- DD eqs. 73 to 76 -----------------------------------------------------------------------------------
 
 def q_mhat(A, Z, full=True):
@@ -227,7 +229,45 @@ def n7_max_shift(drift_bound, m_per_year):
     return drift_bound / m_per_year * ((1 + Z_REC) ** 1.5 + 1)
 
 
-ALL = [n1_mapping]
+
+# --- N8: what a field whose motion stops must do (2026-12-07) ------------------------------------------------
+# PLAN step 4, second case. If after recombination the field's amplitude falls as a^(-p) and it moves today at
+# angular frequency omega_0, a shift Delta since recombination leaves a drift today of about
+# omega_0 * Delta * (1+z_rec)^(-p). So
+#     Delta < drift_bound * (1+z_rec)^p / omega_0.
+# A shift of 1e-2 with motion today on the Hubble time (omega_0 = H0) needs p >= 1.29: the amplitude must fall
+# faster than a^(-1.29) while the motion slows to the Hubble rate.
+# - The free field (N7) has p = 3/2 but omega_0 = m >= H_rec: fails.
+# - The attractor of Damour and Nordtvedt 1993 (imported: in the matter era, (2/3) phi'' + phi' = -beta phi in
+#   e-folds, the phi'^2 term neglected) has roots r = -3/4 +- i (3/4) sqrt(8 beta/3 - 1) for beta > 3/8:
+#   p = 3/4 and omega_0 = (3/4) sqrt(8 beta/3 - 1) H0. With beta = 1, Delta < 2.4e-4: fails for 1e-2 too.
+# This bound is general for linear damped motion. A shift of order 1e-2 needs damping faster than Hubble
+# friction and faster than the attractor, which means energy leaving the field (decay into radiation or
+# particles). No such model is in the repository. Expected outcome, written before computing (in the PLAN entry
+# of step 4): a field whose motion stops would be priced by N4. Found instead: the attractor does not stop it
+# fast enough, so the price is a new dissipation channel, not only a tuned coupling.
+
+def n8_required_decay_index(delta, drift_bound, omega0=None):
+    omega0 = H0_PER_YEAR if omega0 is None else omega0
+    return math.log(delta * omega0 / drift_bound) / math.log(1 + Z_REC)
+
+
+def n8_max_shift(drift_bound, p, omega0):
+    return drift_bound * (1 + Z_REC) ** p / omega0
+
+
+def n8_attractor_roots():
+    r, beta = sp.symbols("r beta", positive=True)
+    roots = sp.solve(sp.Rational(2, 3) * r ** 2 + r + beta, r)
+    b = sp.Rational(1)                                            # beta = 1 > 3/8: damped oscillation
+    re = {sp.simplify(sp.re(x.subs(beta, b))) for x in roots}
+    im = {sp.simplify(abs(sp.im(x.subs(beta, b)))) for x in roots}
+    assert re == {sp.Rational(-3, 4)}
+    assert im == {sp.sqrt(15) / 4}                                # (3/4) sqrt(8/3 - 1)
+    return True
+
+
+ALL = [n1_mapping, n8_attractor_roots]
 
 if __name__ == "__main__":
     print("N1 gate, worst relative deviation from DD Table 1: %.3f" % n1_gate_table1())
