@@ -1,6 +1,6 @@
 # Drafts of four issues for clickbytes/time-matters
 
-Not filed. Written on 2026-12-07 from the handover page of the same day, against time-matters at `7dbacb5` (release 0.10.66). Each follows the six parts that `AGENTS.md` asks of an issue. File with `gh issue create` only on the author's word.
+**Filed on 2026-12-07 as time-matters issues #34, #35, #36 and #37** (in this order; #35 with an update from `proofs/core_numbers.py`). Written on 2026-12-07 from the handover page of the same day, against time-matters at `7dbacb5` (release 0.10.66). Each follows the six parts that `AGENTS.md` asks of an issue. File with `gh issue create` only on the author's word.
 
 Marks used under *What is known*: **[verified]** the arXiv abstract page was read by an agent on 2026-12-07 (title, authors, journal and one sentence of the abstract; not the text); **[memory]** quoted in the conversation from memory and not checked; a claim id means a result of the repository.
 

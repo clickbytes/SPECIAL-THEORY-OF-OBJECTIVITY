@@ -48,7 +48,11 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 
 **Caveats.** (i) In DD's framework a change of v with a fixed high-scale QCD coupling also changes Λ through the heavy-quark thresholds; the model here treats v and Λ as independent and so bounds the combination that moves relative to Λ. (ii) The CMB row varies m_e alone; in the two-origin model the proton moves by 4.8 % of the shift as well, which is neglected there. (iii) All bounds except DD are from abstracts.
 
-## 4. Standing of each proposition after the bridges
+## 4. Bridge 4: the trace anomaly (done 2026-12-07, one loop)
+
+[`proofs/anomaly.py`](proofs/anomaly.py). A1: a mass made by dimensional transmutation satisfies M = −β ∂M/∂g, so by Feynman–Hellmann it is entirely the β-function (gluon) term of the trace; this is the textbook statement that the nucleon mass is the trace anomaly **[memory]**, re-derived from B6. A2: for m = aΛ + bv the anomaly term and the classical mass term return the two origins of S2 separately: the decomposition used by N1 to N5 is the decomposition of the trace. A3: a plasma with p = T⁴F(g(T)) has ε − 3p = T⁴ β F′(g), the "interaction measure" of thermal field theory **[memory]**; hence the epoch above the electroweak transition is not traceless. This corrects the reading of the session of 2026-12-07 ("matter does not tick in the desert"): the classical clock stops, the quantum one does not. Time-matters issue #37 is told.
+
+## 5. Standing of each proposition after the bridges
 
 | Proposition | Novelty |
 |---|---|
@@ -59,5 +63,6 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 | D3 | reproduces SEED's row E1 |
 | D4 | a remark; no search made |
 | N1 | known (DD), re-derived as a mapping; N2 to N5 arithmetic on published bounds |
+| A1 to A3 | known (trace anomaly; interaction measure), re-derived at one loop |
 
 Nothing in this repository is marked *new*.
