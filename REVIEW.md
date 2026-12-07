@@ -39,7 +39,7 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 
 ## Round 2 (2026-12-07)
 
-- Added an automatic check, `test_every_readme_proposition_has_a_proof`. Every Id in the README's table of propositions must occur in `proofs/`. The postulates O1 to O6 are excluded. It passes: 55 Ids.
+- Added an automatic check, `test_every_readme_proposition_has_a_proof`. Every Id in the README's table of propositions must occur in `proofs/`. The postulates O1 to O6 are excluded. It passes: 50 Ids.
 - H10 widened in mass (R10 updated). The sign of the residual Λ depends on the mass of the scalar as well as on the cutoff; TRANSLATION.md section 4 covers both as "the singular ends need physics".
 - Re-read TRANSLATION.md section 5 after E1b and the E2 correction: no row contradicts another.
 
