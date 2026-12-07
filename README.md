@@ -28,6 +28,10 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 - In quantum theory T also contains the β-functions (the trace anomaly). Imported, not proved here.
 - If the space-time average of curvature vanishes, the cosmological constant is Λ = κ⟨T⟩/4 (proved as a conditional, T4; the premise is an assumption taken from the literature).
 
+## The principle as a selection rule
+
+Read with the notion of absolute structure (a field that is not dynamical, or whose solutions are all locally equivalent): **an objective theory contains no absolute structure except the causal class.** F1 shows that one scale is always locally absolute, so the rule can only concern ratios of scales; F3 counts the ratios that the Standard Model with gravity holds fixed: v/M_Pl and Λ_QCD/M_Pl. The rule asks that they be fields. Its observable consequence is O6, bounded by N2 to N5.
+
 ## The postulates
 
 | | Postulate | Standing |
@@ -41,7 +45,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it (30 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
+`python -m pytest -q` runs all of it (33 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
 
 | Id | Statement | Kind |
 |---|---|---|
@@ -57,6 +61,9 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 | D1 | Radiation era: t = √(90/(32π³g)) M_Pl/T² = 2.34 × 10⁻⁷ s (GeV/T)² for g = 106.75. | symbolic + arithmetic |
 | D2 | With v = 0 Higgs-made masses vanish, and the classical rate left is d ln T/dt = −1/(2t). (A3: the running still breaks scale.) | symbolic |
 | D3 | Standard Model alone: λ(M_Pl) = 0 at a top pole mass of 170.97 GeV, where β_λ(M_Pl) = +1.3 × 10⁻⁴; at the measured 172.57 GeV, λ(M_Pl) = −0.0103. | numerical, three loops |
+| F1 | Any positive density can be set to 1 by a change of coordinates (Jacobian = ρ): one scale alone is a locally absolute structure, without local content. | symbolic |
+| F2 | A ratio of two scales is a scalar: invariant under common changes of units, pulled back by coordinates; a non-constant ratio cannot be made constant. | symbolic |
+| F3 | With ħ, c, G, v, Λ_QCD the dimension matrix has rank 3: exactly two dimensionless ratios, v/M_Pl and Λ_QCD/M_Pl, are fixed constants of the Standard Model with gravity. | symbolic |
 | P1 | For a point particle in any motion the space integral of −T is m dτ/dt; over time, ∫(−T) d⁴x = m τ: accumulated scale breaking is mass times proper time, ħ times the Compton phase. | symbolic |
 | P2 | For a gas it is Σ mᵢτᵢ: the total number of Compton ticks times h, independent of coordinates. | symbolic |
 | P3 | A massless particle contributes zero for every trajectory. | symbolic |
@@ -79,7 +86,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 ## What is not proved, and may be wrong
 
-- **That the principle has content.** The bridges show the five changes of description share one shape (a group acting on descriptions; the objective statements are constant on its orbits), and that units and the renormalisation scale are one change (B6, B7). But any theory can be rewritten to be invariant: invariance says something only together with a statement of which structures are fixed and which are dynamical. That statement ("no scale is fixed") is not yet formulated. See [BRIDGES.md](BRIDGES.md), section 2.
+- **That the principle has content (partly settled by F1 to F3).** In the language of absolute structures (Anderson, Friedman; Giulini 2007, read in full), a single scale is locally absolute (F1) and only ratios of scales can be dynamical (F2). Stated as a selection rule, "no absolute structure except the causal class", the principle requires v/M_Pl and Λ_QCD/M_Pl to be values of fields: a definite demand on the theory's content. But the demand cannot be refuted by a null result, since a field may couple arbitrarily weakly (Kretschmann's objection in a new place). What is refutable is O6 with its numbers (N2, N5).
 - **The anomaly beyond one loop and one scale** (A1 to A3 use the one-loop flow and a single coupling), and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
 - **O2 for quantum fields and bound clocks**: P1 to P3 prove it for classical point matter in any motion; not for a field in a quantum state, nor that a bound clock reads the sum of its parts.
 - **O5's premise** ⟨R⟩ = 0 and whether the average exists.
@@ -91,7 +98,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 | Path | What it holds |
 |---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3): each proposition is a function that fails if the statement is false |
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3): each proposition is a function that fails if the statement is false |
 | [`tests/`](tests/) | the same propositions as a test suite |
 | [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |

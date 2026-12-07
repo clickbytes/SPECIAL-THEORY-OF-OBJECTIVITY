@@ -52,7 +52,17 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 
 [`proofs/anomaly.py`](proofs/anomaly.py). A1: a mass made by dimensional transmutation satisfies M = −β ∂M/∂g, so by Feynman–Hellmann it is entirely the β-function (gluon) term of the trace; this is the textbook statement that the nucleon mass is the trace anomaly **[memory]**, re-derived from B6. A2: for m = aΛ + bv the anomaly term and the classical mass term return the two origins of S2 separately: the decomposition used by N1 to N5 is the decomposition of the trace. A3: a plasma with p = T⁴F(g(T)) has ε − 3p = T⁴ β F′(g), the "interaction measure" of thermal field theory **[memory]**; hence the epoch above the electroweak transition is not traceless. This corrects the reading of the session of 2026-12-07 ("matter does not tick in the desert"): the classical clock stops, the quantum one does not. Time-matters issue #37 is told.
 
-## 5. Standing of each proposition after the bridges
+## 5. Bridge 3: fixed against dynamical structure (done 2026-12-07)
+
+[`proofs/absolute.py`](proofs/absolute.py). Giulini 2007, arXiv:gr-qc/0603087, Lect. Notes Phys. 721, 105, **read in full**: Definition 7 ("Any field which is either not dynamical or whose solutions are all locally diffeomorphism equivalent is called an absolute structure"); Moser's theorem, by which "the metric volume elements modulo constant factors are absolute elements in pure gravity"; Geroch's counterexample (nowhere-vanishing vector fields are all locally equivalent, so a fluid's four-velocity would count as absolute), which shows the definition is not final.
+
+- **F1** re-derives the local half of Moser's statement: a density is set to 1 by y₁ = ∫ρ dx₁. A single scale has no local content.
+- **F2**: a ratio of two scales is a scalar and survives every change of description; this is the precise sense in which time-matters D3-008 ("only differences between kinds of matter are observable") is a statement about absolute structure.
+- **F3**: the Standard Model with gravity holds two dimensionless ratios fixed, v/M_Pl and Λ_QCD/M_Pl; they are absolute structures by the first clause of Definition 7.
+
+**What it decides.** Of the three outcomes written in PLAN.md before the work, the first holds: exactly one dimensionful scale (M_Pl) is fixed once units are chosen, and the principle's content is the demand that the two ratios be fields. The second (a second fixed scale) does not occur. The third (no workable definition) holds in part: Geroch's example shows Definition 7 can misclassify, so the selection rule is applied here only to scalar ratios, where it is unproblematic. **The principle is a selection rule that cannot be refuted by a null result; O6 is the refutable part.**
+
+## 6. Standing of each proposition after the bridges
 
 | Proposition | Novelty |
 |---|---|
@@ -64,5 +74,6 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 | D4 | a remark; no search made |
 | N1 | known (DD), re-derived as a mapping; N2 to N5 arithmetic on published bounds |
 | A1 to A3 | known (trace anomaly; interaction measure), re-derived at one loop |
+| F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
 
 Nothing in this repository is marked *new*.

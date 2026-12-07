@@ -5,6 +5,7 @@ import sys
 import pytest
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "proofs"))
+import absolute  # noqa: E402
 import anomaly  # noqa: E402
 import bridges  # noqa: E402
 import desert  # noqa: E402
@@ -13,7 +14,7 @@ import scale  # noqa: E402
 import trace  # noqa: E402
 
 
-@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL, ids=lambda f: f.__name__)
+@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL, ids=lambda f: f.__name__)
 def test_symbolic(prop):
     assert prop()
 
