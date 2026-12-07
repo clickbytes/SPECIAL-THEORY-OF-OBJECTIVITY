@@ -17,6 +17,7 @@ REPO_URL = "https://github.com/clickbytes/THEORY-OF-OBJECTIVITY"
 CHAPTERS = [  # (file, anchor)
     ("README.md", "ch-readme"),
     ("TRANSLATION.md", "ch-translation"),
+    ("DECISION-O5.md", "ch-decision-o5"),
     ("BRIDGES.md", "ch-bridges"),
     ("PLAN.md", "ch-plan"),
     ("REVIEW.md", "ch-review"),
