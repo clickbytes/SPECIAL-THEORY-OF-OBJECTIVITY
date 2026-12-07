@@ -26,7 +26,7 @@ General relativity is this theory with changes 2 to 5 frozen: G, Λ and every ma
 
 - **Exact.** The two theories agree wherever the ratios v/M_Pl and Λ_QCD/M_Pl are constant and Λ is taken as measured. A change of units is then a symmetry of Einstein's equation for any metric (E1 to E1c). A universal variation of scale is, as far as matter can tell, a different metric (E2, Dicke's running units). Proper time is accumulated scale breaking (P1, E3), and a bound clock reads its total mass (E6).
 - **Different.** Objectivity adds one observable, a composition-dependent variation of scale (O6, bounded by N2 and N5). In its global form it adds one equation, Λ = κ⟨T⟩/4, which requires a closed universe (H5, H6).
-- **Silent.** At singularities, results depend on a cutoff (H7, H9, H10). By change 5 they are not objective until the cutoff is replaced by physics. The same silence holds in the Planck regime, for general quantum states and inside black holes. These are the theory's stated edges, not hidden gaps.
+- **Silent, with one objective bound.** At singularities, values depend on a cutoff (H7, H9, H10), and by change 5 they are not objective until the cutoff is replaced by physics. What does not depend on the cutoff is a bound: the residual Λ stays below the largest value at which the history still recollapses (H11). The same silence holds in the Planck regime, for general quantum states and inside black holes. These are the theory's stated edges, not hidden gaps.
 
 ## The central object
 
@@ -97,6 +97,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | E4 | Every GR solution with constant Λ is a local-sequestering solution with ΔΛ = Λ − κ⟨T⟩/4; the global form is GR plus Λ = κ⟨T⟩/4. | symbolic |
 | E5 | A black hole's Hawking lifetime counted in its own Compton ticks is 3840π (M₀/m_Pl)⁴ (photon-only evaporation law, imported): a pure number, the objective form of the lifetime; about 8 × 10¹⁵⁵ for a solar mass. | symbolic |
 | E6 | **Known (von Laue 1911).** For a stationary closed system the stresses integrate to zero (T^ij is a total divergence when ∂ₖT^ik = 0), so ∫(−T)d³x = Mc² with M the total mass, binding included: a bound clock reads its whole mass. | symbolic |
+| H11 | **Ours.** What is objective at the singular ends, by change 5: H10's residual rises with ln(cutoff) (+0.884 at 10¹²⁰, +0.916 at 10²⁴⁰) but stays below the largest Λ for which the history still recollapses (0.985 in the example). The bound Λ_res < Λ_edge does not depend on the cutoff; the value does. | numerical |
 | F1 | Any positive density can be set to 1 by a change of coordinates (Jacobian = ρ): one scale alone is a locally absolute structure, without local content. | symbolic |
 | F2 | A ratio of two scales is a scalar: invariant under common changes of units, pulled back by coordinates; a non-constant ratio cannot be made constant. | symbolic |
 | F3 | With ħ, c, G, v, Λ_QCD the dimension matrix has rank 3: exactly two dimensionless ratios, v/M_Pl and Λ_QCD/M_Pl, are fixed constants of the Standard Model with gravity. | symbolic |

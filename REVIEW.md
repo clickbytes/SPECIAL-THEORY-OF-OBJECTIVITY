@@ -59,6 +59,8 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 
 - R19, the cause of R1 and of several lost edits: the working tree has CRLF line endings (core.autocrlf = true). Scripted replacements whose search text contained a newline matched nothing, and nothing reported it. The following were found missing and restored: the PRIOR ART and C5 notes in `closure.py`; the corrected docstring of E2 (R16); item 0 of PLAN.md (the fork proposed to the owner) and its translation items; the "Relation to general relativity" section of the README. Rule: normalise line endings before a scripted edit, and assert that the search text was found.
 
+- H11 added: the principle (change 5) applied to its own edge. It turns a cutoff-dependent value into a cutoff-independent bound. The numerics near the edge are fragile (the 4-volume grows without bound there); the test checks only the ordering r(10¹²⁰) < r(10²⁴⁰) < edge.
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.

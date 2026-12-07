@@ -142,3 +142,10 @@ def test_every_readme_proposition_has_a_proof():
     src = "".join(open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(root, "proofs", "*.py")))
     missing = [i for i in ids if not re.search(r"\b" + i + r"\b", src)]
     assert not missing, missing
+
+
+def test_cutoff_dependence_is_bounded():
+    edge = selfconsistency.h11_collapse_edge()
+    r120 = selfconsistency.h11_root_ln(120, 0.95)
+    r240 = selfconsistency.h11_root_ln(240, 0.95)
+    assert 0.98 < edge < 0.99 and r120 < r240 < edge             # rises with the cutoff, stays below the edge
