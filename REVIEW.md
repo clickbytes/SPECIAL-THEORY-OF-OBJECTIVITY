@@ -68,6 +68,13 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 
 - R22: README's "What is not proved" said no transient was found and, in the next sentence, that H10's scalar is allowed, which reads as if H10 were the transient. It is not: H10's field is subdominant at the turnaround. Clarified.
 
+## Round 5 (2026-12-07): Kaloper and Padilla 2015
+
+Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the parts on the cosmology (abstract, the closed FRW set-up, footnote 4, eq. 8 and the gauge constraint).
+
+- R11, progress: they *take* spatially closed FRW. They do not claim a flat solution there, so H5 contradicts only the k ≤ 0 sentence of their 2014 paper, not their later work. Still open: whether they ever retracted or qualified that sentence.
+- R23, new: their footnote 4 says the kinetic energy dominates near the crunch, that τ^α_α diverges logarithmically, and that terminating at Planckian densities "renders the contributions from the singularity small in big universes". H10 finds that with a light scalar the cut-off singular contribution can dominate the residual Λ and set its sign, for cutoffs above about 10²⁶ times the turnaround density. The two statements may be about different comparisons: small against the cutoff scale (true), or small against the residual Λ (not true in H10). Recorded as a disagreement of emphasis, to be settled by reading their reference [2] section on this point. They also fix τ^α_α = 0 by choosing the origin of the linear field (their gauge constraint); in that model the residual is set to zero by choice, not computed.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 22 findings were raised; 20 are fixed or recorded. Two are open: R11 (H5 against Kaloper and Padilla's later replies) and R12 (the choice of O5's form, which is the author's).
