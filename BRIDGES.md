@@ -77,11 +77,13 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 
 [`proofs/synthesis.py`](proofs/synthesis.py). Matter in Kaloper and Padilla's action couples to λ²g; every physical mass is λm (G1). λ therefore carries no composition-dependent charge and no equivalence-principle signal (G2). Of the two ratios that F3 found fixed, sequestering turns the overall one into a quantity set by the history and leaves v/Λ_QCD alone (G3). The selection rule is thus met in the half that observation cannot reach and left open in the half that N2 bounds to 2.5 × 10⁻¹² per unit potential. What remains for the theory to supply is a dynamics of v/Λ_QCD, already priced by N4.
 
-## 8. Self-consistent histories (2026-12-07, ours)
+## 8. Self-consistent histories (2026-12-07; H1, H4 to H6 ours, H2 and H3 Avelino's)
 
 [`proofs/selfconsistency.py`](proofs/selfconsistency.py). Under sequestering the residual Λ is the average of the history it shapes. For dust: flat space gives x = |Λ|/(κ⟨ρ⟩/4) = 2 for every Λ (H1, exact), so no flat history closes on itself; a closed cycloid with Λ = 0 gives x = 0 (H2); in between, closed space with Λ < 0 reaches x = 1 at a unique point, u* = (|Λ|/3)/(k/a²_max) = 0.938 (H3). **Prior art found and read in full:** P. P. Avelino, "Vacuum energy sequestering and cosmic dynamics", arXiv:1410.4555 (2014), computes closed self-consistent histories for one fluid of constant w; his Fig. 5 is our ratio as a function of w, with analytic limits 3 and −2/3. `avelino_ratio(w)` reproduces that curve (monotonic; 2.69 at w = −0.3, 0.938 at w = 0, 0 at w = 1/3, −0.649 at w = 0.9) and is a test. H3 is therefore *known*; only H1 (the exact flat value x = 2) and the reading through O2 are ours.
 
 Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0, 0.9377 at r = 10⁻⁴, 0.912 at 10⁻², 0.283 at 1. For a turnaround not earlier than today r ≤ 1/3400, so radiation changes u* by at most 0.09 %.
+
+**Flat and open excluded (H5, H6), 2026-12-07.** Kaloper and Padilla 2014 (arXiv:1406.0711, read in full) write the self-consistency condition as their eq. (45), Λ_eff = −(1 − 3w)∫dt a³ρ / (4∫dt a³): the same as ours. For k ≤ 0 and −1 < w < 1/3 they show a recollapse exists for each Λ_eff < 0 and then state that the combination solving (45) "as we see exists". It does not. For k = 0 the solutions form one family under rescaling, so the ratio x = |Λ|/(κ⟨−T⟩/4) is a pure number: with a³ = sin^p(Ωt), p = 2/(1+w), and the Wallis ratio ∫sin^{p−2}/∫sin^p = p/(p−1), x = 2(1 − w)/(1 − 3w). That equals 1 only at w = −1 (H5, symbolic; checked numerically at four w). For k < 0 and dust, x > 2 for every Λ (H6). Closure therefore *requires* k > 0 for any single ordinary fluid. Their paper's own conclusion ("we now require the universe to be spatially closed") stands, now as a necessity rather than one option among compact spaces. A compact flat space (a torus) is excluded too.
 
 ## 9. Standing of each proposition after the bridges
 
@@ -96,11 +98,12 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 | N1 | known (DD), re-derived as a mapping; N2 to N5 arithmetic on published bounds |
 | A1 to A3 | known (trace anomaly; interaction measure), re-derived at one loop |
 | C1, C2 | known (Kaloper and Padilla), re-derived |
-| C3 | the reading is ours; the sign (homogeneous) is Avelino's |
+| C3 | the reading is ours; the sign rule (negative for w < 1/3, positive for w > 1/3) is already in Kaloper and Padilla 2014 and in Avelino 2014 |
 | C4 | known (Lombriser 2019), reproduced as a gate |
 | H1 | ours (a corollary; Avelino treats closed models only) |
 | H2, H3 | known (Avelino 2014), reproduced as a gate |
 | H4 | ours (radiation with dust; Avelino has one fluid at a time) |
+| H5, H6 | ours; H5 contradicts a sentence of Kaloper and Padilla 2014 (existence for k ≤ 0). To be checked against their later papers before it is called a correction in public |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
 

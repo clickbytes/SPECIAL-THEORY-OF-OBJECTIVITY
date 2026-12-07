@@ -129,3 +129,61 @@ def _dust_rad_residual(l, r):
 
 def u_star_with_radiation(r):
     return -brentq(lambda l: _dust_rad_residual(l, r), -50.0, -1e-9, xtol=1e-12)
+
+
+# --- H5, H6: k <= 0 is excluded for every -1 < w < 1/3 (2026-12-07) ------------------------------------
+# Kaloper and Padilla 2014 (arXiv:1406.0711, read in full 2026-12-07), section on FRW solutions after their
+# eq. (46), argue for k <= 0 and -1 < w < 1/3 that every Lambda_eff < 0 gives a recollapse and that "one needs
+# to pick the combination which solves (45), which as we see exists". Their eq. (45) is
+#     Lambda_eff = -(1 - 3w) int dt a^3 rho / (4 int dt a^3),
+# the same condition as ours. H5 shows that for k = 0 the combination does not exist for any w in that range;
+# H6 shows the same numerically for k < 0 with dust. So closure needs k > 0, as Avelino's solutions have.
+
+def h5_flat_one_fluid_never_selfconsistent():
+    t, L, w, p = sp.symbols("t L w p", positive=True)
+    kap_rho_max = L                                                   # H = 0 at turnaround: kappa rho_max / 3 = L / 3
+    # flat: H^2 = kappa rho / 3 - L/3 with rho ∝ a^-3(1+w). y = a^(3(1+w)/2) = sin(Om t), Om = (3(1+w)/2) sqrt(L/3)
+    W = sp.Symbol("W", real=True)                                     # w as a real symbol for the ODE check
+    Om = sp.Rational(3, 2) * (1 + W) * sp.sqrt(L / 3)
+    y = sp.sin(Om * t)
+    H = sp.diff(y, t) / y * 2 / (3 * (1 + W))                         # H = (2 / (3(1+w))) d ln y / dt
+    kap_rho = kap_rho_max / y ** 2                                     # rho ∝ a^-3(1+w) = y^-2
+    assert sp.simplify(sp.trigsimp(H ** 2 - (kap_rho / 3 - L / 3))) == 0
+    # a^3 = y^p with p = 2/(1+w); a^3 rho ∝ y^(p-2). Wallis: int_0^pi sin^q = sqrt(pi) Gamma((q+1)/2) / Gamma(q/2 + 1)
+    def wallis(q):
+        return sp.sqrt(sp.pi) * sp.gamma((q + 1) / 2) / sp.gamma(q / 2 + 1)
+    avg_ratio = sp.simplify(sp.expand_func(wallis(p - 2) / wallis(p)))  # <kappa rho> / L
+    assert sp.simplify(avg_ratio - p / (p - 1)) == 0
+    x = sp.simplify(1 / ((1 - 3 * w) / 4 * (p / (p - 1)).subs(p, 2 / (1 + w))))   # |Lambda| / (kappa <-T> / 4)
+    assert sp.simplify(x - 2 * (1 - w) / (1 - 3 * w)) == 0
+    # x = 1 only at w = -1; for -1 < w < 1/3, x - 1 = (1 + w) / (1 - 3w) > 0
+    assert sp.simplify(x - 1 - (1 + w) / (1 - 3 * w)) == 0
+    return True
+
+
+def x_open_dust(u):
+    """k = -1, dust, turnaround a = 1, Lambda = -3u (needs u > 1). x = |Lambda| / (kappa <rho> / 4)."""
+    kC = 3 * (u - 1)
+    def H2(a):
+        return kC / (3 * a ** 3) + 1 / a ** 2 - u
+    def dt(th):
+        a = math.sin(th) ** 2
+        return 2 * math.sin(th) * math.cos(th) / (a * math.sqrt(max(H2(a), 1e-300)))
+    t = quad(dt, 0, math.pi / 2, limit=400)[0]
+    I3 = quad(lambda th: math.sin(th) ** 6 * dt(th), 0, math.pi / 2, limit=400)[0]
+    return 3 * u / (kC * t / I3 / 4)
+
+
+ALL.append(h5_flat_one_fluid_never_selfconsistent)
+
+
+def x_flat_numeric(w):
+    """Numerical cross-check of H5: k = 0, one fluid, turnaround a = 1, Lambda = -3 (so kappa rho(1) = 3)."""
+    def H2(a):
+        return a ** (-3 * (1 + w)) - 1
+    def dt(th):
+        a = math.sin(th) ** 2
+        return 2 * math.sin(th) * math.cos(th) / (a * math.sqrt(max(H2(a), 1e-300)))
+    I3 = quad(lambda th: math.sin(th) ** 6 * dt(th), 0, math.pi / 2, limit=400)[0]
+    rho = quad(lambda th: 3 * math.sin(th) ** (-6 * w) * dt(th), 0, math.pi / 2, limit=400)[0] / I3
+    return 3 / ((1 - 3 * w) * rho / 4)
