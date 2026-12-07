@@ -212,3 +212,12 @@ def test_free_field_cannot_carry_a_recombination_shift():
     assert 1.5e-6 < h_rec < 1.7e-6                                       # per year
     assert 1.8e-6 < cn.n7_max_shift(n5, h_rec) < 2.0e-6                  # the worst case of regime (a)
     assert cn.n7_max_shift(n5, 0.1) < 1e-10
+
+
+def test_a_stopping_field_needs_more_than_hubble_friction():
+    import math
+    n5 = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
+    assert cn.n8_attractor_roots()
+    assert 1.25 < cn.n8_required_decay_index(1e-2, n5) < 1.32           # p needed for a 1e-2 shift
+    attractor = cn.n8_max_shift(n5, 0.75, math.sqrt(15) / 4 * cn.H0_PER_YEAR)
+    assert 2.3e-4 < attractor < 2.5e-4                                   # Damour-Nordtvedt, beta = 1
