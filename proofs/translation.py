@@ -172,6 +172,22 @@ def e5b_any_emission_law():
     return True
 
 
+def e5c_lifetime_is_entropy_squared():
+    """E5c. Imported: the Bekenstein-Hawking entropy S = k_B c^3 A / (4 G hbar), A = 16 pi G^2 M^2 / c^4 for a
+    Schwarzschild hole, i.e. S/k_B = 4 pi (M/m_Pl)^2. It is a pure number, so it needs no translation. With
+    E5b, the lifetime in the hole's own ticks is Phi = S^2 / (64 pi^2 g) (S in units of k_B), and with the
+    photon-only g of E5, Phi = 240 S^2 / pi. The relation is not claimed as new: no search was made."""
+    M, G, hbar, c, g = sp.symbols("M G hbar c g", positive=True)
+    A = 16 * sp.pi * G ** 2 * M ** 2 / c ** 4
+    S = c ** 3 * A / (4 * G * hbar)
+    m_pl = sp.sqrt(hbar * c / G)
+    assert sp.simplify(S - 4 * sp.pi * (M / m_pl) ** 2) == 0
+    Phi = (M / m_pl) ** 4 / (4 * g)                                        # E5b
+    assert sp.simplify(Phi - S ** 2 / (64 * sp.pi ** 2 * g)) == 0
+    assert sp.simplify(Phi.subs(g, 1 / (15360 * sp.pi)) - 240 * S ** 2 / sp.pi) == 0
+    return True
+
+
 def e1c_units_any_metric():
     """E1b for any metric. With g' = Omega^2 g and Omega constant: (i) g'^-1 = Omega^-2 g^-1 for every
     invertible symmetric 4x4 matrix (checked on a general one, ten independent entries); (ii) derivatives
@@ -209,7 +225,7 @@ def e6_bound_clock_reads_total_mass():
     return True
 
 
-ALL = [e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+ALL = [e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":
