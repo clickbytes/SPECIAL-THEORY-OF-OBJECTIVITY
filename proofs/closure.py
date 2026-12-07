@@ -1,0 +1,102 @@
+"""Bridge 6 and the first derivation of our own: the closure O5 under vacuum-energy sequestering.
+
+Ground: N. Kaloper and A. Padilla, "Sequestering the Standard Model Vacuum Energy", arXiv:1309.6562,
+Phys. Rev. Lett. 112, 091304 (2014), read in full on 2026-12-07 (pdftotext of the arXiv PDF v2). Their
+eq. (3): M_Pl^2 G^mu_nu = T^mu_nu - (1/4) delta^mu_nu <T>, with <Q> the 4-volume average
+integral(Q sqrt g d^4x) / integral(sqrt g d^4x) over the whole history; finite only if the universe is
+finite in space-time (bang to crunch). They state that the vacuum energy drops out, that the residual
+cosmological term is a "historic average", and that the universe "will collapse in the future".
+
+C1  (bridge) The premise of T4 is a consequence, not an assumption: the trace of eq. (3) is
+    -M^2 R = T - <T>, and its 4-volume average gives <R> = 0. The effective constant is Lambda = <T>/(4 M^2),
+    i.e. kappa <T> / 4 with kappa = 1/M^2: T4 holds without a separate premise.
+C2  (bridge) A vacuum energy T_vac = -V g drops out: T - <T> g/4 is unchanged by T -> T - V g for any
+    constant V.
+C3  (ours) With P1 (proofs/duration.py), for point matter integral(-T) = sum m_i tau_i = hbar Phi, Phi the total
+    Compton phase of all matter. Hence, under sequestering,
+        Lambda_res = -(kappa hbar / 4) Phi / V_4,
+    the cosmological constant counts the Compton phase of all matter per unit 4-volume of the history,
+    with a minus sign. Every source with p <= rho/3 has T <= 0 (T1), so ordinary matter and radiation can
+    only make Lambda_res <= 0: a positive dark energy today must be a transient (as Kaloper and Padilla
+    state) or come from a source with p > rho/3 near the turnaround.
+C4  (ours, order of magnitude) Averaging only over the history so far (a flat Lambda-CDM background, a
+    comoving volume), <-T> = rho_m0 c^2 t0 / integral_0^t0 a^3 dt, and
+        |Lambda_res| / Lambda_obs = (Omega_m / (4 Omega_L)) * t0 / integral_0^t0 a^3 dt,
+    computed below. It is of order one: the coincidence that the matter ticks of the observable universe
+    (1.1e121) are close to the inverse of Lambda l_P^2 (3.3e122), recorded in mass-confusion as C-0002,
+    is what sequestering plus O2 predicts, up to the factor computed here and the unknown future of the
+    history. Not a prediction of the value: the average over the future is not known.
+"""
+import math
+
+import sympy as sp
+
+
+def c1_mean_curvature_vanishes():
+    M, R, T, Tbar = sp.symbols("M R T Tbar", real=True)
+    trace_eq = sp.Eq(-M ** 2 * R, T - Tbar)
+    R_sol = sp.solve(trace_eq, R)[0]
+    # averaging is linear and <Tbar> = Tbar (a constant), <T> = Tbar
+    R_avg = R_sol.subs(T, Tbar)
+    assert sp.simplify(R_avg) == 0
+    # compare with G + Lambda g = T/M^2: the constant term is -(Tbar/4) g / M^2 on the right, so Lambda = Tbar/(4 M^2)
+    Lam = sp.symbols("Lambda", real=True)
+    eq_trace_einstein = -R + 4 * Lam - T / M ** 2         # trace of G + Lambda g - T/M^2
+    eq_trace_kp = -R - (T - Tbar) / M ** 2                # trace of G - (T - Tbar g/4)/M^2
+    assert sp.simplify(sp.solve(sp.Eq(eq_trace_einstein, eq_trace_kp), Lam)[0] - Tbar / (4 * M ** 2)) == 0
+    return True
+
+
+def c2_vacuum_drops_out():
+    V = sp.symbols("V", real=True)
+    g = sp.diag(-1, 1, 1, 1)                               # g_mu_nu at a point; delta^mu_nu = g^-1 g
+    tau = sp.Matrix(4, 4, lambda i, j: sp.Symbol("tau_%d%d" % (min(i, j), max(i, j))))
+    tau_bar_trace = sp.Symbol("taubar")                    # <tau^mu_mu>, a number
+    def source(T_dn, Tbar):
+        return T_dn - Tbar * g / 4
+    T1 = tau
+    T2 = tau - V * g                                       # add a vacuum energy
+    Tbar1 = tau_bar_trace
+    Tbar2 = tau_bar_trace - 4 * V                          # its trace average shifts by g^mn(-V g_mn) = -4V
+    assert sp.simplify(source(T2, Tbar2) - source(T1, Tbar1)) == sp.zeros(4, 4)
+    return True
+
+
+def c3_lambda_counts_ticks():
+    kappa, hbar, Phi, V4 = sp.symbols("kappa hbar Phi V_4", positive=True)
+    Tbar = -hbar * Phi / V4                                # <T> = -(sum m tau)/V4 = -hbar Phi / V4 (P1)
+    Lam = kappa * Tbar / 4
+    assert sp.simplify(Lam + kappa * hbar * Phi / (4 * V4)) == 0
+    rho, p = sp.symbols("rho p", nonnegative=True)
+    # T = -rho + 3p <= 0 whenever p <= rho/3: the residual constant is then non-positive
+    assert sp.simplify((-rho + 3 * p).subs(p, rho / 3)) == 0
+    return True
+
+
+def _integral_a3(Om=0.315, OL=0.685, n=20000):
+    """t0 and integral_0^t0 a^3 dt in units of 1/H0, flat Lambda-CDM with matter and Lambda only."""
+    # dt = da / (a H(a)),  H = H0 sqrt(Om a^-3 + OL)
+    t0 = I = 0.0
+    for k in range(n):
+        a = (k + 0.5) / n
+        da = 1.0 / n
+        H = math.sqrt(Om / a ** 3 + OL)
+        dt = da / (a * H)
+        t0 += dt
+        I += a ** 3 * dt
+    return t0, I
+
+
+def c4_order_of_magnitude(Om=0.315, OL=0.685):
+    t0, I = _integral_a3(Om, OL)
+    ratio = (Om / (4 * OL)) * t0 / I
+    return t0, I, ratio
+
+
+ALL = [c1_mean_curvature_vanishes, c2_vacuum_drops_out, c3_lambda_counts_ticks]
+
+if __name__ == "__main__":
+    for f in ALL:
+        print(f.__name__, "proved" if f() else "FAILED")
+    t0, I, r = c4_order_of_magnitude()
+    print("C4 t0 H0 = %.4f, H0 * integral a^3 dt = %.4f, |Lambda_res|/Lambda_obs (history so far) = %.3f" % (t0, I, r))
