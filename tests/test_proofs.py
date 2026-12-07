@@ -89,3 +89,11 @@ def test_gate_avelino_2014():
     assert 2.5 < r[0] < 3.0 and -0.667 < r[-1] < -0.6               # towards his limits 3 and -2/3
     assert abs(selfconsistency.avelino_ratio(0.0) - 0.938) < 0.002   # = H3
     assert selfconsistency.avelino_ratio(1 / 3) == 0.0
+
+
+def test_radiation_barely_moves_closure():
+    # r = a_eq / a_max <= 1/3400 for a turnaround not before today (a_eq from Planck 2018, z_eq ~ 3400)
+    base = selfconsistency.u_star_with_radiation(0.0)
+    real = selfconsistency.u_star_with_radiation(1 / 3400)
+    assert abs(base - 0.938) < 0.002 and abs(real - base) / base < 1e-3
+    assert selfconsistency.u_star_with_radiation(1.0) < 0.3      # radiation-dominated turnaround: much less closure

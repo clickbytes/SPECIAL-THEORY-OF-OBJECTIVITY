@@ -81,6 +81,8 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 
 [`proofs/selfconsistency.py`](proofs/selfconsistency.py). Under sequestering the residual Λ is the average of the history it shapes. For dust: flat space gives x = |Λ|/(κ⟨ρ⟩/4) = 2 for every Λ (H1, exact), so no flat history closes on itself; a closed cycloid with Λ = 0 gives x = 0 (H2); in between, closed space with Λ < 0 reaches x = 1 at a unique point, u* = (|Λ|/3)/(k/a²_max) = 0.938 (H3). **Prior art found and read in full:** P. P. Avelino, "Vacuum energy sequestering and cosmic dynamics", arXiv:1410.4555 (2014), computes closed self-consistent histories for one fluid of constant w; his Fig. 5 is our ratio as a function of w, with analytic limits 3 and −2/3. `avelino_ratio(w)` reproduces that curve (monotonic; 2.69 at w = −0.3, 0.938 at w = 0, 0 at w = 1/3, −0.649 at w = 0.9) and is a test. H3 is therefore *known*; only H1 (the exact flat value x = 2) and the reading through O2 are ours.
 
+Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0, 0.9377 at r = 10⁻⁴, 0.912 at 10⁻², 0.283 at 1. For a turnaround not earlier than today r ≤ 1/3400, so radiation changes u* by at most 0.09 %.
+
 ## 9. Standing of each proposition after the bridges
 
 | Proposition | Novelty |
@@ -98,6 +100,7 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 | C4 | known (Lombriser 2019), reproduced as a gate |
 | H1 | ours (a corollary; Avelino treats closed models only) |
 | H2, H3 | known (Avelino 2014), reproduced as a gate |
+| H4 | ours (radiation with dust; Avelino has one fluid at a time) |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
 

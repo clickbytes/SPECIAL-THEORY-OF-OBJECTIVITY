@@ -107,3 +107,25 @@ def avelino_ratio(w):
         return 0.0
     lo, hi = (-50.0, -1e-9) if w < 1 / 3 else (1e-9, 0.999)
     return -brentq(lambda l: _fluid_residual(l, w), lo, hi, xtol=1e-12)
+
+
+# --- Step 1 of the next plan: dust + radiation (2026-12-07) ----------------------------------------------
+# Closed, turnaround a = 1, k = 1, l = Lambda/3 (signed). Radiation has T = 0, so it does not enter <T>,
+# but it changes the history (and with it the 4-volume). r = rho_rad/rho_dust at turnaround = a_eq/a_max.
+
+def _dust_rad_residual(l, r):
+    # kappa(rho_d + rho_r)(1)/3 = 1 - l, with rho_r(1) = r rho_d(1)
+    kd = 3 * (1 - l) / (1 + r)                       # kappa rho_d(1); kappa rho_r(1) = r kd
+    def H2(a):
+        return kd / 3 * (a ** -3 + r * a ** -4) + l - 1 / a ** 2
+    def dt(th):
+        a = math.sin(th) ** 2
+        return 2 * math.sin(th) * math.cos(th) / (a * math.sqrt(max(H2(a), 1e-300)))
+    t = quad(dt, 0, math.pi / 2, limit=400)[0]
+    I3 = quad(lambda th: math.sin(th) ** 6 * dt(th), 0, math.pi / 2, limit=400)[0]
+    rho_d_avg = kd * t / I3                          # <kappa rho_d> = kd * t / int a^3 dt
+    return 3 * l + rho_d_avg / 4                     # Lambda = kappa <T>/4 = -<kappa rho_d>/4
+
+
+def u_star_with_radiation(r):
+    return -brentq(lambda l: _dust_rad_residual(l, r), -50.0, -1e-9, xtol=1e-12)
