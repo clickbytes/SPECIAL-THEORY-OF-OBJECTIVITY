@@ -22,6 +22,8 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 14. Curvature bound | `research/curvature-bound` | H8: with Planck's Ω_K ≥ −0.0031 (2σ), \|Λ_res\| < 0.42 % of Λ_obs, assuming the transient has decayed before the turnaround |
 | 15. Rolling scalar at the crunch | `research/scalar-crunch`, corrected on `research/scalar-crunch-cutoff` | H9: a scalar driving the collapse makes ∫T a³dt grow like ln(1/a); with KP's Planck cutoff finite but dominant (overtakes the dust after ~4 of ~20 decades). Disfavoured, not excluded; the self-consistent solve with large positive Λ_res is the next computation |
 | 16. Scalar, solved self-consistently | `research/scalar-selfconsistent` | H10: with a Planck cutoff a self-consistent closed history exists; Λ_res = +0.88 k/a²_max at 10¹²⁰, crossing zero near 10²⁶; H9's "disfavoured" withdrawn; the residual depends logarithmically on the cutoff |
+| 17. Translation Einstein ↔ objectivity | `research/translation`, `research/translation-general` | E1, E1b, E2 to E4 and [TRANSLATION.md](TRANSLATION.md): dictionary, where it is exact (constant scale ratios, Λ measured), where the theories differ (O6, the global O5), and the edge cases where it stops (singularities, Planck regime, quantum states, bound clocks, horizons) |
+| 18. Review | `research/review-r13-r16`, `main` | [REVIEW.md](REVIEW.md) rounds 1 and 2: 16 findings, an automatic README-to-proofs check; H10 widened in mass |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
 ## Next (prepared 2026-12-07)
