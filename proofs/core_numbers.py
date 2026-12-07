@@ -235,6 +235,8 @@ def n7_max_shift(drift_bound, m_per_year):
 # angular frequency omega_0, a shift Delta since recombination leaves a drift today of about
 # omega_0 * Delta * (1+z_rec)^(-p). So
 #     Delta < drift_bound * (1+z_rec)^p / omega_0.
+# (A bound on the amplitude of the drift: an oscillating field measured near a turning point shows less, so
+# the bound holds up to the phase today, as N7's does.)
 # A shift of 1e-2 with motion today on the Hubble time (omega_0 = H0) needs p >= 1.29: the amplitude must fall
 # faster than a^(-1.29) while the motion slows to the Hubble rate.
 # - The free field (N7) has p = 3/2 but omega_0 = m >= H_rec: fails.
