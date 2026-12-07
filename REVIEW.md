@@ -113,6 +113,8 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - Round 10: the released v0.1.0 PDF (32 pages) checked on pages 2 and 3, the summary: it reads correctly. DECISION-O5.md brought up to H12, C6 and N11.
 
+- A guard against prose drifting from proofs: `test_prose_numbers_match_the_proofs` recomputes seven numbers quoted in SUMMARY.md and the README (N5, N6, N7, N9, N10 with N4, H8) and fails if the text no longer matches. It passes.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 25 are fixed, settled or recorded. Two are open: R11 (H5 against a 2014 sentence of Kaloper and Padilla; their 2015 paper assumes closed space and does not bear on it) and R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
