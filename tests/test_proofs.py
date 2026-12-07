@@ -115,3 +115,10 @@ def test_positive_lambda_needs_stiff_matter():
 def test_curvature_bounds_residual_lambda():
     r, ok = selfconsistency.h8_bound(2.0)
     assert abs(ok + 0.0031) < 1e-9 and abs(r - 0.0042) < 0.0002
+
+
+def test_rolling_scalar_diverges_at_crunch():
+    rows = selfconsistency.h9_numeric()
+    assert rows[-1][1] > 0.9999                                    # kinetic domination, w -> 1
+    steps = [b[2] - a[2] for a, b in zip(rows, rows[1:])]
+    assert all(abs(s - steps[-1]) / steps[-1] < 0.02 for s in steps[1:])   # equal steps per decade of a: J ∝ ln(1/a)

@@ -20,6 +20,7 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 12. Local sequestering | `research/local-sequestering` | C5: the local version adds a free ΔΛ = κ²⟨R⟩/4; every prediction of O5 assumes ΔΛ = 0. The principle does not decide the fork (a flux constant is not absolute) |
 | 13. Positive Λ | `research/positive-lambda` | H7: with ΔΛ = 0 a positive residual Λ needs matter with p > ρ/3 at turnaround (89 % of the dust for w = 1/2); exactly stiff matter makes the average diverge. Today's acceleration is not the residual Λ in the global version |
 | 14. Curvature bound | `research/curvature-bound` | H8: with Planck's Ω_K ≥ −0.0031 (2σ), \|Λ_res\| < 0.42 % of Λ_obs, assuming the transient has decayed before the turnaround |
+| 15. Rolling scalar at the crunch | `research/scalar-crunch` | H9: any homogeneous scalar still rolling at the crunch (power-law potential) makes ⟨T⟩ diverge; the transient of the global version must decay before collapse |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
 ## Next (prepared 2026-12-07)
