@@ -369,3 +369,31 @@ def h10_mismatch(L, rho_cut, phi0=0.3, phidot0=0.05):
 
 def h10_root(rho_cut, lo, hi, phi0=0.3, phidot0=0.05):
     return brentq(lambda L: h10_mismatch(L, rho_cut, phi0, phidot0), lo, hi, xtol=1e-6)
+
+
+# --- H11: what is objective at the singular ends (2026-12-07) ----------------------------------------------
+# By change 5 (B7) a value that moves with the regulator is not objective; what does not move is. H10's root
+# rises with ln(rho_cut): +0.884 (1e120), +0.916 (1e240), +0.930 (1e480 within the bracket below the edge), but
+# it cannot pass the largest Lambda for which the history still recollapses (the edge, ~0.985 here): beyond it
+# there is no crunch and no finite 4-volume. So the cutoff-independent statement is the bound
+#     Lambda_res(cutoff) < Lambda_edge  for every cutoff,
+# with Lambda_res increasing in the cutoff. Near the edge the 4-volume grows without bound and the numerics are
+# fragile; the bound is the robust part.
+
+def h11_collapse_edge(phi0=0.3, phidot0=0.05, lo=0.97, hi=0.99, n=25):
+    def ok(L):
+        return _h10_half(L, 1, phi0, phidot0) is not None and _h10_half(L, -1, phi0, phidot0) is not None
+    assert ok(lo) and not ok(hi)
+    for _ in range(n):
+        mid = (lo + hi) / 2
+        lo, hi = (mid, hi) if ok(mid) else (lo, mid)
+    return lo
+
+
+def h11_root_ln(ln_ratio_decades, upper, phi0=0.3, phidot0=0.05):
+    """H10's root for a cutoff of 10^decades times the turnaround density (no float overflow)."""
+    def mis(L):
+        f, b = _h10_half(L, 1, phi0, phidot0), _h10_half(L, -1, phi0, phidot0)
+        dN = (ln_ratio_decades * math.log(10) - math.log(_H10_RHO_NUM)) / 6
+        return (f[1] + b[1] + (f[2] + b[2]) * dN) / (f[0] + b[0]) / 4 - L
+    return brentq(mis, 0.8, upper, xtol=1e-8)
