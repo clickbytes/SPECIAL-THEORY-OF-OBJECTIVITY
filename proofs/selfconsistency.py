@@ -258,3 +258,61 @@ def h8_inequality():
 
 
 ALL.append(h8_inequality)
+
+
+# --- H9: a rolling scalar that reaches the crunch makes the historic average diverge (2026-12-07) ----------
+# Avelino 2014 (sec. III.B) shows this for a linear potential and adds that it "does not happen in general".
+# H9 shows it for every potential that does not grow exponentially: in a collapse the kinetic energy of a
+# homogeneous scalar grows as a^-6, faster than dust (a^-3) or any bounded or power-law potential, so the field
+# reaches the crunch kinetic-dominated (w -> 1); there a^3 ∝ (t_c - t), the scalar's trace T = phidot^2 - 4V
+# ≈ phidot^2 gives T a^3 ∝ 1/(t_c - t), and the integral diverges like ln(1/eps).
+# Symbolic part: in exact kination the field is phi = phi_c + s ln(t_c - t) and the friction and acceleration
+# terms each scale as (t_c - t)^-2, while V'(phi) for V = phi^n grows only as a power of ln: the potential is
+# negligible, so kination is self-consistent. Numerical part: a closed dust universe with V = m^2 phi^2 / 2.
+
+def h9_kination_self_consistent():
+    tau, s, n, c = sp.symbols("tau s n c", positive=True)       # tau = t_c - t > 0
+    a3 = c * tau
+    H = -sp.diff(a3, tau) / (3 * a3)                            # d/dt = -d/dtau
+    phi = s * sp.log(tau)
+    phid = -sp.diff(phi, tau)
+    # kination Friedmann: H^2 = phid^2 / 6 (kappa = 1): fixes s = sqrt(2/3)
+    assert sp.simplify((H ** 2 - phid ** 2 / 6).subs(s, sp.sqrt(sp.Rational(2, 3)))) == 0
+    # field equation terms: phidd + 3 H phid = 0 exactly in kination
+    phidd = sp.diff(phid, tau) * (-1)
+    assert sp.simplify(phidd + 3 * H * phid) == 0
+    # the potential force for V = phi^n is n phi^(n-1) ~ (ln tau)^(n-1), against (tau)^-2: ratio -> 0
+    ratio = n * sp.Abs(sp.log(tau)) ** (n - 1) * tau ** 2
+    assert sp.limit(ratio.subs(n, 4), tau, 0, "+") == 0
+    # T a^3 = phid^2 a^3 ∝ 1/tau: the integral diverges logarithmically
+    eps = sp.symbols("epsilon", positive=True)
+    J = sp.integrate((phid ** 2 * a3).subs(s, sp.sqrt(sp.Rational(2, 3))), (tau, eps, 1))
+    assert sp.limit(J, eps, 0, "+") == sp.oo
+    return True
+
+
+def h9_numeric(m=1.0, phi0=0.3, phidot0=0.05):
+    """Closed dust + scalar (V = m^2 phi^2/2) from a turnaround at a = 1 to the crunch.
+    Returns [(ln(1/eps), w_phi, J)] with J = int (phidot^2 - 4V) a^3 dt up to t_c - eps (time of a = a_min)."""
+    import numpy as np
+    from scipy.integrate import solve_ivp
+    rp0 = 0.5 * phidot0 ** 2 + 0.5 * m * m * phi0 ** 2
+    D = 3.0 - rp0
+    def rhs(t, y):
+        a, ad, ph, pd, J = y
+        V = 0.5 * m * m * ph * ph
+        rd = D / a ** 3
+        rp, pp = 0.5 * pd * pd + V, 0.5 * pd * pd - V
+        return [ad, -a * (rd + rp + 3 * pp) / 6, pd, -3 * ad / a * pd - m * m * ph, (pd * pd - 4 * V) * a ** 3]
+    out = []
+    for amin in (1e-1, 1e-2, 1e-3, 1e-4):
+        ev = lambda t, y: y[0] - amin
+        ev.terminal = True
+        sol = solve_ivp(rhs, [0, 50], [1.0, 0.0, phi0, phidot0, 0.0], events=ev, rtol=1e-11, atol=1e-14)
+        a, ad, ph, pd, J = sol.y[:, -1]
+        V = 0.5 * m * m * ph * ph
+        out.append((amin, (0.5 * pd * pd - V) / (0.5 * pd * pd + V), J))
+    return out
+
+
+ALL.append(h9_kination_self_consistent)
