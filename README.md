@@ -116,6 +116,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 ### What the proofs change
 
+- **Einstein is recovered, and the edges are named (E1 to E6, H11).** General relativity is this theory with the scale ratios frozen and Λ measured. Every test of GR is passed wherever N2 and N5 hold. The theory departs from GR in one observable (O6) and, in its global form, one equation for Λ. At singularities the principle allows only a bound, not a value (H11).
 - **O6 has a refutable form (N2, N5).** Non-universal scale breaking today is below 2.5 × 10⁻¹² per unit potential (free fall), 8.4 × 10⁻¹⁷ per year (clocks). A larger shift in the early universe is allowed only if it switches off by z ≈ 4 and its field has a universal coupling tuned to about 10⁻⁷ (N4). A measurement above these numbers, or a recombination shift without the switch-off, ends O6 as stated.
 - **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
 - **O4 predicts less than it seemed.** In the Standard Model alone F1 gives a top mass (SEED's row E1) and F2 then fails by a small, non-zero amount (D3). With new fields, F1 and F2 can always be met by choosing two couplings (D4). The foundation becomes a prediction only with a third, independent condition.

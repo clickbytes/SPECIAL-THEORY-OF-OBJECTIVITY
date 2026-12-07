@@ -27,7 +27,15 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 19. Edges of the translation | `research/bound-clocks`, `research/horizon`, `research/cutoff-bound` | E5 (Hawking lifetime in ticks), E6 (bound clocks read the total mass), H11 (at the singular ends the objective content is a bound); review rounds 3 and 4 |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
-## Next (prepared 2026-12-07)
+## Next (prepared 2026-12-07, after the translation)
+
+The next iteration, in order. Each step is a branch.
+
+1. **R12, the author's choice.** Present the fork of C5 as a one-page decision: global (refutable: closed space, a collapse, a bound on Λ_res) against local (a cancellation without a prediction). Nothing below depends on the answer, except that 3 matters only for the global form.
+2. **O6 as the theory's experiment.** Write the falsifier as one table with the next-generation numbers: MICROSCOPE's successors (η ≈ 10⁻¹⁷), the nuclear clock (²²⁹Th) sensitivity to v/Λ_QCD. Expected outcome, written before the work: the nuclear clock's f is far from atomic clocks', so its bound on d ln(v/Λ)/dt could pass the 8.4 × 10⁻¹⁷/yr of N5.
+3. **The singular ends from physics.** Replace the cutoff of H10 and H11 by a stated model (a bounce, or an asymptotically safe end) and check whether the bound of H11 survives.
+4. **A dynamics of v/Λ_QCD** priced by N4.
+
 
 0. **The fork of C5 is the first open choice of the theory.** Proposed to the owner, not adopted: "O5 is taken in its global form (ΔΛ = 0)". That makes the theory refutable by a measured k ≤ 0 or by a dark energy still constant at the turnaround. The local form makes O5 a cancellation without a prediction.
 - **From the translation:** (a) horizons: done as E5 (the lifetime in ticks); still open, the entropy and the interior; (b) done as E1c; (c) the frame equivalence behind E2 is Dicke 1962 (Faraoni and Nadeau 2007, sections 1, 3.1 and the start of 3.2 read); the rest of that paper is not read.
