@@ -117,6 +117,8 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - R11, settled as far as the literature goes (2026-12-07, second search). D'Amico, Kaloper, Padilla, Stefanyszyn, Westphal and Zahariade 2017 (arXiv:1705.08950, S-0029 in mass-confusion; the sentence is quoted in a search summary) say that the global form "picks out a universe with spatially compact sections, which is also temporally finite". Compact is weaker than closed: a flat torus or a compact hyperbolic space is compact with k ≤ 0. H5 and H6 are local Friedmann results and do not depend on the topology, so they add that compactness with k ≤ 0 is not enough for ordinary fluids; k > 0 is needed. No retraction of the 2014 sentence was found. The difference is stated, not resolved by the authors.
 
+- H13 added. Its expectation was written in PLAN.md (after v0.1.0, step 3) in a commit before the computation. One potential, Λ = 0 and φ̇ = 0 at the turnaround.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
