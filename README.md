@@ -163,7 +163,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 After a clone: `git submodule update --init`, then `pip install -r requirements.txt` and `python -m pytest -q`.
 
-**The document.** Every push to `main` whose proofs pass replaces the pre-release [document-latest](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/releases/tag/document-latest) with the theory as one PDF, HTML and Markdown file, stamped with the commit and the number of passing tests. A tag `v*` makes a fixed release. To build the Markdown locally: `python tools/build_document.py` (writes `build/objectivity.md`).
+**The document.** Every push to `main` whose proofs pass replaces the pre-release [document-latest](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/releases/tag/document-latest) with the theory as one PDF, HTML and Markdown file, stamped with the commit and the number of passing tests. The same HTML is served at [clickbytes.github.io/THEORY-OF-OBJECTIVITY](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/), with the PDF beside it ([objectivity.pdf](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/objectivity.pdf)). A tag `v*` makes a fixed release. To build the Markdown locally: `python tools/build_document.py` (writes `build/objectivity.md`).
 
 ## Rules
 
