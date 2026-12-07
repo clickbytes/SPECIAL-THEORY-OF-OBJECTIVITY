@@ -10,8 +10,8 @@ A statement about the world is **objective** exactly when it stays the same unde
 
 - **Time is broken scale.** The trace of the energy-momentum tensor, T, measures how far matter is from having no scale. Integrated along a history, −T counts Compton ticks: ∫(−T) d⁴x = Σ m τ = ħ × (Compton phase) (P1). Light has T = 0 and carries no duration (P3). A bound clock reads its whole mass, binding included (E6; E6b for hydrogen).
 - **Einstein is recovered.** General relativity is this theory with the mass ratios v/M_Pl and Λ_QCD/M_Pl frozen and Λ taken as measured (E1 to E7). Every test of general relativity is passed wherever the bounds N2 and N5 hold.
-- **One new observable (O6).** If v/Λ_QCD varies, kinds of matter keep different time and fall differently. Today the drift is below 8.4 × 10⁻¹⁷ per year (N5). The ²²⁹Th nuclear clock is about 10⁴ times more sensitive (N6). A free or linearly damped field cannot have shifted v/Λ_QCD by more than about 2 × 10⁻⁶ or 2 × 10⁻⁴ since recombination (N7, N8).
-- **One open choice (O5).** Under vacuum-energy sequestering, Λ = κ⟨T⟩/4 + ΔΛ (C5). With ΔΛ = 0, the global form, Λ is fixed by the history of matter. Space must then be closed (H5, H6), the present acceleration must be transient (H8), and the constant part of Λ is below 0.42 % of the observed value. With ΔΛ free, the theory is exactly general relativity for cosmology. The choice is laid out in [DECISION-O5.md](DECISION-O5.md) and belongs to the author.
+- **One new observable (O6).** If v/Λ_QCD varies, kinds of matter keep different time and fall differently. Today the drift is below 8.4 × 10⁻¹⁷ per year (N5). The ²²⁹Th nuclear clock is about 10⁴ times more sensitive (N6). A free field cannot have shifted v/Λ_QCD by more than about 2 × 10⁻⁶ since recombination (N7). The Damour–Nordtvedt attractor allows about 2 × 10⁻⁴, as an estimate for one coupling (N8). A shift at the percent level needs a field that loses its energy.
+- **One open choice (O5).** Under vacuum-energy sequestering, Λ = κ⟨T⟩/4 + ΔΛ (C5). With ΔΛ = 0, the global form, Λ is fixed by the history of matter. Space must then be closed (H5, H6), and the present acceleration must be transient. If that transient has decayed by the turnaround (H8's assumption), the constant part of Λ is below 0.42 % of the observed value. With ΔΛ free, the theory is exactly general relativity for cosmology. The choice is laid out in [DECISION-O5.md](DECISION-O5.md) and belongs to the author.
 
 ## Where the theory is silent
 
@@ -19,6 +19,6 @@ At singularities, results depend on a cutoff. By the principle (change 5) only w
 
 ## How it can fail
 
-- A composition-dependent drift of v/Λ_QCD above the bounds of N2, N5 and N6, or one seen with a shift since recombination larger than N7 and N8 allow without a decaying field: O6 as stated is wrong.
+- A composition-dependent drift of v/Λ_QCD above the bounds of N2, N5 and N6, would rule out O6 as stated. So would a shift since recombination larger than N7 and N8 allow, unless the field that carries it decays.
 - In the global form only: a measured Ω_K > 0 beyond errors, or a dark energy that stays constant for good.
 - Anywhere: a contradiction between two rows of the dictionary (TRANSLATION.md, section 5), or a proof that fails. The suite runs on every change.
