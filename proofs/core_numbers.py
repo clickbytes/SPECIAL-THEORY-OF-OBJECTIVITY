@@ -195,6 +195,38 @@ def n6_alpha_floor(n_sigma=2.0):
     return abs(TH_KALPHA) * a / abs(TH_KQ)
 
 
+
+# --- N7: a free oscillating field cannot carry a shift since recombination (2026-12-07) -----------------------
+# PLAN step 4, first case. Expected outcome, written before computing: a free massive field that oscillates
+# after recombination dilutes like a^(-3/2), so a shift at recombination leaves an amplitude today whose drift
+# the clocks see; the window should close. Model: ln(v/Lambda_QCD) = d * phi, phi free with mass m, oscillating
+# since before recombination (m > H_rec), amplitude proportional to a^(-3/2) (WKB). The type of model is known
+# (ultralight scalar searches); this is only the calculation for our ratio, and no search was made for it.
+# Three regimes, with the drift bound of N5 (8.4e-17 per year):
+#   (a) m > H_rec, oscillating since before recombination: Delta < drift/m * ((1+z)^1.5 + 1), at most 1.9e-6
+#       (at m = H_rec); computed exactly below. Valid while the period exceeds the span of the clock data
+#       (m below about 0.1 per year); faster fields need oscillation searches, not drift bounds.
+#   (b) H0 < m < H_rec, frozen at recombination, oscillating later from z_osc with H(z_osc) = m: in the matter
+#       era drift today ~ m Delta (1+z_osc)^-1.5 = H0 sqrt(Omega_m) Delta, so Delta < 2.2e-6 (an estimate).
+#   (c) m < H0, still rolling: drift ~ Delta / age, so Delta < ~1.2e-6 (an estimate).
+# So a free field cannot carry a shift since recombination above about 2e-6. A shift of order 1e-2, the
+# level CMB data test, needs a field whose motion stops, faster than Hubble friction stops it; N4 prices
+# such a field. The expectation holds.
+H0_PER_YEAR = 67.4 / 977.8e9 * 1e0   # 67.4 km/s/Mpc in 1/yr (1 km/s/Mpc = 1/977.8 Gyr^-1)
+OMEGA_M, OMEGA_R, Z_REC = 0.315, 9.1e-5, 1100.0
+
+
+def n7_h_rec():
+    zp = 1 + Z_REC
+    return H0_PER_YEAR * math.sqrt(OMEGA_M * zp ** 3 + OMEGA_R * zp ** 4)
+
+
+def n7_max_shift(drift_bound, m_per_year):
+    """Largest shift Delta of ln(v/Lambda) between recombination and today for a field of mass m (1/yr),
+    given a bound on today's drift amplitude: Delta <= A_rec + A_0 = A_0 ((1+z)^1.5 + 1), drift = m A_0."""
+    return drift_bound / m_per_year * ((1 + Z_REC) ** 1.5 + 1)
+
+
 ALL = [n1_mapping]
 
 if __name__ == "__main__":

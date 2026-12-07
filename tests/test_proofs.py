@@ -204,3 +204,11 @@ def test_nuclear_clock_passes_n5():
     floor = cn.n6_alpha_floor()
     assert 35 < n5 / floor < 41                                          # alpha-limited: ~38 times below N5
     assert cn.n6_drift_bound(1e-15, 1.0) < floor / 9           # at 1e-15 the clock is no longer the limit
+
+
+def test_free_field_cannot_carry_a_recombination_shift():
+    n5 = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
+    h_rec = cn.n7_h_rec()
+    assert 1.5e-6 < h_rec < 1.7e-6                                       # per year
+    assert 1.8e-6 < cn.n7_max_shift(n5, h_rec) < 2.0e-6                  # the worst case of regime (a)
+    assert cn.n7_max_shift(n5, 0.1) < 1e-10
