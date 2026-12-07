@@ -11,7 +11,7 @@ This page is the dictionary between the two theories. Every statement of one has
 | A quantity is physical if it does not depend on the coordinates. | A quantity is objective if it does not depend on any of the five changes of description. GR's criterion is the first of the five. | definition |
 | A solution with constants G, Λ and masses mᵢ. | A class of solutions related by a common change of units. Only the dimensionless invariants (Λ t², G m², m_A/m_B, …) are objective. | **proved**: the Friedmann case worked through (E1), the field equation for a general diagonal metric (E1b); the counting is Buckingham's theorem (B2) |
 | The metric g. | The causal class of g, plus a scale. The causal class is objective; a single scale is locally absolute and carries no local content (F1). | **proved** (F1, F2) |
-| Free fall along a geodesic. | Free fall with a = −c²∇ ln m (S3). If m(x) is the same function for every body, this is a geodesic of Ω²g (E2): a universal scale variation is a change of description. | **proved** (S3, E2) |
+| Free fall along a geodesic. | Free fall with a = −c²∇ ln m (S3). If m(x) is the same function for every body, this is a geodesic of Ω²g (E2): matter cannot tell a universal scale variation from a change of metric. The gravitational side is then a scalar-tensor theory, whose Jordan and Einstein frames are two descriptions of one theory. | **proved** for the matter action (S3, E2); the frame equivalence is **imported** |
 | The equivalence principle (universality of free fall). | The statement that every scale ratio between kinds of matter is constant: f_A − f_B never multiplies a varying ln(v/Λ_QCD). Violation is O6. | **proved** in the two-origin model (S2, S3, E2); bounded by MICROSCOPE (N2) |
 | Proper time τ along a worldline. | Accumulated scale breaking: ∫(−T)d⁴x = Σ mᵢτᵢ = ħΦ, where Φ is the Compton phase. One tick = h/(mc²). | **proved** for classical point matter (P1, P2); the conversion is an identity (E3) |
 | Null worldlines have τ = 0. | Matter with T = 0 carries no duration (O2). Light orders events (causal class) but does not tick. | **proved** (P3, T1, T3) |
@@ -30,7 +30,7 @@ The two theories make the same predictions wherever both of these hold:
 1. the ratios v/M_Pl and Λ_QCD/M_Pl are constant in space and time (no O6 signal);
 2. Λ is treated as a measured constant (O5 in its local form, or GR).
 
-Under (1), E2 shows that any remaining universal variation of scale is absorbed into the metric. Under (2), E4 shows that the field equations coincide. Every test of GR so far is therefore also a test that the theory of objectivity passes, provided the bounds of N2 and N5 hold.
+Under (1), E2 shows that any remaining universal variation of scale is absorbed into the metric as far as matter can tell; gravity then carries one extra scalar, which must be as weak as the tests of GR require. Under (2), E4 shows that the field equations coincide. Every test of GR so far is therefore also a test that the theory of objectivity passes, provided the bounds of N2 and N5 hold.
 
 ## 3. Where the two theories differ
 
