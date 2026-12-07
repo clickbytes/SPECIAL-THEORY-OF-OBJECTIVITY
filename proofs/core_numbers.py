@@ -165,6 +165,36 @@ def n5_epochs(n_sigma=2.0):
     return rows
 
 
+
+# --- N6: the nuclear clock as O6's next test (2026-12-07) ---------------------------------------------------
+# Expected outcome, written before computing (PLAN step 2): the 229Th clock's enhanced sensitivity lets it pass
+# N5's drift bound. Inputs, all read or quoted from abstracts:
+TH_KQ = -1.19e4                 # d ln f / d ln X_q, X_q = m_q / Lambda_QCD; Fadeev, Berengut, Flambaum 2021, Table 1
+TH_KALPHA = -0.82e4             # d ln f / d ln alpha, same table
+TH_SR_RATIO = (4.707072615078, 5e-12)   # f(229mTh)/f(87Sr), Zhang et al. 2024, Nature 633, arXiv:2406.18719
+CLOCK_ALPHA_DRIFT = (1.0e-18, 1.1e-18)  # d ln alpha / dt per year, Lange et al. 2021, arXiv:2010.06620
+# With fixed Yukawa couplings, d ln X_q = d ln(v/Lambda_QCD). The Sr optical clock's own sensitivity to X_q is
+# neglected (an electronic transition; of order 1e-2 or less against 1e4).
+
+
+def n6_ratio_precision():
+    r, s = TH_SR_RATIO
+    return s / r
+
+
+def n6_drift_bound(eps, years, n_sigma=2.0, alpha_drift=0.0):
+    """Bound on |d ln(v/Lambda_QCD)/dt| per year from two Th/Sr ratio measurements `years` apart, each with
+    relative precision eps, after subtracting a possible alpha drift of size alpha_drift (per year)."""
+    drift = n_sigma * math.sqrt(2) * eps / years                 # bound on d ln(f_Th/f_Sr)/dt
+    return (drift + abs(TH_KALPHA) * alpha_drift) / abs(TH_KQ)
+
+
+def n6_alpha_floor(n_sigma=2.0):
+    """The floor set by alpha alone: today's bound on d ln alpha/dt, times K_alpha / K_q."""
+    a = abs(CLOCK_ALPHA_DRIFT[0]) + n_sigma * CLOCK_ALPHA_DRIFT[1]
+    return abs(TH_KALPHA) * a / abs(TH_KQ)
+
+
 ALL = [n1_mapping]
 
 if __name__ == "__main__":
@@ -178,6 +208,8 @@ if __name__ == "__main__":
     print("N5 bounds on the shift of ln(v/Lambda), 2 sigma unless stated:")
     for name, unit, b in n5_epochs():
         print("   %-55s %-22s < %.1e" % (name, unit, b))
+    print("N6 Th/Sr precision %.2e; one-year repeat: < %.1e /yr (alpha fixed); alpha floor %.1e /yr" % (
+        n6_ratio_precision(), n6_drift_bound(n6_ratio_precision(), 1.0), n6_alpha_floor()))
     for dphi in (1.0, 0.1):
         g, c = n4_tuning(0.02, dphi)
         print("N4 Delta = 0.02, Delta_phi = %.1f: |d_g*| < %.1e, cancellation to %.1e" % (dphi, g, c))

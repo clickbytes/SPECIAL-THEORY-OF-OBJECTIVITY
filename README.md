@@ -115,6 +115,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | N3 | The same bound as a shift: ln(v/Λ) differs from its value far away by less than 1.7 × 10⁻²¹ at the Earth's surface and 2.4 × 10⁻²⁰ in the Sun's potential at 1 au. | numerical |
 | N4 | A 2 % shift of v/Λ since recombination with a field excursion of one reduced Planck mass needs its universal coupling below 1.2 × 10⁻¹⁰, a cancellation to 7 × 10⁻⁸. | numerical, conditional |
 | N5 | Bounds on ln(v/Λ) epoch by epoch: clocks today < 8.4 × 10⁻¹⁷ per year, quasars (z 2 to 4) < 5.3 × 10⁻⁶, CMB + BAO (z 1100) < 1.9 × 10⁻². | arithmetic on published bounds |
+| N6 | **Ours, as a calculation.** The ²²⁹Th/⁸⁷Sr frequency ratio, measured to 1.06 × 10⁻¹² (Zhang et al. 2024), responds to v/Λ_QCD with K_q = −1.19 × 10⁴. A repeat of that measurement about 3 years later reaches N5's drift bound. At 10⁻¹⁵ the limit is the present bound on the drift of α (K_α = −0.82 × 10⁴): 2.2 × 10⁻¹⁸ per year, 38 times below N5. To go further, α must be measured in the same comparison. | numerical |
 | D4 | With a scalar and a heavy neutrino, F1 and F2 are two equations in two free couplings with a non-singular Jacobian (det −8.5 × 10⁻⁴, condition number 101): they fix couplings and predict no observable. | numerical |
 
 ### What the proofs change
