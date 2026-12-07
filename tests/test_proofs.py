@@ -104,3 +104,9 @@ def test_flat_and_open_never_close():
         assert abs(selfconsistency.x_flat_numeric(w) - 2 * (1 - w) / (1 - 3 * w)) < 1e-3
     xs = [selfconsistency.x_open_dust(u) for u in (1.01, 2, 10, 1e3)] # H6: open dust, x > 2 > 1
     assert all(x > 2 for x in xs) and all(a > b for a, b in zip(xs, xs[1:]))
+
+
+def test_positive_lambda_needs_stiff_matter():
+    s = [selfconsistency.stiff_share_for_zero_lambda(w) for w in (0.4, 0.5, 0.7, 0.9)]
+    assert all(x > y for x, y in zip(s, s[1:]))                    # stiffer: less of it needed
+    assert abs(s[1] - 0.893) < 0.005                                # w = 1/2: 89 % of the dust at turnaround
