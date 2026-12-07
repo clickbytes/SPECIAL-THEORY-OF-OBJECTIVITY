@@ -84,7 +84,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | E1 | A common change of units maps GR solutions to GR solutions with rescaled constants; only dimensionless invariants are objective (Friedmann case, worked through). | symbolic |
 | E1b | The same for any metric: a constant rescaling leaves R_μν and G_μν unchanged, so Einstein's equation maps to itself with Λ → Λ/Ω² (checked on a general diagonal 4-metric of two coordinates). | symbolic |
 | E1c | E1b for any metric: g'⁻¹ = Ω⁻²g⁻¹ for a general symmetric 4×4 metric, and ∂ commutes with constant Ω, so every Christoffel symbol and hence the Ricci tensor is unchanged. | symbolic |
-| E2 | A mass varying in space in the same way for every body is, for matter, a metric Ω²g: the matter actions are identical. Only a composition-dependent variation is invisible to every choice of metric (O6). | symbolic |
+| E2 | **Known (Dicke 1962, via Faraoni and Nadeau 2007).** A mass varying in space in the same way for every body is, for matter, a metric Ω²g: the matter actions are identical. Only a composition-dependent variation is invisible to every choice of metric (O6). | symbolic |
 | E3 | Proper time = Compton phase × ħ/(mc²): an identity, recorded for the dictionary (content in P1). | identity |
 | E4 | Every GR solution with constant Λ is a local-sequestering solution with ΔΛ = Λ − κ⟨T⟩/4; the global form is GR plus Λ = κ⟨T⟩/4. | symbolic |
 | E5 | A black hole's Hawking lifetime counted in its own Compton ticks is 3840π (M₀/m_Pl)⁴ (photon-only evaporation law, imported): a pure number, the objective form of the lifetime; about 8 × 10¹⁵⁵ for a solar mass. | symbolic |

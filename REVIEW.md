@@ -47,6 +47,8 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 
 - R17: TRANSLATION.md said the traceless part of T_μν "is what the causal class responds to". That has no proposition behind it; in GR the Weyl curvature is sourced by the whole T_μν, non-locally. Replaced by what T3 proves: the traceless part is what a conformal matter sector can carry. Fixed.
 
+- R18: E2 was written before its prior art was checked; it is Dicke's 1962 running-units argument (Faraoni and Nadeau 2007, read in the relevant sections). Relabelled known in README and TRANSLATION.md. The rule of round 1 (search before writing "ours") was kept this time only in that E2 had not been labelled ours.
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.
