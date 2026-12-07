@@ -19,6 +19,6 @@ At singularities, results depend on a cutoff. By the principle (change 5) only w
 
 ## How it can fail
 
-- A composition-dependent drift of v/Λ_QCD above the bounds of N2, N5 and N6, would rule out O6 as stated. So would a shift since recombination larger than N7 and N8 allow, unless the field that carries it decays.
+- A composition-dependent drift of v/Λ_QCD above the bounds of N2 and N5 (or, once the nuclear clock has measured it, of N6) would rule out O6 as stated. So would a shift since recombination larger than N7 and N8 allow, unless the field that carries it decays.
 - In the global form only: a measured Ω_K > 0 beyond errors, or a dark energy that stays constant for good.
 - Anywhere: a contradiction between two rows of the dictionary (TRANSLATION.md, section 5), or a proof that fails. The suite runs on every change.
