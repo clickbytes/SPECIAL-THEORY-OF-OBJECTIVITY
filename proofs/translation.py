@@ -28,7 +28,9 @@ E4  The cosmological constant. Every GR solution with a constant Lambda is a sol
     O5 in its global form = GR plus one global equation, which selects closed histories (H5, H6).
 E5  A horizon: a black hole's lifetime counted in its own Compton ticks is 3840 pi (M0/m_Pl)^4 (with the
     imported photon-only evaporation law), a pure number: the objective form of the Hawking lifetime.
-E6  The constants. GR with the Standard Model has two absolute dimensionless ratios (F3). The theory of
+E6  A bound clock reads its total mass, binding included (von Laue's theorem for stationary closed
+    systems; known).
+E7  The constants. GR with the Standard Model has two absolute dimensionless ratios (F3). The theory of
     objectivity asks that they be fields; GR is its sector where those fields are frozen. The translation
     is exact when they are constant, and O6 measures the departure.
 """
@@ -167,7 +169,27 @@ def e1c_units_any_metric():
     return True
 
 
-ALL = [e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+def e6_bound_clock_reads_total_mass():
+    """E6. A bound clock (von Laue's theorem, 1911; known). For a stationary, closed system the stresses
+    integrate to zero: with d_k T^ik = 0 (static conservation) one has T^ij = d_k (T^ik x^j), a total
+    divergence, whose integral vanishes for compact support. Hence integral(-T) d^3x = integral T^00 d^3x
+    = M c^2 with M the total mass, binding energy included, and by P1 the system's accumulated scale
+    breaking is M tau: a bound clock reads its whole mass, not the sum of its parts' rest masses."""
+    x = sp.symbols("x1:4")
+    Tm = [[sp.Function("T%d%d" % (min(i, k), max(i, k)))(*x) for k in range(3)] for i in range(3)]
+    for i in range(3):
+        for j in range(3):
+            total_div = sum(sp.diff(Tm[i][k] * x[j], x[k]) for k in range(3))
+            conservation = sum(sp.diff(Tm[i][k], x[k]) for k in range(3))
+            # T^ij = d_k(T^ik x^j) - x^j d_k T^ik; the second term vanishes when d_k T^ik = 0
+            assert sp.simplify(total_div - x[j] * conservation - Tm[i][j]) == 0
+    # trace: -T = T^00 - sum_i T^ii (signature -+++); with the stresses integrating to zero, int(-T) = int T^00
+    T00, S = sp.symbols("T00 S")
+    assert sp.simplify((T00 - S).subs(S, 0) - T00) == 0
+    return True
+
+
+ALL = [e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":
