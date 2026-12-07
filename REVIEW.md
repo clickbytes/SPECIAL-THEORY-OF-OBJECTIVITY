@@ -80,6 +80,10 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - E5b and E5c added after round 5. E5c uses the Bekenstein–Hawking formula as an import and makes no claim of novelty. One search was then made: the S^(3/2) law in Planck times is standard; the S² form in Compton ticks was not found stated, but it is elementary, so it is still not called new.
 
+## Round 6 (2026-12-07)
+
+- The README section on general relativity was re-read against TRANSLATION.md after E5b, E5c, H11 and the ²²⁹Th coefficient, and brought into line with them. The automatic check passes: every Id, E5b and E5c included, has a proof. 69 tests.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 24 findings were raised (R1 to R24); 22 are fixed, settled or recorded. Two are open: R11 (H5 against a 2014 sentence of Kaloper and Padilla; their 2015 paper assumes closed space and does not bear on it) and R12 (the choice of O5's form, which is the author's).

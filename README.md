@@ -22,10 +22,10 @@ Changes 2 and 5 coincide once a regulator is present: a change of units with the
 
 ## Relation to general relativity
 
-General relativity is this theory with changes 2 to 5 frozen: G, Λ and every mass ratio held constant. The translation is in [TRANSLATION.md](TRANSLATION.md) and is proved row by row (E1 to E6).
+General relativity is this theory with changes 2 to 5 frozen: G, Λ and every mass ratio held constant. The translation is in [TRANSLATION.md](TRANSLATION.md) and is proved row by row (E1 to E6, with E1b, E1c, E5b and E5c).
 
-- **Exact.** The two theories agree wherever the ratios v/M_Pl and Λ_QCD/M_Pl are constant and Λ is taken as measured. A change of units is then a symmetry of Einstein's equation for any metric (E1 to E1c). A universal variation of scale is, as far as matter can tell, a different metric (E2, Dicke's running units). Proper time is accumulated scale breaking (P1, E3), and a bound clock reads its total mass (E6).
-- **Different.** Objectivity adds one observable, a composition-dependent variation of scale (O6, bounded by N2 and N5). In its global form it adds one equation, Λ = κ⟨T⟩/4, which requires a closed universe (H5, H6).
+- **Exact.** The two theories agree wherever the ratios v/M_Pl and Λ_QCD/M_Pl are constant and Λ is taken as measured. A change of units is then a symmetry of Einstein's equation for any metric (E1 to E1c). A universal variation of scale is, as far as matter can tell, a different metric (E2, Dicke's running units). Proper time is accumulated scale breaking (P1, E3), and a bound clock reads its total mass (E6). A black hole's lifetime, counted in its own ticks, is a pure number fixed by its entropy (E5 to E5c).
+- **Different.** Objectivity adds one observable, a composition-dependent variation of scale (O6, bounded by N2 and N5; the ²²⁹Th nuclear clock will test it about 10⁴ times more sensitively). In its global form it adds one equation, Λ = κ⟨T⟩/4, which requires a closed universe (H5, H6).
 - **Silent, with one objective bound.** At singularities, values depend on a cutoff (H7, H9, H10), and by change 5 they are not objective until the cutoff is replaced by physics. What does not depend on the cutoff is a bound: the residual Λ stays below the largest value at which the history still recollapses (H11). The same silence holds in the Planck regime, for general quantum states and inside black holes. These are the theory's stated edges, not hidden gaps.
 
 ## The central object
