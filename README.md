@@ -159,6 +159,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
 | [`drafts/`](drafts/) | four issue drafts for time-matters, filed as issues #34 to #37 |
 | [TRANSLATION.md](TRANSLATION.md), [REVIEW.md](REVIEW.md) | the dictionary Einstein ↔ objectivity with its edge cases; the self-review |
+| [SUMMARY.md](SUMMARY.md) | the theory on one page; the first chapter of the released document |
 | [DECISION-O5.md](DECISION-O5.md) | the one open choice of the theory, global or local O5, on one page, for the author |
 | [`tools/`](tools/), [`.github/workflows/`](.github/workflows/) | the release: `build_document.py` assembles this page, TRANSLATION, BRIDGES, PLAN and REVIEW into one document; the workflow `proofs` runs the suite on every push; the workflow `document` runs it again and, only if it passes, builds the document as PDF, HTML and Markdown and publishes it |
 
