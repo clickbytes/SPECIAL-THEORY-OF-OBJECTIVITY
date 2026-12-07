@@ -122,3 +122,10 @@ def test_rolling_scalar_diverges_at_crunch():
     assert rows[-1][1] > 0.9999                                    # kinetic domination, w -> 1
     steps = [b[2] - a[2] for a, b in zip(rows, rows[1:])]
     assert all(abs(s - steps[-1]) / steps[-1] < 0.02 for s in steps[1:])   # equal steps per decade of a: J ∝ ln(1/a)
+
+
+def test_scalar_selfconsistent_with_cutoff():
+    low = selfconsistency.h10_root(1e10, -2.5, -1.0)               # small cutoff: residual still negative
+    high = selfconsistency.h10_root(1e120, 0.85, 0.92)             # cutoff like ours: positive residual
+    assert -1.8 < low < -1.6 and 0.87 < high < 0.90
+    assert abs(selfconsistency.h10_root(1e120, 0.85, 0.92, phidot0=0.0) - high) < 0.01   # weak dependence on phidot0
