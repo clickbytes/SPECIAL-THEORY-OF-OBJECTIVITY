@@ -411,3 +411,34 @@ def h10_quartic_root(decades, lo, hi, lam=1.0, phidot0=0.05):
         dN = (decades * math.log(10) - math.log(_H10_RHO_NUM)) / 6
         return (f[1] + b[1] + (f[2] + b[2]) * dN) / (f[0] + b[0]) / 4 - L
     return brentq(mis, lo, hi, xtol=1e-6)
+
+
+# --- H12: the cutoff replaced by a bounce (2026-12-07) -------------------------------------------------------
+# PLAN step 3. Model (imported, the effective equation of loop quantum cosmology): H^2 = (rho/3)(1 - rho/rho_c),
+# with the continuity equation unchanged, so kination still has rho a^6 = const. Near the singular end the
+# integrand of H10's J is phi_dot^2 a^3 = 2 rho a^3, and per e-fold N = |ln a| it is tail / sqrt(1 - x),
+# x = rho/rho_c, where tail = 6|H_GR| a^3 = 2 sqrt(3 rho a^6) is H10's constant. With dN = dx/(6x):
+#     J(bounce) - J(x0) = (tail/6) * integral_{x0}^{1} dx / (x sqrt(1 - x)) = (tail/6) * ln((1 + s)/(1 - s)),
+# s = sqrt(1 - x0), which is (tail/6) ln(4/x0) + O(x0). A hard cutoff at rho_cut gives (tail/6) ln(rho_cut/rho0).
+# So a bounce at rho_c is exactly a hard cutoff at 4 rho_c. H10 and H11 hold unchanged with rho_cut = 4 rho_c;
+# the bound of H11 survives, and the cutoff becomes a physical density. (With the value rho_c = 0.41 rho_Pl
+# usually quoted for loop quantum cosmology, rho_cut = 1.6 rho_Pl: within a factor 2 of Kaloper and Padilla's
+# choice, a change of ln(1.6)/6 in N. That value is imported and not used in the proof.)
+# Not settled: after a bounce the history continues. If it repeats, the average over one cycle equals the
+# average over all, but the total 4-volume is infinite, which the global form of O5 does not allow
+# (D'Amico et al. 2017). A bounce is consistent with the global form only for a single cycle.
+
+def h12_bounce_is_a_cutoff_at_four_rho_c():
+    x, x0 = sp.symbols("x x0", positive=True)
+    s = sp.sqrt(1 - x)
+    F = -sp.log((1 + s) / (1 - s))                                     # antiderivative of 1/(x sqrt(1-x))
+    assert sp.simplify(sp.diff(F, x) - 1 / (x * sp.sqrt(1 - x))) == 0
+    through_bounce = sp.limit(F, x, 1, "-") - F.subs(x, x0)
+    hard_cut = sp.log(4 / x0)                                          # hard cutoff at rho_cut = 4 rho_c
+    assert sp.limit(through_bounce - hard_cut, x0, 0, "+") == 0
+    corr = sp.series(through_bounce - hard_cut, x0, 0, 2).removeO()
+    assert sp.simplify(sp.expand_log(corr, force=True) + x0 / 2) == 0     # the correction is -x0/2: O(rho/rho_c)
+    return True
+
+
+ALL.append(h12_bounce_is_a_cutoff_at_four_rho_c)
