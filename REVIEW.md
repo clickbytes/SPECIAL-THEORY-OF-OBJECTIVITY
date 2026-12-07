@@ -103,7 +103,7 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - O5's chain: C6 fixes the averaging rule by change 4; H11 and H12 make the singular ends a bound with a physical cutoff; DECISION-O5.md lays out the one choice left. No row contradicts another.
 - The translation's quantum edge moved by one case (E6b). The general quantum field case is still open.
 
-- N9 added as an estimate. Its expectation ("allowed if the products are") was written in PLAN.md after N8, in a commit before this one. The window exists. The products are not checked, and the README says so.
+- N9 added as an estimate. No expected outcome was written before it; PLAN.md only named the question (the rule of a step was not kept). The window exists. The products are not checked, and the README says so.
 
 ## State at the end of 2026-12-07
 

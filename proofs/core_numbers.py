@@ -279,9 +279,8 @@ def n8_attractor_roots():
 # lifetime must lie between about 3.7e5 years and 8.0e8 years; the quasar epoch (z = 2 to 4.2) then sees at most
 # 1.3e-6, below its bound of 5.3e-6. An estimate: flat Lambda-CDM ages, no back-reaction of the field on the
 # expansion, and the decay products not checked (their energy depends on the coupling d of the field to
-# ln(v/Lambda_QCD), which N2 bounds only in combination with the universal coupling, N4). Expected outcome,
-# written in PLAN.md after N8 and before this computation: that a decaying field could be allowed, if its
-# products are. The window exists; the products are the open part.
+# ln(v/Lambda_QCD), which N2 bounds only in combination with the universal coupling, N4). No expected outcome
+# was written beforehand; PLAN.md only named the question. The window exists; the products are the open part.
 
 def _age(z):
     from scipy.integrate import quad
