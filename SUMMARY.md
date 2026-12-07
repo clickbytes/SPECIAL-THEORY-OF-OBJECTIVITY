@@ -15,7 +15,7 @@ A statement about the world is **objective** exactly when it stays the same unde
 
 ## Where the theory is silent
 
-At singularities, results depend on a cutoff. By the principle (change 5) only what survives every cutoff is objective, and that is a bound: the residual Λ stays below the value at which the history still recollapses (H11). An effective bounce turns the cutoff into a physical density, 4ρ_c (H12). The Planck regime, quantum fields in general and black-hole interiors are stated edges (TRANSLATION.md, section 4).
+At singularities, results depend on a cutoff. By the principle (change 5) only what survives every cutoff is objective, and that is a bound: the residual Λ stays below the value at which the history still recollapses (H11). An effective bounce turns the cutoff into a physical density, 4ρ_c (H12). Starting the history with inflation does not help: the bang end is generically kinetic (H13). The Planck regime, quantum fields in general and black-hole interiors are stated edges (TRANSLATION.md, section 4).
 
 ## How it can fail
 
