@@ -1,4 +1,5 @@
 """Every proposition of proofs/ as a test. Run: python -m pytest -q"""
+import math
 import os
 import sys
 
@@ -253,3 +254,37 @@ def test_h10_pattern_holds_for_a_second_initial_state():
     low = selfconsistency.h10_root(1e10, -1.0, 0.0, phi0=0.6)               # V at the turnaround four times larger
     high = selfconsistency.h10_root(1e120, 0.8, 0.9, phi0=0.6)
     assert -0.55 < low < -0.45 and 0.88 < high < 0.9
+
+
+def _sci(x, digits=1):
+    """Format x as the prose does: '8.4 × 10⁻¹⁷' (digits after the point), or '2 × 10⁻⁶' with digits=0."""
+    sup = str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹")
+    e = int(math.floor(math.log10(abs(x))))
+    m = x / 10 ** e
+    if round(m, digits) >= 10:
+        m, e = m / 10, e + 1
+    mant = ("%." + str(digits) + "f") % m if digits else "%d" % round(m)
+    return "%s × 10%s" % (mant, str(e).translate(sup))
+
+
+def test_prose_numbers_match_the_proofs():
+    """Numbers quoted in SUMMARY.md and the README's falsifier table are recomputed here, so prose and
+    proofs cannot drift apart silently."""
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    summary = open(os.path.join(root, "SUMMARY.md"), encoding="utf-8").read()
+    readme = open(os.path.join(root, "README.md"), encoding="utf-8").read()
+    drift = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
+    shortest, longest = cn.n9_lifetime_window()
+    floor = cn.n6_alpha_floor()
+    expected = {
+        _sci(drift) + " per year": (summary, readme),                                 # N5
+        "about %s since recombination" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0): (summary,),   # N7
+        "between about %.2f Myr and %.1f Gyr" % (shortest / 1e6, longest / 1e9): (summary,),          # N9
+        "d > %.3f" % cn.n10_min_coupling(): (summary,),                                 # N10
+        "about %s (N9, N10)" % _sci(cn.n4_tuning(1e-2, 1e-2 / cn.n10_min_coupling())[1], 0): (summary,),
+        "%s per year" % _sci(floor): (readme,),                                         # N6, the alpha floor
+        "%.2f %%" % (100 * selfconsistency.h8_bound(2.0)[0]): (summary,),               # H8
+    }
+    for text, docs in expected.items():
+        for doc in docs:
+            assert text in doc, text
