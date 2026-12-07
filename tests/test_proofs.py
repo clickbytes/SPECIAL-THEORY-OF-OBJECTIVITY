@@ -221,3 +221,10 @@ def test_a_stopping_field_needs_more_than_hubble_friction():
     assert 1.25 < cn.n8_required_decay_index(1e-2, n5) < 1.32           # p needed for a 1e-2 shift
     attractor = cn.n8_max_shift(n5, 0.75, math.sqrt(15) / 4 * cn.H0_PER_YEAR)
     assert 2.3e-4 < attractor < 2.5e-4                                   # Damour-Nordtvedt, beta = 1
+
+
+def test_a_decaying_field_has_a_lifetime_window():
+    shortest, longest = cn.n9_lifetime_window()
+    assert 3.5e5 < shortest < 3.9e5 and 7.5e8 < longest < 8.5e8           # years, for Delta = 1e-2 at m = H_rec
+    quasar = cn.QUASAR_MU / (1 - cn.P_HIGGS_FRACTION)
+    assert max(cn.n9_amplitude_at(2.0), cn.n9_amplitude_at(4.2)) < quasar   # the quasar epoch is passed
