@@ -28,7 +28,7 @@ This page is the dictionary between the two theories. Every statement of one has
 
 The two theories make the same predictions wherever both of these hold:
 
-1. the ratios v/M_Pl and Λ_QCD/M_Pl are constant in space and time (no O6 signal);
+1. the ratios v/M_Pl and Λ_QCD/M_Pl are constant in space and time (no O6 signal; E7: then every clock ratio is constant, and the condition is about objective ratios, not units);
 2. Λ is treated as a measured constant (O5 in its local form, or GR).
 
 Under (1), E2 shows that any remaining universal variation of scale is absorbed into the metric as far as matter can tell; gravity then carries one extra scalar, which must be as weak as the tests of GR require. Under (2), E4 shows that the field equations coincide. Every test of GR so far is therefore also a test that the theory of objectivity passes, provided the bounds of N2 and N5 hold.
