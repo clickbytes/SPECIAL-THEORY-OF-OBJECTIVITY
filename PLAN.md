@@ -36,7 +36,7 @@ Each step is a branch; the release pipeline publishes whatever passes. Two decis
 3. **An inflaton that starts potential-dominated** (the last open case of H10). Expected outcome: going back from the turnaround, kinetic domination at the bang is generic, so the sign change of H10 survives unless the bang is replaced (a no-boundary start would remove the divergence at the bang and leave only the crunch's).
 4. **The quantum edge beyond E6b.** A relativistic bound state, or a field in a box, with the stress integral computed. Expected outcome: von Laue's condition holds for any stationary, isolated system with finite stress, and fails on a torus (no isolation), where radiation reads no mass, as P3 already says.
 5. **R11.** One more search for a qualification of Kaloper and Padilla's k ≤ 0 sentence.
-6. **The pipeline.** The document build spends most of its time installing TeX. Cache it, or use a TeX image.
+6. **The pipeline.** Measured on run 47911399307: the whole build takes about 2.5 minutes, of which installing TeX takes 87 s and the PDF 3 s. Most of the waiting seen on 2026-12-07 was the queue of pushes, not the build. Low priority; a cache of the TeX packages would save about a minute.
 
 
 The next iteration, in order. Each step is a branch.
