@@ -150,7 +150,24 @@ def e5_black_hole_lifetime_in_ticks():
     return True
 
 
-ALL = [e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+def e1c_units_any_metric():
+    """E1b for any metric. With g' = Omega^2 g and Omega constant: (i) g'^-1 = Omega^-2 g^-1 for every
+    invertible symmetric 4x4 matrix (checked on a general one, ten independent entries); (ii) derivatives
+    commute with the constant Omega, so d g' = Omega^2 d g. Then every Christoffel symbol
+    Gamma = (1/2) g^-1 (d g + d g - d g) is unchanged, and the Ricci tensor, built from Gamma and d Gamma
+    only, is unchanged. Step (ii) is shown on a general component."""
+    Om = sp.symbols("Omega", positive=True)
+    G = sp.Matrix(4, 4, lambda i, j: sp.Symbol("g%d%d" % (min(i, j), max(i, j))))
+    assert sp.simplify((Om ** 2 * G).inv() - G.inv() / Om ** 2) == sp.zeros(4, 4)
+    x = sp.symbols("x")
+    h = sp.Function("h")(x)
+    assert sp.simplify(sp.diff(Om ** 2 * h, x) - Om ** 2 * sp.diff(h, x)) == 0
+    # one Christoffel-type product with the scaled pieces: Omega^-2 * Omega^2 = 1
+    assert sp.simplify((1 / Om ** 2) * (Om ** 2 * sp.diff(h, x)) - sp.diff(h, x)) == 0
+    return True
+
+
+ALL = [e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":

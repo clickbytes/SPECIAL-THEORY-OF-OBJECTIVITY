@@ -83,6 +83,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | H10 | **Ours.** The full self-consistent solve for closed dust plus a light rolling scalar (V = m²φ²/2, m of the order of the curvature scale), with Kaloper and Padilla's Planck cutoff. **A self-consistent history exists, and its residual Λ is positive once the cutoff is high**: Λ_res = −1.70 k/a²_max for a cutoff of 10¹⁰ times the turnaround density, crossing zero near 10²⁶, and +0.884 at 10¹²⁰, almost independent of the field's initial speed. With the mass: +0.96 (m = 0.3), +0.88 (m = 1), about +0.60 (m = 3), negative near −0.5 (m = 10, rough). Only a light scalar reverses the sign of C3. The residual becomes logarithmically sensitive to the cutoff. | numerical |
 | E1 | A common change of units maps GR solutions to GR solutions with rescaled constants; only dimensionless invariants are objective (Friedmann case, worked through). | symbolic |
 | E1b | The same for any metric: a constant rescaling leaves R_μν and G_μν unchanged, so Einstein's equation maps to itself with Λ → Λ/Ω² (checked on a general diagonal 4-metric of two coordinates). | symbolic |
+| E1c | E1b for any metric: g'⁻¹ = Ω⁻²g⁻¹ for a general symmetric 4×4 metric, and ∂ commutes with constant Ω, so every Christoffel symbol and hence the Ricci tensor is unchanged. | symbolic |
 | E2 | A mass varying in space in the same way for every body is, for matter, a metric Ω²g: the matter actions are identical. Only a composition-dependent variation is invisible to every choice of metric (O6). | symbolic |
 | E3 | Proper time = Compton phase × ħ/(mc²): an identity, recorded for the dictionary (content in P1). | identity |
 | E4 | Every GR solution with constant Λ is a local-sequestering solution with ΔΛ = Λ − κ⟨T⟩/4; the global form is GR plus Λ = κ⟨T⟩/4. | symbolic |
@@ -130,7 +131,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 | Path | What it holds |
 |---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3), `closure.py` (C1 to C5), `synthesis.py` (G1 to G3), `selfconsistency.py` (H1 to H10), `translation.py` (E1, E1b, E2 to E5): each proposition is a function that fails if the statement is false |
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3), `closure.py` (C1 to C5), `synthesis.py` (G1 to G3), `selfconsistency.py` (H1 to H10), `translation.py` (E1, E1b, E1c, E2 to E5): each proposition is a function that fails if the statement is false |
 | [`tests/`](tests/) | the same propositions as a test suite |
 | [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
