@@ -285,6 +285,10 @@ def test_prose_numbers_match_the_proofs():
         "%s per year" % _sci(floor): (readme,),                                         # N6, the alpha floor
         "%.2f %%" % (100 * selfconsistency.h8_bound(2.0)[0]): (summary,),               # H8
     }
+    translation = open(os.path.join(root, "TRANSLATION.md"), encoding="utf-8").read()
+    m_sun, m_pl = 1.989e30, math.sqrt(1.054571817e-34 * 2.99792458e8 / 6.6743e-11)   # kg
+    expected["about %s for a solar mass" % _sci(3840 * math.pi * (m_sun / m_pl) ** 4, 0)] = (translation,)  # E5
+    expected["above about %s (N7)" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0)] = (translation,)
     for text, docs in expected.items():
         for doc in docs:
             assert text in doc, text
