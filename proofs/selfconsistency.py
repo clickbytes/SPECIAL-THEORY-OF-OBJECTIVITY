@@ -1,0 +1,78 @@
+"""A derivation of our own: self-consistent sequestered histories with dust.
+
+Under sequestering (closure.py, C1) the residual constant must equal kappa <T> / 4 averaged over the very
+history it shapes. For pressureless matter T = -rho, so Lambda = -kappa <rho> / 4 < 0, and with rho a^3 = C
+the average is <rho> = C t_c / integral a^3 dt over the whole history (bang to crunch, duration t_c).
+Write x = |Lambda| / (kappa <rho> / 4); a self-consistent history has x = 1.
+
+H1  Flat space, dust and Lambda < 0: a^3 = (kappa C / |Lambda|) sin^2(omega t), omega = (3/2) sqrt(|Lambda|/3).
+    Then <rho> = 2 |Lambda| / kappa and x = 2 for every Lambda. No flat dust history is self-consistent.
+    (Lambda = 0 has an infinite history, where the average is not defined.)
+H2  Closed space (k = +1), dust, Lambda = 0 (the cycloid): x = 0, also inconsistent.
+H3  Closed space, dust and Lambda < 0: x runs continuously from 0 (Lambda -> 0) to 2 (curvature
+    negligible), so a self-consistent history exists. Normalising the turnaround to a = 1, with
+    u = |Lambda|/3 in units of the curvature term k/a_max^2, it is found numerically below.
+So within this theory (sequestering + dust), **space must be closed**, and at the moment of maximum
+expansion the vacuum term and the curvature term stand in a fixed ratio u*. Radiation, a transient dark
+energy and inflation are not included; the statement is about the simplest history only.
+"""
+import math
+
+import sympy as sp
+from scipy.integrate import quad
+from scipy.optimize import brentq
+
+
+def h1_flat_dust_is_inconsistent():
+    t, C, kappa, L = sp.symbols("t C kappa L", positive=True)       # L = |Lambda|
+    w = sp.Rational(3, 2) * sp.sqrt(L / 3)
+    a3 = kappa * C / L * sp.sin(w * t) ** 2
+    H = sp.diff(a3, t) / (3 * a3)                                     # H = (1/3) d ln a^3 / dt
+    friedmann = H ** 2 - (kappa * C / (3 * a3) - L / 3)
+    assert sp.simplify(sp.trigsimp(friedmann.rewrite(sp.cos))) == 0
+    tc = sp.pi / w
+    I = sp.integrate(a3, (t, 0, tc))
+    rho_avg = C * tc / I
+    x = L / (kappa * rho_avg / 4)
+    assert sp.simplify(x - 2) == 0
+    return True
+
+
+def _closed_history(u):
+    """Turnaround at a = 1, k = 1, Lambda = -3u. Returns (t_c, integral a^3 dt, kappa C)."""
+    kC = 3 * (1 + u)                                                  # H(1) = 0
+    def H2(a):
+        return kC / (3 * a ** 3) - 1 / a ** 2 - u
+    # substitute a = sin^2(th) to soften both ends: da = 2 sin cos dth
+    def dt(th):
+        a = math.sin(th) ** 2
+        h2 = H2(a)
+        return 2 * math.sin(th) * math.cos(th) / (a * math.sqrt(max(h2, 1e-300)))
+    half_t = quad(dt, 0, math.pi / 2, limit=400)[0]
+    half_I = quad(lambda th: math.sin(th) ** 6 * dt(th), 0, math.pi / 2, limit=400)[0]
+    return 2 * half_t, 2 * half_I, kC
+
+
+def x_of_u(u):
+    tc, I, kC = _closed_history(u)
+    rho_avg_k = kC * tc / I                                            # kappa <rho>
+    return (3 * u) / (rho_avg_k / 4)
+
+
+def h2_cycloid():
+    return x_of_u(1e-9)
+
+
+def h3_selfconsistent_u():
+    return brentq(lambda u: x_of_u(u) - 1.0, 1e-3, 1e3, xtol=1e-10)
+
+
+ALL = [h1_flat_dust_is_inconsistent]
+
+if __name__ == "__main__":
+    print("H1 flat dust: x = 2 for every Lambda:", h1_flat_dust_is_inconsistent())
+    print("H2 closed dust, Lambda -> 0: x = %.2e" % h2_cycloid())
+    for u in (0.01, 0.1, 1, 10, 100):
+        print("   u = %-6g x = %.4f" % (u, x_of_u(u)))
+    us = h3_selfconsistent_u()
+    print("H3 self-consistent closed history: u* = |Lambda|/3 / (k/a_max^2) = %.4f" % us)
