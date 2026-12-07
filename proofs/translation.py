@@ -26,7 +26,9 @@ E4  The cosmological constant. Every GR solution with a constant Lambda is a sol
     with DeltaLambda = Lambda - kappa <T> / 4 (C5); the global version is GR with the one constraint
     Lambda = kappa <T> / 4. So GR (Lambda free) <-> objectivity with O5 in its local form; objectivity with
     O5 in its global form = GR plus one global equation, which selects closed histories (H5, H6).
-E5  The constants. GR with the Standard Model has two absolute dimensionless ratios (F3). The theory of
+E5  A horizon: a black hole's lifetime counted in its own Compton ticks is 3840 pi (M0/m_Pl)^4 (with the
+    imported photon-only evaporation law), a pure number: the objective form of the Hawking lifetime.
+E6  The constants. GR with the Standard Model has two absolute dimensionless ratios (F3). The theory of
     objectivity asks that they be fields; GR is its sector where those fields are frozen. The translation
     is exact when they are constant, and O6 measures the departure.
 """
@@ -127,7 +129,28 @@ def e1b_units_general():
     return True
 
 
-ALL = [e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+def e5_black_hole_lifetime_in_ticks():
+    """E5. A horizon, translated. Imported: the standard estimate of evaporation with a mass loss
+    dM/dt = -K / M^2, K = hbar c^4 / (15360 pi G^2), which gives t_ev = M0^3 / (3K) = 5120 pi G^2 M0^3 / (hbar c^4)
+    (emission into massless quanta only, greybody factors ignored). The radiation has T = 0 and carries no
+    duration (O2); the hole's own clock is its Compton phase. Its lifetime in its own ticks is
+        Phi = integral M c^2 dt / hbar = (3/4) M0 c^2 t_ev / hbar = 3840 pi (M0 / m_Pl)^4,
+    a pure number, unchanged by change 2 (all masses and m_Pl scale together) and by change 1."""
+    M0, G, hbar, c, t = sp.symbols("M0 G hbar c t", positive=True)
+    K = hbar * c ** 4 / (15360 * sp.pi * G ** 2)
+    t_ev = M0 ** 3 / (3 * K)
+    assert sp.simplify(t_ev - 5120 * sp.pi * G ** 2 * M0 ** 3 / (hbar * c ** 4)) == 0
+    M = M0 * (1 - t / t_ev) ** sp.Rational(1, 3)
+    assert sp.simplify(sp.diff(M, t) + K / M ** 2) == 0                  # M(t) solves the loss law
+    Phi = sp.integrate(M * c ** 2 / hbar, (t, 0, t_ev))
+    m_pl = sp.sqrt(hbar * c / G)
+    assert sp.simplify(Phi - 3840 * sp.pi * (M0 / m_pl) ** 4) == 0
+    Om = sp.symbols("Omega", positive=True)                               # change 2: every mass times Omega
+    assert sp.simplify((3840 * sp.pi * (Om * M0 / (Om * m_pl)) ** 4) - Phi) == 0
+    return True
+
+
+ALL = [e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":

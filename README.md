@@ -86,6 +86,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 | E2 | A mass varying in space in the same way for every body is, for matter, a metric Ω²g: the matter actions are identical. Only a composition-dependent variation is invisible to every choice of metric (O6). | symbolic |
 | E3 | Proper time = Compton phase × ħ/(mc²): an identity, recorded for the dictionary (content in P1). | identity |
 | E4 | Every GR solution with constant Λ is a local-sequestering solution with ΔΛ = Λ − κ⟨T⟩/4; the global form is GR plus Λ = κ⟨T⟩/4. | symbolic |
+| E5 | A black hole's Hawking lifetime counted in its own Compton ticks is 3840π (M₀/m_Pl)⁴ (photon-only evaporation law, imported): a pure number, the objective form of the lifetime; about 8 × 10¹⁵⁵ for a solar mass. | symbolic |
 | F1 | Any positive density can be set to 1 by a change of coordinates (Jacobian = ρ): one scale alone is a locally absolute structure, without local content. | symbolic |
 | F2 | A ratio of two scales is a scalar: invariant under common changes of units, pulled back by coordinates; a non-constant ratio cannot be made constant. | symbolic |
 | F3 | With ħ, c, G, v, Λ_QCD the dimension matrix has rank 3: exactly two dimensionless ratios, v/M_Pl and Λ_QCD/M_Pl, are fixed constants of the Standard Model with gravity. | symbolic |
@@ -129,7 +130,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 | Path | What it holds |
 |---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3), `closure.py` (C1 to C5), `synthesis.py` (G1 to G3), `selfconsistency.py` (H1 to H10), `translation.py` (E1, E1b, E2 to E4): each proposition is a function that fails if the statement is false |
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3), `closure.py` (C1 to C5), `synthesis.py` (G1 to G3), `selfconsistency.py` (H1 to H10), `translation.py` (E1, E1b, E2 to E5): each proposition is a function that fails if the statement is false |
 | [`tests/`](tests/) | the same propositions as a test suite |
 | [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
