@@ -16,7 +16,7 @@ This page is the dictionary between the two theories. Every statement of one has
 | Proper time τ along a worldline. | Accumulated scale breaking: ∫(−T)d⁴x = Σ mᵢτᵢ = ħΦ, where Φ is the Compton phase. One tick = h/(mc²). | **proved** for classical point matter (P1, P2); the conversion is an identity (E3) |
 | A black hole evaporates in a time t_ev ∝ G²M³/(ħc⁴). | It lives 3840π (M₀/m_Pl)⁴ Compton ticks: the objective (unit-free) form of the lifetime. | **proved** from the imported loss law (E5) |
 | Null worldlines have τ = 0. | Matter with T = 0 carries no duration (O2). Light orders events (causal class) but does not tick. | **proved** (P3, T1, T3) |
-| The energy-momentum tensor T_μν. | Only its trace T is the "clock" part. The traceless part is what the causal class responds to. | **proved** for fluids, scalars and Maxwell (T1 to T3); quantum part from the anomaly (A1 to A3) |
+| The energy-momentum tensor T_μν. | Only its trace T is the "clock" part. The traceless part is what a scale-free (conformal) matter sector can carry: Maxwell in four dimensions is all traceless (T3). | **proved** for fluids, scalars and Maxwell (T1 to T3); quantum part from the anomaly (A1 to A3) |
 | Λ, a constant of nature. | Λ = κ⟨T⟩/4 + ΔΛ. GR with any Λ is local sequestering with ΔΛ = Λ − κ⟨T⟩/4 (E4). The global form (ΔΛ = 0) is GR with one extra global equation. | **proved** (E4, C1, C5); the choice of form is **open** |
 | Spatial curvature k, a free initial condition. | In the global form k > 0 is required (H5, H6). Its size bounds the residual Λ (H8). | **proved** under the global form |
 | G (or M_Pl), a constant. | The unit. Every mass is read as m/M_Pl. Under sequestering this ratio is set by the history (G1 to G3). | **proved** (F3, G1 to G3) |

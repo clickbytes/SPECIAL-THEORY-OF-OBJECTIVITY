@@ -45,6 +45,8 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 
 - E5 added (horizons). Its evaporation law is imported and is the crudest version (photons only). The number 3840π is only as good as that law; with greybody factors and more species the coefficient changes and the (M/m_Pl)⁴ scaling does not.
 
+- R17: TRANSLATION.md said the traceless part of T_μν "is what the causal class responds to". That has no proposition behind it; in GR the Weyl curvature is sourced by the whole T_μν, non-locally. Replaced by what T3 proves: the traceless part is what a conformal matter sector can carry. Fixed.
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.
