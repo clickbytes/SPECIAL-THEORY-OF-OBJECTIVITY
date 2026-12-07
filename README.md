@@ -33,7 +33,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 | | Postulate | Standing |
 |---|---|---|
 | O1 | There are two invariant structures: the causal one (light cones), which matter does not carry, and the breaking of scale T, which matter does carry. | T1 to T3 proved here; that clock rates can be assigned to matter and causal structure cannot is imported from time-matters (D3-001, D3-003) |
-| O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | proposal. **Corrected by A3:** above the electroweak transition rest masses vanish but T does not (it is set by the β-functions), so the early universe is not an epoch without a clock of matter, only without the classical one |
+| O2 | Time is broken scale: objective duration is the scale breaking accumulated along a history; where T = 0 there is order but no duration carried by matter. | **a theorem for classical point matter** (P1 to P3: ∫(−T) d⁴x = Σ mᵢτᵢ, for any motion). Corrected by A3: above the electroweak transition rest masses vanish but T does not, so the early universe has the quantum clock, not the classical one. Open for fields in a quantum state |
 | O3 | Scale is broken from two sources: classically by masses (from the Higgs value v and the strong scale Λ_QCD), and by quantum running (β-functions). | **proved in a one-scale model** (A1, A2): the strong-scale mass is entirely the anomaly term; the Higgs-made mass is the classical term |
 | O4 | Foundation: the Higgs self-coupling and its β-function vanish at the Planck scale (F1, F2). | **postulate.** Known from Shaposhnikov and Wetterich 2009. D3 and D4 below say what it gives |
 | O5 | Closure: the vacuum curvature is fixed by the history of matter, Λ = κ⟨T⟩/4. | conditional (T4, T5); the premise is not derived |
@@ -41,7 +41,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it (27 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
+`python -m pytest -q` runs all of it (30 tests; needs `numpy`, `sympy`, `pytest`). The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md); the order of work is in [PLAN.md](PLAN.md).
 
 | Id | Statement | Kind |
 |---|---|---|
@@ -57,6 +57,9 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 | D1 | Radiation era: t = √(90/(32π³g)) M_Pl/T² = 2.34 × 10⁻⁷ s (GeV/T)² for g = 106.75. | symbolic + arithmetic |
 | D2 | With v = 0 Higgs-made masses vanish, and the classical rate left is d ln T/dt = −1/(2t). (A3: the running still breaks scale.) | symbolic |
 | D3 | Standard Model alone: λ(M_Pl) = 0 at a top pole mass of 170.97 GeV, where β_λ(M_Pl) = +1.3 × 10⁻⁴; at the measured 172.57 GeV, λ(M_Pl) = −0.0103. | numerical, three loops |
+| P1 | For a point particle in any motion the space integral of −T is m dτ/dt; over time, ∫(−T) d⁴x = m τ: accumulated scale breaking is mass times proper time, ħ times the Compton phase. | symbolic |
+| P2 | For a gas it is Σ mᵢτᵢ: the total number of Compton ticks times h, independent of coordinates. | symbolic |
+| P3 | A massless particle contributes zero for every trajectory. | symbolic |
 | A1 | If a mass comes from dimensional transmutation, M = −β(g) ∂M/∂g: all of it is the β-function term of the trace. | symbolic |
 | A2 | For m = aΛ + bv the anomaly term returns aΛ and the classical mass term bv: the two origins of S2 are the quantum and classical parts of the trace (O3). | symbolic |
 | A3 | A plasma with p = T⁴F(g(T)) has trace ε − 3p = T⁴ β(g) F′(g): without rest masses scale is still broken, at the rate of the running. | symbolic |
@@ -78,7 +81,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 - **That the principle has content.** The bridges show the five changes of description share one shape (a group acting on descriptions; the objective statements are constant on its orbits), and that units and the renormalisation scale are one change (B6, B7). But any theory can be rewritten to be invariant: invariance says something only together with a statement of which structures are fixed and which are dynamical. That statement ("no scale is fixed") is not yet formulated. See [BRIDGES.md](BRIDGES.md), section 2.
 - **The anomaly beyond one loop and one scale** (A1 to A3 use the one-loop flow and a single coupling), and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
-- **O2 as a definition of duration**: no proof that integrated scale breaking is the duration any clock measures, beyond the dust case.
+- **O2 for quantum fields and bound clocks**: P1 to P3 prove it for classical point matter in any motion; not for a field in a quantum state, nor that a bound clock reads the sum of its parts.
 - **O5's premise** ⟨R⟩ = 0 and whether the average exists.
 - **The hierarchy v/M_Pl**: an input everywhere; new heavy fields make it worse (naturalness).
 - **Dynamics of general relativity, the limiting speed, three dimensions**: none of the sibling projects derives them.
@@ -88,7 +91,7 @@ One quantity appears in all of it: the **trace of the energy-momentum tensor**, 
 
 | Path | What it holds |
 |---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3): each proposition is a function that fails if the statement is false |
+| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3): each proposition is a function that fails if the statement is false |
 | [`tests/`](tests/) | the same propositions as a test suite |
 | [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
 | [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
