@@ -23,6 +23,23 @@ Each is a reading first, then a re-derivation. None needs a new instrument.
 | ~~5~~ | ~~Duration as accumulated scale breaking~~ (done for classical point matter, P1 to P3) | O2, T1, B4 | proper time of a massive particle; the Compton clock | for a gas of free particles show that the integral of −T along the flow counts Compton ticks, including pressure; find where it fails | whether O2 is a theorem, a definition, or false |
 | 6 | **The closure premise** | T4 | vacuum energy sequestering (Kaloper and Padilla 2014 in full) | find what ⟨R⟩ = 0 follows from there and whether the averages exist in a universe that expands for ever | whether O5 stays a postulate |
 
+## The next iteration (prepared 2026-12-07, branch `research/next-plan`)
+
+**Bridge 3: fixed against dynamical structure.** Of the bridges, only this one decides whether the principle has content (BRIDGES.md, section 2(b)); bridges 2, 4 and 5 gave the core numbers and proofs it will rest on.
+
+1. **Read first.** Giulini 2007 (arXiv:gr-qc/0603087) in full; Anderson's absolute objects (to be located); Pitts on "absolute objects and counterexamples" (to be located). Record each with its reading level.
+2. **Inventory.** Every structure the theory uses, marked fixed or dynamical: the metric (dynamical), its conformal class (dynamical), the unit of mass (fixed? — the claim is no), the renormalisation scale μ (a choice), Λ_QCD and v (dynamical if a field like φ of N1 exists; fixed in the Standard Model), the order of records (dynamical), M_Pl (fixed: the one scale left).
+3. **Expected outcome, written before the work.** In the Standard Model with general relativity, exactly one dimensionful constant is fixed, M_Pl, and every ratio m/M_Pl is a fixed dimensionless number; "no scale is fixed" then has content only as the statement that these ratios are values of fields. If that is what the inventory shows, the principle's content is O6 itself (N2 to N5) and the theory's own derivations must start from a dynamics of v/Λ and v/M_Pl. If the inventory finds a second fixed scale, the five changes of description are not all admissible and the principle must name which.
+4. **Proposition to prove.** A statement of the form "a structure is objective iff it is invariant under the five changes and is not an absolute object", checked on the examples B1 to B7.
+
+**Then bridge 6 (the closure premise ⟨R⟩ = 0)**, which waits on Kaloper and Padilla 2014 read in full.
+
+| If bridge 3 finds | Then |
+|---|---|
+| one fixed scale, M_Pl | derive: the dynamics of v/Λ consistent with N4's tuning, as the first result of our own |
+| a second fixed scale | restate the principle with a named exception, then return to the derivations |
+| no workable definition of absolute object | the principle stays a heuristic; the theory is O6 plus O2 plus O3, which are proved |
+
 ## Then: derivations of our own
 
 These wait for the bridges, because each needs one of them as its ground.
