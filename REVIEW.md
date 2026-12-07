@@ -37,6 +37,12 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 - Read every limit, cutoff or regularisation the source states before claiming an exclusion (from R7).
 - Search for prior art before writing "ours", not after (from R8; the rule already in the README is "nothing is called new without a described search", and it was broken twice).
 
+## Round 2 (2026-12-07)
+
+- Added an automatic check, `test_every_readme_proposition_has_a_proof`. Every Id in the README's table of propositions must occur in `proofs/`. The postulates O1 to O6 are excluded. It passes: 55 Ids.
+- H10 widened in mass (R10 updated). The sign of the residual Λ depends on the mass of the scalar as well as on the cutoff; TRANSLATION.md section 4 covers both as "the singular ends need physics".
+- Re-read TRANSLATION.md section 5 after E1b and the E2 correction: no row contradicts another.
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.

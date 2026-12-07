@@ -130,3 +130,15 @@ def test_scalar_selfconsistent_with_cutoff():
     high = selfconsistency.h10_root(1e120, 0.85, 0.92)             # cutoff like ours: positive residual
     assert -1.8 < low < -1.6 and 0.87 < high < 0.90
     assert abs(selfconsistency.h10_root(1e120, 0.85, 0.92, phidot0=0.0) - high) < 0.01   # weak dependence on phidot0
+
+
+def test_every_readme_proposition_has_a_proof():
+    """Review check (REVIEW.md, round 2): every Id in the README's table of propositions occurs in proofs/."""
+    import glob
+    import re
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    readme = open(os.path.join(root, "README.md"), encoding="utf-8").read()
+    ids = [i for i in re.findall(r"^\| ([A-Z][0-9]+b?) \|", readme, flags=re.M) if not i.startswith("O")]
+    src = "".join(open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(root, "proofs", "*.py")))
+    missing = [i for i in ids if not re.search(r"\b" + i + r"\b", src)]
+    assert not missing, missing
