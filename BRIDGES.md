@@ -131,5 +131,11 @@ The magnitude stays tiny: with H8's argument, |Λ_res|/Λ_obs < 0.884 × 0.0031 
 | H5, H6 | ours (global version, or ΔΛ = 0); H5 contradicts a sentence of Kaloper and Padilla 2014 (existence for k ≤ 0). Search of 2026-12-07: one web search for the statement, and D'Amico, Kaloper, Padilla, Stefanyszyn, Westphal and Zahariade, "An étude on global vacuum energy sequester", arXiv:1705.08950 (2017), read in full. They restate that the constraint selects "spatially compact sections" with a Bang and a Crunch, and that "infinite universes are solutions too", with vanishing matter scales. Neither says that a finite flat or open history has no solution. Not found as prior art; still to be checked against KP's own replies |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
+| H11 | ours: the principle (change 5) applied to its own singular ends; numerical, two potentials |
+| H12 | the bounce model is imported (loop quantum cosmology); that it acts as a cutoff at exactly 4ρ_c is ours as a calculation, and no search was made |
+| C6 | ours as a statement; the identity itself (a volume-weighted mean) is elementary |
+| E1 to E7 | E1 to E1c, E3, E7: elementary; E2: known (Dicke 1962); E4: follows from KPSZ 2016; E5, E5b: elementary with an imported evaporation law; E5c: elementary, not found stated in one search; E6: known (von Laue); E6b: known (quantum virial theorem) |
+| N6 | arithmetic on published numbers (Fadeev, Berengut and Flambaum 2021; Zhang et al. 2024; Lange et al. 2021) |
+| N7 to N10 | calculations of a known kind (ultralight and decaying scalar fields, the Damour–Nordtvedt attractor) for this ratio; no search was made for these specific bounds; N9 and N10 are estimates |
 
 Nothing in this repository is marked *new*.

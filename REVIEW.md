@@ -107,6 +107,8 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - N10 added as an estimate from one read source (abstract and sections 4.1 to 4.2.3, through an agent's quotes). The shortest end of N9's window (lifetimes below 1 Myr) lies outside the range that bound covers. No expected outcome was written beforehand.
 
+- Round 9: the standing table of BRIDGES.md (section 9) lacked every proposition added today (H11, H12, C6, E1 to E7, N6 to N10). Added, each with its novelty as far as the searches go.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 25 are fixed, settled or recorded. Two are open: R11 (H5 against a 2014 sentence of Kaloper and Padilla; their 2015 paper assumes closed space and does not bear on it) and R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
