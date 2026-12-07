@@ -1,0 +1,9 @@
+% Included in the PDF preamble by .github/workflows/document.yml.
+\usepackage{etoolbox}
+% long tables: smaller type, tighter rows
+\AtBeginEnvironment{longtable}{\footnotesize\setlength{\tabcolsep}{3pt}}
+\renewcommand{\arraystretch}{1.15}
+% break long URLs
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\sloppy
