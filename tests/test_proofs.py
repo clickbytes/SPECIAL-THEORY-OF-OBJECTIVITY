@@ -247,3 +247,9 @@ def test_exponential_potential_same_pattern():
     high = selfconsistency.h10_exponential_root(120, 0.0, 0.5)
     edge = selfconsistency.h10_exponential_edge()
     assert -2.55 < low < -2.4 and 0.1 < high < 0.16 and high < edge < 0.96   # H10's sign change and H11's bound
+
+
+def test_h10_pattern_holds_for_a_second_initial_state():
+    low = selfconsistency.h10_root(1e10, -1.0, 0.0, phi0=0.6)               # V at the turnaround four times larger
+    high = selfconsistency.h10_root(1e120, 0.8, 0.9, phi0=0.6)
+    assert -0.55 < low < -0.45 and 0.88 < high < 0.9
