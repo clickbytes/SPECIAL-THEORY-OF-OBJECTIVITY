@@ -82,7 +82,7 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 ## Round 6 (2026-12-07)
 
-- The README section on general relativity was re-read against TRANSLATION.md after E5b, E5c, H11 and the ²²⁹Th coefficient, and brought into line with them. The automatic check passes: every Id, E5b, E5c and E7 included, has a proof. 70 tests. E7, until then a docstring without a proof or a README row, now has both. H11 checked for the quartic potential: root 0.9707 at 10¹²⁰, edge 0.9863; the bound holds.
+- The README section on general relativity was re-read against TRANSLATION.md after E5b, E5c, H11 and the ²²⁹Th coefficient, and brought into line with them. The automatic check passes: every Id, E5b, E5c and E7 included, has a proof. 70 tests. E7, until then a docstring without a proof or a README row, now has both. H11 checked for the quartic potential: root 0.9707 at 10¹²⁰, edge 0.9863; the bound holds (now a test). 71 tests.
 - R25: the README's section on GR cited E1 to E6 after E7 existed, and claimed the ²²⁹Th clock is "10⁴ times more sensitive" without the condition "at equal fractional precision". Fixed.
 
 ## State at the end of 2026-12-07
