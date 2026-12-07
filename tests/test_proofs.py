@@ -235,3 +235,8 @@ def test_decay_products_set_a_minimum_coupling():
     assert 0.025 < d < 0.027
     _, cancellation = cn.n4_tuning(1e-2, 1e-2 / d)
     assert 3.5e-8 < cancellation < 4.2e-8                              # the universal coupling must cancel to ~4e-8
+
+
+def test_gravitational_decay_is_far_too_slow():
+    assert cn.n11_shortfall_decades(cn.n7_h_rec()) > 100
+    assert cn.n11_shortfall_decades(0.1) > 90

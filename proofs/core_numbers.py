@@ -329,6 +329,28 @@ def n10_min_coupling(delta=1e-2, m_over_hrec=1.0):
     return delta * m_over_hrec / math.sqrt(6 * dm_share * DCDM_FRACTION_MAX)
 
 
+
+# --- N11: can a known kind of field decay that fast? (2026-12-07) --------------------------------------------
+# PLAN after N10. A field coupled with gravitational strength decays at about Gamma = m^3 / (64 pi M_Pl^2)
+# (order of magnitude, d = 1, reduced Planck mass; the standard estimate for a modulus, imported). N9 needs
+# Gamma/m from 7.7e-4 (m = H_rec, 3.4e-29 eV) down to 2.8e-8 (m = 0.1 per year, 2.1e-24 eV). The
+# gravitational rate falls short by 97 to 111 orders of magnitude. So the field of N9 and N10 cannot be a
+# dilaton or a modulus that decays through gravity. It needs a decay into a hidden sector, with a coupling
+# that is not suppressed by M_Pl, and that decay must be invisible (the 3.8 % bound of N10 assumes it). No
+# expected outcome was written beforehand.
+HBAR_EV_YEAR = 6.582e-16 / 3.156e7        # hbar in eV * year
+M_PL_REDUCED_EV = 2.435e27
+
+
+def n11_shortfall_decades(m_per_year, delta=1e-2):
+    drift = [r for r in n5_epochs() if "drift" in r[0]][0][2]
+    t0, trec = _age(0.0), _age(Z_REC)
+    gamma_needed = 2 / (t0 - trec) * math.log(m_per_year * delta / (drift * (1 + Z_REC) ** 1.5))
+    m_ev = m_per_year * HBAR_EV_YEAR
+    planck_ratio = (m_ev / M_PL_REDUCED_EV) ** 2 / (64 * math.pi)
+    return math.log10(gamma_needed / m_per_year / planck_ratio)
+
+
 ALL = [n1_mapping, n8_attractor_roots]
 
 if __name__ == "__main__":
