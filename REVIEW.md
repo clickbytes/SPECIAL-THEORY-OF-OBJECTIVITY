@@ -66,6 +66,8 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 - R20: TRANSLATION.md section 3 named the strong equivalence principle as what excludes a composition-dependent variation; the principle that does so is the Einstein equivalence principle (universality of free fall and local position invariance). Fixed.
 - R21: the introduction of section 4 said that neither theory says what happens in any of its rows, while three rows are proved. Fixed: the introduction now separates settled rows from those where the translation stops.
 
+- R22: README's "What is not proved" said no transient was found and, in the next sentence, that H10's scalar is allowed, which reads as if H10 were the transient. It is not: H10's field is subdominant at the turnaround. Clarified.
+
 ## How to review again
 
 Run `python -m pytest -q`. Read each README row against its function. Check that TRANSLATION.md section 5 still holds after any new proposition. Add a round here with new numbers.
