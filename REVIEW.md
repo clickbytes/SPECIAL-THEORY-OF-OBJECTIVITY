@@ -88,7 +88,7 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 24 findings were raised (R1 to R24); 22 are fixed, settled or recorded. Two are open: R11 (H5 against a 2014 sentence of Kaloper and Padilla; their 2015 paper assumes closed space and does not bear on it) and R12 (the choice of O5's form, which is the author's).
 - **Universal translation.** Einstein's theory is this theory with changes 2 to 5 frozen. The map is proved where it is exact (E1 to E1c, E2 for matter, E4) and where it differs (O6; the global O5). Its edges are classified: settled (conformal matter, bound clocks, the Hawking lifetime), objective only as a bound (singular ends, H11), and silent (the Planck regime, general quantum states, black-hole interiors).
-- **Weakest points.** Results at the singular ends rest on one potential and a cutoff. E5's number rests on the crudest evaporation law; its scaling does not (E5b), and a mass-dependent emission coefficient is not treated. The principle's selection rule is not refutable by a null result (Kretschmann). The frame equivalence behind E2 may fail quantum mechanically.
+- **Weakest points.** Results at the singular ends rest on two potentials, one initial state and a cutoff (the bound of H11 removes the cutoff, not the rest). E5's number rests on the crudest evaporation law; its scaling does not (E5b), and a mass-dependent emission coefficient is not treated. The principle's selection rule is not refutable by a null result (Kretschmann). The frame equivalence behind E2 may fail quantum mechanically.
 
 ## How to review again
 
