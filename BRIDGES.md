@@ -103,7 +103,7 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 | A1 to A3 | known (trace anomaly; interaction measure), re-derived at one loop |
 | C1, C2 | known (Kaloper and Padilla), re-derived |
 | C3 | the reading is ours; the sign rule (negative for w < 1/3, positive for w > 1/3) is already in Kaloper and Padilla 2014 and in Avelino 2014 |
-| C4 | known (Lombriser 2019), reproduced as a gate |
+| C4 | known (Lombriser 2019), reproduced as a gate. His positive cell-wise Λ is obtained in a framework with a free classical Λ (his eq. 8), i.e. on the ΔΛ-free side of C5 |
 | H1 | ours (a corollary; Avelino treats closed models only) |
 | H2, H3 | known (Avelino 2014), reproduced as a gate |
 | H4 | ours (radiation with dust; Avelino has one fluid at a time) |
