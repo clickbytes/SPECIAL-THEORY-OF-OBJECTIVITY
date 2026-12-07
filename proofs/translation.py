@@ -15,9 +15,11 @@ E1b The same for any metric: a constant rescaling leaves R_mu_nu and G_mu_nu unc
     maps to itself with Lambda -> Lambda / Omega^2: change 2 is a symmetry of GR's solution space once its
     constants are rescaled with it.
 E2  A universal position-dependent mass is a metric. The action of a body with m(x) = m0 Omega(x) in
-    the metric g is identical to the action of a body with constant mass m0 in g~ = Omega^2 g. So a
-    universal scale variation is not observable: it is a change of description (a local change of units),
-    and GR in the metric g~ describes it completely. Only a non-universal variation (f_A != f_B, S2 and S3)
+    the metric g is identical to the action of a body with constant mass m0 in g~ = Omega^2 g. So no
+    experiment with matter alone can tell a universal scale variation from a change of metric. (The
+    gravitational action is not invariant under a local Omega(x); the full theory is then a scalar-tensor
+    theory whose Jordan and Einstein frames are equivalent with running units: Dicke 1962, as presented by
+    Faraoni and Nadeau 2007. Known.) Only a non-universal variation (f_A != f_B, S2 and S3)
     cannot be absorbed into a metric: that is O6, and it is exactly where the theories differ.
 E3  Proper time is accumulated scale breaking. GR's proper time of a massive body is tau = Phi hbar / (m c^2),
     Phi its Compton phase (P1); a null worldline has tau = 0 and carries no phase (P3). The two theories
