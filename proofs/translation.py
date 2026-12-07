@@ -154,6 +154,24 @@ def e5_black_hole_lifetime_in_ticks():
     return True
 
 
+def e5b_any_emission_law():
+    """E5b. E5's scaling does not rest on the photon-only law. For any loss law dM/dt = -g hbar c^4 / (G^2 M^2),
+    with g a pure number that collects the species and the greybody factors, the lifetime in the hole's own
+    ticks is (M0/m_Pl)^4 / (4 g). Only the coefficient depends on the emission physics; the fourth power and
+    the absence of any dimensionful constant do not. (A g that depends on M, as when new species open up at
+    high temperature, changes the power only logarithmically over each threshold; not treated here.)"""
+    M0, G, hbar, c, t, g = sp.symbols("M0 G hbar c t g", positive=True)
+    K = g * hbar * c ** 4 / G ** 2
+    t_ev = M0 ** 3 / (3 * K)
+    M = M0 * (1 - t / t_ev) ** sp.Rational(1, 3)
+    assert sp.simplify(sp.diff(M, t) + K / M ** 2) == 0
+    Phi = sp.integrate(M * c ** 2 / hbar, (t, 0, t_ev))
+    m_pl = sp.sqrt(hbar * c / G)
+    assert sp.simplify(Phi - (M0 / m_pl) ** 4 / (4 * g)) == 0
+    assert sp.simplify(Phi.subs(g, 1 / (15360 * sp.pi)) - 3840 * sp.pi * (M0 / m_pl) ** 4) == 0   # E5 recovered
+    return True
+
+
 def e1c_units_any_metric():
     """E1b for any metric. With g' = Omega^2 g and Omega constant: (i) g'^-1 = Omega^-2 g^-1 for every
     invertible symmetric 4x4 matrix (checked on a general one, ten independent entries); (ii) derivatives
@@ -191,7 +209,7 @@ def e6_bound_clock_reads_total_mass():
     return True
 
 
-ALL = [e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+ALL = [e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":

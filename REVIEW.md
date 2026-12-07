@@ -43,7 +43,7 @@ Scope: README.md, BRIDGES.md, PLAN.md, TRANSLATION.md and every proposition in `
 - H10 widened in mass (R10 updated). The sign of the residual Λ depends on the mass of the scalar as well as on the cutoff; TRANSLATION.md section 4 covers both as "the singular ends need physics".
 - Re-read TRANSLATION.md section 5 after E1b and the E2 correction: no row contradicts another.
 
-- E5 added (horizons). Its evaporation law is imported and is the crudest version (photons only). The number 3840π is only as good as that law; with greybody factors and more species the coefficient changes and the (M/m_Pl)⁴ scaling does not.
+- E5 added (horizons). Its evaporation law is imported and is the crudest version (photons only). The number 3840π is only as good as that law; with greybody factors and more species the coefficient changes and the (M/m_Pl)⁴ scaling does not. (Proved as E5b for any constant g; a mass-dependent g, as species open up, is not treated.)
 
 - R17: TRANSLATION.md said the traceless part of T_μν "is what the causal class responds to". That has no proposition behind it; in GR the Weyl curvature is sourced by the whole T_μν, non-locally. Replaced by what T3 proves: the traceless part is what a conformal matter sector can carry. Fixed.
 
