@@ -190,6 +190,25 @@ def e5c_lifetime_is_entropy_squared():
     return True
 
 
+def e7_gr_is_the_frozen_sector():
+    """E7. With masses m = a Lambda_QCD + b v (S2), the ratio of any two clocks drifts as
+    d ln(m_A/m_B) = (f_A - f_B) d ln(v/Lambda_QCD). (i) It vanishes for every pair exactly when v/Lambda_QCD is
+    frozen: that is the sector where GR's equivalence principle holds. (ii) The two ratios of F3,
+    v/M_Pl and Lambda_QCD/M_Pl, are invariant under change 2 (every mass times Omega), so freezing them is a
+    statement about objective quantities, not about units."""
+    a1, b1, a2, b2, L, v, Om, Mp = sp.symbols("a1 b1 a2 b2 Lambda v Omega M_Pl", positive=True)
+    t = sp.symbols("t", real=True)
+    x = sp.Function("x")(t)                                                    # x = v / Lambda_QCD
+    ratio = (a1 + b1 * x) / (a2 + b2 * x)                                      # m_A/m_B in units of Lambda_QCD
+    drift = sp.diff(sp.log(ratio), t)
+    fA, fB = b1 * x / (a1 + b1 * x), b2 * x / (a2 + b2 * x)
+    assert sp.simplify(drift - (fA - fB) * sp.diff(sp.log(x), t)) == 0        # S2, recovered
+    assert sp.simplify(drift.subs(sp.Derivative(x, t), 0)) == 0               # frozen ratio: no drift, any pair
+    for r in (v / Mp, L / Mp):
+        assert sp.simplify(r.subs({v: Om * v, L: Om * L, Mp: Om * Mp}, simultaneous=True) - r) == 0
+    return True
+
+
 def e1c_units_any_metric():
     """E1b for any metric. With g' = Omega^2 g and Omega constant: (i) g'^-1 = Omega^-2 g^-1 for every
     invertible symmetric 4x4 matrix (checked on a general one, ten independent entries); (ii) derivatives
@@ -227,7 +246,7 @@ def e6_bound_clock_reads_total_mass():
     return True
 
 
-ALL = [e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
+ALL = [e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering]
 
 if __name__ == "__main__":
