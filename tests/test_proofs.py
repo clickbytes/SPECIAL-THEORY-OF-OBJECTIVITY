@@ -149,3 +149,9 @@ def test_cutoff_dependence_is_bounded():
     r120 = selfconsistency.h11_root_ln(120, 0.95)
     r240 = selfconsistency.h11_root_ln(240, 0.95)
     assert 0.98 < edge < 0.99 and r120 < r240 < edge             # rises with the cutoff, stays below the edge
+
+
+def test_quartic_potential_same_pattern():
+    low = selfconsistency.h10_quartic_root(10, -2.0, -1.5)
+    high = selfconsistency.h10_quartic_root(120, 0.96, 0.98)
+    assert -1.95 < low < -1.6 and 0.96 < high < 0.98

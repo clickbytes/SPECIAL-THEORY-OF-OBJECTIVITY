@@ -338,18 +338,22 @@ ALL.append(h9_kination_self_consistent)
 _H10_RHO_NUM = 1e10
 
 
-def _h10_half(L, direction, phi0, phidot0, m=1.0):
+def _h10_half(L, direction, phi0, phidot0, m=1.0, quartic=None):
     from scipy.integrate import solve_ivp
-    D = 3.0 - 0.5 * phidot0 ** 2 - 0.5 * m * m * phi0 ** 2 - L
+    if quartic is None:
+        V, Vp = (lambda p: 0.5 * m * m * p * p), (lambda p: m * m * p)
+    else:
+        V, Vp = (lambda p: quartic * p ** 4 / 4), (lambda p: quartic * p ** 3)
+    D = 3.0 - 0.5 * phidot0 ** 2 - V(phi0) - L
     def rhs(t, y):
         a, ad, ph, pd, A, J = y
-        V = 0.5 * m * m * ph * ph
+        v_ = V(ph)
         rd, K = D / a ** 3, 0.5 * pd * pd
-        return [ad, -a * (rd + K + V + 3 * (K - V)) / 6 + a * L / 3, pd, -3 * ad / a * pd - m * m * ph,
-                a ** 3, (-rd + pd * pd - 4 * V) * a ** 3]
+        return [ad, -a * (rd + K + v_ + 3 * (K - v_)) / 6 + a * L / 3, pd, -3 * ad / a * pd - Vp(ph),
+                a ** 3, (-rd + pd * pd - 4 * v_) * a ** 3]
     def ev(t, y):
         a, ad, ph, pd, A, J = y
-        return math.log(D / a ** 3 + 0.5 * pd * pd + 0.5 * m * m * ph * ph) - math.log(_H10_RHO_NUM)
+        return math.log(D / a ** 3 + 0.5 * pd * pd + V(ph)) - math.log(_H10_RHO_NUM)
     ev.terminal = True
     s = solve_ivp(rhs, [0, direction * 200], [1, 0, phi0, phidot0, 0, 0], events=ev, rtol=1e-10, atol=1e-14,
                   method="LSODA")
@@ -397,3 +401,13 @@ def h11_root_ln(ln_ratio_decades, upper, phi0=0.3, phidot0=0.05):
         dN = (ln_ratio_decades * math.log(10) - math.log(_H10_RHO_NUM)) / 6
         return (f[1] + b[1] + (f[2] + b[2]) * dN) / (f[0] + b[0]) / 4 - L
     return brentq(mis, 0.8, upper, xtol=1e-8)
+
+
+def h10_quartic_root(decades, lo, hi, lam=1.0, phidot0=0.05):
+    """H10 with V = lam phi^4 / 4, phi0 chosen so that V(phi0) = 0.045 as in the quadratic case."""
+    phi0 = (4 * 0.045 / lam) ** 0.25
+    def mis(L):
+        f, b = _h10_half(L, 1, phi0, phidot0, quartic=lam), _h10_half(L, -1, phi0, phidot0, quartic=lam)
+        dN = (decades * math.log(10) - math.log(_H10_RHO_NUM)) / 6
+        return (f[1] + b[1] + (f[2] + b[2]) * dN) / (f[0] + b[0]) / 4 - L
+    return brentq(mis, lo, hi, xtol=1e-6)
