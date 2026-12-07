@@ -35,3 +35,30 @@ def test_foundation_standard_model():
 def test_two_conditions_predict_nothing():
     kappa, y_N, det, cond = desert.d4_two_conditions_two_couplings()
     assert abs(kappa - 0.3046) < 5e-4 and abs(y_N - 0.5713) < 5e-4 and det != 0
+
+
+import core_numbers as cn  # noqa: E402
+
+
+def test_dd_table1_gate():
+    assert cn.n1_gate_table1() < 0.02
+    assert cn.n1_mapping()
+
+
+def test_microscope_bound():
+    D, dq = cn.n2_bound_on_Dq()
+    assert 2.0e-12 < D < 3.0e-12 and 2.5e-3 < dq < 3.2e-3
+    earth, sun = cn.n3_spatial()
+    assert earth < 2e-21 and sun < 3e-20
+
+
+def test_epochs_order():
+    b = {name: val for name, _, val in cn.n5_epochs()}
+    quasar = b["quasar H2 absorption, z = 2.0-4.2 (3 sigma)"]
+    cmb = b["CMB + BAO, recombination z ~ 1100 (m_e alone varied)"]
+    assert cmb / quasar > 3000          # a recombination-era shift must switch off by z ~ 4
+
+
+def test_tuning_price():
+    g, c = cn.n4_tuning(0.02, 1.0)
+    assert g < 2e-10 and c < 1e-7

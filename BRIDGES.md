@@ -26,7 +26,29 @@ Marks: **[abstract]** the arXiv abstract page was read by an agent on 2026-12-07
 
 **(e) Rows 3 and 4 are bridges by analogy only.** B4 and B5 are true, but nothing proved here links the vanishing Hamiltonian of row 3 or the order invariants of row 4 to the trace T. O2 ("duration is accumulated scale breaking") is the statement that would link them, and it is unproved beyond dust.
 
-## 3. Standing of each proposition after the bridges
+## 3. Bridge 2: numbers for the core (done 2026-12-07)
+
+Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Ground: Damour and Donoghue 2010, arXiv:1007.2792, Phys. Rev. D 82, 084033, **read in full** (the arXiv PDF, text extracted on 2026-12-07; their equations 13, 64, 71 to 76, 86, 89, 90, 112 and Table 1 are used as printed).
+
+- **N1, the mapping (proved).** The two-origin model of S2 is the dilaton framework with α held fixed (d_e = 0) and every fermion mass following the Higgs value (d_me = d_m̂ = d_δm = d_h). Then α_A = d_g + (d_h − d_g)(Q_m̂ + Q_δm + Q_me)_A: our f_A − f_B is their charge difference. Gate: their Table 1 is reproduced to 0.2 % for seven elements. Using the full charges (eqs. 73 to 75) the Ti−Pt difference is −2.83 × 10⁻³ (their simplified eq. 87 gives 3.33 × 10⁻³ in magnitude).
+- **N2 (computed).** MICROSCOPE's η(Ti, Pt) = [−1.5 ± 2.3 ± 1.5] × 10⁻¹⁵ (Touboul et al. 2022, arXiv:2209.15487 **[abstract]**), at |central| + 2σ, gives |d ln(v/Λ)/dU| < 2.5 × 10⁻¹² (by DD eq. 112 this is the rate at which the ratio of the two scales may follow the Newtonian potential).
+- **N3 (computed).** Between the Earth's surface and infinity v/Λ differs by less than 1.7 × 10⁻²¹; in the Sun's field at 1 au by less than 2.4 × 10⁻²⁰.
+- **N4 (computed, conditional).** If ln(v/Λ) moved by 0.02 since recombination (the size C-0011 of mass-confusion quotes) while the field moved by Δφ = 1 (reduced Planck units), the universal coupling must satisfy |d_g*| < 1.2 × 10⁻¹⁰: d_g must cancel −0.093 (d_h − d_g) to 7 × 10⁻⁸. For Δφ = 0.1, to 7 × 10⁻¹⁰.
+- **N5 (computed).** One table of what each kind of measurement allows for ln(v/Λ), using d ln(m_e/m_p) = 0.952 d ln(v/Λ) (the proton's quark-mass fraction 0.048, DD eq. 64):
+
+| Measurement | Bound on the shift of ln(v/Λ) | Source **[abstract]** |
+|---|---|---|
+| free fall, Ti−Pt | < 2.5 × 10⁻¹² per unit potential | Touboul et al. 2022 |
+| Yb⁺ against Cs clocks, coupling to potential | < 1.0 × 10⁻⁶ per unit potential | Lange et al. 2021, arXiv:2010.06620, PRL 126, 011102 |
+| Yb⁺ against Cs clocks, drift today | < 8.4 × 10⁻¹⁷ per year | same |
+| H₂ absorption in quasars, z = 2.0 to 4.2 | < 5.3 × 10⁻⁶ in total (3σ) | Ubachs et al. 2016, arXiv:1511.04476, Rev. Mod. Phys. 88, 021003 |
+| CMB with BAO, z ≈ 1100 | < 1.9 × 10⁻² in total (m_e alone varied, central +0.0039 ± 0.0074) | Hart and Chluba 2018, arXiv:1705.03925, MNRAS |
+
+**What bridge 2 decides.** The free-fall bound is five to six orders stronger than the clocks on the same coupling, as DD foresaw for α. A shift of v/Λ of a few percent at recombination is not excluded by the CMB with BAO at 2σ, but it must fall by a factor of more than 3,000 by z ≈ 4 (quasars), and the field that carries it must have a universal coupling tuned to zero to about one part in 10⁷ or better (N4). The core of the theory (O6) thus has its refutable form: **any non-universal breaking of scale today is below 2.5 × 10⁻¹² per unit potential; a cosmological one needs a switch-off and a tuning, both stated as numbers.** Novelty: *known* mechanism (DD; Uzan); the table and the tuning number for the recombination electron are this repository's arithmetic, not searched for as prior art.
+
+**Caveats.** (i) In DD's framework a change of v with a fixed high-scale QCD coupling also changes Λ through the heavy-quark thresholds; the model here treats v and Λ as independent and so bounds the combination that moves relative to Λ. (ii) The CMB row varies m_e alone; in the two-origin model the proton moves by 4.8 % of the shift as well, which is neglected there. (iii) All bounds except DD are from abstracts.
+
+## 4. Standing of each proposition after the bridges
 
 | Proposition | Novelty |
 |---|---|
@@ -36,5 +58,6 @@ Marks: **[abstract]** the arXiv abstract page was read by an agent on 2026-12-07
 | T4 | known (sequestering), conditional on a premise not derived |
 | D3 | reproduces SEED's row E1 |
 | D4 | a remark; no search made |
+| N1 | known (DD), re-derived as a mapping; N2 to N5 arithmetic on published bounds |
 
 Nothing in this repository is marked *new*.
