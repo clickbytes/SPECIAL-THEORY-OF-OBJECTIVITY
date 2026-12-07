@@ -77,7 +77,11 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 
 [`proofs/synthesis.py`](proofs/synthesis.py). Matter in Kaloper and Padilla's action couples to λ²g; every physical mass is λm (G1). λ therefore carries no composition-dependent charge and no equivalence-principle signal (G2). Of the two ratios that F3 found fixed, sequestering turns the overall one into a quantity set by the history and leaves v/Λ_QCD alone (G3). The selection rule is thus met in the half that observation cannot reach and left open in the half that N2 bounds to 2.5 × 10⁻¹² per unit potential. What remains for the theory to supply is a dynamics of v/Λ_QCD, already priced by N4.
 
-## 8. Standing of each proposition after the bridges
+## 8. Self-consistent histories (2026-12-07, ours)
+
+[`proofs/selfconsistency.py`](proofs/selfconsistency.py). Under sequestering the residual Λ is the average of the history it shapes. For dust: flat space gives x = |Λ|/(κ⟨ρ⟩/4) = 2 for every Λ (H1, exact), so no flat history closes on itself; a closed cycloid with Λ = 0 gives x = 0 (H2); in between, closed space with Λ < 0 reaches x = 1 at a unique point, u* = (|Λ|/3)/(k/a²_max) = 0.938 (H3). Kaloper and Padilla mention a "spatially closed" universe as one possibility; that the simplest history *requires* it, with this ratio, is ours and not searched for.
+
+## 9. Standing of each proposition after the bridges
 
 | Proposition | Novelty |
 |---|---|
@@ -91,6 +95,7 @@ Propositions N1 to N5, [`proofs/core_numbers.py`](proofs/core_numbers.py). Groun
 | A1 to A3 | known (trace anomaly; interaction measure), re-derived at one loop |
 | C1, C2 | known (Kaloper and Padilla), re-derived |
 | C3, C4 | ours; no literature search yet |
+| H1 to H3 | ours; no literature search yet |
 | G1, G2 | follow directly from Kaloper and Padilla's coupling; G3 (the counting against F3) is ours |
 | F1 to F3 | known (Moser; absolute structures; dimensional analysis); the reading of D3-008 as a statement about absolute structure is ours |
 

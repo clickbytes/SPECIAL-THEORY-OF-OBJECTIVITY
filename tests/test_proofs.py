@@ -12,11 +12,12 @@ import closure  # noqa: E402
 import desert  # noqa: E402
 import duration  # noqa: E402
 import scale  # noqa: E402
+import selfconsistency  # noqa: E402
 import synthesis  # noqa: E402
 import trace  # noqa: E402
 
 
-@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL + synthesis.ALL, ids=lambda f: f.__name__)
+@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL + synthesis.ALL + selfconsistency.ALL, ids=lambda f: f.__name__)
 def test_symbolic(prop):
     assert prop()
 
@@ -73,3 +74,10 @@ def test_closure_order_of_magnitude():
     t0, I, r = closure.c4_order_of_magnitude()
     assert abs(t0 - 0.951) < 0.002          # the age of flat Lambda-CDM in units of 1/H0
     assert 0.3 < r < 0.5                     # |Lambda_res| / Lambda_obs, history so far
+
+
+def test_selfconsistent_history_is_closed():
+    assert selfconsistency.h2_cycloid() < 1e-6                     # closed, Lambda -> 0: x -> 0
+    assert abs(selfconsistency.x_of_u(1e3) - 2) < 0.01              # curvature negligible: flat value 2
+    u = selfconsistency.h3_selfconsistent_u()
+    assert abs(u - 0.938) < 0.002
