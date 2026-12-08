@@ -1,6 +1,8 @@
 name: document
 
-# Builds the theory (the chapters of docs/) as one document, PDF, HTML and Markdown, after the proofs pass:
+# Builds the theory (the chapters of docs/) as one document, PDF, HTML and Markdown, after the proofs pass.
+# The figures are drawn again from the proofs first (tools/figures.py). Mathematics is LaTeX in the PDF and
+# MathML in the HTML.
 # - every push, to any branch, and every pull request keep the files as a workflow artifact (a preview);
 # - a push to main replaces the assets of the rolling pre-release "document-latest" and the GitHub Pages site
 #   https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/;
@@ -48,17 +50,26 @@ jobs:
           sudo apt-get install -y -q --no-install-recommends poppler-utils pandoc texlive-xetex texlive-latex-recommended \
             texlive-latex-extra texlive-plain-generic texlive-fonts-recommended lmodern fonts-dejavu fonts-noto-core fonts-noto-mono
 
-      - name: Assemble the Markdown
-        run: python tools/build_document.py --sha "$GITHUB_SHA" --tests "${{ steps.tests.outputs.passed }}"
+      - name: Figures (drawn from the proofs)
+        run: python tools/figures.py
+
+      - name: Assemble the Markdown (figures as SVG for HTML, PDF for LaTeX, GitHub URLs for the released file)
+        run: |
+          for images in svg pdf url; do
+            out=build/objectivity-$images.md
+            if [ "$images" = url ]; then out=build/objectivity.md; fi
+            python tools/build_document.py --sha "$GITHUB_SHA" --tests "${{ steps.tests.outputs.passed }}" --images "$images" --out "$out"
+          done
 
       - name: HTML
         run: |
-          pandoc build/objectivity.md -o build/objectivity.html --standalone --toc --toc-depth=2 \
-            --embed-resources --css tools/document.css --metadata pagetitle="Objectivity"
+          pandoc build/objectivity-svg.md -o build/objectivity.html --standalone --toc --toc-depth=2 --mathml \
+            --embed-resources --css tools/document.css --include-before-body tools/html-before.html \
+            --metadata pagetitle="Objectivity"
 
       - name: PDF
         run: |
-          pandoc build/objectivity.md -o build/objectivity.tex --standalone --toc --toc-depth=2 \
+          pandoc build/objectivity-pdf.md -o build/objectivity.tex --standalone --toc --toc-depth=2 \
             -V documentclass=article -V fontsize=10pt -V geometry:margin=2cm \
             -V mainfont="DejaVu Serif" -V sansfont="DejaVu Sans" -V monofont="DejaVu Sans Mono" \
             -V colorlinks=true -V linkcolor=blue -V urlcolor=blue -V toccolor=black \

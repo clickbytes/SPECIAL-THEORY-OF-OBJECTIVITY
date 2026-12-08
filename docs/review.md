@@ -132,6 +132,13 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - New check: every relative link in the README and in `docs/` resolves.
 - Publishing: the document is built on every push to any branch and on pull requests, kept as a workflow artifact with a summary; `main` and `v*` tags publish as before. A local pre-push hook (`tools/hooks/pre-push`) runs the proofs and the assembly before a push, which would have stopped R26 at the source.
 
+## Round 13 (2026-12-08): figures, equations, the HTML
+
+- Four figures are drawn from the proofs by `tools/figures.py` (the translation as a graph; H10 and H11 for three potentials; O6 against observation; the propositions by kind). Every plotted number is computed by `proofs/`, none typed in. The exponential potential's residual rises steeply between 10¹⁴⁰ and 10¹⁷⁰; checked on a finer grid, it is in the data. The figure's caption says so.
+- The key relations are now LaTeX equations in the summary (P1, E6, S2, S3, C5, E5c, H11, H12). They are typeset by LaTeX in the PDF and as MathML in the HTML.
+- The HTML follows the PDF's look: a serif text, booktabs-like tables, figures with captions, a fixed table of contents on wide screens, a top bar with the other formats, and light and dark modes.
+- The README gained two tables: Einstein ↔ objectivity at a glance, and what is not translated yet. The latter separates what stops, what is open, and what has not been examined (gravitational waves, rotating or charged holes, cosmological perturbations).
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
