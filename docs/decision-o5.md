@@ -37,7 +37,7 @@ Caveats, not yet resolved here:
 - CMB alone (Planck PR4 likelihoods) pulls the other way, 10³ Ω_K = −8.7 (+6.2/−5.6) [search summary, not read].
 - DESI DR2 Results IV (arXiv:2607.27410, abstract only) gives 2.7σ (DESI + CMB) and 3.2σ (with SNe) for w₀w_a; its Ω_K was not read.
 
-So, corrected: **the curvature pull against the global form exists only if the dark energy is a constant.** With the dark energy free, as the global form requires, closed space is not disfavoured and the w(z) data lean toward the transient. DESI DR2 does not refute the global form. The fork remains the author's. These numbers change neither column's proofs. The question of whether the transient can be a vacuum that steps down is worked in [discharge-plan.md](discharge-plan.md).
+So, corrected: **the curvature pull against the global form exists only if the dark energy is a constant.** With the dark energy free, as the global form requires, closed space is not disfavoured and the w(z) data lean toward the transient. DESI DR2 does not refute the global form. The fork remains the author's. These numbers change neither column's proofs. The question of whether the transient can be a vacuum that steps down is worked in [discharge-plan.md](discharge-plan.md): a discharge changes the flux that ΔΛ is made of, so it belongs to the local form, and a late step fits the data half as well as CPL.
 
 ## Recommendation (Claude's, not the author's)
 
