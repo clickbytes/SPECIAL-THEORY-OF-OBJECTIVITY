@@ -181,6 +181,11 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - The graph draws what the documents already say; no new claim. Choice to flag: O4 is drawn on a separate branch, because nothing here derives it from the selection rule. The edge O2 → O5 is the use of C3. O1 and O3 are shown feeding O6 as S1 to S4 use them.
 
+## Round 22 (2026-12-08, evening): B1 and B4
+
+- B1, expected: F2 is motivated, not implied. Held (L14). Wording fixed once before commit: the Standard Model value cited is D3's 1.3·10⁻⁴ at the point where λ = 0, not the 1.7·10⁻⁴ at the measured top mass.
+- B4 is a proposal text in plan.md. Nothing was written in the DESSERT repository, whose rules are its own.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
