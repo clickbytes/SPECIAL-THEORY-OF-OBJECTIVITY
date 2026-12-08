@@ -30,6 +30,7 @@ Reading levels, as in [bridges.md](bridges.md). **[full]** the full text was rea
 | DESI DR2 BAO distances | arXiv:2503.14738 Table IV (model summary of the page, checked by the D_V identity and by reproducing the published flat-ΛCDM fit) | run |
 | Planck 2018 distance priors | Chen, Huang, Wang, arXiv:1808.05724 Table 1 (verbatim HTML) | run |
 | Planck 2018 plik-lite and low-ℓ TT bins | heatherprince/planck-lite-py (data from the Planck Legacy Archive) with CAMB 2.0.5 | run (D3f) |
+| Planck 2018 low-ℓ TT, low-ℓ EE, plik-lite, lensing | Cobaya 3.6.2 native likelihoods, data from CobayaSampler/planck_native_data, with CAMB | run (D3i) |
 | Pantheon+ | PantheonPlusSH0ES/DataRelease, STAT+SYS covariance | run |
 | DES-SN5YR Dovekie | des-science/DES-SN5YR, `4_DISTANCES_COVMAT` | run |
 | Union3 (UNITY1.5) | rubind/union3_release, compressed 22-node file | run |
