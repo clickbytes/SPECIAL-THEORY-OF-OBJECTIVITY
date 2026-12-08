@@ -114,6 +114,7 @@ The magnitude stays tiny: with H8's argument, |Λ_res|/Λ_obs < 0.884 × 0.0031 
 | The Newtonian corner of objectivity: absolute time with composition-dependent fall (L4) | the free-fall side is the known equivalence-principle signal of varying constants (Damour–Donoghue); placing it on the cube is ours | known physics, new placement |
 | Time carried as count × Compton time (L5) | P1 restated | restatement |
 | The desert as the edge QFT → quantum gravity, the coordinate μ missing from the cube (L6) | ours; the flow is SEED's, the meter DESSERT's | arithmetic and limits; the reading is ours |
+| Who fills the edge: F1 met by a boson, F2 by none of the residents studied (L7) | DESSERT P3, P4, P9, P10; SMASH is Ballesteros, Redondo, Ringwald and Tamarit | DESSERT's result, reproduced here with SEED's flow; not ours |
 
 ## 9. Standing of each proposition after the bridges
 

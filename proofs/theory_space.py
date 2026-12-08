@@ -151,6 +151,45 @@ def l6_the_desert_is_an_edge_not_a_corner():
     return efolds
 
 
+def _desert_run(m_t, m_rho, jump):
+    import os
+    import sys
+    here = os.path.dirname(os.path.abspath(__file__))
+    sys.path.insert(0, os.path.join(here, "..", "archive", "handover", "seed_lambda"))
+    import seed_lambda as SL
+    o = SL.decode(SL.Inputs(m_t=m_t, M_S=m_rho, kappa=0.0, vev_jump=jump))
+    return float(o["state"][4]), float(o["beta_lambda"])
+
+
+def _f1_jump(m_t, m_rho):
+    """The tree-level jump delta in lambda at m_rho that makes lambda(M_Pl) = 0 (secant; lambda(M_Pl) is nearly
+    linear in delta)."""
+    a, b = 0.010, 0.013
+    fa, fb = _desert_run(m_t, m_rho, a)[0], _desert_run(m_t, m_rho, b)[0]
+    for _ in range(4):
+        a, fa, b = b, fb, b - fb * (b - a) / (fb - fa)
+        fb = _desert_run(m_t, m_rho, b)[0]
+    return b, _desert_run(m_t, m_rho, b)[1]
+
+
+def l7_what_fills_the_edge():
+    """L7. What can fill the desert edge, DESSERT's P10 reproduced with SEED's flow (2026-12-08; expected before the
+    run: delta 0.011 to 0.012, rising with m_rho; beta_lambda at the F1 point near +7e-5 and independent of m_rho).
+    A boson with a vacuum value at m_rho (a SMASH-like threshold, a jump delta in lambda) meets F1 for
+    delta = 0.0112 at m_rho = 1e8 GeV to 0.0116 at the instability scale 4e10 GeV (m_t = 172.60 GeV, P7 row A).
+    At every such point beta_lambda(M_Pl) = +6.95e-5, against +16.7e-5 in the Standard Model: F2 is missed by the
+    same amount whatever the mass, so F2 fixes no mass. Result: on the edge QFT -> quantum gravity, the first half
+    of O4 (F1) can be met by a boson anywhere from 1e8 GeV to Lambda_I; the second half (F2) by none of the single
+    residents studied (DESSERT P9, P10)."""
+    _, beta_sm = _desert_run(172.60, 1e40, 0.0)
+    assert abs(beta_sm - 16.7e-5) < 0.1e-5
+    low, b_low = _f1_jump(172.60, 1e8)
+    high, b_high = _f1_jump(172.60, 4e10)
+    assert 0.0112 <= low < high <= 0.0117, (low, high)
+    assert abs(b_low - 6.95e-5) < 0.1e-5 and abs(b_high - b_low) < 1e-7
+    return low, high, b_low
+
+
 # The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
 # "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
 CORNERS = {
@@ -182,4 +221,5 @@ def corners_are_consistent():
 
 
 ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repairs_it, l4_sourced_by_gravity,
-       l5_time_is_carried_as_count_times_compton_time, l6_the_desert_is_an_edge_not_a_corner, corners_are_consistent]
+       l5_time_is_carried_as_count_times_compton_time, l6_the_desert_is_an_edge_not_a_corner, l7_what_fills_the_edge,
+       corners_are_consistent]

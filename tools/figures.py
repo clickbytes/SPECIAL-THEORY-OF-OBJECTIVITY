@@ -330,7 +330,7 @@ def theory_space_limits(out):
     _save(fig, out, "theory-space-limits")
 
 
-def _lambda_flow(m_t, steps=800):
+def _lambda_flow(m_t, steps=800, m_rho=None, jump=0.0):
     """lambda(mu) from M_t to M_Pl with SEED's three-loop Standard Model flow (archive/handover/seed_lambda), the same
     integrator as its decode(), recording every step."""
     sys.path.insert(0, os.path.join(ROOT, "archive", "handover", "seed_lambda"))
@@ -342,7 +342,12 @@ def _lambda_flow(m_t, steps=800):
     tS = tN = 2 * math.log(1e40)
     h = (t1 - t0) / steps
     t, mus, lams = t0, [inp.m_t], [z[4]]
+    jumped = m_rho is None
     for _ in range(steps):
+        if not jumped and t >= 2 * math.log(m_rho):
+            z[4] += jump
+            jumped = True
+            mus.append(math.exp(t / 2)), lams.append(z[4])
         k1 = SL.beta_full(z, t, tS, tN)
         k2 = SL.beta_full(z + h / 2 * k1, t + h / 2, tS, tN)
         k3 = SL.beta_full(z + h / 2 * k2, t + h / 2, tS, tN)
@@ -363,6 +368,14 @@ def theory_space_flow(out):
                             (SERIES[2], 170.97, "m_t = 170.97 GeV: λ(M_Pl) = 0, the foundation F1 (D3)")]:
         mus, lams, mpl = _lambda_flow(m_t)
         ax.plot(mus, lams, color=color, label=lab)
+    import theory_space as TS
+    delta, beta_f1 = TS._f1_jump(172.57, 1e9)
+    mus, lams, _ = _lambda_flow(172.57, m_rho=1e9, jump=delta)
+    ax.plot(mus, lams, color=SERIES[1], lw=1.6, ls=(0, (5, 2)),
+            label="measured top + a boson with a vacuum value at 10⁹ GeV, jump %.4f:\nF1 met, β_λ(M_Pl) = +%.1f·10⁻⁵ ≠ 0, F2 missed (L7, DESSERT P10)"
+            % (delta, beta_f1 * 1e5))
+    ax.axvspan(1e8, 4e10, ymin=0.0, ymax=0.2, color=SERIES[1], alpha=0.10, lw=0)
+    ax.text(2e9, -0.019, "jump window: 10⁸ GeV to Λ_I = 4·10¹⁰ GeV", fontsize=6.8, color=INK, ha="center", va="center")
     ax.axhspan(-0.0019, 0.0019, xmin=0.93, xmax=1.0, color=STATUS["postulate"], alpha=0.25, lw=0)
     ax.annotate("DESSERT's budget for an empty\ndesert at M_Pl: |D| < 0.0019", xy=(mpl, 0.0019), xytext=(1e16, 0.03),
                 fontsize=7.4, color=INK, ha="center", arrowprops=dict(arrowstyle="-", color=INK2, lw=0.8))
@@ -371,10 +384,10 @@ def theory_space_flow(out):
         ax.text(x, 0.158, lab, fontsize=8, color=INK2, ha="center", va="bottom")
     ax.annotate("", xy=(246.22, 0.05), xytext=(0.2, 0.05), arrowprops=dict(arrowstyle="<|-|>", color=SERIES[1], lw=1.4))
     ax.text(7.0, 0.054, "O6: the ratio v/Λ_QCD,\nobjectivity's axis ε", fontsize=7.4, color=INK, ha="center", va="bottom")
-    ax.annotate("", xy=(mpl, -0.032), xytext=(246.22, -0.032), arrowprops=dict(arrowstyle="<|-|>", color=SERIES[1], lw=1.4))
-    ax.text(3e10, -0.030, "the desert: 16.7 decades (L6), the edge QFT → quantum gravity; SEED runs it, DESSERT meters it",
+    ax.annotate("", xy=(mpl, -0.0365), xytext=(246.22, -0.0365), arrowprops=dict(arrowstyle="<|-|>", color=SERIES[1], lw=1.4))
+    ax.text(3e10, -0.0345, "the desert: 16.7 decades (L6), the edge QFT → quantum gravity; SEED runs it, DESSERT meters it",
             fontsize=7.4, color=INK, ha="center", va="bottom")
-    ax.set_xlim(0.08, 1e20), ax.set_ylim(-0.04, 0.172)
+    ax.set_xlim(0.08, 1e20), ax.set_ylim(-0.042, 0.172)
     ax.set_xlabel("renormalisation scale μ (GeV): change 5, the coordinate missing from the cube")
     ax.set_ylabel("Higgs self-coupling λ(μ)")
     ax.legend(loc="upper right", frameon=False, fontsize=7.6, bbox_to_anchor=(1.0, 0.9))
