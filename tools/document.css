@@ -39,7 +39,9 @@ tbody tr:nth-child(even) { background: var(--wash); }
 figure { margin: 2rem 0; text-align: center; }
 figure img { max-width: 100%; height: auto; }
 figcaption { font-size: .88rem; color: var(--ink2); text-align: left; margin-top: .5rem; line-height: 1.45; }
-figcaption::before { content: "Figure. "; font-weight: 600; color: var(--ink); }
+body { counter-reset: figure; }
+figure { counter-increment: figure; }
+figcaption::before { content: "Figure " counter(figure) ". "; font-weight: 600; color: var(--ink); }
 math { font-family: "Latin Modern Math", "STIX Two Math", "Cambria Math", math; font-size: 1.08em; }
 math[display="block"] { margin: 1rem 0; overflow-x: auto; overflow-y: hidden; }
 /* Top bar with the other formats. */

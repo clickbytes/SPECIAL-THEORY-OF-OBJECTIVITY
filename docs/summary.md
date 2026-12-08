@@ -41,7 +41,7 @@ $$N_{\text{ticks}} \;=\; \frac{S^2}{64\pi^2 g}$$
 
 At a singular end only a bound is objective (H11); an effective bounce turns the cutoff into physics (H12):
 
-$$\Lambda_{\text{res}}(\rho_{\text{cut}}) \;<\; \Lambda_{\text{edge}}, \qquad H^2 = \frac{\rho}{3}\Bigl(1 - \frac{\rho}{\rho_c}\Bigr) \;\Rightarrow\; \rho_{\text{cut}} = 4\rho_c$$
+$$\Lambda_{\text{res}}(\rho_{\text{cut}}) \;<\; \Lambda_{\text{edge}}, \qquad H^2 = \frac{\rho}{3}\left(1 - \frac{\rho}{\rho_c}\right) \;\Rightarrow\; \rho_{\text{cut}} = 4\rho_c$$
 
 ## Where the theory is silent
 
