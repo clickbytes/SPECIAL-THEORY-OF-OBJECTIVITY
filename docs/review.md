@@ -166,6 +166,12 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - Expected before computing: free fall beats clocks by about three orders. Result: 4·10⁵ (five and a half orders), from N5's own numbers (L9). The expectation was too small; nothing else changes.
 - Scope kept explicit: the result is for a field sourced by gravity; a free field is not bounded this way.
 
+## Round 19 (2026-12-08, evening): B3 and B2, the desert edge with two residents
+
+- B3, expected before computing: no λ_s lets a single resident meet F2. Held: β_λ(M_Pl) at the F1 point is +7.1, +7.4, +8.7·10⁻⁵ for λ_s = 0.01, 0.03, 0.1 (L10). The portal's own term makes the 0.1 value larger than DESSERT's +6.96·10⁻⁵, which has the jump alone.
+- B2, expected: both met, nothing predicted. Partly wrong: both are met, and the seesaw does turn the pair of conditions into a number, y_N = 0.27 ± 0.01 (M_N = 4.5·10¹³ GeV at 0.05 eV; L11). Kept as a conditional number: one neutrino, λ_s of order 0.1, one-loop thresholds, and M_N scales as 1/m_ν. **Finding R30:** my graph plan said the pair "may give one number"; it does, but only for these assumptions; not to be quoted without them.
+- Not done: a check of L11 against DESSERT's own pipeline (P2 gates); the proposal B4 should ask for that.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
