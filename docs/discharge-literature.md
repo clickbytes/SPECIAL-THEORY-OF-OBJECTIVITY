@@ -22,3 +22,14 @@ Reading levels, as in [bridges.md](bridges.md). **[full]** the full text was rea
 - H13 is known in idea (L7) and is not claimed.
 - The discharge of a held vacuum as the transient part of the global form of O5, with the numbers T^(1/3) ≈ 2.5 meV, B ≈ 555 and the consequence for the anisotropy of the transition, did not turn up in the searches of 2026-12-08 (four searches; not exhaustive).
 - Kaloper–Westphal's patchwork statement (L4, section 1) already contains the percolation difficulty in words. R3 only puts a number on it for a late, single step.
+
+## Data and code used for stage 3
+
+| What | Source | Read or run |
+|---|---|---|
+| DESI DR2 BAO distances | arXiv:2503.14738 Table IV (model summary of the page, checked by the D_V identity and by reproducing the published flat-ΛCDM fit) | run |
+| Planck 2018 distance priors | Chen, Huang, Wang, arXiv:1808.05724 Table 1 (verbatim HTML) | run |
+| Planck 2018 plik-lite and low-ℓ TT bins | heatherprince/planck-lite-py (data from the Planck Legacy Archive) with CAMB 2.0.5 | run (D3f) |
+| Pantheon+ | PantheonPlusSH0ES/DataRelease, STAT+SYS covariance | run |
+| DES-SN5YR Dovekie | des-science/DES-SN5YR, `4_DISTANCES_COVMAT` | run |
+| Union3 (UNITY1.5) | rubind/union3_release, compressed 22-node file | run |
