@@ -327,6 +327,59 @@ def l11_vev_singlet_plus_seesaw():
     return y1, mn1
 
 
+def l12_newtonian_limit_of_objectivity():
+    """L12. A2 of the graph plan (2026-12-08): the c -> infinity limit of a point particle whose mass follows the
+    potential, m = m0 (1 + s U / c^2) with s = f eps d the species' charge in the sense of L4, U = G M / r, moving in
+    the weak field d tau^2 = (1 - 2U/c^2) dt^2 - dx^2 / c^2. Expected before computing: clocks agree and free fall
+    differs, as in L4. Result: L = (1/2) m0 v^2 + (1 - s) m0 U + O(1/c^2), so the acceleration is
+    a = -(1 - s) G M / r^2: each species falls with its own gravitational coupling (1 - s), and the difference of two
+    species is (s_A - s_B) G M / r^2 = Delta_f eps d G M / r^2, the L4 result. The frequencies of the two species differ
+    by (s_A - s_B) U / c^2, which vanishes with c. Standard Newton-Cartan theory (one universal connection, the
+    equivalence principle) is the case s_A = s_B = 0: the correspondence limit E7. For s != 0 the limit is
+    Newton-Cartan with a connection per species, so the equivalence principle is broken at order c^0, not c^-2."""
+    c, Um, Mm, ss, x, xd, t = sp.symbols("c U m0 s x xdot t", positive=True)
+    Ur = sp.Function("U")(x)
+    mass = Mm * (1 + ss * Ur / c ** 2)
+    L = -mass * c ** 2 * sp.sqrt(1 - 2 * Ur / c ** 2 - xd ** 2 / c ** 2)
+    eps_ = sp.Symbol("e", positive=True)                     # e = 1/c^2 as the expansion parameter
+    Le = L.subs(c, 1 / sp.sqrt(eps_))
+    series = sp.series(sp.simplify(Le), eps_, 0, 1).removeO()
+    expected = -Mm / eps_ + Mm * xd ** 2 / 2 + Mm * (1 - ss) * Ur
+    assert sp.simplify(series - expected) == 0, sp.simplify(series - expected)
+    # Euler-Lagrange for the Newtonian Lagrangian, with U = GM/x
+    Gm, Mc = sp.symbols("G M_c", positive=True)
+    q = sp.Function("q")(t)
+    LN = Mm * sp.diff(q, t) ** 2 / 2 + Mm * (1 - ss) * Gm * Mc / q
+    eom = sp.diff(sp.diff(LN, sp.diff(q, t)), t) - sp.diff(LN, q)
+    acc = sp.solve(eom, sp.diff(q, t, 2))[0]
+    assert sp.simplify(acc + (1 - ss) * Gm * Mc / q ** 2) == 0
+    sA, sB = sp.symbols("s_A s_B", positive=True)
+    d_acc = sp.simplify(acc.subs(ss, sA) - acc.subs(ss, sB))
+    assert sp.simplify(d_acc - (sA - sB) * Gm * Mc / q ** 2) == 0
+    # frequencies: ratio of m c^2 for the two species -> 1 as c -> infinity
+    ratio = (1 + sA * Um / c ** 2) / (1 + sB * Um / c ** 2)
+    assert sp.limit(ratio, c, sp.oo) == 1
+    return True
+
+
+def l13_atom_interferometer_corner():
+    """L13. A3 of the graph plan (2026-12-08): what an atom interferometer says about the quantum Newtonian corner.
+    Input read on 2026-12-08 (arXiv:2005.11624 abstract page, via search): Asenbaum et al. 2020, 85Rb against 87Rb,
+    eta = (1.6 +- 1.8 stat +- 3.4 syst) e-12. Expected before computing: a bound about 1e3 weaker than MICROSCOPE.
+    Result: 8e5 weaker, and about as weak as the clock bound (1.0e-6 per unit U). Reason: two isotopes of one element
+    differ in Higgs-made fraction by only 4.6e-6 (MICROSCOPE's titanium against platinum: 2.8e-3), so the same
+    eta bounds d ln(v/Lambda)/dU only to 2.0e-6. The corner is worked out (L4, L12) but not competitive; a test there
+    would need two elements, not two isotopes. Not read: the full text; the 2-sigma combination here is ours."""
+    import core_numbers as C
+    dq = abs(C.q_higgs(85, 37) - C.q_higgs(87, 37))
+    eta = 1.6e-12 + 2 * (1.8e-12 ** 2 + 3.4e-12 ** 2) ** 0.5
+    bound = eta / dq
+    micro, _ = C.n2_bound_on_Dq()
+    assert abs(dq - 4.6e-6) < 0.1e-6 and abs(bound - 2.0e-6) < 0.1e-6
+    assert 7e5 < bound / micro < 9e5
+    return bound, bound / micro
+
+
 # The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
 # "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
 CORNERS = {
@@ -360,5 +413,6 @@ def corners_are_consistent():
 ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repairs_it, l4_sourced_by_gravity,
        l5_time_is_carried_as_count_times_compton_time, l6_the_desert_is_an_edge_not_a_corner, l7_what_fills_the_edge, l8_model_b_follows_from_the_trace_coupling,
        l9_free_fall_beats_clocks, l10_no_self_coupling_helps_f2,
-       l11_vev_singlet_plus_seesaw,
+       l11_vev_singlet_plus_seesaw, l12_newtonian_limit_of_objectivity,
+       l13_atom_interferometer_corner,
        corners_are_consistent]

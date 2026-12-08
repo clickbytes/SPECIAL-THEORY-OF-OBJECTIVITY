@@ -73,6 +73,12 @@ In Model B the two kinds of test are not equal. Free fall (MICROSCOPE) bounds th
 
 The result holds for a field sourced by gravity. A free field (Model A′) is not bounded this way, and there clocks can win. *Expected before computing:* free fall wins by about three orders. It wins by five and a half, so the expectation was too small.
 
+## 4c. The Newtonian corner, in detail
+
+The c → ∞ limit of a particle whose mass follows the potential gives the Lagrangian ½m₀v² + (1 − s)m₀U (L12): each species falls with its own gravitational coupling, and clocks of different matter agree. Standard Newton–Cartan theory has one connection for all matter and is the case s = 0, that is, the correspondence limit E7. For s ≠ 0 the limit is Newton–Cartan with a connection per species: the equivalence principle is broken at order c⁰.
+
+The quantum Newtonian corner (ħ, G, ε, without c) is probed by atom interferometers. They are not competitive in this theory (L13): the best 85Rb/87Rb result bounds the variation per unit potential at 2.0·10⁻⁶, 8·10⁵ times weaker than MICROSCOPE, because two isotopes differ in Higgs-made fraction by only 4.6·10⁻⁶. *Expected before computing:* about 10³ weaker. The expectation ignored how small the isotope difference is. A useful test there would need two different elements. Only the abstract of the interferometer paper was read.
+
 ## 5. Carrying time across the map
 
 A tick count N = mc²τ/ħ diverges as c → ∞ or ħ → 0, but N times the Compton time ħ/(mc²) stays τ in every corner (L5). So time can be carried across the whole map, as count times Compton time, with two exceptions. Light carries none: for m = 0 the product is 0 × ∞ (P3). And two kinds of matter disagree if ε ≠ 0 (S2, L4).
