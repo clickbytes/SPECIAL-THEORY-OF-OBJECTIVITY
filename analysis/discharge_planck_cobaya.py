@@ -18,6 +18,8 @@ _orig = camb.set_params
 
 
 def _patched(*a, **k):
+    if STEP.get("carrier") and "w" in k:                  # the step-down parameters (delta, z_s) travel as (w, wa)
+        STEP["on"] = (float(k.pop("w")), float(k.pop("wa")))
     p = _orig(*a, **k)
     if STEP["on"] is not None:
         d, zs = STEP["on"]
