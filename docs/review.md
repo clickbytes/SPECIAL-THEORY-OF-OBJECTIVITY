@@ -186,6 +186,10 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - B1, expected: F2 is motivated, not implied. Held (L14). Wording fixed once before commit: the Standard Model value cited is D3's 1.3·10⁻⁴ at the point where λ = 0, not the 1.7·10⁻⁴ at the measured top mass.
 - B4 is a proposal text in plan.md. Nothing was written in the DESSERT repository, whose rules are its own.
 
+## Round 23 (2026-12-08, night): III3, the coupling scale
+
+- Expected: M_* tied to M_Pl with a coupling of order one is allowed. Result: M_* > 9·10⁵ M_Pl (L15). **Finding R31:** the fold of the corners without gravity (L4) rests on a tie that needs α > 9·10⁵ or small charges; L8 had left the charges at one, a simplification. Stated in the chapter next to L8.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
