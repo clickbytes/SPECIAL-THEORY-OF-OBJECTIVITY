@@ -71,7 +71,9 @@ What of relativity, and of the physics around it, has no proved counterpart here
 
 Newton, special relativity, general relativity and quantum theory sit on the corners of a known cube with axes 1/c, G and ħ (Bronstein, Zelmanov, Okun). Objectivity is not a further corner. It is a fourth axis, ε: how strongly the ratio of scales v/Λ_QCD may vary. Every corner of the old cube has ε = 0.
 
-![The space of theories: the cGh cube (ε = 0) and objectivity's cube (ε ≠ 0), corners coloured by standing, the ladder Newton → SR → GR → objectivity, and the desert edge where SEED and DESSERT work](docs/figures/theory-space.svg)
+![The shape of the space of theories after L4, L6 and L7: the cGh cube with objectivity's layer built only on the face with gravity (twelve corners, not sixteen), the ladder Newton → SR → GR → objectivity, the edge from quantum field theory to quantum gravity drawn as the desert in the scale μ with what can fill it, and the region with both ħ and G where every open question lies](docs/figures/theory-space-shape.svg)
+
+**The shape.** In the form the bounds use (Model B), objectivity's axis grows only out of the face with gravity: the corners without G have no layer of their own. That makes twelve corners, not sixteen: a cube with a storey on its top face. One edge is not an edge at all. From quantum field theory to quantum gravity runs the desert, 16.7 decades of the scale μ. O6 sits at its foot and the foundation O4 at its head, where F1 can be reached and F2 cannot (L7). Every open question sits in the shaded region where ħ and G act together. The unfolded view with all sixteen corners (Model A′) is in the [chapter](docs/theory-space.md).
 
 How the new axis depends on the old ones is not fixed by the picture, so three dependency models were computed (L3, L4). An independent variation per unit length is **inconsistent**: as c → ∞ it gives an infinite force. The same variation per unit c⁻² is consistent, and then all sixteen corners are distinct. A variation sourced through gravity is consistent, and it is the form the bounds use (Model B). In it the corners without gravity **fold** onto ε = 0.
 

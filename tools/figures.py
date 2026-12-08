@@ -395,8 +395,85 @@ def theory_space_flow(out):
     _save(fig, out, "theory-space-flow")
 
 
+def _fold(k, gr, h, e):
+    """Model B's shape: the cGh cube, with objectivity's layer eps built only on the face G = 1."""
+    return 6.0 * k + 3.0 * h + 3.4 * e, 6.0 * gr + 2.4 * h + 5.0 * e
+
+
+def theory_space_shape(out):
+    import theory_space as TS
+    fig, ax = plt.subplots(figsize=(9.6, 7.6))
+    ax.set_aspect("equal"), ax.axis("off")
+    live = {k: v for k, v in TS.CORNERS.items() if v[1] != "folds"}
+    for a, b in itertools.combinations(live, 2):
+        diff = [i for i in range(4) if a[i] != b[i]]
+        if len(diff) == 1 and (a, b) not in [((1, 0, 1, 0), (1, 1, 1, 0))]:
+            (x0, y0), (x1, y1) = _fold(*a), _fold(*b)
+            dashed = diff[0] == 3
+            ax.plot([x0, x1], [y0, y1], color="#c8c8c8", lw=1.0, zorder=1, ls=(0, (3, 3)) if dashed else "-")
+    # the region nobody has a theory for: the corners with both hbar and G
+    poly = [_fold(1, 1, 1, 0), _fold(1, 1, 1, 1), _fold(0, 1, 1, 1), _fold(0, 1, 1, 0)]
+    ax.add_patch(plt.Polygon(poly, closed=True, facecolor=STATUS["open"], alpha=0.07, edgecolor="none", zorder=0))
+    # the ladder
+    ladder = [(0, 0, 0, 0), (1, 0, 0, 0), (1, 1, 0, 0), (1, 1, 0, 1)]
+    for a, b in zip(ladder, ladder[1:]):
+        (x0, y0), (x1, y1) = _fold(*a), _fold(*b)
+        ax.annotate("", xy=(x1, y1), xytext=(x0, y0), zorder=3,
+                    arrowprops=dict(arrowstyle="-|>", color=INK, lw=2.2, shrinkA=7, shrinkB=7))
+    # the desert: the edge QFT -> quantum gravity drawn as a ruler in log mu (L6, L7)
+    (x0, y0), (x1, y1) = _fold(1, 0, 1, 0), _fold(1, 1, 1, 0)
+    ax.plot([x0, x1], [y0, y1], color=SERIES[1], lw=5, alpha=0.55, zorder=2, solid_capstyle="round")
+    v, mpl = 246.22, 1.22e19
+    frac = lambda mu: math.log(mu / v) / math.log(mpl / v)
+    y8, yI = y0 + frac(1e8) * (y1 - y0), y0 + frac(4e10) * (y1 - y0)
+    ax.plot([x0, x0], [y8, yI], color=SERIES[1], lw=9, alpha=0.35, zorder=2, solid_capstyle="butt")
+    for mu, lab in [(1e3, "1 TeV"), (1e8, "10⁸ GeV"), (4e10, "Λ_I = 4·10¹⁰ GeV"), (1e16, "10¹⁶ GeV")]:
+        y = y0 + frac(mu) * (y1 - y0)
+        ax.plot([x0 - 0.15, x0 + 0.15], [y, y], color=INK2, lw=0.8, zorder=3)
+        ax.text(x0 + 0.3, y, lab, fontsize=6.6, color=INK2, ha="left", va="center")
+    ax.text(x0 + 3.1, (y8 + yI) / 2, "SMASH window:\nF1 met by a jump\nof 0.0112 to 0.0116", fontsize=6.8, color=INK,
+            ha="left", va="center")
+    ax.text(x0 + 3.1, y0 + 1.0, "singlet with a vacuum value:\nF1 met at any mass\n1 TeV to M_Pl", fontsize=6.8, color=INK,
+            ha="left", va="center")
+    ax.text(x0 + 0.3, y1 + 0.95, "O4 at M_Pl: F1 reachable (bosons), F2 missed by\nevery resident studied, +7·10⁻⁵ (L7)",
+            fontsize=7.0, color=INK, ha="left", va="bottom")
+    ax.text(x0 + 0.3, y0 - 0.75, "O6 below v: the ratio v/Λ_QCD\n(objectivity's ε, at the foot of μ)", fontsize=7.0,
+            color=INK, ha="left", va="top")
+    # the corners
+    places = {(0, 0, 0, 0): "below", (1, 0, 0, 0): "below", (0, 1, 0, 0): "left", (1, 1, 0, 0): "right",
+              (0, 0, 1, 0): "left", (1, 0, 1, 0): "below-right", (0, 1, 1, 0): "left", (1, 1, 1, 0): "left",
+              (0, 1, 0, 1): "left", (1, 1, 0, 1): "right", (0, 1, 1, 1): "above", (1, 1, 1, 1): "above"}
+    for key, (name, status) in live.items():
+        x, y = _fold(*key)
+        fill, edge, _ = CORNER_STYLE[status]
+        ax.scatter([x], [y], s=95, c=fill, edgecolors=edge, linewidths=1.8, zorder=4)
+        p = places[key]
+        dx, dy, ha, va = {"below": (0, -0.42, "center", "top"), "above": (0, 0.42, "center", "bottom"),
+                          "left": (-0.38, 0, "right", "center"), "right": (0.38, 0, "left", "center"),
+                          "below-right": (0.3, -0.38, "left", "top")}[p]
+        if key == (1, 0, 1, 0):
+            continue
+        ax.text(x + dx, y + dy, name, fontsize=7.6, ha=ha, va=va, color=INK, zorder=5,
+                weight="bold" if name == "objectivity" else "normal")
+    xq, yq = _fold(1, 0, 1, 0)
+    ax.text(xq - 0.38, yq, "quantum field theory", fontsize=7.6, ha="right", va="center", color=INK)
+    ox, oy = -6.6, 0.2
+    for (dx, dy), lab in [((1.8, 0), "1/c"), ((0, 1.8), "G"), ((1.0, 0.8), "ħ"), ((1.13, 1.66), "ε (only where G ≠ 0)")]:
+        ax.annotate("", xy=(ox + dx, oy + dy), xytext=(ox, oy), arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1.2))
+        ax.text(ox + dx * 1.18, oy + dy * 1.18, lab, fontsize=8, color=INK2, ha="left" if "ε" in lab else "center",
+                va="center")
+    handles = [plt.Line2D([], [], marker="o", ls="", markersize=8, markerfacecolor=f, markeredgecolor=e, markeredgewidth=1.6,
+                          label=lab) for st, (f, e, lab) in CORNER_STYLE.items() if st != "folds"]
+    handles.append(plt.Line2D([], [], color=INK, lw=2.2, label="the ladder: Newton → SR → GR → objectivity"))
+    handles.append(plt.Line2D([], [], color=SERIES[1], lw=5, alpha=0.55, label="the desert: the edge QFT → quantum gravity as a scale μ, 16.7 decades"))
+    handles.append(plt.Rectangle((0, 0), 1, 1, facecolor=STATUS["open"], alpha=0.15, label="ħ and G together: every open question lies here"))
+    ax.legend(handles=handles, loc="upper left", bbox_to_anchor=(-0.01, 1.0), frameon=False, fontsize=7.4)
+    ax.set_xlim(-7.2, 17.6), ax.set_ylim(-2.2, 15.6)
+    _save(fig, out, "theory-space-shape")
+
+
 FIGURES = [correspondence_map, singular_ends, o6_bounds, proof_kinds, theory_space_hypercube, theory_space_limits,
-           theory_space_flow]
+           theory_space_flow, theory_space_shape]
 
 
 def main():

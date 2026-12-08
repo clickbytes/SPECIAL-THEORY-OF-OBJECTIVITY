@@ -45,6 +45,12 @@ Each model above treats a corner as one theory. A quantum corner is not one theo
 
 So the complete map has a fifth coordinate, μ, which lives only inside the quantum corners. The two ends of the theory meet on it: O6 at the bottom (v against Λ_QCD) and O4 at the top (λ at M_Pl).
 
+## 3b. The shape that results
+
+Putting L4, L6 and L7 together gives the shape of the space in the form this theory uses: the cube, with objectivity's layer only on the face with gravity, and the desert edge drawn as its scale.
+
+![The shape of the space of theories after L4, L6 and L7: the cGh cube with objectivity's layer built only on the face with gravity (twelve corners, not sixteen), the ladder Newton → SR → GR → objectivity, the edge from quantum field theory to quantum gravity drawn as the desert in the scale μ with what can fill it, and the region with both ħ and G where every open question lies](figures/theory-space-shape.svg)
+
 ## 4. Where the sibling projects sit
 
 | Project | Where on the map | What it supplies |
