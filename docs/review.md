@@ -194,6 +194,10 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - Expected: consistent, and Friedmann when φ′ = 0. Held (L16). Only the homogeneous dust case is done; Schwarzschild with ε ≠ 0, gravitational waves and rotating holes are not (leaves II3 to II5 stay open except this one case). Not claimed: the CMB effect.
 
+## Round 25 (2026-12-08, night): VI3, a fifth level
+
+- Literature leaf done at the level of search snippets (the search is described in the chapter); no full text read. The expected outcome from the ladder plan held: the fifth level is discussed in quantum gravity and quantum information, not as a step of this ladder. Reviews to read are named in the chapter.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

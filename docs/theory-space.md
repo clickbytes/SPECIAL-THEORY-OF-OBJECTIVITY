@@ -95,6 +95,17 @@ A tick count N = mc²τ/ħ diverges as c → ∞ or ħ → 0, but N times the Co
 
 One root, the selection rule. Three results follow from it in the models stated and meet in O6, the refutable core for local physics, which free fall bounds four hundred thousand times harder than clocks (L9). O5 is a postulate, with its own refuter in cosmology. O4 is a postulate on a separate branch: nothing in the rule implies it, and on the desert edge it splits into a half that can be met and a half that cannot (L7, L10, L11).
 
+## 6c. A fifth level: indefinite causal order (literature, 2026-12-08)
+
+The selection rule keeps one structure absolute: the causal class. A level that drops it is discussed in quantum information and quantum gravity as **indefinite causal order**. *Search, described:* one web search on 2026-12-08 ("indefinite causal order quantum gravity quantum switch Oreshkov Costa Brukner causal structure superposition review"); only search snippets were read, not full texts. What the snippets give:
+
+- The process-matrix framework of Oreshkov, Costa and Brukner (2012) describes quantum operations without a background causal order, and shows that a global causal order is not needed for quantum theory to hold locally.
+- Hardy's programme takes a theory of quantum gravity to have a causal structure that is both dynamic, as in general relativity, and indefinite, as in quantum theory.
+- The quantum switch, in which a control system sets the order of two operations, has been realised in optical experiments (a causal witness 18 standard deviations beyond the definite-order bound, Goswami et al.). Whether such optical switches are genuine indefinite causal order is debated; the gravitational version, a source in a superposition of two places, is the one that would be.
+- Reviews to read before citing: Brukner, "Quantum causality" (Nature Physics 2014); the experimental reviews arXiv:2009.00515 and arXiv:2405.00767.
+
+**What this says for the thesis.** A fifth level exists as a research field, so the ladder is not closed above objectivity. It would relax the one structure this theory keeps. It lies in the corner with both ħ and G, where the map already has no theory (quantum gravity, quantum objectivity). Nothing here derives it from objectivity or excludes it. The standing of the leaf is "named, with literature, not worked".
+
 ## 7. Conclusions
 
 | # | Conclusion | Standing |
