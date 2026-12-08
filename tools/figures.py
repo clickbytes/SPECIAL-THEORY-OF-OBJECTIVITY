@@ -7,6 +7,7 @@ disagree with the proposition it illustrates. The SVG files are committed so tha
 the release workflow draws them again before every build.
 """
 import argparse
+import itertools
 import math
 import os
 import re
@@ -216,7 +217,173 @@ def proof_kinds(out):
     _save(fig, out, "proof-kinds")
 
 
-FIGURES = [correspondence_map, singular_ends, o6_bounds, proof_kinds]
+# --- 5. The space of theories: the cGh cube with objectivity's axis ------------------------------------------
+
+CORNER_STYLE = {   # status -> (fill, edge, label)
+    "known": ("#257de0", "#257de0", "established theory"),
+    "here": ("#008a17", "#008a17", "worked out in this repository"),
+    "open": ("#f2a600", "#f2a600", "open: not worked out"),
+    "unknown": ("#ec4647", "#ec4647", "unknown: nobody has the theory"),
+    "folds": (SURFACE, "#8a8a8a", "folds onto ε = 0 if gravity is the source (Model B)"),
+}
+
+
+def _project(k, gr, h, e):
+    """Two cubes side by side: eps = 0 on the left, eps = 1 on the right; 1/c to the right, G up, hbar in depth."""
+    return 6.0 * k + 3.0 * h + 13.5 * e, 6.0 * gr + 2.4 * h
+
+
+def theory_space_hypercube(out):
+    import theory_space as TS
+    fig, ax = plt.subplots(figsize=(10.5, 5.6))
+    ax.set_aspect("equal"), ax.axis("off")
+    corners = TS.CORNERS
+    for a, b in itertools.combinations(corners, 2):          # the edges of each cube
+        diff = [i for i in range(4) if a[i] != b[i]]
+        if len(diff) == 1 and diff[0] != 3:
+            (x0, y0), (x1, y1) = _project(*a), _project(*b)
+            ax.plot([x0, x1], [y0, y1], color="#c8c8c8", lw=1.0, zorder=1)
+    for key in corners:                                       # the eps edges, drawn faintly for the G = 1 corners
+        if key[3] == 0 and key[1] == 1 and key[2] == 0 and key[0] == 0:
+            (x0, y0), (x1, y1) = _project(*key), _project(*key[:3], 1)
+            ax.plot([x0, x1], [y0, y1], color="#dcdcdc", lw=1.0, ls=(0, (3, 3)), zorder=1)
+    ladder = [(0, 0, 0, 0), (1, 0, 0, 0), (1, 1, 0, 0), (1, 1, 0, 1)]
+    for a, b in zip(ladder, ladder[1:]):
+        (x0, y0), (x1, y1) = _project(*a), _project(*b)
+        curve = "arc3,rad=-0.28" if a[3] != b[3] else "arc3,rad=0"
+        ax.annotate("", xy=(x1, y1), xytext=(x0, y0), zorder=3,
+                    arrowprops=dict(arrowstyle="-|>", color=INK, lw=2.2, shrinkA=7, shrinkB=7, connectionstyle=curve))
+    (x0, y0), (x1, y1) = _project(1, 0, 1, 0), _project(1, 1, 1, 0)      # the desert: QFT -> quantum gravity (L6)
+    ax.plot([x0, x1], [y0, y1], color=SERIES[1], lw=4, alpha=0.55, zorder=2, solid_capstyle="round")
+    ax.text(x0 + 0.35, 5.2, "the desert\n173 GeV → M_Pl\n(SEED, DESSERT;\nO4 at its top; L6)",
+            fontsize=7.0, color=INK, ha="left", va="center")
+    for key, (name, status) in corners.items():
+        x, y = _project(*key)
+        fill, edge, _ = CORNER_STYLE[status]
+        ax.scatter([x], [y], s=95, c=fill, edgecolors=edge, linewidths=1.8, zorder=4)
+        up = key[1] == 1
+        ax.text(x, y + (0.42 if up else -0.42), name, fontsize=7.4, ha="center", va="bottom" if up else "top",
+                color=INK, zorder=5, weight="bold" if name == "objectivity" else "normal")
+    ax.text(4.5, -2.0, "ε = 0: the cGh cube\n(every scale ratio a constant)", fontsize=8.2, color=INK2, ha="center", va="top")
+    ax.text(18.0, -2.0, "ε ≠ 0: the scale ratios vary\n(objectivity's axis)", fontsize=8.2, color=INK2, ha="center", va="top")
+    ax.annotate("", xy=(12.6, 2.6), xytext=(10.4, 2.6), arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1.4))
+    ax.text(11.5, 2.85, "ε", fontsize=10, color=INK2, ha="center", va="bottom")
+    ox, oy = -4.4, 0.6
+    for (dx, dy), lab in [((1.8, 0), "1/c"), ((0, 1.8), "G"), ((1.0, 0.8), "ħ")]:
+        ax.annotate("", xy=(ox + dx, oy + dy), xytext=(ox, oy), arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1.2))
+        ax.text(ox + dx * 1.2, oy + dy * 1.2, lab, fontsize=9, color=INK2, ha="center", va="center")
+    handles = [plt.Line2D([], [], marker="o", ls="", markersize=8, markerfacecolor=f, markeredgecolor=e, markeredgewidth=1.6,
+                          label=lab) for f, e, lab in CORNER_STYLE.values()]
+    handles.append(plt.Line2D([], [], color=INK, lw=2.2, label="the ladder: Newton → SR → GR → objectivity"))
+    ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, 1.08), ncol=3, frameon=False, fontsize=7.6)
+    ax.set_xlim(-5.0, 25.5), ax.set_ylim(-3.2, 10.6)
+    _save(fig, out, "theory-space")
+
+
+def theory_space_limits(out):
+    import theory_space as TS
+    faces = [("1/c", "G"), ("1/c", "eps"), ("G", "eps")]
+    models = ["A", "A'", "B"]
+    model_names = {"A": "A: free field,\nper length", "A'": "A′: free field,\nper unit c⁻²",
+                   "B": "B: sourced\nby gravity"}
+    ok = [[TS.limits_commute(m, f) for m in models] for f in faces]
+    ratio, da = TS.model_observables("B")
+    corners = [("objectivity", {}), ("Newtonian objectivity\n(c → ∞)", {TS.kappa: 0}),
+               ("no gravity\n(G → 0)", {TS.G: 0}), ("ε → 0\n(general relativity)", {TS.eps: 0})]
+
+    def survives(expr, subs, neutral):
+        for s, val in subs.items():
+            expr = TS.sp.limit(expr, s, val)
+        return TS.sp.simplify(expr - neutral) != 0
+
+    seen = [[survives(ratio, s, 1), survives(da, s, 0)] for _, s in corners]
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(9.4, 3.5), gridspec_kw={"width_ratios": [1.15, 1]})
+    for ax in (a1, a2):
+        ax.grid(False), ax.set_xticks([]), ax.set_yticks([])
+        for s in ax.spines.values():
+            s.set_visible(False)
+    good, bad = STATUS["proved"], STATUS["open"]
+    for i, f in enumerate(faces):
+        for j, m in enumerate(models):
+            c = good if ok[i][j] else bad
+            a1.add_patch(FancyBboxPatch((j + 0.06, -i - 0.94), 0.88, 0.88, boxstyle="round,pad=0,rounding_size=0.08",
+                                        facecolor=c, alpha=0.18, edgecolor=c, lw=1.4))
+            a1.text(j + 0.5, -i - 0.5, "agree" if ok[i][j] else "disagree\nor diverge", ha="center", va="center",
+                    fontsize=8, color=INK)
+        a1.text(-0.08, -i - 0.5, "face (%s, %s)" % (f[0], f[1].replace("eps", "ε")), ha="right", va="center", fontsize=8.2)
+    for j, m in enumerate(models):
+        a1.text(j + 0.5, 0.12, model_names[m], ha="center", va="bottom", fontsize=7.8)
+    a1.set_xlim(-1.6, 3.05), a1.set_ylim(-3.1, 1.0)
+    a1.set_title("Do the two orders of the limits agree? (L3, L4)", fontsize=9, loc="left")
+    for i, (name, _) in enumerate(corners):
+        for j, obs in enumerate(["clocks of A and B\ndisagree", "A and B fall\ndifferently"]):
+            c = good if seen[i][j] else "#8a8a8a"
+            a2.add_patch(FancyBboxPatch((j + 0.06, -i - 0.94), 0.88, 0.88, boxstyle="round,pad=0,rounding_size=0.08",
+                                        facecolor=c, alpha=0.18 if seen[i][j] else 0.08, edgecolor=c, lw=1.4))
+            a2.text(j + 0.5, -i - 0.5, "yes" if seen[i][j] else "no", ha="center", va="center", fontsize=8.5, color=INK)
+            if i == 0:
+                a2.text(j + 0.5, 0.12, obs, ha="center", va="bottom", fontsize=7.8)
+        a2.text(-0.08, -i - 0.5, name, ha="right", va="center", fontsize=8)
+    a2.set_xlim(-1.35, 2.05), a2.set_ylim(-4.1, 1.0)
+    a2.set_title("What each corner sees, Model B (L4)", fontsize=9, loc="left")
+    fig.tight_layout()
+    _save(fig, out, "theory-space-limits")
+
+
+def _lambda_flow(m_t, steps=800):
+    """lambda(mu) from M_t to M_Pl with SEED's three-loop Standard Model flow (archive/handover/seed_lambda), the same
+    integrator as its decode(), recording every step."""
+    sys.path.insert(0, os.path.join(ROOT, "archive", "handover", "seed_lambda"))
+    import numpy as np
+    import seed_lambda as SL
+    inp = SL.Inputs(m_t=m_t)
+    z = np.concatenate([SL.match_at_mt(inp.m_t, inp.M_h, inp.alpha_s, inp.M_W), [0.0, inp.lambda_S, 0.0]])
+    t0, t1 = 2 * math.log(inp.m_t), 2 * math.log(SL.M_PL_GEV)
+    tS = tN = 2 * math.log(1e40)
+    h = (t1 - t0) / steps
+    t, mus, lams = t0, [inp.m_t], [z[4]]
+    for _ in range(steps):
+        k1 = SL.beta_full(z, t, tS, tN)
+        k2 = SL.beta_full(z + h / 2 * k1, t + h / 2, tS, tN)
+        k3 = SL.beta_full(z + h / 2 * k2, t + h / 2, tS, tN)
+        k4 = SL.beta_full(z + h * k3, t + h, tS, tN)
+        z = z + h / 6 * (k1 + 2 * k2 + 2 * k3 + k4)
+        t += h
+        mus.append(math.exp(t / 2)), lams.append(z[4])
+    return mus, lams, SL.M_PL_GEV
+
+
+def theory_space_flow(out):
+    import desert
+    _, _, lam_now = desert.d3_foundation_standard_model()
+    fig, ax = plt.subplots(figsize=(8.4, 4.0))
+    ax.set_xscale("log")
+    ax.axhline(0, color=INK2, lw=0.8)
+    for color, m_t, lab in [(SERIES[0], 172.57, "measured top, m_t = 172.57 GeV: λ(M_Pl) = %.4f (D3)" % lam_now),
+                            (SERIES[2], 170.97, "m_t = 170.97 GeV: λ(M_Pl) = 0, the foundation F1 (D3)")]:
+        mus, lams, mpl = _lambda_flow(m_t)
+        ax.plot(mus, lams, color=color, label=lab)
+    ax.axhspan(-0.0019, 0.0019, xmin=0.93, xmax=1.0, color=STATUS["postulate"], alpha=0.25, lw=0)
+    ax.annotate("DESSERT's budget for an empty\ndesert at M_Pl: |D| < 0.0019", xy=(mpl, 0.0019), xytext=(1e16, 0.03),
+                fontsize=7.4, color=INK, ha="center", arrowprops=dict(arrowstyle="-", color=INK2, lw=0.8))
+    for x, lab in [(0.2, "Λ_QCD"), (246.22, "v"), (mpl, "M_Pl")]:
+        ax.axvline(x, color=INK2, lw=0.8, ls=":")
+        ax.text(x, 0.158, lab, fontsize=8, color=INK2, ha="center", va="bottom")
+    ax.annotate("", xy=(246.22, 0.05), xytext=(0.2, 0.05), arrowprops=dict(arrowstyle="<|-|>", color=SERIES[1], lw=1.4))
+    ax.text(7.0, 0.054, "O6: the ratio v/Λ_QCD,\nobjectivity's axis ε", fontsize=7.4, color=INK, ha="center", va="bottom")
+    ax.annotate("", xy=(mpl, -0.032), xytext=(246.22, -0.032), arrowprops=dict(arrowstyle="<|-|>", color=SERIES[1], lw=1.4))
+    ax.text(3e10, -0.030, "the desert: 16.7 decades (L6), the edge QFT → quantum gravity; SEED runs it, DESSERT meters it",
+            fontsize=7.4, color=INK, ha="center", va="bottom")
+    ax.set_xlim(0.08, 1e20), ax.set_ylim(-0.04, 0.172)
+    ax.set_xlabel("renormalisation scale μ (GeV): change 5, the coordinate missing from the cube")
+    ax.set_ylabel("Higgs self-coupling λ(μ)")
+    ax.legend(loc="upper right", frameon=False, fontsize=7.6, bbox_to_anchor=(1.0, 0.9))
+    ax.set_title("Inside the quantum corners: the flow in μ (SEED's three-loop Standard Model)", fontsize=9, loc="left")
+    _save(fig, out, "theory-space-flow")
+
+
+FIGURES = [correspondence_map, singular_ends, o6_bounds, proof_kinds, theory_space_hypercube, theory_space_limits,
+           theory_space_flow]
 
 
 def main():

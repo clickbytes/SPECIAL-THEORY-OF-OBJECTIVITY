@@ -19,6 +19,7 @@ CHAPTERS = [  # (file, anchor), in reading order; docs/README.md lists the same 
     ("docs/summary.md", "ch-summary"),
     ("docs/theory.md", "ch-theory"),
     ("docs/correspondence.md", "ch-correspondence"),
+    ("docs/theory-space.md", "ch-theory-space"),
     ("docs/decision-o5.md", "ch-decision-o5"),
     ("docs/bridges.md", "ch-bridges"),
     ("docs/plan.md", "ch-plan"),

@@ -143,6 +143,13 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - "Translation" suggested two languages for the same content. The theories are not equivalent: objectivity contains general relativity as the sector with changes 2 to 5 frozen (E7) and says more in two places (O6, the global O5). The relation is a correspondence in Bohr's sense, with three parts: the dictionary, the correspondence limit, and the departures and edges. Renamed: `docs/translation.md` → `docs/correspondence.md`, `proofs/translation.py` → `proofs/correspondence.py`, the figure, the README sections ("Beyond the correspondence (yet)"), the chapter anchors. The Ids E1 to E7 are kept. Dated entries above keep the old name as written; only their links were changed so that they still work.
 
+## Round 15 (2026-12-08): the space of theories
+
+- Expected before computing: an axis for objectivity that ignores c would fail, and gravity-sourced variation would make the corners without gravity collapse. Both held (L3, L4). Not expected: the Newtonian corner keeps a free-fall effect while its clocks agree.
+- The author asked whether every model has a gap that the map must show. It does: all three models treat a quantum corner as a point, while SEED and DESSERT work along the scale μ inside it. Added as L6 and as a third figure, the λ(μ) flow drawn with SEED's three-loop code from the handover.
+- The ladder plan (Newton → SR → GR → objectivity → ?) is kept as written; it is one path through the space (the black arrows in the first figure). Its steps 2, 3 and 6 are covered by L1 to L5, the figures and the chapter. Steps 4 and 5 (the hypothesis map and the clock-precision figure) remain.
+- Kept as limits of the work: Newton–Cartan is the careful c → ∞ limit of gravity, not checked here; Model B is assumed because the bounds use it, not derived.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

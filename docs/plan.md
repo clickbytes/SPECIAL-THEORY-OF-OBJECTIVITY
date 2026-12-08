@@ -27,6 +27,10 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 19. Edges of the translation | `research/bound-clocks`, `research/horizon`, `research/cutoff-bound` | E5 (Hawking lifetime in ticks), E6 (bound clocks read the total mass), H11 (at the singular ends the objective content is a bound); review rounds 3 and 4 |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
+## Done 2026-12-08: the space of theories (extends the ladder below)
+
+The ladder became one path through a hypercube (1/c, G, ħ, ε): chapter [theory-space.md](theory-space.md), propositions L1 to L6, three figures. Still open from the ladder: the hypothesis map (step 4) and time across the ladder against clock precision (step 5); a tag v0.2.0 after both.
+
 ## Next (prepared 2026-12-08): the ladder of correspondences
 
 **The question (the author's, 2026-12-08).** Is the relation between Einstein and objectivity one step of a chain, like Newton and Einstein? Are there four theories, is one missing, and can time be carried freely between all of them?
