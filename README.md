@@ -161,6 +161,7 @@ Nothing is published unless every proof passes. Each document carries the commit
 ```text
 THEORY-OF-OBJECTIVITY/
 ├── README.md                 this page
+├── CONTRIBUTORS.md           whose work the theory rests on, and what still has to be read
 ├── docs/                     the theory: the chapters of the document, in reading order
 │   ├── README.md             the reading order
 │   ├── summary.md            1  the theory on one page
