@@ -5,12 +5,12 @@ import sys
 import numpy as np
 
 
-def run(d, zmin, zmax, om=0.302, h=0.685):
+def run(d, zmin, zmax, om=0.302, h=0.685, zcol="zHD"):
     lines = open(d + "/pp.dat").read().split("\n")
     ix = {k: i for i, k in enumerate(lines[0].split())}
     rows = [l.split() for l in lines[1:] if l.strip()]
     g = lambda k: np.array([float(r[ix[k]]) for r in rows])
-    z, zh, mb, ra, dec = g("zHD"), g("zHEL"), g("m_b_corr"), np.radians(g("RA")), np.radians(g("DEC"))
+    z, zh, mb, ra, dec = g(zcol), g("zHEL"), g("m_b_corr"), np.radians(g("RA")), np.radians(g("DEC"))
     n = len(rows)
     C = np.loadtxt(d + "/pp.cov", skiprows=1).reshape(n, n)
     k = (z > zmin) & (z < zmax)
@@ -34,6 +34,9 @@ def run(d, zmin, zmax, om=0.302, h=0.685):
 
 
 if __name__ == "__main__":
-    for zmin, zmax in ((0.01, 0.06), (0.01, 0.1), (0.01, 0.15), (0.01, 0.3)):
-        N, dchi, amp, dh, (ra, dec), se = run(sys.argv[1], zmin, zmax)
-        print(f"{zmin}<z<{zmax}: N={N:4d}  dchi2(3 dof)={dchi:6.2f}  |dipole in mu|={amp:.4f} mag  (dH/H~{dh*100:.1f} %)  dir RA={ra:5.1f} Dec={dec:5.1f}  err/comp={se.mean():.4f}")
+    # zHD = CMB-frame redshift WITH the Pantheon+ peculiar-velocity correction (Carr et al. 2022, from the 2M++ reconstruction);
+    # zCMB = the same without it. Their difference is what the reconstruction removes.
+    for zcol in ("zCMB", "zHD"):
+        for zmin, zmax in ((0.01, 0.06), (0.01, 0.1), (0.01, 0.15), (0.01, 0.3)):
+            N, dchi, amp, dh, (ra, dec), se = run(sys.argv[1], zmin, zmax, zcol=zcol)
+            print(f"{zcol:4s} {zmin}<z<{zmax}: N={N:4d}  dchi2(3 dof)={dchi:6.2f}  |dipole in mu|={amp:.4f} mag  (dH/H~{dh*100:.1f} %)  dir RA={ra:5.1f} Dec={dec:5.1f}")
