@@ -214,6 +214,8 @@ Dotted arrows: the node can go ahead and leave a slot for the decision.
 
 **I1 done as a table (2026-12-08):** theory-space.md section 6d; a formal independence proof (I2) and an extended consistency check (I3) are open.
 
+**Progress bar (2026-12-08):** drawn from docs/progress.json on every build (tools/figures.py, figure thesis-progress), shown in the README. Move a leaf in that file when its branch is merged.
+
 **The critical path:** A1 → A3 → A4 → A5 → R. B runs alongside it. The first step to take is A1: it turns the assumption behind the whole map (Model B) into a derivation, or shows that it is not one.
 
 ## Done 2026-12-08: the space of theories (extends the ladder below)

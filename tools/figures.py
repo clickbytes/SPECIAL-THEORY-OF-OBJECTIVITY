@@ -540,8 +540,60 @@ def hypothesis_map(out):
     _save(fig, out, "hypothesis-map")
 
 
+PROGRESS_COLOR = {"done": "#008a17", "partial": "#7fc58b", "now": "#257de0", "text": "#f2a600", "owner": "#ec4647", "ext": "#8a8a8a"}
+PROGRESS_LABEL = {"done": "done", "partial": "partly done", "now": "can start now", "text": "waits for a full text",
+                  "owner": "the author's decision", "ext": "needs an outside party"}
+
+
+def progress_numbers():
+    """(per-branch fractions, overall fraction, counts by status) from docs/progress.json; done = 1, partial = 1/2."""
+    import json
+    data = json.load(open(os.path.join(ROOT, "docs", "progress.json"), encoding="utf-8"))
+    weight = {"done": 1.0, "partial": 0.5}
+    per, counts = OrderedDict(), Counter()
+    total = got = 0.0
+    for branch, leaves in data["branches"].items():
+        g = sum(weight.get(s, 0.0) for s in leaves.values())
+        per[branch] = (g, len(leaves), list(leaves.values()))
+        got, total = got + g, total + len(leaves)
+        counts.update(leaves.values())
+    return per, got / total, counts
+
+
+def thesis_progress(out):
+    """The hypothetical progress bar toward the thesis tree: one bar per branch and one overall."""
+    per, overall, counts = progress_numbers()
+    fig, ax = plt.subplots(figsize=(8.6, 3.9))
+    ax.set_xlim(-0.02, 1.02), ax.set_ylim(-1.6, len(per) + 0.9)
+    ax.set_xticks([]), ax.set_yticks([])
+    for s in ax.spines.values():
+        s.set_visible(False)
+    rows = list(per.items()) + [("Overall", (overall * sum(n for _, n, _ in per.values()),
+                                              sum(n for _, n, _ in per.values()),
+                                              [st for _, _, sts in per.values() for st in sts]))]
+    for i, (name, (got, n, statuses)) in enumerate(rows):
+        y = len(per) - i + (-0.4 if name == "Overall" else 0)
+        order = ["done", "partial", "now", "text", "owner", "ext"]
+        x = 0.0
+        for st in order:
+            k = statuses.count(st)
+            if k:
+                w = k / n
+                ax.add_patch(plt.Rectangle((x, y - 0.3), w - 0.004, 0.6, facecolor=PROGRESS_COLOR[st], alpha=0.9 if st != "partial" else 0.9,
+                                           edgecolor="none"))
+                x += w
+        ax.text(-0.015, y, name, ha="right", va="center", fontsize=8.4, weight="bold" if name == "Overall" else "normal", color=INK)
+        ax.text(1.015, y, "%d%%" % round(100 * got / n), ha="left", va="center", fontsize=8.4, color=INK)
+    handles = [plt.Rectangle((0, 0), 1, 1, facecolor=PROGRESS_COLOR[k], label="%s (%d)" % (PROGRESS_LABEL[k], counts[k]))
+               for k in ["done", "partial", "now", "text", "owner", "ext"] if counts[k]]
+    ax.legend(handles=handles, loc="lower center", ncol=3, frameon=False, fontsize=7.6, bbox_to_anchor=(0.5, -0.08))
+    ax.set_title("Hypothetical progress toward completing the thesis (equal weights; 'partly done' counts half)",
+                 fontsize=9, loc="left")
+    _save(fig, out, "thesis-progress")
+
+
 FIGURES = [correspondence_map, singular_ends, o6_bounds, proof_kinds, theory_space_hypercube, theory_space_limits,
-           theory_space_flow, theory_space_shape, theory_space_time, hypothesis_map]
+           theory_space_flow, theory_space_shape, theory_space_time, hypothesis_map, thesis_progress]
 
 
 def main():

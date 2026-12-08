@@ -96,6 +96,12 @@ How the new axis depends on the old ones is not fixed by the picture, so three d
 5. On the desert edge the foundation splits (L7, from DESSERT). λ(M_Pl) = 0 (F1) needs about +0.011 from the desert, which only bosons can supply. A singlet with a vacuum value (any mass from 1 TeV) or SMASH's threshold (10⁸ to 4·10¹⁰ GeV) supplies it. β_λ(M_Pl) = 0 (F2) is met by none of them: it stays at +7·10⁻⁵ whatever the mass, so it fixes no mass. The Higgs-portal dark-matter scalar is excluded, and heavy neutrinos alone make things worse. No self-coupling of the singlet changes this (L10). Two residents together, a singlet with a vacuum value and one seesaw neutrino, do meet both conditions, at y_N = 0.27 ± 0.01 (L11): a conditional number, not a prediction.
 6. Possible further axes (Boltzmann's k, Milgrom's a₀, indefinite causal order) are not on the map; if a fifth level exists, it lies in the unknown corner.
 
+## How far is the thesis? (hypothetical)
+
+![Hypothetical progress toward completing the thesis, one bar per branch of the plan tree, redrawn on every build from docs/progress.json](docs/figures/thesis-progress.svg)
+
+The bar counts the leaves of the [plan tree](docs/plan.md): done, partly done, can start now, waits for a full text, the author's decision, needs an outside party. It is **hypothetical**: every leaf weighs the same and "partly done" counts half, which is our choice, not a measurement. A leaf is moved in [`docs/progress.json`](docs/progress.json) when its branch is merged.
+
 ## Chapters
 
 | | Chapter | What it holds |

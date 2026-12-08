@@ -332,3 +332,15 @@ def test_every_figure_exists_in_both_formats():
     for path in figures:
         assert os.path.exists(path), path
         assert os.path.exists(path[:-4] + ".svg"), path
+
+
+def test_progress_file_is_well_formed():
+    import json
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    data = json.load(open(os.path.join(root, "docs", "progress.json"), encoding="utf-8"))
+    allowed = {"done", "partial", "now", "text", "owner", "ext"}
+    names = [leaf for leaves in data["branches"].values() for leaf in leaves]
+    assert len(names) == len(set(names)) and len(names) >= 20
+    assert all(s in allowed for leaves in data["branches"].values() for s in leaves.values())
+    readme = open(os.path.join(root, "README.md"), encoding="utf-8").read()
+    assert "thesis-progress.svg" in readme
