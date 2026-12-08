@@ -172,6 +172,11 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - B2, expected: both met, nothing predicted. Partly wrong: both are met, and the seesaw does turn the pair of conditions into a number, y_N = 0.27 ± 0.01 (M_N = 4.5·10¹³ GeV at 0.05 eV; L11). Kept as a conditional number: one neutrino, λ_s of order 0.1, one-loop thresholds, and M_N scales as 1/m_ν. **Finding R30:** my graph plan said the pair "may give one number"; it does, but only for these assumptions; not to be quoted without them.
 - Not done: a check of L11 against DESSERT's own pipeline (P2 gates); the proposal B4 should ask for that.
 
+## Round 20 (2026-12-08, evening): A2 and A3, the Newtonian corner
+
+- A2, expected: clocks agree, free fall differs. Held, and sharper: the equivalence principle is broken at order c⁰, so standard Newton–Cartan (universal connection) is only the case s = 0 (L12).
+- A3, expected: about 10³ weaker than MICROSCOPE. Result: 8·10⁵ weaker (L13). The isotope difference of Higgs-made fraction was not in my estimate. Only the abstract of arXiv:2005.11624 was read; the 2σ combination of statistical and systematic error is ours.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

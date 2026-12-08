@@ -110,6 +110,8 @@ Dotted arrows: the node can go ahead and leave a slot for the decision.
 
 **B2 and B3 done (2026-12-08):** L10 (no λ_s helps one resident) and L11 (singlet plus one seesaw neutrino: y_N = 0.27 ± 0.01); B4, the proposal to DESSERT, can now be written. A2 and A3 are open.
 
+**A2 and A3 done (2026-12-08):** L12 (Newtonian limit; Newton–Cartan with a connection per species) and L13 (atom interferometers 8·10⁵ weaker than MICROSCOPE). Left: A5, the hypothesis map, and B4, the proposal to DESSERT.
+
 **The critical path:** A1 → A3 → A4 → A5 → R. B runs alongside it. The first step to take is A1: it turns the assumption behind the whole map (Model B) into a derivation, or shows that it is not one.
 
 ## Done 2026-12-08: the space of theories (extends the ladder below)
