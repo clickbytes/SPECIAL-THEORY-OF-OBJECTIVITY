@@ -244,6 +244,89 @@ def l9_free_fall_beats_clocks():
     return ratio, at_earth, sr
 
 
+def l10_no_self_coupling_helps_f2():
+    """L10. B3 of the graph plan (2026-12-08): does another self-coupling lambda_s of the singlet with a vacuum value
+    let one resident meet F2 as well as F1? Expected before computing: no; the portal moves beta_lambda the wrong way.
+    Result (SEED's flow, m_t = 172.60 GeV, M_S = 1e9 GeV, jump kappa^2 / (4 lambda_s)): the portal coupling kappa
+    that meets F1 is 0.021, 0.037 and 0.067 for lambda_s = 0.01, 0.03 and 0.1, and beta_lambda(M_Pl) there is
+    +7.1e-5, +7.4e-5 and +8.7e-5: always positive, rising with lambda_s (at 0.3 it is +1.9e-4; at 1.0 no F1 point
+    below kappa = 1.5). F2 is not met for any lambda_s tried. (DESSERT P9 has +6.96e-5 at lambda_s = 0.1 with the
+    jump alone; the difference is the portal's own term in beta_lambda.)"""
+    import warnings
+    import numpy as np
+    SL = _seed_lambda()
+    out = {}
+    with np.errstate(all="ignore"), warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        for lam_s in (0.01, 0.03, 0.1):
+            def run(k):
+                o = SL.decode(SL.Inputs(m_t=172.60, M_S=1e9, lambda_S=lam_s, kappa=k, vev_jump=k * k / (4 * lam_s)))
+                return float(o["state"][4]), float(o["beta_lambda"])
+            lo, hi = 0.0, {0.01: 0.04, 0.03: 0.06, 0.1: 0.1}[lam_s]
+            assert run(lo)[0] < 0 < run(hi)[0]
+            for _ in range(24):
+                mid = (lo + hi) / 2
+                lo, hi = (mid, hi) if run(mid)[0] < 0 else (lo, mid)
+            out[lam_s] = (lo, run(lo)[1])
+    betas = [out[x][1] for x in (0.01, 0.03, 0.1)]
+    assert all(6.9e-5 < b < 9.0e-5 for b in betas) and betas == sorted(betas)
+    assert abs(out[0.1][0] - 0.0666) < 0.002
+    return out
+
+
+def _seed_lambda():
+    import os
+    import sys
+    here = os.path.dirname(os.path.abspath(__file__))
+    sys.path.insert(0, os.path.join(here, "..", "archive", "handover", "seed_lambda"))
+    import seed_lambda as SL
+    return SL
+
+
+def l11_vev_singlet_plus_seesaw():
+    """L11. B2 of the graph plan (2026-12-08): the two residents together, a singlet with a vacuum value (raises
+    lambda) and one seesaw neutrino (lowers it, DESSERT P3). Expected before computing: F1 and F2 both met, with two
+    free couplings and two conditions (D4), so no prediction, unless the seesaw ties the neutrino's mass to m_nu.
+    Result (SEED's flow, m_t = 172.60 GeV, heaviest light neutrino 0.05 eV): F1 and F2 are met together at
+    kappa = 0.069, y_N = 0.273 for lambda_s = 0.1, M_S = 1e9 GeV, giving M_N = 4.5e13 GeV; y_N = 0.273 at M_S = 1e4
+    GeV (0.274), 0.260 at lambda_s = 0.03. So the pair of conditions fixes y_N = 0.27 +- 0.01, nearly independent of
+    M_S, and M_N follows from the seesaw as y_N^2 v^2 / (2 m_nu): 4.5e13 GeV for 0.05 eV, 2.3e14 GeV for 0.01 eV.
+    Correction to the expectation: this is a number, but a conditional one (one N, the Standard Model plus a
+    singlet, lambda_s of order 0.1, three-loop flow with one-loop thresholds), and its scale M_N depends on the
+    unknown neutrino mass. It sits just under DESSERT's budget limit for a single N (7.5e13 GeV, P3), which the
+    singlet's positive jump compensates by construction."""
+    import warnings
+    import numpy as np
+    SL = _seed_lambda()
+
+    def solve(M_S, lam_s, start, m_nu=0.05e-9):
+        def run(k, y):
+            o = SL.decode(SL.Inputs(m_t=172.60, M_S=M_S, lambda_S=lam_s, kappa=k, y_N=y, m_nu=m_nu,
+                                    vev_jump=k * k / (4 * lam_s)))
+            return o
+        F = lambda k, y: np.array([run(k, y)["state"][4], run(k, y)["beta_lambda"]])
+        k, y = start
+        for _ in range(25):
+            f0, e = F(k, y), 1e-5
+            J = np.column_stack([(F(k + e, y) - f0) / e, (F(k, y + e) - f0) / e])
+            d = np.linalg.solve(J, -f0)
+            k, y = k + d[0], y + d[1]
+            if max(abs(d)) < 1e-10:
+                break
+        o = run(k, y)
+        assert abs(o["state"][4]) < 1e-8 and abs(o["beta_lambda"]) < 1e-8
+        return k, y, o["M_N"]
+
+    with np.errstate(all="ignore"), warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        k1, y1, mn1 = solve(1e9, 0.1, (0.0695, 0.27))
+        k2, y2, mn2 = solve(1e4, 0.1, (0.061, 0.27))
+        k3, y3, mn3 = solve(1e9, 0.03, (0.037, 0.27))
+    assert abs(y1 - 0.273) < 0.003 and abs(y2 - y1) < 0.003 and abs(y3 - 0.260) < 0.003
+    assert 4.3e13 < mn1 < 4.7e13 and mn1 < 7.5e13
+    return y1, mn1
+
+
 # The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
 # "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
 CORNERS = {
@@ -276,5 +359,6 @@ def corners_are_consistent():
 
 ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repairs_it, l4_sourced_by_gravity,
        l5_time_is_carried_as_count_times_compton_time, l6_the_desert_is_an_edge_not_a_corner, l7_what_fills_the_edge, l8_model_b_follows_from_the_trace_coupling,
-       l9_free_fall_beats_clocks,
+       l9_free_fall_beats_clocks, l10_no_self_coupling_helps_f2,
+       l11_vev_singlet_plus_seesaw,
        corners_are_consistent]
