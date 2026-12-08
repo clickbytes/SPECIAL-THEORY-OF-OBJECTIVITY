@@ -1,6 +1,6 @@
 # Decision: the form of O5
 
-**For the author. Nothing in the repository adopts either form until the author chooses.** (REVIEW.md R12; PLAN.md step 1.)
+**For the author. Nothing in the repository adopts either form until the author chooses.** (review.md R12; plan.md step 1.)
 
 O5 says that the vacuum curvature is fixed by the history of matter. Vacuum-energy sequestering gives it in two forms, which are one equation with one constant (C5, from Kaloper, Padilla, Stefanyszyn and Zahariade 2016, eqs. 9 and 10):
 
@@ -31,4 +31,4 @@ Adopt the **global form as the theory's main statement**, and keep the local for
 2. Every proved result stays proved under either choice. The choice changes which results count as the theory's predictions, not which are true.
 3. The fallback is not *ad hoc*: it is the same equation with one constant freed (C5). If the global bets fail, the theory loses its claim about Λ and keeps everything else.
 
-The decision is the author's. Until it is made, the README keeps both forms and marks every result that depends on the global one.
+The decision is the author's. Until it is made, the theory keeps both forms and marks every result that depends on the global one.

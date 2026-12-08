@@ -61,7 +61,7 @@ def d2_no_mass_no_trace():
 
 def _sl():
     here = os.path.dirname(os.path.abspath(__file__))
-    sys.path.insert(0, os.path.join(here, "..", "handover", "seed_lambda"))
+    sys.path.insert(0, os.path.join(here, "..", "archive", "handover", "seed_lambda"))
     import seed_lambda
     return seed_lambda
 

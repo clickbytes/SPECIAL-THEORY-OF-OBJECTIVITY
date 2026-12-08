@@ -1,14 +1,14 @@
-# Objectivity: the General Theory of Objectivity
+# The theory in full
 
 **Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics; what is proposed is how the pieces are put together. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
 
-Author: Paweł Potępa (clickbytes). The research behind it lives in five sibling repositories, pinned here as submodules under [`related/`](related/).
+Author: Paweł Potępa (clickbytes). The research behind it lives in five sibling repositories, pinned here as submodules under [`related/`](../related/).
 
 ## The principle
 
 > A statement about the world is **objective** exactly when it stays the same under every admissible change of description at once.
 
-Einstein's relativity is this principle for one kind of change, the change of coordinates. The proposal is that there are five, and that they belong together. The exact translation between the two theories, and where it stops (singularities, the Planck regime, quantum states), is in [TRANSLATION.md](TRANSLATION.md).
+Einstein's relativity is this principle for one kind of change, the change of coordinates. The proposal is that there are five, and that they belong together. The exact translation between the two theories, and where it stops (singularities, the Planck regime, quantum states), is in [translation.md](translation.md).
 
 | # | Change of description | What stays the same | Where it is worked out |
 |---|---|---|---|
@@ -22,7 +22,7 @@ Changes 2 and 5 coincide once a regulator is present: a change of units with the
 
 ## Relation to general relativity
 
-General relativity is this theory with changes 2 to 5 frozen: G, Λ and every mass ratio held constant (E7). The translation is in [TRANSLATION.md](TRANSLATION.md) and is proved row by row (E1 to E7, with E1b, E1c, E5b and E5c).
+General relativity is this theory with changes 2 to 5 frozen: G, Λ and every mass ratio held constant (E7). The translation is in [translation.md](translation.md) and is proved row by row (E1 to E7, with E1b, E1c, E5b and E5c).
 
 - **Exact.** The two theories agree wherever the ratios v/M_Pl and Λ_QCD/M_Pl are constant and Λ is taken as measured. A change of units is then a symmetry of Einstein's equation for any metric (E1 to E1c). A universal variation of scale is, as far as matter can tell, a different metric (E2, Dicke's running units). Proper time is accumulated scale breaking (P1, E3), and a bound clock reads its total mass (E6). A black hole's lifetime, counted in its own ticks, is a pure number fixed by its entropy (E5 to E5c).
 - **Different.** Objectivity adds one observable, a composition-dependent variation of scale (O6, bounded by N2 and N5; at equal fractional precision the ²²⁹Th nuclear clock is about 10⁴ times more sensitive to it than an atomic clock). In its global form it adds one equation, Λ = κ⟨T⟩/4, which requires a closed universe (H5, H6).
@@ -32,7 +32,7 @@ General relativity is this theory with changes 2 to 5 frozen: G, Λ and every ma
 
 One quantity appears in all of it: the **trace of the energy-momentum tensor**, T = T^μ_μ, which measures how far matter is from having no scale of its own.
 
-- For matter at rest, T = −ρc²: the density of rest energy, that is, of Compton ticks (proved, [T1](proofs/trace.py)).
+- For matter at rest, T = −ρc²: the density of rest energy, that is, of Compton ticks (proved, [T1](../proofs/trace.py)).
 - For radiation and for anything without rest mass, T = 0 (proved, T1, T3).
 - For a field, T is exactly its mass term: −m²φ² at conformal coupling (proved, T2).
 - In quantum theory T also contains the β-functions (the trace anomaly; derived at one loop in A1 to A3).
@@ -55,7 +55,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it and reports the number of tests; needs `numpy`, `scipy`, `sympy`, `pytest`. The bridges to established results, B1 to B7, are in [BRIDGES.md](BRIDGES.md). The dictionary between general relativity and this theory, with its edge cases, is in [TRANSLATION.md](TRANSLATION.md). The order of work is in [PLAN.md](PLAN.md); the self-review is in [REVIEW.md](REVIEW.md).
+`python -m pytest -q` runs all of it (see the [README](../README.md) for setup). The bridges to established results, B1 to B7, are in [bridges.md](bridges.md). The dictionary between general relativity and this theory, with its edge cases, is in [translation.md](translation.md). The order of work is in [plan.md](plan.md); the self-review is in [review.md](review.md).
 
 | Id | Statement | Kind |
 |---|---|---|
@@ -158,34 +158,16 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 - **That the principle has content (partly settled by F1 to F3).** In the language of absolute structures (Anderson, Friedman; Giulini 2007, read in full), a single scale is locally absolute (F1) and only ratios of scales can be dynamical (F2). Stated as a selection rule, "no absolute structure except the causal class", the principle requires v/M_Pl and Λ_QCD/M_Pl to be values of fields: a definite demand on the theory's content. But the demand cannot be refuted by a null result, since a field may couple arbitrarily weakly (Kretschmann's objection in a new place). What is refutable is O6 with its numbers (N2, N5).
 - **The anomaly beyond one loop and one scale** (A1 to A3 use the one-loop flow and a single coupling), and the extension of the unit convention to quantum fields** (time-matters D3-015 leaves fields outside its claim).
-- **O2 for quantum fields and quantum bound states**: P1 to P3 prove it for classical point matter in any motion, E6 for stationary classical bound systems (the clock reads the total mass), and E6b for non-relativistic hydrogen in an energy eigenstate. It is not proved for a field in a quantum state, nor for a relativistic bound state.
+- **O2 for quantum fields and quantum bound states**: P1 to P3 prove it for classical point matter in any motion, E6 for stationary classical bound systems (the clock reads the total mass), E6b for non-relativistic hydrogen in an energy eigenstate, and E6d for the Dirac electron in a Coulomb field. It is not proved for a field in a general quantum state.
 - **Sequestering itself, and which version**: C1 to C4 and H1 to H8 hold in the global reformulation (or the local one with ΔΛ = 0), which needs a history finite in space-time: a closed space and a future collapse. Whether the world is like that is not shown. The global choice is proposed to the author, not adopted (C5). Its consequences are refutable: a measured Ω_K ≥ 0, or a dark energy still constant when the expansion stops, ends it.
 - **H8's assumption**: the transient dark energy must have decayed before the turnaround. No model of today's acceleration that satisfies the global version has been found. H10's scalar is not one: it is subdominant at the turnaround (1.5 % of the density there). H10 shows only that such a field is allowed and what it does to the sign. With a Planck-scale cutoff the self-consistent residual Λ is then positive, about 0.88 k/a²_max, and H8's bound tightens to below 0.13 % of the observed Λ. The sign of the residual depends logarithmically on the cutoff, i.e. on Planck physics. Other transients (a component that decays into dust or radiation) are not yet computed. An ekpyrotic potential (w > 1) is excluded by the dominant energy condition, which Kaloper and Padilla assume.
-- **H5 against Kaloper and Padilla 2014**: our exact result contradicts one sentence of theirs (existence for k ≤ 0). No prior statement of H5 was found. Their group later requires compact spatial sections (D'Amico et al. 2017). H5 and H6 do not depend on the topology, so they say more: a compact space with k ≤ 0, a flat torus for instance, is not enough for ordinary fluids (REVIEW.md, R11).
+- **H5 against Kaloper and Padilla 2014**: our exact result contradicts one sentence of theirs (existence for k ≤ 0). No prior statement of H5 was found. Their group later requires compact spatial sections (D'Amico et al. 2017). H5 and H6 do not depend on the topology, so they say more: a compact space with k ≤ 0, a flat torus for instance, is not enough for ordinary fluids (review.md, R11).
 - **The singular ends**: the residual Λ is objective only as a bound (H11). In one model the cutoff is physics: an effective bounce acts as a cutoff at 4ρ_c (H12). Whether the world bounces, and how a repeating bounce fits a finite 4-volume, is not shown.
-- **Which form of O5**: global or local. Laid out for the author in [DECISION-O5.md](DECISION-O5.md); not decided.
+- **Which form of O5**: global or local. Laid out for the author in [decision-o5.md](decision-o5.md); not decided.
 - **The hierarchy v/M_Pl**: an input everywhere; new heavy fields make it worse (naturalness).
 - **Dynamics of general relativity, the limiting speed, three dimensions**: none of the sibling projects derives them.
 - **An arrow of time from the irreversibility of renormalisation-group flow**: the a-theorem orders theories by scale, not states by time; as stated it inherits its asymmetry from the expansion.
 
-## Layout
-
-| Path | What it holds |
-|---|---|
-| [`proofs/`](proofs/) | `scale.py` (S1 to S4), `trace.py` (T1 to T5), `desert.py` (D1 to D4), `bridges.py` (B1 to B7), `core_numbers.py` (N1 to N5), `anomaly.py` (A1 to A3), `duration.py` (P1 to P3), `absolute.py` (F1 to F3), `closure.py` (C1 to C5), `synthesis.py` (G1 to G3), `selfconsistency.py` (H1 to H10), `translation.py` (E1, E1b, E1c, E2 to E6): each proposition is a function that fails if the statement is false |
-| [`tests/`](tests/) | the same propositions as a test suite |
-| [`related/`](related/) | the sibling repositories as submodules: `seed`, `dessert`, `time-matters`, `mass-confusion`, `quasars` |
-| [`handover/`](handover/) | the page and the exploratory scripts of the session of 2026-12-07; D3 and D4 call `seed_lambda.py` from there. Its numbers were produced with no plan fixed beforehand and are pointers, except where a proposition above re-derives them |
-| [`drafts/`](drafts/) | four issue drafts for time-matters, filed as issues #34 to #37 |
-| [TRANSLATION.md](TRANSLATION.md), [REVIEW.md](REVIEW.md) | the dictionary Einstein ↔ objectivity with its edge cases; the self-review |
-| [SUMMARY.md](SUMMARY.md) | the theory on one page; the first chapter of the released document |
-| [DECISION-O5.md](DECISION-O5.md) | the one open choice of the theory, global or local O5, on one page, for the author |
-| [`tools/`](tools/), [`.github/workflows/`](.github/workflows/) | the release: `build_document.py` assembles this page, TRANSLATION, BRIDGES, PLAN and REVIEW into one document; the workflow `proofs` runs the suite on every push; the workflow `document` runs it again and, only if it passes, builds the document as PDF, HTML and Markdown and publishes it |
-
-After a clone: `git submodule update --init`, then `pip install -r requirements.txt` and `python -m pytest -q`.
-
-**The document.** Every push to `main` whose proofs pass replaces the pre-release [document-latest](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/releases/tag/document-latest) with the theory as one PDF, HTML and Markdown file, stamped with the commit and the number of passing tests. The same HTML is served at [clickbytes.github.io/THEORY-OF-OBJECTIVITY](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/), with the PDF beside it ([objectivity.pdf](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/objectivity.pdf)). A tag `v*` makes a fixed release. To build the Markdown locally: `python tools/build_document.py` (writes `build/objectivity.md`).
-
 ## Rules
 
-Assumed and derived are kept apart. A negative result is kept. Nothing is called new without a literature search that is described. No parameter is introduced only to fit an expected result. A number in this file comes from a proposition in `proofs/`.
+Assumed and derived are kept apart. A negative result is kept. Nothing is called new without a literature search that is described. No parameter is introduced only to fit an expected result. A number in these chapters comes from a proposition in `proofs/`; the suite checks the ones quoted in prose.

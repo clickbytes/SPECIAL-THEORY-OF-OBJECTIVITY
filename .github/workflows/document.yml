@@ -1,15 +1,16 @@
 name: document
 
-# Builds the theory as one document (PDF, HTML, Markdown) after the proofs pass, and publishes it:
-# - every push to main replaces the assets of the rolling pre-release "document-latest";
-# - a tag v* makes a versioned release;
-# - every run also keeps the files as a workflow artifact;
-# - on main, the HTML and PDF are also served by GitHub Pages at https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/.
+# Builds the theory (the chapters of docs/) as one document, PDF, HTML and Markdown, after the proofs pass:
+# - every push, to any branch, and every pull request keep the files as a workflow artifact (a preview);
+# - a push to main replaces the assets of the rolling pre-release "document-latest" and the GitHub Pages site
+#   https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/;
+# - a tag v* makes a versioned release.
 
 on:
   push:
-    branches: [main]
+    branches: ["**"]
     tags: ["v*"]
+  pull_request:
   workflow_dispatch:
 
 permissions:
@@ -44,7 +45,7 @@ jobs:
       - name: Install pandoc and XeLaTeX
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q --no-install-recommends pandoc texlive-xetex texlive-latex-recommended \
+          sudo apt-get install -y -q --no-install-recommends poppler-utils pandoc texlive-xetex texlive-latex-recommended \
             texlive-latex-extra texlive-plain-generic texlive-fonts-recommended lmodern fonts-dejavu fonts-noto-core fonts-noto-mono
 
       - name: Assemble the Markdown
@@ -87,12 +88,25 @@ jobs:
           if-no-files-found: ignore
 
       - uses: actions/upload-artifact@v4
+        id: artifact
         with:
           name: objectivity-document
           path: |
             build/objectivity.pdf
             build/objectivity.html
             build/objectivity.md
+
+      - name: Summary
+        run: |
+          {
+            echo "### The document, built from \`${GITHUB_SHA::7}\` (${{ steps.tests.outputs.passed }} proofs pass)"
+            echo ""
+            echo "- Preview of this run: [objectivity-document](${{ steps.artifact.outputs.artifact-url }}) (PDF, HTML, Markdown)"
+            if [ "$GITHUB_REF" = "refs/heads/main" ]; then
+              echo "- Published: [document-latest](https://github.com/$GITHUB_REPOSITORY/releases/tag/document-latest) and [the site](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/)"
+            fi
+            echo "- PDF pages: $(pdfinfo build/objectivity.pdf 2>/dev/null | awk '/^Pages/ {print $2}')"
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Publish the rolling pre-release
         if: github.ref == 'refs/heads/main'
