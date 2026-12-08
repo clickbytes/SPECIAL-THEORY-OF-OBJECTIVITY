@@ -104,6 +104,10 @@ Dotted arrows: the node can go ahead and leave a slot for the decision.
 | B4 | Hand B1 to B3 to DESSERT as a proposed study, with gates written first. | A plan file there; no result claimed here. | B1, B3 | record |
 | R | Review round 17; tag v0.2.0. | — | A5, B4 | release |
 
+**A1 done (2026-12-08):** half forced, see L8 and review round 17. A2 to A4 go on with d as a free parameter.
+
+**A4 done (2026-12-08):** free fall beats clocks by 4·10⁵ in Model B (L9), not the three orders expected; A3 (atom interferometer) is still open and now matters less.
+
 **The critical path:** A1 → A3 → A4 → A5 → R. B runs alongside it. The first step to take is A1: it turns the assumption behind the whole map (Model B) into a derivation, or shows that it is not one.
 
 ## Done 2026-12-08: the space of theories (extends the ladder below)

@@ -85,8 +85,10 @@ How the new axis depends on the old ones is not fixed by the picture, so three d
 
 **Conclusions** (chapter [The space of theories](docs/theory-space.md)):
 
-1. In the form its bounds take, objectivity exists only where gravity does. It depends on every other constant: G (L4), c (L3) and ħ (L5, L6).
-2. Its Newtonian corner has absolute time but composition-dependent free fall. Clocks of different matter agree, falling bodies do not (L4).
+1. In the form its bounds take, objectivity exists only where gravity does. It depends on every other constant: G (L4), c (L3) and ħ (L5, L6). That form follows from a coupling to the trace of matter, but "only where gravity does" holds only if the coupling scale is tied to the Planck mass (L8); otherwise the field is a fifth force and the corners without gravity do not fold.
+2. Its Newtonian corner has absolute time but composition-dependent free fall. Clocks of different matter agree, falling bodies do not (L4). In this form free fall is the sharper test: 4·10⁵ times tighter than the best clock comparison, which leaves at most 1.7·10⁻²¹ at the Earth's surface (L9).
+
+![Time across the ladder, measured: the fractional rate difference of two clocks at the Earth's surface. Newton gives none, special relativity 1.2·10⁻¹² at the equator, general relativity 7·10⁻¹⁰. For objectivity in Model B the bound from free fall leaves at most 1.7·10⁻²¹, three orders under the best clocks.](docs/figures/theory-space-time.svg)
 3. Time can be carried across the whole map as a count of ticks times the Compton time (L5). The exceptions are light (P3) and different kinds of matter when ε ≠ 0 (S2).
 4. Every unknown lies in one region: the corners with both ħ and G, and the desert edge that leads there.
 5. On the desert edge the foundation splits (L7, from DESSERT). λ(M_Pl) = 0 (F1) needs about +0.011 from the desert, which only bosons can supply. A singlet with a vacuum value (any mass from 1 TeV) or SMASH's threshold (10⁸ to 4·10¹⁰ GeV) supplies it. β_λ(M_Pl) = 0 (F2) is met by none of them: it stays at +7·10⁻⁵ whatever the mass, so it fixes no mass. The Higgs-portal dark-matter scalar is excluded, and heavy neutrinos make things worse.
@@ -120,7 +122,7 @@ Each proposition is a Python function in [`proofs/`](proofs/) that fails if the 
 | G1–G3 | what sequestering does to mass ratios | [`synthesis.py`](proofs/synthesis.py) |
 | H1–H13 | self-consistent histories, singular ends | [`selfconsistency.py`](proofs/selfconsistency.py) |
 | E1–E7 | the correspondence with general relativity | [`correspondence.py`](proofs/correspondence.py) |
-| L1–L7 | the space of theories: limits, dependency models, the desert as an edge and what can fill it | [`theory_space.py`](proofs/theory_space.py) |
+| L1–L9 | the space of theories: limits, dependency models, the desert as an edge and what can fill it | [`theory_space.py`](proofs/theory_space.py) |
 | N1–N11 | the numbers behind the observable O6 | [`core_numbers.py`](proofs/core_numbers.py) |
 | D1–D4 | the Higgs foundation and the desert | [`desert.py`](proofs/desert.py) |
 | B1–B7 | bridges to established results | [`bridges.py`](proofs/bridges.py) |
