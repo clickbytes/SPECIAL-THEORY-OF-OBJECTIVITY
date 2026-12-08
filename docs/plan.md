@@ -27,6 +27,85 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 19. Edges of the translation | `research/bound-clocks`, `research/horizon`, `research/cutoff-bound` | E5 (Hawking lifetime in ticks), E6 (bound clocks read the total mass), H11 (at the singular ends the objective content is a bound); review rounds 3 and 4 |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
+## Next (prepared 2026-12-08, evening): the plan as a graph
+
+Each node is one branch `research/<id>`. An arrow means "needs the result of". Every expected outcome below is written before anything is computed. Colours: green, can start now; yellow, waits for a full text the author is obtaining; red, the author's decision; blue, the release.
+
+```mermaid
+flowchart LR
+  classDef now fill:#d9f2df,stroke:#008a17,color:#191919
+  classDef text fill:#fdf0cf,stroke:#f2a600,color:#191919
+  classDef owner fill:#fbdada,stroke:#ec4647,color:#191919
+  classDef rel fill:#dbe9fb,stroke:#257de0,color:#191919
+
+  subgraph MAP["A. Finish the map"]
+    A1["A1 Model B derived:<br/>a field sourced by the trace T<br/>gives φ = dU (L8)"]
+    A2["A2 Newton–Cartan:<br/>the careful c → ∞ limit of L4 (L9)"]
+    A3["A3 quantum Newtonian corner:<br/>atom-interferometer phase (L10)"]
+    A4["A4 time across the ladder:<br/>clock precision vs free fall (figure)"]
+    A5["A5 hypothesis map:<br/>O1–O6, C5/O5, L, D as a graph (figure)"]
+  end
+  subgraph EDGE["B. The desert edge"]
+    B1["B1 what F2 means:<br/>β_λ = 0 as scale invariance at M_Pl"]
+    B2["B2 two allowed residents:<br/>vev singlet + seesaw N, F1 and F2"]
+    B3["B3 scan of λ_s"]
+    B4["B4 proposal to DESSERT<br/>(a study P13, their rules)"]
+  end
+  subgraph TEXT["C. Full texts (being obtained)"]
+    T1["T1 Damour & Donoghue 2010<br/>(full text)"]
+    T2["T2 Okun 2002, the hypercube<br/>(full text)"]
+    T3["T3 Shaposhnikov & Wetterich 2009<br/>(full text)"]
+  end
+  subgraph OWN["D. The author's decisions"]
+    O5["O5 global or local"]
+    HS["N7–N11 hidden-sector statement"]
+    SD["SEED README sentence on F2"]
+  end
+  R["v0.2.0<br/>review round 17, tag"]
+
+  T1 --> A1
+  A1 --> A2
+  A1 --> A3
+  A1 --> A4
+  A3 --> A4
+  T2 --> A5
+  A4 --> A5
+  T3 --> B1
+  B2 --> B3
+  B1 --> B4
+  B3 --> B4
+  B2 --> SD
+  A5 --> R
+  B4 --> R
+  O5 -.-> A5
+  HS -.-> A5
+
+  class A1,A2,A3,A4,B1,B2,B3 now
+  class A5,B4 now
+  class T1,T2,T3 text
+  class O5,HS,SD owner
+  class R rel
+```
+
+Dotted arrows: the node can go ahead and leave a slot for the decision.
+
+**What can start now, without the full texts.** A1 to A4 and B1 to B3 all run on what is already in the repository. A full text only upgrades the standing of a result, from "derived here" to "derived here and checked against the source". A1 waits for T1 only to compare conventions; B1 waits for T3 only to quote the motivation. *If the three works the author is obtaining are not T1 to T3, these three nodes are relabelled, not the graph.*
+
+| Node | Question | Expected outcome (written before computing) | Needs | Kind |
+|---|---|---|---|---|
+| A1 | Is Model B assumed or forced? A light field coupled to the trace T obeys ∇²φ ∝ G T / c⁴; for static matter T = −ρc², so φ ∝ GM/rc². | Forced: Model B follows from coupling to T, which the principle already singles out (T1 to T5). L4 then stops being an assumption. Known physics (the Damour–Donoghue form); the link to T is ours. | — (T1 to compare) | symbolic |
+| A2 | Does L4 survive the careful limit, Newton–Cartan instead of c → ∞ in the metric? | Yes: the composition-dependent force enters as an extra term in the Newton–Cartan connection; clocks agree, fall differs, as in L4. | A1 | symbolic |
+| A3 | The open corner (ħ, G, ε): what does a quantum test see? A two-species atom interferometer measures Δφ = k Δa T². | Its bound on the same quantity is about 10³ weaker than MICROSCOPE's (atom interferometers reach η ~ 10⁻¹²). The corner becomes "worked out, not competitive"; its colour turns from yellow to green. | A1 | numerical |
+| A4 | Time across the ladder: what each level predicts for the rate of two clocks, against today's precision (10⁻¹⁸). | Newton 0; SR v²/2c²; GR ΔU; objectivity (f_A − f_B) d ΔU. With N2's bound the last is below 10⁻²¹ near Earth: in Model B free fall beats clocks by about three orders. Clocks win only for a field not sourced by gravity (Model A′). | A1, A3 | numerical, figure |
+| A5 | The hypotheses as a graph: postulates, what each implies, what each would be refuted by. | One root (the selection rule), one refutable leaf for local physics (O6), one for cosmology (O5 in its global form); O4 hangs on a separate branch with F2 cut (L7). | A4; slots for O5 and N7–N11 | figure |
+| B1 | What does F2 mean in this theory? β_λ = 0 at M_Pl is the vanishing of λ's share of the trace anomaly there (A1 to A3). | F2 is the anomaly version of "no scale at the top"; it is motivated by the principle but not implied by it. Standing stays "postulate", now with a reason. | — (T3 to quote) | symbolic |
+| B2 | The two residents DESSERT allows, together: a singlet with a vacuum value (raises λ) and a seesaw neutrino (lowers β). Can F1 and F2 both hold? | Yes, as in D4: two couplings for two conditions. But then nothing is predicted (D4 again), unless the neutrino's mass is tied to m_ν by the seesaw, which may give one number: M_N. That number is the result to look for. | — | numerical |
+| B3 | Does any λ_s other than 0.1 let a single resident meet F2? | No: β_λ(M_Pl) at the F1 point is set mainly by λ(M_Pl) = 0 and the gauge and top terms; the portal adds a positive term, so it moves the wrong way. | B2 | numerical |
+| B4 | Hand B1 to B3 to DESSERT as a proposed study, with gates written first. | A plan file there; no result claimed here. | B1, B3 | record |
+| R | Review round 17; tag v0.2.0. | — | A5, B4 | release |
+
+**The critical path:** A1 → A3 → A4 → A5 → R. B runs alongside it. The first step to take is A1: it turns the assumption behind the whole map (Model B) into a derivation, or shows that it is not one.
+
 ## Done 2026-12-08: the space of theories (extends the ladder below)
 
 The ladder became one path through a hypercube (1/c, G, ħ, ε): chapter [theory-space.md](theory-space.md), propositions L1 to L6, three figures. Still open from the ladder: the hypothesis map (step 4) and time across the ladder against clock precision (step 5); a tag v0.2.0 after both.
