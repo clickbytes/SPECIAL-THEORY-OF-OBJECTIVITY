@@ -472,8 +472,38 @@ def theory_space_shape(out):
     _save(fig, out, "theory-space-shape")
 
 
+def theory_space_time(out):
+    """Time across the ladder (L9): the fractional rate difference of two clocks at the Earth's surface, by level."""
+    import core_numbers as C
+    c = 299792458.0
+    rows = [("Newton", None), ("special relativity\n(v²/2c², equator)", 465.1 ** 2 / (2 * c ** 2)),
+            ("general relativity\n(U at the Earth's surface)", C.U_EARTH_SURFACE),
+            ("objectivity, Model B\n(bound on ln(v/Λ) shift)", C.n3_spatial()[0])]
+    fig, ax = plt.subplots(figsize=(8.4, 3.9))
+    ax.set_xscale("log")
+    for i, (name, val) in enumerate(rows):
+        y = len(rows) - 1 - i
+        if val is None:
+            ax.text(1.6e-24, y, "0 (absolute time)", fontsize=8, va="center", color=INK)
+            ax.scatter([1.2e-24], [y], s=40, marker="|", color=INK2)
+        else:
+            color = SERIES[0] if i < 3 else SERIES[1]
+            ax.barh(y, val, left=1e-24, height=0.5, color=color, alpha=0.85)
+            ax.text(val * 1.6, y, "%.1e" % val, fontsize=8, va="center", color=INK)
+        ax.text(0.8e-24, y, name, fontsize=8, ha="right", va="center", color=INK)
+    ax.axvline(1e-18, color=INK2, lw=1.0, ls=(0, (4, 3)))
+    ax.text(1.4e-18, -1.0, "best clocks today, 10⁻¹⁸", fontsize=7.6, color=INK2, ha="left", va="center")
+    ax.annotate("", xy=(C.n3_spatial()[0], -0.5), xytext=(1e-18, -0.5), arrowprops=dict(arrowstyle="<|-|>", color=INK2, lw=1.0))
+    ax.text(5e-20, -0.72, "three orders under the clocks", fontsize=7.4, color=INK2, ha="center")
+    ax.set_xlim(1e-24, 1e-7), ax.set_ylim(-1.3, 3.6)
+    ax.set_yticks([])
+    ax.set_xlabel("fractional rate difference of two clocks (objectivity: upper bound)")
+    ax.set_title("Time across the ladder, measured (L9)", fontsize=9, loc="left")
+    _save(fig, out, "theory-space-time")
+
+
 FIGURES = [correspondence_map, singular_ends, o6_bounds, proof_kinds, theory_space_hypercube, theory_space_limits,
-           theory_space_flow, theory_space_shape]
+           theory_space_flow, theory_space_shape, theory_space_time]
 
 
 def main():

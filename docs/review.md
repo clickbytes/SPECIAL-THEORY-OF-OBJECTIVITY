@@ -161,6 +161,11 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - Expected before computing: Model B is forced by a coupling to the trace. Result: half. The shape (φ ∝ 1/r ∝ U, with c⁻²) is forced; the amplitude d = 2M_Pl²/M_*² is not, and L4's "no gravity, no objectivity" holds only if M_* ∝ M_Pl. **Finding R29:** L4 and conclusion 1 of the chapter read as if the fold followed from the principle; it follows from an extra assumption. Fixed in L8, the chapter and the README; the old wording is kept in the Round 15 entry.
 - Consequence for the graph plan: A2 to A4 stay valid for the shape; the size of the effect in A4 now carries d as a free parameter.
 
+## Round 18 (2026-12-08, evening): A4, free fall against clocks
+
+- Expected before computing: free fall beats clocks by about three orders. Result: 4·10⁵ (five and a half orders), from N5's own numbers (L9). The expectation was too small; nothing else changes.
+- Scope kept explicit: the result is for a field sourced by gravity; a free field is not bounded this way.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

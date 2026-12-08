@@ -219,6 +219,31 @@ def l8_model_b_follows_from_the_trace_coupling():
     return True
 
 
+def l9_free_fall_beats_clocks():
+    """L9. Time across the ladder, against measurement (A4 of the graph plan, 2026-12-08). Expected before computing:
+    in Model B free fall beats clocks by about three orders. Result: by 4e5, five and a half orders, so the
+    expectation was too small. From N5: the bound on d ln(v/Lambda)/dU is 2.5e-12 from MICROSCOPE (Ti-Pt) and 1.0e-6
+    from the Yb+/Cs clock comparison. At the Earth's surface (U = 7e-10) the potential-sourced shift of ln(v/Lambda) is
+    below 1.7e-21, and a clock pair sees it times (f_A - f_B) < 1: three orders under today's best clocks (1e-18).
+    The larger signals of the ladder, for scale: special relativity at the equator v^2/2c^2 = 1.2e-12 and general
+    relativity U = 7e-10. Valid for a field sourced by gravity (Model B, L4, L8); a free field (Model A') is not
+    bounded this way."""
+    import core_numbers as C
+    rows = {name: bound for name, _, bound in C.n5_epochs()}
+    free_fall = rows["free fall, Ti-Pt (MICROSCOPE)"]
+    clocks = rows["clocks, Yb+ vs Cs: coupling to potential"]
+    ratio = clocks / free_fall
+    assert 3e5 < ratio < 5e5, ratio
+    at_earth, _ = C.n3_spatial()
+    assert at_earth < 1.8e-21 and at_earth < 1e-18 / 100
+    assert abs(C.U_EARTH_SURFACE - 7e-10) < 0.1e-10
+    v_equator = 465.1
+    c = 299792458.0
+    sr = v_equator ** 2 / (2 * c ** 2)
+    assert abs(sr - 1.2e-12) < 0.05e-12
+    return ratio, at_earth, sr
+
+
 # The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
 # "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
 CORNERS = {
@@ -251,4 +276,5 @@ def corners_are_consistent():
 
 ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repairs_it, l4_sourced_by_gravity,
        l5_time_is_carried_as_count_times_compton_time, l6_the_desert_is_an_edge_not_a_corner, l7_what_fills_the_edge, l8_model_b_follows_from_the_trace_coupling,
+       l9_free_fall_beats_clocks,
        corners_are_consistent]
