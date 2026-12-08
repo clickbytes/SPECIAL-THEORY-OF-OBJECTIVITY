@@ -105,6 +105,16 @@ Radiation added (H4, `u_star_with_radiation`): u* = 0.938 at r = a_eq/a_max = 0,
 
 The magnitude stays tiny: with H8's argument, |Λ_res|/Λ_obs < 0.884 × 0.0031 / (3 × 0.685) ≈ 0.13 %.
 
+## 8b. The space of theories (2026-12-08)
+
+| Piece | Source | Standing |
+|---|---|---|
+| The cGh cube, its eight corners and its edges as limits (L1, L2) | Bronstein; Zelmanov 1967; Okun 1991; a hypercube with k, Okun 2002; Milgrom's a₀ proposed as a constant, 2024 | known; re-derived |
+| A fourth axis ε for varying ratios of scales; Models A, A′, B; the fold of the corners without gravity (L3, L4) | ours, built on the Damour–Donoghue form already used in N2 | not found in two web searches (described in [theory-space.md](theory-space.md), section 1); not claimed new beyond that |
+| The Newtonian corner of objectivity: absolute time with composition-dependent fall (L4) | the free-fall side is the known equivalence-principle signal of varying constants (Damour–Donoghue); placing it on the cube is ours | known physics, new placement |
+| Time carried as count × Compton time (L5) | P1 restated | restatement |
+| The desert as the edge QFT → quantum gravity, the coordinate μ missing from the cube (L6) | ours; the flow is SEED's, the meter DESSERT's | arithmetic and limits; the reading is ours |
+
 ## 9. Standing of each proposition after the bridges
 
 | Proposition | Novelty |

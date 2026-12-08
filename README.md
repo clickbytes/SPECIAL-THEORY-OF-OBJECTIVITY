@@ -67,6 +67,28 @@ What of relativity, and of the physics around it, has no proved counterpart here
 | Coordinate time and history labelling | imported | from time-matters (D1, D5), not proved here |
 | Gravitational waves, rotating or charged black holes, cosmological perturbations | not examined | — |
 
+## The space of theories
+
+Newton, special relativity, general relativity and quantum theory sit on the corners of a known cube with axes 1/c, G and ħ (Bronstein, Zelmanov, Okun). Objectivity is not a further corner. It is a fourth axis, ε: how strongly the ratio of scales v/Λ_QCD may vary. Every corner of the old cube has ε = 0.
+
+![The space of theories: the cGh cube (ε = 0) and objectivity's cube (ε ≠ 0), corners coloured by standing, the ladder Newton → SR → GR → objectivity, and the desert edge where SEED and DESSERT work](docs/figures/theory-space.svg)
+
+How the new axis depends on the old ones is not fixed by the picture, so three dependency models were computed (L3, L4). An independent variation per unit length is **inconsistent**: as c → ∞ it gives an infinite force. The same variation per unit c⁻² is consistent, and then all sixteen corners are distinct. A variation sourced through gravity is consistent, and it is the form the bounds use (Model B). In it the corners without gravity **fold** onto ε = 0.
+
+![Left: on which faces the two orders of the limits agree, per model. Right: what each corner sees in Model B](docs/figures/theory-space-limits.svg)
+
+**The gap in every model.** A corner is drawn as a point, but a quantum corner is a flow along the renormalisation scale μ (change 5). The edge from quantum field theory to quantum gravity is the **desert**, 16.7 decades from v to M_Pl. [SEED](https://github.com/clickbytes/seed) runs that flow, and [DESSERT](https://github.com/clickbytes/dessert) meters what it may contain. The foundation O4 sits at its top end; objectivity's ratio v/Λ_QCD sits at its bottom end (L6). The map therefore needs a fifth coordinate, μ, which lives only inside the quantum corners:
+
+![λ(μ) along the desert, SEED's three-loop flow: O6 at the bottom of the μ axis, O4 at its top, DESSERT's budget at M_Pl](docs/figures/theory-space-flow.svg)
+
+**Conclusions** (chapter [The space of theories](docs/theory-space.md)):
+
+1. In the form its bounds take, objectivity exists only where gravity does. It depends on every other constant: G (L4), c (L3) and ħ (L5, L6).
+2. Its Newtonian corner has absolute time but composition-dependent free fall. Clocks of different matter agree, falling bodies do not (L4).
+3. Time can be carried across the whole map as a count of ticks times the Compton time (L5). The exceptions are light (P3) and different kinds of matter when ε ≠ 0 (S2).
+4. Every unknown lies in one region: the corners with both ħ and G, and the desert edge that leads there.
+5. Possible further axes (Boltzmann's k, Milgrom's a₀, indefinite causal order) are not on the map; if a fifth level exists, it lies in the unknown corner.
+
 ## Chapters
 
 | | Chapter | What it holds |
@@ -74,10 +96,11 @@ What of relativity, and of the physics around it, has no proved counterpart here
 | 1 | [The theory on one page](docs/summary.md) | the principle, what follows, the open choice, how it can fail |
 | 2 | [The theory in full](docs/theory.md) | postulates, every proposition with its proof, the falsifier table, what is not proved |
 | 3 | [Correspondence](docs/correspondence.md) | the dictionary between Einstein and objectivity, and its edges (singularities, the Planck regime, quantum states) |
-| 4 | [Decision O5](docs/decision-o5.md) | the one open choice, global or local, laid out for the author |
-| 5 | [Bridges](docs/bridges.md) | how each result connects to established physics, and what is new |
-| 6 | [Plan](docs/plan.md) | the order of work, with expected outcomes written before computing |
-| 7 | [Review](docs/review.md) | the self-review: every finding and what was done about it |
+| 4 | [The space of theories](docs/theory-space.md) | the cGh cube, objectivity's axis ε, three dependency models, the desert as the missing coordinate μ |
+| 5 | [Decision O5](docs/decision-o5.md) | the one open choice, global or local, laid out for the author |
+| 6 | [Bridges](docs/bridges.md) | how each result connects to established physics, and what is new |
+| 7 | [Plan](docs/plan.md) | the order of work, with expected outcomes written before computing |
+| 8 | [Review](docs/review.md) | the self-review: every finding and what was done about it |
 
 ## What is proved
 
@@ -94,6 +117,7 @@ Each proposition is a Python function in [`proofs/`](proofs/) that fails if the 
 | G1–G3 | what sequestering does to mass ratios | [`synthesis.py`](proofs/synthesis.py) |
 | H1–H13 | self-consistent histories, singular ends | [`selfconsistency.py`](proofs/selfconsistency.py) |
 | E1–E7 | the correspondence with general relativity | [`correspondence.py`](proofs/correspondence.py) |
+| L1–L6 | the space of theories: limits, dependency models, the desert as an edge | [`theory_space.py`](proofs/theory_space.py) |
 | N1–N11 | the numbers behind the observable O6 | [`core_numbers.py`](proofs/core_numbers.py) |
 | D1–D4 | the Higgs foundation and the desert | [`desert.py`](proofs/desert.py) |
 | B1–B7 | bridges to established results | [`bridges.py`](proofs/bridges.py) |
@@ -135,10 +159,11 @@ THEORY-OF-OBJECTIVITY/
 │   ├── summary.md            1  the theory on one page
 │   ├── theory.md             2  the theory in full
 │   ├── correspondence.md     3  Einstein ↔ objectivity, and its edges
-│   ├── decision-o5.md        4  the one open choice
-│   ├── bridges.md            5  connections to established physics; novelty
-│   ├── plan.md               6  the order of work
-│   ├── review.md             7  the self-review
+│   ├── theory-space.md       4  Newton, Einstein, quantum theory, objectivity on one map
+│   ├── decision-o5.md        5  the one open choice
+│   ├── bridges.md            6  connections to established physics; novelty
+│   ├── plan.md               7  the order of work
+│   ├── review.md             8  the self-review
 │   └── figures/              figures drawn from the proofs (SVG for the web, PDF for LaTeX)
 ├── proofs/                   one module per group of propositions
 ├── tests/

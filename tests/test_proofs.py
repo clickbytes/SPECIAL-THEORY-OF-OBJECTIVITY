@@ -16,10 +16,11 @@ import scale  # noqa: E402
 import selfconsistency  # noqa: E402
 import synthesis  # noqa: E402
 import correspondence  # noqa: E402
+import theory_space  # noqa: E402
 import trace  # noqa: E402
 
 
-@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL + synthesis.ALL + selfconsistency.ALL + correspondence.ALL, ids=lambda f: f.__name__)
+@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL + synthesis.ALL + selfconsistency.ALL + correspondence.ALL + theory_space.ALL, ids=lambda f: f.__name__)
 def test_symbolic(prop):
     assert prop()
 

@@ -1,0 +1,185 @@
+"""The space of theories: where objectivity sits among Newton, Einstein and quantum theory (2026-12-08).
+
+Known: the cGh cube (Bronstein; Zelmanov 1967; Okun 1991). Its axes switch on 1/c, G and hbar, and its eight
+corners are Newtonian mechanics, special relativity, Newtonian gravity, general relativity, quantum mechanics,
+quantum field theory, Newtonian gravity with quantum mechanics, and quantum gravity. Okun (2002) discussed a
+hypercube with Boltzmann's k as a fourth axis. Ours: a fourth axis eps for objectivity, the strength with which
+the scale ratio v/Lambda_QCD varies (eps = 0: the ratios are constants, as in every corner of the cGh cube).
+
+The question is how the new axis depends on the others. The answer depends on what sources the variation, so
+three models are compared. Each is a formula for two observables of two kinds of matter A and B with Higgs
+fractions f_A, f_B (S2): the ratio of their tick rates at one place, and the difference of their free-fall
+accelerations. With kappa = 1/c, ln m = ln m0 + f eps phi(x), and a = -c^2 grad ln m (S3):
+
+  Model A, an independent field of fixed gradient g:      Delta a = -(f_A - f_B) eps g / kappa^2
+  Model A', the same with eps measured per unit c^-2:     eps = eta kappa^2, Delta a = -(f_A - f_B) eta g
+  Model B, sourced by matter through gravity:              phi = d U, U = G M kappa^2 / r (Damour and
+                                                           Donoghue's form; N2 is stated per unit U)
+
+L1  Special relativity to Newton. d tau/dt = sqrt(1 - v^2 kappa^2) -> 1 as kappa -> 0: absolute time returns.
+L2  General relativity to special relativity and to Newton. In a static weak field d tau/dt =
+    sqrt(1 - 2 G M kappa^2 / r - v^2 kappa^2): G -> 0 gives L1, kappa -> 0 gives 1, and the two limits commute.
+L3  Model A is not a consistent axis: on the face (kappa, eps) the limits do not commute (kappa -> 0 first gives
+    an infinite force, eps -> 0 first gives none). Measured per unit c^-2 (Model A') they commute: the axis of
+    objectivity must carry the factor c^-2, the same as the potential U in N2.
+L4  Model B: every order of the three limits kappa -> 0, G -> 0, eps -> 0 gives the same result for both
+    observables. The tick-rate ratio deviates by (f_A - f_B) eps d G M kappa^2 / r, which vanishes as kappa -> 0;
+    the free-fall difference (f_A - f_B) eps d G M / r^2 does not. So the Newtonian corner of objectivity has
+    absolute time and composition-dependent free fall: clocks agree, falling bodies do not. With G -> 0 both
+    vanish: in Model B objectivity does not exist without gravity, and the corners (G = 0, eps != 0) fold onto
+    eps = 0.
+L5  Carrying time between corners. The tick count is N = m tau / (hbar kappa^2) (P1). As kappa -> 0 or
+    hbar -> 0 it diverges while N times the Compton time hbar kappa^2 / m stays tau: time is carried between
+    corners as count times Compton time, not as a count. For m = 0 this is 0 times infinity: light carries no time
+    (P3). Between two kinds of matter the transfer is exact iff (f_A - f_B) eps d U does not vary (S2, L4).
+"""
+import itertools
+
+import sympy as sp
+
+kappa, G, eps, hbar, M, r, v, g, d, eta, m, tau = sp.symbols("kappa G epsilon hbar M r v g d eta m tau", positive=True)
+fA, fB = sp.symbols("f_A f_B", positive=True)
+df = sp.Symbol("Delta_f", positive=True)   # f_A - f_B, taken positive without loss of generality
+
+AXES = {"1/c": kappa, "G": G, "eps": eps}
+
+
+def _iterated(expr, order):
+    for s in order:
+        expr = sp.limit(expr, s, 0, "+")
+    return sp.simplify(expr)
+
+
+def _all_orders(expr, symbols):
+    return {order: _iterated(expr, order) for order in itertools.permutations(symbols)}
+
+
+def l1_sr_to_newton():
+    rate = sp.sqrt(1 - v ** 2 * kappa ** 2)
+    assert sp.limit(rate, kappa, 0) == 1
+    assert sp.simplify(sp.series(rate, kappa, 0, 3).removeO() - (1 - v ** 2 * kappa ** 2 / 2)) == 0
+    return True
+
+
+def l2_gr_to_sr_to_newton():
+    rate = sp.sqrt(1 - 2 * G * M * kappa ** 2 / r - v ** 2 * kappa ** 2)
+    assert sp.simplify(sp.limit(rate, G, 0) - sp.sqrt(1 - v ** 2 * kappa ** 2)) == 0      # to L1
+    results = set(_all_orders(rate, (kappa, G)).values())
+    assert results == {1}
+    first = sp.series(rate, kappa, 0, 3).removeO()
+    assert sp.simplify(first - (1 - (G * M / r + v ** 2 / 2) * kappa ** 2)) == 0
+    return True
+
+
+def model_observables(model):
+    """(tick-rate ratio of A to B at one place, difference of free-fall accelerations) in each model."""
+    if model == "A":
+        phi_grad, phi = g, g * r
+        e = eps
+    elif model == "A'":
+        phi_grad, phi = g, g * r
+        e = eta * kappa ** 2
+    elif model == "B":
+        U = G * M * kappa ** 2 / r
+        phi, phi_grad = d * U, sp.diff(d * U, r)
+        e = eps
+    else:
+        raise ValueError(model)
+    ratio = sp.exp(df * e * phi)
+    delta_a = -df * e * phi_grad / kappa ** 2
+    return sp.simplify(ratio), sp.simplify(delta_a)
+
+
+def limits_commute(model, pair):
+    """Whether the two orders of the limits pair[0] -> 0, pair[1] -> 0 agree, for both observables."""
+    syms = [AXES[p] if not (model == "A'" and p == "eps") else eta for p in pair]
+    ok = True
+    for obs in model_observables(model):
+        a, b = _iterated(obs, syms), _iterated(obs, syms[::-1])
+        ok = ok and sp.simplify(a - b) == 0 and a.is_finite is not False
+    return ok
+
+
+def l3_naive_axis_fails_and_c2_repairs_it():
+    _, da = model_observables("A")
+    assert _iterated(da, (kappa, eps)) in (-sp.oo, sp.oo)           # c -> infinity first: an infinite force
+    assert _iterated(da, (eps, kappa)) == 0                         # eps -> 0 first: none
+    assert not limits_commute("A", ("1/c", "eps"))
+    assert limits_commute("A'", ("1/c", "eps"))
+    return True
+
+
+def l4_sourced_by_gravity():
+    ratio, da = model_observables("B")
+    for obs in (ratio, da):
+        assert len(set(_all_orders(obs, (kappa, G, eps)).values())) == 1
+    assert sp.limit(ratio, kappa, 0) == 1                            # Newtonian corner: clocks agree
+    assert sp.simplify(da - df * eps * d * G * M / r ** 2) == 0      # ... falling bodies do not
+    assert sp.limit(da, kappa, 0) != 0
+    assert sp.limit(ratio, G, 0) == 1 and sp.limit(da, G, 0) == 0    # no gravity, no objectivity
+    lead = sp.series(ratio, kappa, 0, 3).removeO() - 1
+    assert sp.simplify(lead - df * eps * d * G * M * kappa ** 2 / r) == 0
+    return True
+
+
+def l5_time_is_carried_as_count_times_compton_time():
+    N = m * tau / (hbar * kappa ** 2)
+    compton = hbar * kappa ** 2 / m
+    assert sp.limit(N, kappa, 0) == sp.oo and sp.limit(N, hbar, 0) == sp.oo
+    assert sp.simplify(N * compton - tau) == 0                       # finite in every corner
+    m0 = sp.Symbol("m0", nonnegative=True)
+    assert (m0 * tau / (hbar * kappa ** 2)).subs(m0, 0) == 0          # light: no ticks (P3)
+    return True
+
+
+def l6_the_desert_is_an_edge_not_a_corner():
+    """L6. The gap in every model above: the corners are points, but a quantum corner is a flow in the
+    renormalisation scale mu (change 5). The edge from quantum field theory to quantum gravity is that flow from
+    the electroweak scale v to M_Pl = sqrt(hbar c / G): the desert of SEED and DESSERT, whose far end carries the
+    foundation O4 (lambda = beta_lambda = 0 at M_Pl). Its length in e-folds, ln(M_Pl / v), diverges as G -> 0 (no
+    gravity: the flow has no far end, so O4 has nowhere to stand) and goes to minus infinity as hbar -> 0
+    (M_Pl -> 0: no quantum range at all). So O4 exists only where hbar, G and 1/c are all non-zero: on the edge
+    into the quantum-gravity corner. With v = 246 GeV and M_Pl = 1.22e19 GeV the desert is 38.4 e-folds long,
+    16.7 decades."""
+    hb, cc, vv = sp.symbols("hbar_ c v_", positive=True)
+    length = sp.log(sp.sqrt(hb * cc / G) / vv)
+    assert sp.limit(length, G, 0, "+") == sp.oo
+    assert sp.limit(length, hb, 0, "+") == -sp.oo
+    import math
+    efolds = math.log(1.22e19 / 246.22)
+    assert abs(efolds - 38.44) < 0.3 and abs(efolds / math.log(10) - 16.7) < 0.1
+    return efolds
+
+
+# The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
+# "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
+CORNERS = {
+    (0, 0, 0, 0): ("Newtonian mechanics", "known"),
+    (1, 0, 0, 0): ("special relativity", "known"),
+    (0, 1, 0, 0): ("Newtonian gravity", "known"),
+    (1, 1, 0, 0): ("general relativity", "known"),
+    (0, 0, 1, 0): ("quantum mechanics", "known"),
+    (1, 0, 1, 0): ("quantum field theory", "known"),
+    (0, 1, 1, 0): ("Newtonian gravity + QM", "known"),
+    (1, 1, 1, 0): ("quantum gravity", "unknown"),
+    (0, 0, 0, 1): ("Newton, varying ratios", "folds"),
+    (1, 0, 0, 1): ("SR, varying ratios", "folds"),
+    (0, 1, 0, 1): ("Newtonian objectivity (L4)", "here"),
+    (1, 1, 0, 1): ("objectivity", "here"),
+    (0, 0, 1, 1): ("QM, varying ratios", "folds"),
+    (1, 0, 1, 1): ("QFT, varying ratios", "folds"),
+    (0, 1, 1, 1): ("quantum Newtonian objectivity", "open"),
+    (1, 1, 1, 1): ("quantum objectivity", "unknown"),
+}
+
+
+def corners_are_consistent():
+    """Model B folds exactly the corners without gravity; the known corners are the eps = 0 cube."""
+    for (k, gr, h, e), (_, status) in CORNERS.items():
+        assert (status == "folds") == (e == 1 and gr == 0)
+        assert (status == "known") == (e == 0 and (k, gr, h) != (1, 1, 1))
+    return True
+
+
+ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repairs_it, l4_sourced_by_gravity,
+       l5_time_is_carried_as_count_times_compton_time, l6_the_desert_is_an_edge_not_a_corner, corners_are_consistent]

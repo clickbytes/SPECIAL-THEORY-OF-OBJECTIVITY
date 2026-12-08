@@ -1,0 +1,65 @@
+# The space of theories: Newton, Einstein, quantum theory and objectivity
+
+The correspondence (chapter 3) puts objectivity next to general relativity. This chapter places both in the whole space of theories, together with the sibling projects, and says what the map leaves out.
+
+## 1. The known map: the cGh cube
+
+Physical theories can be placed by which universal constants they keep finite: 1/c (relativity), G (gravity) and ħ (quantum theory). This gives a cube. Its eight corners are Newtonian mechanics, special relativity, Newtonian gravity, general relativity, quantum mechanics, quantum field theory, Newtonian gravity with quantum mechanics, and quantum gravity. Each edge is a limit, for example special relativity → Newton as 1/c → 0. The scheme goes back to Bronstein. Zelmanov (1967) made it a cube, and Okun reproduced it (1991) and discussed a hypercube with Boltzmann's k as a fourth axis (2002). A 2024 paper proposes Milgrom's acceleration a₀ as a new constant. One known objection: Newtonian gravity is not a plain c → ∞ limit of Einstein's theory; the careful limit is the Newton–Cartan theory.
+
+*Search, described:* two web searches on 2026-12-08 ("cGh cube Bronstein Zelmanov Okun"; "cube of theories extended fourth axis varying constants"). Neither found an axis for varying ratios of scales. This is not a claim that none exists.
+
+## 2. Objectivity is an axis, not a corner
+
+Every corner of the cube keeps every ratio of scales constant. Objectivity lets the ratio v/Λ_QCD vary (O6). It is a fourth axis, ε, and the hypercube (1/c, G, ħ, ε) has sixteen corners:
+
+![The space of theories. The cGh cube (left) is ε = 0. Objectivity's axis ε gives a second cube (right). Corners are coloured by standing. The ladder Newton → special relativity → general relativity → objectivity is one path through the space. The desert, the edge from quantum field theory to quantum gravity, is where SEED and DESSERT work.](figures/theory-space.svg)
+
+How the new axis depends on the others is not fixed by the picture. It depends on what makes the ratio vary, so three models were computed (proofs [`theory_space.py`](../proofs/theory_space.py), L3 and L4):
+
+| Model | What sources the variation | Are the limits consistent? | Consequence |
+|---|---|---|---|
+| A | an independent field with ε per unit length | **no**: 1/c → 0 gives an infinite force | rejected (L3) |
+| A′ | the same with ε per unit c⁻² | yes | ε is a full fourth axis; all sixteen corners are distinct |
+| B | matter, through gravity (the form in which N2 bounds O6) | yes, every order of the limits | the corners without gravity fold onto ε = 0 (L4) |
+
+![Left: whether the two orders of the limits agree on each face of the classical cube (1/c, G, ε), in each model. Right: what each corner sees in Model B. In the Newtonian corner of objectivity, clocks of different matter agree but the matter falls differently.](figures/theory-space-limits.svg)
+
+**Model B is the form this theory uses.** The O6 bounds are stated per unit potential U = GM/rc² (N2, after Damour and Donoghue). In it, objectivity depends on every other axis. It needs G, or it vanishes (L4). It carries the factor c⁻², or its limits fail (L3). It counts time in units of ħ (L5), and it is defined at the bottom of a flow whose top needs ħ and G (L6).
+
+## 3. The gap in every model: the corners are points, a quantum corner is a flow
+
+Each model above treats a corner as one theory. A quantum corner is not one theory. Its couplings run with the renormalisation scale μ, change 5 of the principle, so it is a line of theories. The edge from quantum field theory to quantum gravity is that line, from the electroweak scale to M_Pl = √(ħc/G). It is 16.7 decades long, and it is the desert. Its length diverges as G → 0 and collapses as ħ → 0, so the foundation O4 (λ = β_λ = 0 at M_Pl) can stand only where ħ, G and 1/c are all non-zero: on the edge into the quantum-gravity corner (L6).
+
+![Inside the quantum corners: the Higgs self-coupling λ(μ) along the desert, with SEED's three-loop Standard Model flow. At the measured top mass λ(M_Pl) = −0.0103 (D3). The foundation λ(M_Pl) = 0 needs m_t = 170.97 GeV in the Standard Model alone, or a contribution from the desert; DESSERT's budget for an empty desert is |D| < 0.0019. Objectivity's ratio v/Λ_QCD sits at the bottom of the same axis.](figures/theory-space-flow.svg)
+
+So the complete map has a fifth coordinate, μ, which lives only inside the quantum corners. The two ends of the theory meet on it: O6 at the bottom (v against Λ_QCD) and O4 at the top (λ at M_Pl).
+
+## 4. Where the sibling projects sit
+
+| Project | Where on the map | What it supplies |
+|---|---|---|
+| [time-matters](https://github.com/clickbytes/time-matters) | the objectivity corner and its clocks | changes 2 to 4: units, the reference clock, the labelling of a history |
+| [SEED](https://github.com/clickbytes/seed) | the μ coordinate inside the quantum corners; the edges as limits | the three-loop flow; its finding F006, that exact limits link laws (the Newton limit of special relativity among them), is the cube's edges measured in a corpus |
+| [DESSERT](https://github.com/clickbytes/dessert) | the desert edge, QFT → quantum gravity | the meter D for what the desert contains, the budget B = 0.0019, twelve closed studies |
+| [mass-confusion](https://github.com/clickbytes/mass-confusion) | the ε cube | paradoxes read as differences of scale between kinds of matter (O6) |
+| [quasars](https://github.com/clickbytes/quasars) | the edge general relativity → quantum gravity, at horizons | the end of a black hole's life; here E5 to E5c |
+
+## 5. Carrying time across the map
+
+A tick count N = mc²τ/ħ diverges as c → ∞ or ħ → 0, but N times the Compton time ħ/(mc²) stays τ in every corner (L5). So time can be carried across the whole map, as count times Compton time, with two exceptions. Light carries none: for m = 0 the product is 0 × ∞ (P3). And two kinds of matter disagree if ε ≠ 0 (S2, L4).
+
+## 6. What the map does not know
+
+- **Unknown corners.** Quantum gravity, and quantum objectivity with it, is unknown to everyone. Quantum Newtonian objectivity is open: it has not been worked out.
+- **More axes.** The map is a projection. Boltzmann's k has been proposed as an axis (Okun), and so has Milgrom's a₀ (2024). The coordinate μ is needed inside the quantum corners (L6). There may be more. A fifth level of the ladder would relax the causal class itself, as in quantum superpositions of causal order. If it exists, it lies in the unknown corner.
+- **Model choice.** Model B is the form the bounds use. A variation with a source of its own (Model A′) would unfold the corners without gravity into theories of their own.
+
+## 7. Conclusions
+
+| # | Conclusion | Standing |
+|---|---|---|
+| 1 | Objectivity is not a new corner but a new axis. In the form its bounds take (Model B), that axis exists only where gravity does, and it depends on every other constant: G (L4), c (L3), ħ (L5, L6). | proved in the models stated |
+| 2 | Its Newtonian corner has absolute time but composition-dependent free fall. Free-fall tests (MICROSCOPE) probe that corner; clock comparisons probe the relativistic one. | proved (L4) |
+| 3 | Every gap of the theory lies in one region: the corners where ħ and G are both non-zero, and the desert edge that leads there. | follows from L6 and chapter 3, section 4 |
+| 4 | The cube misses a coordinate, the scale μ. SEED and DESSERT work on exactly that coordinate, and O4 is a condition at its top end. | proved (L6); O4 itself is a postulate |
+| 5 | Time can be carried across the whole map as ticks times the Compton time, except for light and between kinds of matter when ε ≠ 0. | proved (L5, P3, S2) |
