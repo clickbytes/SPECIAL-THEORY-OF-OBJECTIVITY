@@ -9,8 +9,16 @@ import discharge_planck_cobaya as PC
 import discharge_full_fit as FF
 from cobaya.run import run
 
+# priors of the CamSpec NPIPE nuisance parameters (cobaya/likelihoods/planck_NPIPE_highl_CamSpec/params_*_CamSpec.yaml)
+NUIS = {"amp_143": {"prior": {"min": 0, "max": 50}}, "amp_217": {"prior": {"min": 0, "max": 50}}, "amp_143x217": {"prior": {"min": 0, "max": 50}},
+        "n_143": {"prior": {"min": 0, "max": 5}}, "n_217": {"prior": {"min": 0, "max": 5}}, "n_143x217": {"prior": {"min": 0, "max": 5}},
+        "calTE": {"prior": {"dist": "norm", "loc": 1, "scale": 0.01}}, "calEE": {"prior": {"dist": "norm", "loc": 1, "scale": 0.01}},
+        "A_planck": {"prior": {"dist": "norm", "loc": 1, "scale": 0.0025}}}
+
 if __name__ == "__main__":
     pk, sn, model = sys.argv[1], sys.argv[2], sys.argv[3]
+    import json, os
+    start = json.load(open(sys.argv[4])) if len(sys.argv) > 4 and os.path.exists(sys.argv[4]) else {}   # LCDM minimum, for the nested models
     np.seterr(all="ignore")
     D = FF.Data(sn)
     PC.STEP["carrier"] = model == "step"
@@ -43,12 +51,23 @@ if __name__ == "__main__":
     if model == "step":
         params["w"] = {"prior": {"min": 0, "max": 3}, "ref": 0.08}       # = delta
         params["wa"] = {"prior": {"min": 0.1, "max": 1.5}, "ref": 0.3}   # = z_s
+    for k, v in start.items():                      # nested models start exactly at the LCDM minimum
+        if k in params and isinstance(params[k], dict):
+            params[k]["ref"] = v
+        elif k in NUIS and k not in params:
+            params[k] = dict(NUIS[k], ref={"dist": "norm", "loc": v, "scale": 1e-5})   # the likelihood's nuisance parameter, its own prior, our start
+    if model == "cpl" and start:
+        params["w"]["ref"], params["wa"]["ref"] = start.get("w_start", -1.0), start.get("wa_start", 0.0)
+    if model == "step" and start:
+        params["w"]["ref"], params["wa"]["ref"] = start.get("w_start", 0.01), start.get("wa_start", 0.3)
     info = {"packages_path": pk, "force": True,
             "likelihood": {"planck_NPIPE_highl_CamSpec.TTTEEE": None, "planck_2018_lowl.TT": None, "planck_2018_lowl.EE": None,
                            "planck_2018_lensing.native": None, "late": {"external": late}},
             "theory": {"camb": {"extra_args": {"lens_potential_accuracy": 1, "dark_energy_model": "ppf"}}},
-            "params": params, "sampler": {"minimize": {"method": "scipy", "max_evals": 5000, "ignore_prior": False, "best_of": 4, "covmat": "auto"}}}
+            "params": params, "sampler": {"minimize": {"method": "scipy", "max_evals": 5000, "ignore_prior": False, "best_of": 4 if not start else 1, "covmat": "auto"}}}
     upd, sampler = run(info)
     m = sampler.products()["minimum"]
-    print(model, "-2 log(posterior) minimum =", float(m["chi2"]) if "chi2" in m else None)
+    row = {k: float(m[k]) for k in m.columns if k not in ("weight", "minuslogpost", "As") and not k.startswith(("chi2", "minuslogprior"))}
+    json.dump(row, open(sys.argv[5] if len(sys.argv) > 5 else model + "_min.json", "w"))
+    print(model, "minuslogpost =", float(m["minuslogpost"]))
     print({k: round(float(m[k]), 5) for k in m.columns if k in ("H0", "ombh2", "omch2", "ns", "tau", "w", "wa", "chi2")} if hasattr(m, "columns") else m)
