@@ -27,6 +27,94 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 19. Edges of the translation | `research/bound-clocks`, `research/horizon`, `research/cutoff-bound` | E5 (Hawking lifetime in ticks), E6 (bound clocks read the total mass), H11 (at the singular ends the objective content is a bound); review rounds 3 and 4 |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
+## The tree to complete the thesis (prepared 2026-12-08)
+
+**The thesis, as the documents state it.** An objective theory contains no absolute structure except the causal class. General relativity is its sector with changes 2 to 5 frozen (E7); outside that sector it differs in O6 (and in O5, global form) and is silent at the edges. **Completing the thesis** means: (I) the statement is exact and internally consistent; (II) the correspondence with Einstein is complete where it is claimed; (III) what differs is a prediction with a number, a test and a refuter; (IV) the one open choice (O5) is made; (V) the foundation O4 is either derived or demoted; (VI) the gap (quantum gravity, μ) is stated as a gap, not covered; (VII) the work survives outside readers. Each leaf is one branch `research/<id>`, with the expected outcome written before computing. Colours: green, done; blue, can start now; yellow, needs a full text the author is obtaining; red, the author's decision; grey, needs an outside party.
+
+```mermaid
+flowchart TD
+  classDef done fill:#d9f2df,stroke:#008a17,color:#191919
+  classDef now fill:#dbe9fb,stroke:#257de0,color:#191919
+  classDef text fill:#fdf0cf,stroke:#f2a600,color:#191919
+  classDef owner fill:#fbdada,stroke:#ec4647,color:#191919
+  classDef ext fill:#ececec,stroke:#8a8a8a,color:#191919
+
+  T(["THESIS<br/>no absolute structure<br/>except the causal class"])
+
+  T --> I["I. The statement is exact"]
+  T --> II["II. Correspondence complete"]
+  T --> III["III. The difference is testable"]
+  T --> IV["IV. The open choice is made"]
+  T --> V["V. The foundation O4"]
+  T --> VI["VI. The gap is stated"]
+  T --> VII["VII. It survives readers"]
+
+  I --> I1["I1 postulates O1 to O6 and the rule:<br/>one axiom list, independence<br/>of each shown or marked"]
+  I --> I2["I2 a formal model: action with<br/>m(φ), the five changes as groups<br/>(B1 to B7 gathered)"]
+  I --> I3["I3 consistency: no two<br/>propositions contradict<br/>(automatic check extended)"]
+  class I1,I2,I3 now
+
+  II --> II1["II1 E1 to E7 done"]
+  II --> II2["II2 Newtonian limit L12 done"]
+  II --> II3["II3 exact solutions:<br/>Schwarzschild, FLRW, de Sitter<br/>with ε ≠ 0 (not done)"]
+  II --> II4["II4 gravitational waves,<br/>rotating and charged black holes<br/>(not examined)"]
+  II --> II5["II5 perturbations: does ε ≠ 0<br/>change the CMB spectrum?"]
+  class II1,II2 done
+  class II3,II4,II5 now
+
+  III --> III1["III1 O6 priced: N2, N5, L9 done"]
+  III --> III2["III2 Model B derived in shape L8 done;<br/>amplitude: the scale M*"]
+  III --> III3["III3 pick M*: tied to M_Pl or free?<br/>decides whether the corners fold"]
+  III --> III4["III4 next test: 229Th nuclear clock (N6),<br/>two-element atom interferometer (L13)"]
+  III --> III5["III5 Damour–Donoghue full text:<br/>check the charges q_H"]
+  class III1,III2 done
+  class III3,III4 now
+  class III5 text
+
+  IV --> IV1["IV1 both forms worked out (C5, H1 to H10)"]
+  IV --> IV2["IV2 DECISION-O5: global or local"]
+  IV --> IV3["IV3 after the decision: drop or keep<br/>H-series as the main line"]
+  class IV1 done
+  class IV2 owner
+  class IV3 now
+
+  V --> V1["V1 what F2 says L14 done"]
+  V --> V2["V2 F1 met by bosons L7,<br/>F2 by two residents L11 done"]
+  V --> V3["V3 P13: check L11 with DESSERT's<br/>pipeline (their rules)"]
+  V --> V4["V4 Shaposhnikov–Wetterich full text:<br/>what they derive and what they assume"]
+  V --> V5["V5 decide: O4 stays a postulate<br/>or is demoted to a hypothesis"]
+  class V1,V2 done
+  class V3 ext
+  class V4 text
+  class V5 owner
+
+  VI --> VI1["VI1 map with μ L6 done"]
+  VI --> VI2["VI2 the unknown corners:<br/>quantum gravity, quantum objectivity"]
+  VI --> VI3["VI3 a fifth level?<br/>indefinite causal order:<br/>literature, then a statement"]
+  VI --> VI4["VI4 hidden-sector statement N7 to N11"]
+  class VI1 done
+  class VI2,VI3 now
+  class VI4 owner
+
+  VII --> VII1["VII1 document released:<br/>v0.2.0 done"]
+  VII --> VII2["VII2 outside readers:<br/>a short note for a specialist<br/>in varying constants"]
+  VII --> VII3["VII3 a preprint of the correspondence<br/>(E1 to E7) and the space of theories"]
+  VII --> VII4["VII4 answer the review,<br/>record every objection"]
+  class VII1 done
+  class VII2,VII3,VII4 ext
+```
+
+**Order.** The branches that unblock the most come first:
+
+1. **III3** (the scale M*), because it decides whether the corners without gravity fold, which the map, the hypothesis graph and the README conclusions all rest on. Expected: the principle does not fix it; the answer is a stated choice with its two consequences, not a derivation.
+2. **I1 to I3** (one axiom list, a formal model, consistency), because everything else cites them. Expected: the independence of O4 and O5 from the rule holds; O6 is the only member that does not need a further postulate.
+3. **II3** (exact solutions with ε ≠ 0). Expected: de Sitter and FLRW reduce to E-series results; Schwarzschild gets a correction of order d·f·U, bounded by L9.
+4. **VI3** and **III5, V4** when the full texts arrive.
+5. **IV2, V5, VI4** are the author's; each is a one-line decision, and the tree marks which leaves wait on them (IV3, the shape of the final text).
+6. **VII2 to VII4** last: a thesis is complete when someone else has tried to break it and the objections are recorded.
+
+**What would stop the thesis.** A free-fall or clock result outside the L9 bound, with the sign Model B predicts (then the sourcing is wrong, not the principle); a dark energy still exactly constant at the turnaround (refutes the global O5); a derivation of F2 from the principle, or a proof that it cannot follow (settles V5). Each is written next to its leaf above.
+
 ## Next (prepared 2026-12-08, evening): the plan as a graph
 
 Each node is one branch `research/<id>`. An arrow means "needs the result of". Every expected outcome below is written before anything is computed. Colours: green, can start now; yellow, waits for a full text the author is obtaining; red, the author's decision; blue, the release.
