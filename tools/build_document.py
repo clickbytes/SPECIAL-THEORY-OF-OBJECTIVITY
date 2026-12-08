@@ -18,7 +18,7 @@ REPO_URL = "https://github.com/clickbytes/THEORY-OF-OBJECTIVITY"
 CHAPTERS = [  # (file, anchor), in reading order; docs/README.md lists the same order for readers on GitHub
     ("docs/summary.md", "ch-summary"),
     ("docs/theory.md", "ch-theory"),
-    ("docs/translation.md", "ch-translation"),
+    ("docs/correspondence.md", "ch-correspondence"),
     ("docs/decision-o5.md", "ch-decision-o5"),
     ("docs/bridges.md", "ch-bridges"),
     ("docs/plan.md", "ch-plan"),

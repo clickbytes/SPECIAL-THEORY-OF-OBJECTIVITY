@@ -1,9 +1,10 @@
-"""The translation between Einstein's theory and the theory of objectivity (2026-12-07).
+"""The correspondence between Einstein's theory and the theory of objectivity (2026-12-07; renamed from
+translation.py on 2026-12-08).
 
 General relativity (GR) is the principle of objectivity for change 1 (coordinates) alone, with its
 constants G and Lambda and every particle mass held fixed. The theory of objectivity adds changes 2 to 5.
 The propositions below say exactly how the two theories map onto each other, so that every statement of
-one has a reading in the other, and they mark where the map stops (see TRANSLATION.md).
+one has a reading in the other, and they mark where the map stops (see docs/correspondence.md).
 
 E1  Change 2 acts on GR as a map between solutions. If a(t) solves the Friedmann equation with (C, k,
     Lambda) for dust, rho = C / a^3, then a~(t) = Omega a(t / Omega) solves it with (Omega C, k,

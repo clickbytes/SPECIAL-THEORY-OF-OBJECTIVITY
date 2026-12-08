@@ -139,6 +139,10 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - The HTML follows the PDF's look: a serif text, booktabs-like tables, figures with captions, a fixed table of contents on wide screens, a top bar with the other formats, and light and dark modes.
 - The README gained two tables: Einstein ↔ objectivity at a glance, and what is not translated yet. The latter separates what stops, what is open, and what has not been examined (gravitational waves, rotating or charged holes, cosmological perturbations).
 
+## Round 14 (2026-12-08): translation is renamed correspondence
+
+- "Translation" suggested two languages for the same content. The theories are not equivalent: objectivity contains general relativity as the sector with changes 2 to 5 frozen (E7) and says more in two places (O6, the global O5). The relation is a correspondence in Bohr's sense, with three parts: the dictionary, the correspondence limit, and the departures and edges. Renamed: `docs/translation.md` → `docs/correspondence.md`, `proofs/translation.py` → `proofs/correspondence.py`, the figure, the README sections ("Beyond the correspondence (yet)"), the chapter anchors. The Ids E1 to E7 are kept. Dated entries above keep the old name as written; only their links were changed so that they still work.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

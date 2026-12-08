@@ -1,8 +1,8 @@
-# Translation: Einstein ↔ Objectivity
+# Correspondence: Einstein ↔ Objectivity
 
 General relativity is the principle of objectivity for one change of description, the change of coordinates. It keeps the constants G, Λ and every particle mass fixed. The theory of objectivity adds four more changes: units, reference clock, labelling of a history, and renormalisation scale.
 
-This page is the dictionary between the two theories. Every statement of one has a reading in the other, and the page marks where that reading stops. Each row names the proposition that carries it; the propositions are in [`proofs/translation.py`](../proofs/translation.py) (E1 to E4) and the files the rows cite. Kinds of entry are kept apart: **proved** (a proposition fails if the statement is false), **identity** (true by definition, recorded for the dictionary), **imported**, **postulate** and **open**.
+The two theories are not two languages for the same content: objectivity contains general relativity as a special case and says more in two places (O6, and O5 in its global form). Their relation is therefore a **correspondence**, in the sense of Bohr's correspondence principle: the new theory must give back the old one wherever the old one has been tested. This page has three parts. The **dictionary** (section 1) says how each statement of one theory reads in the other. The **correspondence limit** (section 2) is the condition under which the two make the same predictions: general relativity is the sector of objectivity in which changes 2 to 5 are frozen (E7). The **departures and edges** (sections 3 and 4) say where the theories differ, and where both are silent. Each row names the proposition that carries it; the propositions are in [`proofs/correspondence.py`](../proofs/correspondence.py) (E1 to E4) and the files the rows cite. Kinds of entry are kept apart: **proved** (a proposition fails if the statement is false), **identity** (true by definition, recorded for the dictionary), **imported**, **postulate** and **open**.
 
 ## 1. The dictionary
 
@@ -24,7 +24,7 @@ This page is the dictionary between the two theories. Every statement of one has
 | Coordinate time t in cosmology. | A label (change 4). Only the order of records and ratios of rates are objective. | **imported** (time-matters D1, D5) |
 | The renormalisation scale μ: not part of GR. | Change 5. A quantity that moves with the regulator (everything physical fixed) is not objective (B7). | **proved** (B6, B7) |
 
-## 2. Where the translation is exact
+## 2. The correspondence limit: where the two theories agree exactly
 
 The two theories make the same predictions wherever both of these hold:
 
@@ -33,7 +33,7 @@ The two theories make the same predictions wherever both of these hold:
 
 Under (1), E2 shows that any remaining universal variation of scale is absorbed into the metric as far as matter can tell; gravity then carries one extra scalar, which must be as weak as the tests of GR require. Under (2), E4 shows that the field equations coincide. Every test of GR so far is therefore also a test that the theory of objectivity passes, provided the bounds of N2 and N5 hold.
 
-## 3. Where the two theories differ
+## 3. Departures: where the two theories differ
 
 | Difference | What objectivity says | What GR says | How to tell them apart |
 |---|---|---|---|
@@ -42,11 +42,11 @@ Under (1), E2 shows that any remaining universal variation of scale is absorbed 
 | The fate of the universe | finite: a crunch, in the global form | any | the same tests |
 | The meaning of time at T = 0 | no classical duration; the quantum clock is the running (A3) | proper time is defined for massive observers only; same conclusion for null curves | none: the readings agree |
 
-## 4. Edge cases and unknown regions
+## 4. Edges: where the correspondence stops
 
-These are the places where one might expect the translation to break. Some turn out to be settled: conformal matter, bound clocks (classical, stationary) and the Hawking lifetime are proved. At the others the translation does not fail; it **stops**, because neither theory as stated says what happens. Each row says which case it is, and what would be needed.
+These are the places where one might expect the correspondence to break. Some turn out to be settled: conformal matter, bound clocks (classical, stationary) and the Hawking lifetime are proved. At the others the correspondence does not fail; it **stops**, because neither theory as stated says what happens. Each row says which case it is, and what would be needed.
 
-| Region | What happens to the translation | Standing |
+| Region | What happens to the correspondence | Standing |
 |---|---|---|
 | **Singularities** (bang, crunch, black-hole interiors) | T and ⟨T⟩ are integrated up to a cutoff. For matter stiffer than radiation near the singularity the integral grows like ln(1/a) (H7, H9). The sign of the residual Λ then depends on the cutoff (H10). By change 5, a result that moves with a regulator is not objective, so H10's value is a demand on physics beyond the cutoff, not a prediction. What survives every cutoff is a bound (H11): the residual rises with ln(cutoff) but stays below the largest Λ at which the history still recollapses. Checked for three potentials (quadratic, quartic and exponential). The bang end is generically kinetic, even with most of the turnaround density in the potential, so assuming that the history begins with inflation does not remove the bang's logarithm (H13). In one physical model of the end, an effective bounce at density ρ_c, the cutoff is no longer a choice: the bounce acts exactly as a cutoff at 4ρ_c (H12). A repeating bounce, however, conflicts with the global form's finite 4-volume. GR itself is incomplete there (singularity theorems). | **open**: the theory is silent until the singular ends are described by physics |
 | **The Planck regime** (ρ ≳ ρ_Pl) | Both the metric description and the unit M_Pl lose their meaning. O4 (λ = β_λ = 0 at M_Pl) is a postulate about this boundary, not a description of it. | **postulate** (O4), otherwise open |
@@ -54,7 +54,7 @@ These are the places where one might expect the translation to break. Some turn 
 | **Quantum states of fields** | P1 is proved for classical point matter only. Whether ⟨T⟩ in a quantum state counts ticks is not shown. For an energy eigenstate of a closed system, the stationarity argument of E6 applied to expectation values gives ⟨∫T^ij⟩ = 0 and so ⟨∫(−T)⟩ = E. This is the basis of the trace-anomaly decomposition of the proton mass, which connects to A1 and A2 (imported, not proved here; normalisation of momentum eigenstates needs care). The equivalence of frames that E2 relies on may also fail at the quantum level (Faraoni and Nadeau 2007). | **open** |
 | **Bound clocks** (atoms, nuclei) | For a stationary, closed system the stresses integrate to zero (von Laue 1911), so ∫(−T)d³x = Mc² with M the total mass, binding energy included (E6). By P1 the clock's accumulated scale breaking is Mτ: a bound clock reads its whole mass, not the sum of its parts' rest masses. | **proved** classically for stationary systems (E6; the theorem is known), and for non-relativistic hydrogen in any energy eigenstate (E6b, the quantum virial theorem). Relativistically too: the Dirac electron's ticks equal its energy to all orders in Zα (E6d). The condition is isolation: light in a periodic box is stationary but reads no mass (E6c, consistent with P3). Relativistic quantum bound states and non-stationary systems: **open** |
 | **Infinite universes** | The 4-volume average is not defined. The global form excludes them (matter scales vanish, D'Amico et al. 2017); the local form allows them, with ΔΛ free. | **proved** as a dichotomy (C5); which holds is **open** |
-| **Horizons** | The causal class is the same in both theories; nothing in the five changes alters it. The Hawking lifetime translates into a pure number: a hole lives 3840π (M₀/m_Pl)⁴ of its own Compton ticks (E5), about 8 × 10¹⁵⁵ for a solar mass. Its radiation is massless and carries no duration (O2). The interior singularity is the edge of the row above. | **proved** given the imported evaporation law; the (M₀/m_Pl)⁴ scaling holds for any constant emission coefficient (E5b), only the prefactor depends on the species. With the imported Bekenstein–Hawking entropy, the lifetime in ticks is S²/(64π²g), i.e. 240 S²/π for E5's law (E5c). The entropy needs no translation (a pure number); its microscopic origin is **open**; the interior is **open** |
+| **Horizons** | The causal class is the same in both theories; nothing in the five changes alters it. The Hawking lifetime corresponds to a pure number: a hole lives 3840π (M₀/m_Pl)⁴ of its own Compton ticks (E5), about 8 × 10¹⁵⁵ for a solar mass. Its radiation is massless and carries no duration (O2). The interior singularity is the edge of the row above. | **proved** given the imported evaporation law; the (M₀/m_Pl)⁴ scaling holds for any constant emission coefficient (E5b), only the prefactor depends on the species. With the imported Bekenstein–Hawking entropy, the lifetime in ticks is S²/(64π²g), i.e. 240 S²/π for E5's law (E5c). The entropy needs no translation (a pure number); its microscopic origin is **open**; the interior is **open** |
 
 ![The singular ends (H10, H11). For three potentials the self-consistent residual Λ changes sign as the cutoff rises, so its value is not objective; it never passes the edge beyond which the history no longer recollapses, and that bound is. The steep rise of the exponential case between 10¹⁴⁰ and 10¹⁷⁰ is in the data, not an artefact of the grid.](figures/singular-ends.svg)
 

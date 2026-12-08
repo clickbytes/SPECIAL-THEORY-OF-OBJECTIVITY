@@ -43,9 +43,9 @@ def _save(fig, out, name):
     plt.close(fig)
 
 
-# --- 1. The translation as a graph -------------------------------------------------------------------------
+# --- 1. The correspondence as a graph -------------------------------------------------------------------------
 
-def translation_map(out):
+def correspondence_map(out):
     fig, ax = plt.subplots(figsize=(8.6, 5.2))
     ax.set_xlim(0, 100), ax.set_ylim(0, 62), ax.axis("off")
 
@@ -75,20 +75,20 @@ def translation_map(out):
         arrow(x, 39.3, 30 if x < 60 else 34, 27.7, color=SERIES[0])
     ax.text(37, 33.5, "frozen", fontsize=7.5, color=INK2)
     arrow(40, 22, 56, 22, color=INK2, text=None, style="<|-|>")
-    ax.text(48, 23.2, "translation\nE1 to E7", fontsize=7.5, color=INK2, ha="center", va="bottom")
+    ax.text(48, 23.2, "correspondence\nE1 to E7", fontsize=7.5, color=INK2, ha="center", va="bottom")
 
     edges = [("singularities", "a bound (H11); a cutoff in one model (H12)", "bound"),
              ("Planck regime", "a postulate (O4)", "postulate"),
              ("quantum states of fields", "open", "open"),
              ("black-hole interiors", "open", "open")]
-    ax.text(2, 9.5, "Where the translation stops:", fontsize=8.5, weight="bold", color=INK)
+    ax.text(2, 9.5, "Where the correspondence stops:", fontsize=8.5, weight="bold", color=INK)
     for k, (what, how, status) in enumerate(edges):
         x = 2 + 53 * (k % 2)
         y = 5.5 - 4 * (k // 2)
         ax.add_patch(FancyBboxPatch((x, y - 1.1), 2.2, 2.2, boxstyle="round,pad=0,rounding_size=0.5",
                                     facecolor=STATUS[status], edgecolor="none"))
         ax.text(x + 3.5, y, "%s: %s" % (what, how), fontsize=7.8, va="center", color=INK)
-    _save(fig, out, "translation-map")
+    _save(fig, out, "correspondence-map")
 
 
 # --- 2. The singular ends: H10 and H11 --------------------------------------------------------------------
@@ -195,7 +195,7 @@ def proof_kinds(out):
 
     order = ["S", "T", "P", "A", "F", "C", "G", "H", "E", "N", "D"]
     names = {"S": "S scale", "T": "T trace", "P": "P duration", "A": "A anomaly", "F": "F absolute", "C": "C closure",
-             "G": "G synthesis", "H": "H histories", "E": "E translation", "N": "N numbers", "D": "D desert"}
+             "G": "G synthesis", "H": "H histories", "E": "E correspondence", "N": "N numbers", "D": "D desert"}
     counts = {g: Counter(kind(k) for i, k in rows if i[0] == g) for g in order}
     kinds = ["symbolic", "numerical", "both"]
     fig, ax = plt.subplots(figsize=(7.2, 3.4))
@@ -216,7 +216,7 @@ def proof_kinds(out):
     _save(fig, out, "proof-kinds")
 
 
-FIGURES = [translation_map, singular_ends, o6_bounds, proof_kinds]
+FIGURES = [correspondence_map, singular_ends, o6_bounds, proof_kinds]
 
 
 def main():

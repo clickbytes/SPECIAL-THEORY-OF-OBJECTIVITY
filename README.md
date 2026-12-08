@@ -26,11 +26,11 @@ Einstein's relativity is this principle for one change of description, the chang
 
 Read as a selection rule: **an objective theory contains no absolute structure except the causal class.** General relativity is this theory with changes 2 to 5 frozen. The theory departs from it in one observable (a composition-dependent drift of v/Λ_QCD, "O6"), which current experiments bound and a ²²⁹Th nuclear clock will test. It has one open choice, the form of the closure for Λ ([O5](docs/decision-o5.md)).
 
-![The principle, its five changes, general relativity inside it, and where the translation stops](docs/figures/translation-map.svg)
+![The principle, its five changes, general relativity inside it, and where the correspondence stops](docs/figures/correspondence-map.svg)
 
 ## Einstein ↔ Objectivity at a glance
 
-Every row is proved in [`proofs/`](proofs/) unless its status says otherwise. The full dictionary is [docs/translation.md](docs/translation.md).
+Every row is proved in [`proofs/`](proofs/) unless its status says otherwise. The relation is a **correspondence**, as between Newton and Einstein: general relativity is the sector of objectivity in which changes 2 to 5 are frozen (E7), and outside it the two differ or are both silent. The full dictionary is [docs/correspondence.md](docs/correspondence.md).
 
 | General relativity | Objectivity | Status | Ids |
 |---|---|---|---|
@@ -49,7 +49,7 @@ Every row is proved in [`proofs/`](proofs/) unless its status says otherwise. Th
 | coordinate time in cosmology | a label of the history (change 4) | 📥 imported | time-matters D1, D5 |
 | — (no renormalisation scale in GR) | change 5: what moves with the regulator is not objective | ✅ exact | B6, B7 |
 
-## Not translated (yet)
+## Beyond the correspondence (yet)
 
 What of relativity, and of the physics around it, has no proved counterpart here. **Stops** means neither theory, as stated, says what happens; **open** means the work is not done; **not examined** means nobody has looked yet.
 
@@ -63,7 +63,7 @@ What of relativity, and of the physics around it, has no proved counterpart here
 | Which form of Λ | open (the author's choice) | both forms are worked out; [docs/decision-o5.md](docs/decision-o5.md) |
 | Einstein's field equation itself, the limiting speed c, three dimensions | not derived | taken from GR; no sibling project derives them |
 | The hierarchy v/M_Pl | open | an input everywhere |
-| Microscopic origin of black-hole entropy | open | the entropy is imported; it needs no translation, being a pure number |
+| Microscopic origin of black-hole entropy | open | the entropy is imported; it needs no correspondence rule, being a pure number |
 | Coordinate time and history labelling | imported | from time-matters (D1, D5), not proved here |
 | Gravitational waves, rotating or charged black holes, cosmological perturbations | not examined | — |
 
@@ -73,7 +73,7 @@ What of relativity, and of the physics around it, has no proved counterpart here
 |:-:|---|---|
 | 1 | [The theory on one page](docs/summary.md) | the principle, what follows, the open choice, how it can fail |
 | 2 | [The theory in full](docs/theory.md) | postulates, every proposition with its proof, the falsifier table, what is not proved |
-| 3 | [Translation](docs/translation.md) | the dictionary between Einstein and objectivity, and its edges (singularities, the Planck regime, quantum states) |
+| 3 | [Correspondence](docs/correspondence.md) | the dictionary between Einstein and objectivity, and its edges (singularities, the Planck regime, quantum states) |
 | 4 | [Decision O5](docs/decision-o5.md) | the one open choice, global or local, laid out for the author |
 | 5 | [Bridges](docs/bridges.md) | how each result connects to established physics, and what is new |
 | 6 | [Plan](docs/plan.md) | the order of work, with expected outcomes written before computing |
@@ -93,7 +93,7 @@ Each proposition is a Python function in [`proofs/`](proofs/) that fails if the 
 | C1–C6 | the closure Λ = κ⟨T⟩/4 under sequestering | [`closure.py`](proofs/closure.py) |
 | G1–G3 | what sequestering does to mass ratios | [`synthesis.py`](proofs/synthesis.py) |
 | H1–H13 | self-consistent histories, singular ends | [`selfconsistency.py`](proofs/selfconsistency.py) |
-| E1–E7 | the translation to general relativity | [`translation.py`](proofs/translation.py) |
+| E1–E7 | the correspondence with general relativity | [`correspondence.py`](proofs/correspondence.py) |
 | N1–N11 | the numbers behind the observable O6 | [`core_numbers.py`](proofs/core_numbers.py) |
 | D1–D4 | the Higgs foundation and the desert | [`desert.py`](proofs/desert.py) |
 | B1–B7 | bridges to established results | [`bridges.py`](proofs/bridges.py) |
@@ -134,7 +134,7 @@ THEORY-OF-OBJECTIVITY/
 │   ├── README.md             the reading order
 │   ├── summary.md            1  the theory on one page
 │   ├── theory.md             2  the theory in full
-│   ├── translation.md        3  Einstein ↔ objectivity, and its edges
+│   ├── correspondence.md     3  Einstein ↔ objectivity, and its edges
 │   ├── decision-o5.md        4  the one open choice
 │   ├── bridges.md            5  connections to established physics; novelty
 │   ├── plan.md               6  the order of work

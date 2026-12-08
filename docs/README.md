@@ -4,7 +4,7 @@ These files are the theory. The released document ([HTML](https://clickbytes.git
 
 1. [The theory on one page](summary.md)
 2. [The theory in full](theory.md)
-3. [Translation: Einstein ↔ objectivity](translation.md)
+3. [Correspondence: Einstein ↔ objectivity](correspondence.md)
 4. [Decision O5](decision-o5.md)
 5. [Bridges](bridges.md)
 6. [Plan](plan.md)
