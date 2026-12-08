@@ -198,6 +198,10 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - Literature leaf done at the level of search snippets (the search is described in the chapter); no full text read. The expected outcome from the ladder plan held: the fifth level is discussed in quantum gravity and quantum information, not as a step of this ladder. Reviews to read are named in the chapter.
 
+## Round 26 (2026-12-08, night): I1, the axiom table
+
+- A table of what each postulate needs, read from the postulate table of chapter 2. It is not a proof of independence, and the chapter says so. O4 and O5 come out independent of the rule; O6 is the only member whose size needs an extra choice (L8, L15).
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).
