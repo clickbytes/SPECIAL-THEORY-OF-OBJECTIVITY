@@ -156,6 +156,11 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - **Finding R28.** D4 read as if F1 and F2 can always be met. Its solution uses the Z2-odd portal scalar that DESSERT excludes as a thermal relic, together with heavy neutrinos, which DESSERT finds push the wrong way. Fixed: a dated note under D4's summary in theory.md. The phrase recommended for every repository is: "F1 can be met; F2 is met by none of the residents studied, so it fixes no mass."
 - Two conventions to keep apart. SEED's D3 gives F2 failing by 1.34·10⁻⁴ at m_t = 170.97 GeV (the Standard Model point where F1 holds). DESSERT's +16.7·10⁻⁵ is the Standard Model at the measured top mass. Both are β_λ in d/d ln μ.
 
+## Round 17 (2026-12-08, evening): A1, Model B derived
+
+- Expected before computing: Model B is forced by a coupling to the trace. Result: half. The shape (φ ∝ 1/r ∝ U, with c⁻²) is forced; the amplitude d = 2M_Pl²/M_*² is not, and L4's "no gravity, no objectivity" holds only if M_* ∝ M_Pl. **Finding R29:** L4 and conclusion 1 of the chapter read as if the fold followed from the principle; it follows from an extra assumption. Fixed in L8, the chapter and the README; the old wording is kept in the Round 15 entry.
+- Consequence for the graph plan: A2 to A4 stay valid for the shape; the size of the effect in A4 now carries d as a free parameter.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

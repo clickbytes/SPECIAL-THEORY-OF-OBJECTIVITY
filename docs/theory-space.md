@@ -24,6 +24,8 @@ How the new axis depends on the others is not fixed by the picture. It depends o
 
 ![Left: whether the two orders of the limits agree on each face of the classical cube (1/c, G, ε), in each model. Right: what each corner sees in Model B. In the Newtonian corner of objectivity, clocks of different matter agree but the matter falls differently.](figures/theory-space-limits.svg)
 
+**Model B follows from a coupling to the trace, with one condition (L8).** A light scalar coupled to the trace T of matter, which the principle singles out (T1 to T5), gives a field proportional to 1/r, hence to U, with the factor c⁻² that U carries. That shape is forced. The strength is not: it is d = 2M_Pl²/M_*², where M_* is the scale of the coupling. If M_* is tied to the Planck mass, d is a pure number and the effect vanishes with G, so the corners without gravity fold. If M_* is an independent scale, the field survives G → 0 as a fifth force of its own strength, and the corners do not fold. So "objectivity needs gravity" is a statement about where M_* comes from, not about the principle.
+
 **Model B is the form this theory uses.** The O6 bounds are stated per unit potential U = GM/rc² (N2, after Damour and Donoghue). In it, objectivity depends on every other axis. It needs G, or it vanishes (L4). It carries the factor c⁻², or its limits fail (L3). It counts time in units of ħ (L5), and it is defined at the bottom of a flow whose top needs ħ and G (L6).
 
 ## 3. The gap in every model: the corners are points, a quantum corner is a flow
@@ -75,7 +77,7 @@ A tick count N = mc²τ/ħ diverges as c → ∞ or ħ → 0, but N times the Co
 
 | # | Conclusion | Standing |
 |---|---|---|
-| 1 | Objectivity is not a new corner but a new axis. In the form its bounds take (Model B), that axis exists only where gravity does, and it depends on every other constant: G (L4), c (L3), ħ (L5, L6). | proved in the models stated |
+| 1 | Objectivity is not a new corner but a new axis. In the form its bounds take (Model B), that axis exists only where gravity does, and it depends on every other constant: G (L4), c (L3), ħ (L5, L6). That it needs gravity holds if the coupling scale is tied to the Planck mass; otherwise the corners do not fold (L8). | proved in the models stated; the tie is an assumption |
 | 2 | Its Newtonian corner has absolute time but composition-dependent free fall. Free-fall tests (MICROSCOPE) probe that corner; clock comparisons probe the relativistic one. | proved (L4) |
 | 3 | Every gap of the theory lies in one region: the corners where ħ and G are both non-zero, and the desert edge that leads there. | follows from L6 and chapter 3, section 4 |
 | 4 | The cube misses a coordinate, the scale μ. SEED and DESSERT work on exactly that coordinate, and O4 is a condition at its top end. | proved (L6); O4 itself is a postulate |

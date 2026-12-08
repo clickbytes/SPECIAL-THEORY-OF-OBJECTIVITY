@@ -190,6 +190,35 @@ def l7_what_fills_the_edge():
     return low, high, b_low
 
 
+def l8_model_b_follows_from_the_trace_coupling():
+    """L8. Model B derived, and the condition under which it holds (2026-12-08; A1 of the graph plan).
+    Expected before computing: forced. Result: half forced. A light scalar phi coupled to the trace of matter,
+    L = -(1/2)(d phi)^2 + (phi / M_*) T, with T = -rho for static matter, gives in natural units
+        laplacian(phi) = rho / M_*,  phi = -M / (4 pi M_* r)           (Gauss: 4 pi r^2 phi' = M / M_*),
+    so the shift of ln m of matter with charge f (the Higgs fraction, S2) is f phi / M_*. With the reduced Planck mass,
+    8 pi G = 1 / M_Pl^2, the Newtonian potential is U = G M / r = M / (8 pi M_Pl^2 r), and
+        delta ln m = -d f U,   d = 2 M_Pl^2 / M_*^2.
+    The shape (phi proportional to 1/r, hence to U; the factor c^-2 that U carries) is forced: this is Model B. The
+    amplitude d is not: it is set by the ratio of the coupling scale M_* to the Planck mass. Consequently
+    'no gravity, no objectivity' (L4) holds only if M_* is tied to M_Pl (M_* = alpha M_Pl: d = 2 / alpha^2 is fixed
+    and delta ln m -> 0 as G -> 0). If M_* is an independent scale, delta ln m does not depend on G: the corners
+    without gravity do not fold and the field is a fifth force, with its own strength (the family of Model A')."""
+    Mst, MPl, M, r, f, al, Gn = sp.symbols("M_star M_Pl M r f alpha G_N", positive=True)
+    phi = -M / (4 * sp.pi * Mst * r)
+    assert sp.simplify(sp.diff(r ** 2 * sp.diff(phi, r), r)) == 0                  # harmonic outside the source
+    assert sp.simplify(4 * sp.pi * r ** 2 * sp.diff(phi, r) - M / Mst) == 0        # Gauss: the flux is the source
+    dlnm = f * phi / Mst
+    U = M / (8 * sp.pi * MPl ** 2 * r)
+    assert sp.simplify(dlnm / U + 2 * f * MPl ** 2 / Mst ** 2) == 0               # delta ln m = -d f U
+    MPl_of_G = 1 / sp.sqrt(8 * sp.pi * Gn)
+    tied = sp.simplify(dlnm.subs(Mst, al * MPl_of_G))                             # M_* = alpha M_Pl
+    assert sp.limit(tied, Gn, 0, "+") == 0                                        # no gravity, no variation
+    assert sp.simplify(sp.simplify(dlnm / U).subs(Mst, al * MPl) + 2 * f / al ** 2) == 0
+    free = sp.simplify(dlnm)                                                      # M_* independent of G
+    assert not free.has(Gn) and sp.limit(free, Gn, 0, "+") == free                # survives G -> 0
+    return True
+
+
 # The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
 # "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
 CORNERS = {
@@ -221,5 +250,5 @@ def corners_are_consistent():
 
 
 ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repairs_it, l4_sourced_by_gravity,
-       l5_time_is_carried_as_count_times_compton_time, l6_the_desert_is_an_edge_not_a_corner, l7_what_fills_the_edge,
+       l5_time_is_carried_as_count_times_compton_time, l6_the_desert_is_an_edge_not_a_corner, l7_what_fills_the_edge, l8_model_b_follows_from_the_trace_coupling,
        corners_are_consistent]
