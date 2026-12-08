@@ -111,6 +111,7 @@ How the new axis depends on the old ones is not fixed by the picture, so three d
 | 3 | [Correspondence](docs/correspondence.md) | the dictionary between Einstein and objectivity, and its edges (singularities, the Planck regime, quantum states) |
 | 4 | [The space of theories](docs/theory-space.md) | the cGh cube, objectivity's axis ε, three dependency models, the desert as the missing coordinate μ |
 | 5 | [Decision O5](docs/decision-o5.md) | the one open choice, global or local, laid out for the author |
+| 5a | [Vacuum discharge](docs/discharge-plan.md) | can the transient dark energy of the global form be a vacuum that steps down by membrane nucleation: tree, results, literature ([notes](docs/discharge-literature.md)) |
 | 6 | [Bridges](docs/bridges.md) | how each result connects to established physics, and what is new |
 | 7 | [Plan](docs/plan.md) | the order of work, with expected outcomes written before computing |
 | 8 | [Review](docs/review.md) | the self-review: every finding and what was done about it |
@@ -190,6 +191,7 @@ THEORY-OF-OBJECTIVITY/
 │   ├── correspondence.md     3  Einstein ↔ objectivity, and its edges
 │   ├── theory-space.md       4  Newton, Einstein, quantum theory, objectivity on one map
 │   ├── decision-o5.md        5  the one open choice
+│   ├── discharge-plan.md     5a vacuum discharge: plan, tree, results
 │   ├── bridges.md            6  connections to established physics; novelty
 │   ├── plan.md               7  the order of work
 │   ├── review.md             8  the self-review
