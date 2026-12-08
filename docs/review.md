@@ -177,6 +177,10 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 - A2, expected: clocks agree, free fall differs. Held, and sharper: the equivalence principle is broken at order c⁰, so standard Newton–Cartan (universal connection) is only the case s = 0 (L12).
 - A3, expected: about 10³ weaker than MICROSCOPE. Result: 8·10⁵ weaker (L13). The isotope difference of Higgs-made fraction was not in my estimate. Only the abstract of arXiv:2005.11624 was read; the 2σ combination of statistical and systematic error is ours.
 
+## Round 21 (2026-12-08, evening): A5, the hypothesis map
+
+- The graph draws what the documents already say; no new claim. Choice to flag: O4 is drawn on a separate branch, because nothing here derives it from the selection rule. The edge O2 → O5 is the use of C3. O1 and O3 are shown feeding O6 as S1 to S4 use them.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

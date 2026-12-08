@@ -502,8 +502,46 @@ def theory_space_time(out):
     _save(fig, out, "theory-space-time")
 
 
+def hypothesis_map(out):
+    """The postulates O1 to O6 as a graph, coloured by standing, with what tests or refutes them."""
+    fig, ax = plt.subplots(figsize=(9.8, 5.6))
+    ax.axis("off"), ax.set_xlim(0, 12.6), ax.set_ylim(-0.2, 7)
+    nodes = {
+        "rule": (1.6, 3.5, "selection rule\nno absolute structure\nexcept the causal class", "postulate"),
+        "O1": (4.7, 6.0, "O1  two invariant\nstructures", "proved"),
+        "O2": (4.7, 4.7, "O2  time is broken\nscale (P1 to P3)", "proved"),
+        "O3": (4.7, 3.4, "O3  two origins\nof mass (A1, A2)", "proved"),
+        "O4": (4.7, 1.3, "O4  Higgs foundation\nF1 and F2", "postulate"),
+        "O6": (8.0, 4.0, "O6  observable only\nwhere kinds differ\n(S1 to S4, L4, L8)", "proved"),
+        "O5": (8.0, 1.9, "O5  closure\nΛ = κ⟨T⟩/4", "postulate"),
+        "T6": (11.3, 5.4, "free fall (MICROSCOPE):\n4·10⁵ tighter than\nclocks (L9)", "bound"),
+        "T5": (11.3, 3.7, "a percent shift since\nrecombination:\nruled out (N7, N8)", "bound"),
+        "T4": (11.3, 1.9, "dark energy still constant\nat the turnaround\nwould refute global O5", "open"),
+        "D": (8.0, 0.3, "one resident: F1 yes, F2 no;\ntwo: y_N = 0.27 (L7, L11)", "bound"),
+    }
+    for key, (x, y, text, status) in nodes.items():
+        c = STATUS[status]
+        ax.add_patch(FancyBboxPatch((x - 1.3, y - 0.5), 2.6, 1.0, boxstyle="round,pad=0.02,rounding_size=0.12",
+                                    facecolor=c, alpha=0.14, edgecolor=c, lw=1.6))
+        ax.text(x, y, text, fontsize=7.4, ha="center", va="center", color=INK)
+    edges = [("rule", "O1"), ("rule", "O2"), ("rule", "O3"), ("O1", "O6"), ("O2", "O6"), ("O3", "O6"), ("O2", "O5"),
+             ("O6", "T6"), ("O6", "T5"), ("O5", "T4"), ("O4", "D")]
+    for a, b in edges:
+        (x0, y0), (x1, y1) = nodes[a][:2], nodes[b][:2]
+        if abs(x1 - x0) > 1:                      # left to right: from the right edge to the left edge
+            start, end = (x0 + 1.3, y0), (x1 - 1.3, y1)
+        else:                                     # same column: down from the bottom to the top
+            start, end = (x0, y0 - 0.5), (x1, y1 + 0.5)
+        ax.annotate("", xy=end, xytext=start, arrowprops=dict(arrowstyle="-|>", color=INK2, lw=1.0, shrinkA=1, shrinkB=1))
+    handles = [plt.Rectangle((0, 0), 1, 1, facecolor=STATUS[k], alpha=0.3, edgecolor=STATUS[k], label=l)
+               for k, l in [("proved", "proved here"), ("postulate", "postulate"), ("bound", "bounded or tested"),
+                            ("open", "open: would refute")]]
+    ax.legend(handles=handles, loc="lower left", frameon=False, fontsize=7.4, ncol=2, bbox_to_anchor=(0.0, 0.0))
+    _save(fig, out, "hypothesis-map")
+
+
 FIGURES = [correspondence_map, singular_ends, o6_bounds, proof_kinds, theory_space_hypercube, theory_space_limits,
-           theory_space_flow, theory_space_shape, theory_space_time]
+           theory_space_flow, theory_space_shape, theory_space_time, hypothesis_map]
 
 
 def main():

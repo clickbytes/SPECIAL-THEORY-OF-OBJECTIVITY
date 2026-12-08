@@ -83,6 +83,8 @@ How the new axis depends on the old ones is not fixed by the picture, so three d
 
 ![λ(μ) along the desert, SEED's three-loop flow: O6 at the bottom of the μ axis, O4 at its top, DESSERT's budget at M_Pl](docs/figures/theory-space-flow.svg)
 
+![The hypotheses of the theory as a graph: the selection rule, O1 to O3 and O6 (proved in the models stated), the postulates O4 and O5, and the tests that bound or would refute them. O4 hangs on a separate branch: it does not follow from the rule.](docs/figures/hypothesis-map.svg)
+
 **Conclusions** (chapter [The space of theories](docs/theory-space.md)):
 
 1. In the form its bounds take, objectivity exists only where gravity does. It depends on every other constant: G (L4), c (L3) and ħ (L5, L6). That form follows from a coupling to the trace of matter, but "only where gravity does" holds only if the coupling scale is tied to the Planck mass (L8); otherwise the field is a fifth force and the corners without gravity do not fold.

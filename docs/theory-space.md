@@ -89,6 +89,12 @@ A tick count N = mc²τ/ħ diverges as c → ∞ or ħ → 0, but N times the Co
 - **More axes.** The map is a projection. Boltzmann's k has been proposed as an axis (Okun), and so has Milgrom's a₀ (2024). The coordinate μ is needed inside the quantum corners (L6). There may be more. A fifth level of the ladder would relax the causal class itself, as in quantum superpositions of causal order. If it exists, it lies in the unknown corner.
 - **Model choice.** Model B is the form the bounds use. A variation with a source of its own (Model A′) would unfold the corners without gravity into theories of their own.
 
+## 6b. The hypotheses as a graph
+
+![The hypotheses of the theory as a graph: the selection rule, O1 to O3 and O6 (proved in the models stated), the postulates O4 and O5, and the tests that bound or would refute them. O4 hangs on a separate branch: it does not follow from the rule.](figures/hypothesis-map.svg)
+
+One root, the selection rule. Three results follow from it in the models stated and meet in O6, the refutable core for local physics, which free fall bounds four hundred thousand times harder than clocks (L9). O5 is a postulate, with its own refuter in cosmology. O4 is a postulate on a separate branch: nothing in the rule implies it, and on the desert edge it splits into a half that can be met and a half that cannot (L7, L10, L11).
+
 ## 7. Conclusions
 
 | # | Conclusion | Standing |
