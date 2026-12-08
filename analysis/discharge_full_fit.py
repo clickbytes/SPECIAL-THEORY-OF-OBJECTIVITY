@@ -86,6 +86,24 @@ class Data:
         return dv @ self.Ci @ dv - b * b / self.A
 
 
+class DataDES(Data):
+    """DES-SN5YR Dovekie reanalysis (github.com/des-science/DES-SN5YR, 4_DISTANCES_COVMAT): hd.csv = DES-Dovekie_HD.csv,
+    cov.npz = STAT+SYS.npz (the packed upper triangle of the INVERSE covariance, unpacked as in the official code)."""
+
+    def __init__(self, d):
+        rows = [l.split() for l in open(d + "/hd.csv") if l.startswith("SN:")]
+        self.z = np.array([float(r[3]) for r in rows]); self.zh = np.array([float(r[4]) for r in rows])
+        self.m = np.array([float(r[5]) for r in rows])
+        f = np.load(d + "/cov.npz", allow_pickle=True)
+        n = len(rows)
+        ci = np.zeros((n, n))
+        ci[np.triu_indices(n)] = f[f.files[1]]
+        low = np.tril_indices(n, -1)
+        ci[low] = ci.T[low]
+        self.Ci = ci
+        self.A = ci.sum()
+
+
 def bao_chi2(E, om, h, wb):
     wm = om * h * h
     rd = 147.05 * (wm / 0.1432) ** -0.23 * (NEFF / 3.04) ** -0.1 * (wb / 0.02236) ** -0.13
@@ -135,7 +153,7 @@ def fit(model, starts, data):
 
 if __name__ == "__main__":
     np.seterr(all="ignore")
-    D = Data(sys.argv[1])
+    D = DataDES(sys.argv[1]) if len(sys.argv) > 2 and sys.argv[2] == "des" else Data(sys.argv[1])
     print("SNe kept:", len(D.z))
     res = {}
     res["lcdm"] = fit("lcdm", [[0.31, 0.68, 0.0224]], D)

@@ -39,7 +39,7 @@ flowchart TD
   end
   A2a["Passed: T^(1/3) = 2.5 meV for a full step,<br/>the same scale as ρ_Λ^(1/4) = 2.2 meV.<br/>Bubbles nucleate 0.4 mm wide.<br/>Open price: the flux strength F ≈ (4 TeV)²<br/>has its own energy, 10⁶¹ ρ_Λ"]:::warn
   NEG4["NEG-4 (estimate): one O(1) step cannot be<br/>isotropic; η ~ O(1) at percolation<br/>⇒ factor ~3 in transition redshift"]:::lose
-  SMALL["Many small steps (δ ≪ 1): a smooth decaying<br/>vacuum energy; w_eff ≥ −1 (H13)"]:::done
+  SMALL["Many small steps (δ ≪ 1): a smooth decaying<br/>vacuum energy; w_eff ≥ −1 (H13).<br/>Corrected below: frozen today for |q| < 1"]:::warn
 
   subgraph S3["Stage 3: data (BAO only)"]
     D["D1 to D3: BAO + CMB priors + Pantheon+,<br/>flat ΛCDM, CPL, step-down fitted"]:::done
@@ -87,7 +87,8 @@ flowchart TD
 | R3 | A wall is the future light cone of the nucleation point. An observer inside, at η = d/a, sees the past light cone cross it at look-back (a² − d²)/(2(a + d cos θ)); longest/shortest = (1 + η)/(1 − η) = 3 at η = 1/2. | **proved** (geometry, flat space) | `discharge.r3_crossing_ratio` |
 | D2 | BAO alone: the transcribed DR2 table gives flat ΛCDM Ω_m = 0.297, h·r_d = 101.55 Mpc (published 0.2975 ± 0.0086 and 101.54 ± 0.73, eq. 17); D_V from D_M, D_H agrees to 4 × 10⁻⁴. | **checked**; the table came from a model summary, not verbatim | `analysis/discharge_bao_fit.py` |
 | D3 | BAO + Planck 2018 distance priors (R, l_A, ω_b; Chen, Huang, Wang 2018 Table 1, wCDM block, read verbatim) + Pantheon+ (1590 SNe, z > 0.01, no Cepheid calibration, M marginalised); flat. χ²: ΛCDM 1420.2 (BAO 12.1, CMB 2.4, SN 1405.7; Ω_m = 0.302, h = 0.685). CPL 1413.0, Δχ² = 7.2 (w₀ = −0.86, w_a = −0.50; DESI's own DESI + CMB + Pantheon+ gives −0.84, −0.62). Step-down 1416.6, Δχ² = 3.6 (δ = 0.08, z_s = 0.30, h = 0.677). Profile over z_s: Δχ² = 3.0, 3.6, 1.3, 0.0 at z_s = 0.15, 0.3, 0.5, ≥ 0.8. | **computed** | `analysis/discharge_full_fit.py` |
-| D3 caveats | Compressed CMB priors without lensing; r_d from a fitting formula [memory]; Pantheon+ without the SH0ES calibrators; the CPL gain (Δχ² = 7.2, about 2.1σ) is below DESI's published 2.8σ for the same data, so the comparison is conservative for CPL. | – | – |
+| D3b | The same with the DES-SN5YR Dovekie supernovae (1820 SNe, STAT+SYS inverse covariance, M marginalised): ΛCDM 1649.5 (Ω_m = 0.302, h = 0.685); CPL Δχ² = 10.4 (w₀ = −0.82, w_a = −0.62; about 2.9σ, near DESI's published 2.8 to 4.2σ for DES-based combinations); step-down Δχ² = 6.2 (δ = 0.079, z_s at the lower bound 0.1, h = 0.674). | **computed** | `discharge_full_fit.py ... des` |
+| D3 caveats | Compressed CMB priors without lensing (the full Planck likelihood, `clik`, was not run); r_d from a fitting formula [memory]; Pantheon+ without the SH0ES calibrators (it enters only the H₀ tension, not this comparison); Union3 not fetched. With Pantheon+ the CPL gain (7.2, about 2.1σ) is below DESI's 2.8σ, with DES-Dovekie (10.4) it is at it. With DES the step prefers z_s at the lower bound 0.1 and Δχ² = 6.2: the step is the more favoured the more the supernovae favour dynamical dark energy. | – | – |
 | D4 | The step prefers a late, small drop: ρ_DE about 8 % higher before z ≈ 0.3. In that regime the anisotropy of R3 is not O(1) in amplitude: δH/H ≈ ½ Ω_DE δ ≈ 3 %, modulated in redshift by (1 + η)/(1 − η). That is a prediction, not yet compared with a published limit. | **estimate** | – |
 | R2b | In the regime |q| > 1 the decay rate saturates: Kaloper–Westphal 2023 eq. 37 (read in full text), S ≈ 27π²T⁴/2(Δρ)³, "the decay rate saturates for a broad range of Λ". With Γ constant per 4-volume and H falling, Γ/H⁴ ∝ H⁻⁴ grows with time, so a discharge is naturally late. It still needs one number, T^(1/3) ≈ 2.5 meV, and that is the coincidence relocated, not solved (dimensionally T^(1/3) ~ ρ_Λ^(1/4) is what B ≈ 555 gives). Our case has |q| = 4M²Δρ/3T² ~ 10⁶⁰ ≫ 1 (own arithmetic from eq. 24, 25), so eq. 37 is the right regime. | **computed** | – |
 | R2c | KW's electric bound is printed as Q/T ≥ √G_N (eq. 14) and used as M_Pl Q/T ≥ 1 (eq. 39, 44); section 4 says it ignores the factor 8π ≈ 5. With M_Pl Q/T ≥ 1: Q ≥ 6.6 × 10⁻³⁶ eV², F ≈ 4 × 10²⁴ eV² ≈ (2 TeV)²; with eq. 14, (4 TeV)². Same order. | **checked** | – |
@@ -105,9 +106,20 @@ flowchart TD
 
 ## Conclusion at this point
 
-1. **At the level of w(z), discharge is allowed but not preferred.** A late step (z ≈ 0.3, 8 %) fits half as well as CPL (D3). Its own prediction is a few-percent anisotropy of the low-redshift expansion (D4). Either it is one large step, which makes the transition anisotropic, or it is many small steps, which is a decaying vacuum energy with w ≥ −1 that the CPL fits cover. Its value is that it gives a mechanism, with a tension at the meV scale, for a transient that the global form of O5 needs.
+1. **At the level of w(z), discharge is allowed but not preferred.** A late step (8 %, z_s 0.1 to 0.3) fits half to 60 % as well as CPL (D3, D3b). Only a single step is possible in the Kaloper–Westphal framework (see the correction below). Its own prediction is a few-percent anisotropy of the low-redshift expansion (D4). Either it is one large step, which makes the transition anisotropic, or it is many small steps, which is a decaying vacuum energy with w ≥ −1 that the CPL fits cover. Its value is that it gives a mechanism, with a tension at the meV scale, for a transient that the global form of O5 needs.
 2. **It does not support the global form.** Discharge needs membranes charged under the 4-forms, whose flux Q = Nq changes (Kaloper 2018, section 3). That is the local form, where ΔΛ is a flux ratio that differs between regions and between discharges. It therefore strengthens the argument of bridges.md (C5) that ΔΛ is not an absolute structure, and it moves the discharge, if real, into the local column of [decision-o5.md](decision-o5.md). The transient of the global form would have to be something else (a decaying field, H7, H10).
 3. **The curvature half of the bet recovered.** With dynamical dark energy allowed, the 2.1σ pull to open space (decision-o5.md) is gone. The global form is not refuted by DESI DR2.
+
+## Correction from reading Kaloper–Westphal section 4 in full
+
+The branch "many small steps, a smooth fluid" assumed that the number of steps can be large at today's Λ. In KW 2023 section 4 (PDF text, eq. 36, 46 to 50) it cannot:
+
+- Membranes with |q| < 1 change Λ by tiny amounts, ΔΛ/Λ ~ T/M_UV³ (eq. 50), but their rate is exp(−24π²M⁴/Λ) (eq. 36). For today's ρ_Λ that exponent is 3 × 10¹²², so these discharges are frozen. Λ* = 3(T/4M)² = 8 × 10⁻⁷² eV⁴ for T^(1/3) = 2.5 meV is far below ρ_Λ.
+- Only membranes with |q| > 1 act at today's Λ (here |q| ~ 10⁶⁰). Their rate is uniform (eq. 37, "approximately uniform rate, independent of initial and final cosmological constant values") and their step is not tied to a tiny number: the data pick it, δ ≈ 8 %.
+
+So the two branches of G2b are not equal. The smooth-fluid branch is not available in this framework; the surviving one is a single, small, late step with the anisotropy of D4. That is a sharper statement than "no observable": **in the Kaloper–Westphal setting the discharge predicts a localised step of a few percent in ρ_DE and a few-percent anisotropy**, and the data (Δχ² = 3.6 to 6.2) neither demand nor forbid it.
+
+Khoury–Muntz–Padilla 2026 (text of sections III.2 to V.3 searched and the relevant passage read): no late-time change of Λ and no nucleation; the only time dependence is an early phase transition whose effect is diluted. It is not a source for this plan.
 
 ## Puzzle pieces: what the awkward results turned out to say
 
@@ -119,7 +131,7 @@ flowchart TD
 
 ## What would reopen it
 
-- Kaloper–Westphal 2023 sections 5 and 6 and Khoury–Muntz–Padilla 2026 sections III.2 to V.3 were extracted as text but not read line by line.
+- Kaloper–Westphal 2023 section 5 onwards, and the whole of Khoury–Muntz–Padilla 2026 beyond the passages named, were searched, not read line by line.
 - A Coleman–De Luccia calculation in an expanding background (the estimate of R3 is flat-space geometry).
-- The full Planck likelihood (lensing, polarisation) and the Pantheon+ calibrators, instead of compressed priors; DESY5 and Union3 supernovae.
+- The full Planck likelihood (lensing, polarisation), which needs the `clik` code and data and was not run here; Union3 supernovae.
 - A published limit on the direction dependence of the transition redshift.
