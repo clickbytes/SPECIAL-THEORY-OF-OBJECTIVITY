@@ -30,7 +30,18 @@ How the new axis depends on the others is not fixed by the picture. It depends o
 
 Each model above treats a corner as one theory. A quantum corner is not one theory. Its couplings run with the renormalisation scale μ, change 5 of the principle, so it is a line of theories. The edge from quantum field theory to quantum gravity is that line, from the electroweak scale to M_Pl = √(ħc/G). It is 16.7 decades long, and it is the desert. Its length diverges as G → 0 and collapses as ħ → 0, so the foundation O4 (λ = β_λ = 0 at M_Pl) can stand only where ħ, G and 1/c are all non-zero: on the edge into the quantum-gravity corner (L6).
 
-![Inside the quantum corners: the Higgs self-coupling λ(μ) along the desert, with SEED's three-loop Standard Model flow. At the measured top mass λ(M_Pl) = −0.0103 (D3). The foundation λ(M_Pl) = 0 needs m_t = 170.97 GeV in the Standard Model alone, or a contribution from the desert; DESSERT's budget for an empty desert is |D| < 0.0019. Objectivity's ratio v/Λ_QCD sits at the bottom of the same axis.](figures/theory-space-flow.svg)
+![Inside the quantum corners: the Higgs self-coupling λ(μ) along the desert, with SEED's three-loop Standard Model flow. At the measured top mass λ(M_Pl) = −0.0103 (D3). The foundation λ(M_Pl) = 0 needs m_t = 170.97 GeV in the Standard Model alone, or a contribution from the desert: the dashed line is a boson with a vacuum value at 10⁹ GeV whose jump meets F1 but leaves β_λ(M_Pl) ≠ 0 (L7); DESSERT's budget for an empty desert is |D| < 0.0019. Objectivity's ratio v/Λ_QCD sits at the bottom of the same axis.](figures/theory-space-flow.svg)
+
+**What can fill the edge (L7, from DESSERT).** The meter reads: if λ vanishes at M_Pl (F1), the desert must add about +0.011 to λ. Only bosons can add; fermions such as heavy neutrinos subtract (DESSERT P3).
+
+| Resident on the edge | Mass range on the μ axis | F1 (λ = 0 at M_Pl) | F2 (β_λ = 0 at M_Pl) | Source |
+|---|---|---|---|---|
+| Z2-odd scalar, no vacuum value (dark matter through the Higgs portal) | about 700 GeV for the thermal relic | would be met | — | **excluded**: direct detection would see it 19 to 25 times too strongly (P4, P9) |
+| singlet with a vacuum value | any, 1 TeV to M_Pl | met with λ_hS ≈ 0.055 to 0.067 | missed: +6.96·10⁻⁵, the same at every mass | P3, P9 |
+| SMASH threshold (axion, Peccei–Quinn field, heavy neutrinos) | 10⁸ GeV to Λ_I = 4·10¹⁰ GeV | met with a jump δ = 0.0112 to 0.0116 | missed: +7.0·10⁻⁵, the same at every mass | P10; reproduced here (L7) |
+| heavy neutrinos alone | above about 5·10¹³ GeV they exceed the budget | made worse | — | P3 |
+
+β_λ(M_Pl) drops from +16.7·10⁻⁵ in the Standard Model to about +7·10⁻⁵, which is 7 σ_β from zero. The drop comes from λ(M_Pl) going to 0, not from the resident: no mass and no position on the μ axis changes it. So on this edge the foundation O4 splits. F1 can be met anywhere along a wide stretch of μ; F2 is met by none of the residents studied, and therefore fixes no mass and does not fix the axion's. The data do not choose between a singlet with a vacuum value and SMASH; only a measurement can. Not decided by these studies: whether SMASH is right, other values of λ_s than 0.1, a first-order phase transition, residents outside the table, and whether F2 must be required at all.
 
 So the complete map has a fifth coordinate, μ, which lives only inside the quantum corners. The two ends of the theory meet on it: O6 at the bottom (v against Λ_QCD) and O4 at the top (λ at M_Pl).
 
@@ -63,3 +74,4 @@ A tick count N = mc²τ/ħ diverges as c → ∞ or ħ → 0, but N times the Co
 | 3 | Every gap of the theory lies in one region: the corners where ħ and G are both non-zero, and the desert edge that leads there. | follows from L6 and chapter 3, section 4 |
 | 4 | The cube misses a coordinate, the scale μ. SEED and DESSERT work on exactly that coordinate, and O4 is a condition at its top end. | proved (L6); O4 itself is a postulate |
 | 5 | Time can be carried across the whole map as ticks times the Compton time, except for light and between kinds of matter when ε ≠ 0. | proved (L5, P3, S2) |
+| 6 | On that coordinate O4 splits: F1 can be met by a boson almost anywhere along μ (a singlet with a vacuum value, or SMASH between 10⁸ and 4·10¹⁰ GeV); F2 is met by none of the residents studied and fixes no mass. | numerical (L7, DESSERT P3, P9, P10) |
