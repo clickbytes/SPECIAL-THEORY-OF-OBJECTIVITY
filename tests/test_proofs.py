@@ -15,11 +15,11 @@ import duration  # noqa: E402
 import scale  # noqa: E402
 import selfconsistency  # noqa: E402
 import synthesis  # noqa: E402
-import translation  # noqa: E402
+import correspondence  # noqa: E402
 import trace  # noqa: E402
 
 
-@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL + synthesis.ALL + selfconsistency.ALL + translation.ALL, ids=lambda f: f.__name__)
+@pytest.mark.parametrize("prop", scale.ALL + trace.ALL + bridges.ALL + anomaly.ALL + duration.ALL + absolute.ALL + closure.ALL + synthesis.ALL + selfconsistency.ALL + correspondence.ALL, ids=lambda f: f.__name__)
 def test_symbolic(prop):
     assert prop()
 
@@ -285,10 +285,10 @@ def test_prose_numbers_match_the_proofs():
         "%s per year" % _sci(floor): (readme,),                                         # N6, the alpha floor
         "%.2f %%" % (100 * selfconsistency.h8_bound(2.0)[0]): (summary,),               # H8
     }
-    translation = open(os.path.join(root, "docs", "translation.md"), encoding="utf-8").read()
+    corresp = open(os.path.join(root, "docs", "correspondence.md"), encoding="utf-8").read()
     m_sun, m_pl = 1.989e30, math.sqrt(1.054571817e-34 * 2.99792458e8 / 6.6743e-11)   # kg
-    expected["about %s for a solar mass" % _sci(3840 * math.pi * (m_sun / m_pl) ** 4, 0)] = (translation,)  # E5
-    expected["above about %s (N7)" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0)] = (translation,)
+    expected["about %s for a solar mass" % _sci(3840 * math.pi * (m_sun / m_pl) ** 4, 0)] = (corresp,)  # E5
+    expected["above about %s (N7)" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0)] = (corresp,)
     for text, docs in expected.items():
         for doc in docs:
             assert text in doc, text

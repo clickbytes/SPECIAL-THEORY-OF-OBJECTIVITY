@@ -8,7 +8,7 @@ Author: Paweł Potępa (clickbytes). The research behind it lives in five siblin
 
 > A statement about the world is **objective** exactly when it stays the same under every admissible change of description at once.
 
-Einstein's relativity is this principle for one kind of change, the change of coordinates. The proposal is that there are five, and that they belong together. The exact translation between the two theories, and where it stops (singularities, the Planck regime, quantum states), is in [translation.md](translation.md).
+Einstein's relativity is this principle for one kind of change, the change of coordinates. The proposal is that there are five, and that they belong together. The correspondence between the two theories, and where it stops (singularities, the Planck regime, quantum states), is in [correspondence.md](correspondence.md).
 
 | # | Change of description | What stays the same | Where it is worked out |
 |---|---|---|---|
@@ -22,7 +22,7 @@ Changes 2 and 5 coincide once a regulator is present: a change of units with the
 
 ## Relation to general relativity
 
-General relativity is this theory with changes 2 to 5 frozen: G, Λ and every mass ratio held constant (E7). The translation is in [translation.md](translation.md) and is proved row by row (E1 to E7, with E1b, E1c, E5b and E5c).
+General relativity is this theory with changes 2 to 5 frozen: G, Λ and every mass ratio held constant (E7). The correspondence is in [correspondence.md](correspondence.md) and is proved row by row (E1 to E7, with E1b, E1c, E5b and E5c).
 
 - **Exact.** The two theories agree wherever the ratios v/M_Pl and Λ_QCD/M_Pl are constant and Λ is taken as measured. A change of units is then a symmetry of Einstein's equation for any metric (E1 to E1c). A universal variation of scale is, as far as matter can tell, a different metric (E2, Dicke's running units). Proper time is accumulated scale breaking (P1, E3), and a bound clock reads its total mass (E6). A black hole's lifetime, counted in its own ticks, is a pure number fixed by its entropy (E5 to E5c).
 - **Different.** Objectivity adds one observable, a composition-dependent variation of scale (O6, bounded by N2 and N5; at equal fractional precision the ²²⁹Th nuclear clock is about 10⁴ times more sensitive to it than an atomic clock). In its global form it adds one equation, Λ = κ⟨T⟩/4, which requires a closed universe (H5, H6).
@@ -55,7 +55,7 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 ## What is proved in this repository
 
-`python -m pytest -q` runs all of it (see the [README](../README.md) for setup). The bridges to established results, B1 to B7, are in [bridges.md](bridges.md). The dictionary between general relativity and this theory, with its edge cases, is in [translation.md](translation.md). The order of work is in [plan.md](plan.md); the self-review is in [review.md](review.md).
+`python -m pytest -q` runs all of it (see the [README](../README.md) for setup). The bridges to established results, B1 to B7, are in [bridges.md](bridges.md). The dictionary between general relativity and this theory, with its edge cases, is in [correspondence.md](correspondence.md). The order of work is in [plan.md](plan.md); the self-review is in [review.md](review.md).
 
 ![The propositions by group, and how each is proved: symbolic (exact algebra in sympy), numerical (integration or root finding), or both.](figures/proof-kinds.svg)
 
