@@ -67,6 +67,10 @@ if __name__ == "__main__":
     for k in list(params):                      # sampling needs proposal scales, not point starts
         if isinstance(params[k], dict) and "ref" in params[k] and not isinstance(params[k]["ref"], dict):
             params[k]["proposal"] = abs(params[k]["ref"]) * 0.01 + 0.002
+    PROP = {"w": {"cpl": 0.05, "step": 0.03}, "wa": {"cpl": 0.2, "step": 0.1}}      # physical scales of the dark-energy parameters
+    for k in ("w", "wa"):
+        if k in params and model in PROP[k]:
+            params[k]["proposal"] = PROP[k][model]
     info = {"packages_path": pk, "force": True, "output": out,
             "likelihood": {"planck_NPIPE_highl_CamSpec.TTTEEE": None, "planck_2018_lowl.TT": None, "planck_2018_lowl.EE": None,
                            "planck_2018_lensing.native": None, "late": {"external": late}},
