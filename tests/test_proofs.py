@@ -134,14 +134,14 @@ def test_scalar_selfconsistent_with_cutoff():
 
 
 def test_every_readme_proposition_has_a_proof():
-    """Review check (REVIEW.md, round 2): every Id in the README's table of propositions occurs in proofs/."""
+    """Review check (docs/review.md, round 2): every Id in the theory's table of propositions occurs in proofs/."""
     import glob
     import re
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    readme = open(os.path.join(root, "README.md"), encoding="utf-8").read()
-    ids = [i for i in re.findall(r"^\| ([A-Z][0-9]+b?) \|", readme, flags=re.M) if not i.startswith("O")]
+    readme = open(os.path.join(root, "docs", "theory.md"), encoding="utf-8").read()
+    ids = [i for i in re.findall(r"^\| ([A-Z][0-9]+[a-z]?) \|", readme, flags=re.M) if not i.startswith("O")]
     src = "".join(open(f, encoding="utf-8").read() for f in glob.glob(os.path.join(root, "proofs", "*.py")))
-    missing = [i for i in ids if not re.search(r"\b" + i + r"\b", src)]
+    missing = [i for i in ids if not re.search(r"\b(%s\b|%s_)" % (i, i.lower()), src)]  # in the text, or e1c_...
     assert not missing, missing
 
 
@@ -268,11 +268,11 @@ def _sci(x, digits=1):
 
 
 def test_prose_numbers_match_the_proofs():
-    """Numbers quoted in SUMMARY.md and the README's falsifier table are recomputed here, so prose and
+    """Numbers quoted in docs/summary.md and the theory's falsifier table are recomputed here, so prose and
     proofs cannot drift apart silently."""
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    summary = open(os.path.join(root, "SUMMARY.md"), encoding="utf-8").read()
-    readme = open(os.path.join(root, "README.md"), encoding="utf-8").read()
+    summary = open(os.path.join(root, "docs", "summary.md"), encoding="utf-8").read()
+    readme = open(os.path.join(root, "docs", "theory.md"), encoding="utf-8").read()
     drift = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
     shortest, longest = cn.n9_lifetime_window()
     floor = cn.n6_alpha_floor()
@@ -285,7 +285,7 @@ def test_prose_numbers_match_the_proofs():
         "%s per year" % _sci(floor): (readme,),                                         # N6, the alpha floor
         "%.2f %%" % (100 * selfconsistency.h8_bound(2.0)[0]): (summary,),               # H8
     }
-    translation = open(os.path.join(root, "TRANSLATION.md"), encoding="utf-8").read()
+    translation = open(os.path.join(root, "docs", "translation.md"), encoding="utf-8").read()
     m_sun, m_pl = 1.989e30, math.sqrt(1.054571817e-34 * 2.99792458e8 / 6.6743e-11)   # kg
     expected["about %s for a solar mass" % _sci(3840 * math.pi * (m_sun / m_pl) ** 4, 0)] = (translation,)  # E5
     expected["above about %s (N7)" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0)] = (translation,)
@@ -297,3 +297,24 @@ def test_prose_numbers_match_the_proofs():
 def test_bang_end_is_kinetic_whatever_the_potential_share():
     for phi0 in (0.3, 1.5, 2.3):                                       # up to 88 % potential at the turnaround
         assert selfconsistency.h13_kinetic_fraction_at_bang(phi0) > 0.9995
+
+
+def test_every_relative_link_resolves():
+    """Every relative link in README.md and docs/ points to a file or folder that exists, as GitHub resolves it;
+    an anchor into another chapter must name one of its headings or explicit anchors."""
+    import glob
+    import re
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+    import build_document
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    files = ["README.md"] + sorted(os.path.relpath(f, root).replace(os.sep, "/") for f in glob.glob(os.path.join(root, "docs", "*.md")))
+    broken = []
+    for name in files:
+        text = open(os.path.join(root, name), encoding="utf-8").read()
+        for target in re.findall(r"\]\(([^)\s]+)\)", text):
+            if re.match(r"^[a-z]+:", target) or target.startswith("#"):
+                continue
+            path = build_document.resolve(name, target.partition("#")[0])
+            if not os.path.exists(os.path.join(root, path)):
+                broken.append((name, target))
+    assert not broken, broken

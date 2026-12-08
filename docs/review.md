@@ -125,6 +125,13 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - E6d added: ground state only, external nucleus, trace anomaly left out; stated so in its row. The expectation (PLAN after v0.1.0, step 4) was committed before the computation.
 
+## Round 12 (2026-12-08): the layout
+
+- The chapters moved to `docs/` under lower-case names (SUMMARY → summary, README → theory, TRANSLATION, DECISION-O5, BRIDGES, PLAN, REVIEW → translation, decision-o5, bridges, plan, review). `handover/` and `drafts/` moved to `archive/`. The root README became a landing page: links to the document, the chapters, the proofs by group, how to run, how it is published, the tree. Dated entries above keep the old file names as they were written.
+- Found while moving: the check that every proposition has a proof matched Ids with a suffix b only, so E1c, E5c, E6c and E6d went unchecked. It now takes any one-letter suffix and also accepts the function name (`e1c_...`); all pass.
+- New check: every relative link in the README and in `docs/` resolves.
+- Publishing: the document is built on every push to any branch and on pull requests, kept as a workflow artifact with a summary; `main` and `v*` tags publish as before. A local pre-push hook (`tools/hooks/pre-push`) runs the proofs and the assembly before a push, which would have stopped R26 at the source.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

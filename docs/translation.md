@@ -2,7 +2,7 @@
 
 General relativity is the principle of objectivity for one change of description, the change of coordinates. It keeps the constants G, Λ and every particle mass fixed. The theory of objectivity adds four more changes: units, reference clock, labelling of a history, and renormalisation scale.
 
-This page is the dictionary between the two theories. Every statement of one has a reading in the other, and the page marks where that reading stops. Each row names the proposition that carries it; the propositions are in [`proofs/translation.py`](proofs/translation.py) (E1 to E4) and the files the rows cite. Kinds of entry are kept apart: **proved** (a proposition fails if the statement is false), **identity** (true by definition, recorded for the dictionary), **imported**, **postulate** and **open**.
+This page is the dictionary between the two theories. Every statement of one has a reading in the other, and the page marks where that reading stops. Each row names the proposition that carries it; the propositions are in [`proofs/translation.py`](../proofs/translation.py) (E1 to E4) and the files the rows cite. Kinds of entry are kept apart: **proved** (a proposition fails if the statement is false), **identity** (true by definition, recorded for the dictionary), **imported**, **postulate** and **open**.
 
 ## 1. The dictionary
 
@@ -69,4 +69,4 @@ Every row of section 1 is consistent with every other, by these checks:
 - H11, B7 and change 5: the bound of H11 is what remains when the regulator is varied over all values. That is the test change 5 puts on every statement, applied to the theory's own result. The bound is in units of the turnaround curvature, a ratio, so it is also invariant under E1.
 - C6 and change 4: cutting a history into cells is a labelling of the history. C6 shows that the 4-volume average, and so Λ in the global form, does not depend on it. Other averaging rules do, so change 4 selects this rule.
 
-A contradiction between rows would be a defect of the theory; none is known. The review of the repository as a whole is [REVIEW.md](REVIEW.md).
+A contradiction between rows would be a defect of the theory; none is known. The review of the repository as a whole is [review.md](review.md).

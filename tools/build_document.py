@@ -2,26 +2,27 @@
 
 Usage: python tools/build_document.py [--sha SHA] [--tests N] [--out build/objectivity.md]
 
-The chapters are the repository's own files, in reading order. Nothing is rewritten except links:
-a link to another chapter becomes a link inside the document, and a link to a file or folder of the
-repository becomes a link to it on GitHub at the commit the document was built from.
+The chapters are the files of docs/, in reading order. Nothing is rewritten except links: a link to
+another chapter becomes a link inside the document, and a link to a file or folder of the repository
+becomes a link to it on GitHub at the commit the document was built from.
 """
 import argparse
 import datetime
 import os
+import posixpath
 import re
 import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO_URL = "https://github.com/clickbytes/THEORY-OF-OBJECTIVITY"
-CHAPTERS = [  # (file, anchor)
-    ("SUMMARY.md", "ch-summary"),
-    ("README.md", "ch-readme"),
-    ("TRANSLATION.md", "ch-translation"),
-    ("DECISION-O5.md", "ch-decision-o5"),
-    ("BRIDGES.md", "ch-bridges"),
-    ("PLAN.md", "ch-plan"),
-    ("REVIEW.md", "ch-review"),
+CHAPTERS = [  # (file, anchor), in reading order; docs/README.md lists the same order for readers on GitHub
+    ("docs/summary.md", "ch-summary"),
+    ("docs/theory.md", "ch-theory"),
+    ("docs/translation.md", "ch-translation"),
+    ("docs/decision-o5.md", "ch-decision-o5"),
+    ("docs/bridges.md", "ch-bridges"),
+    ("docs/plan.md", "ch-plan"),
+    ("docs/review.md", "ch-review"),
 ]
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 SEPARATOR = re.compile(r"^\s*\|(\s*:?-+:?\s*\|)+\s*$")
@@ -69,25 +70,34 @@ def _git_sha():
         return "unknown"
 
 
-def rewrite_links(text, sha):
-    anchors = {name: anchor for name, anchor in CHAPTERS}
+def resolve(name, target):
+    """The repository path a relative link in the file `name` points to, as GitHub resolves it."""
+    path = posixpath.normpath(posixpath.join(posixpath.dirname(name), target))
+    if path.startswith(".."):
+        raise ValueError("%s links outside the repository: %s" % (name, target))
+    return "" if path == "." else path
+
+
+def rewrite_links(text, sha, name="README.md"):
+    anchors = {chapter_name: anchor for chapter_name, anchor in CHAPTERS}
 
     def fix(m):
         target = m.group(1)
         if re.match(r"^[a-z]+:", target) or target.startswith("#"):
             return m.group(0)                                   # external link or in-page anchor
-        path, _, frag = target.partition("#")
+        rel, _, frag = target.partition("#")
+        path = resolve(name, rel)
         if path in anchors:
             return "](#%s)" % (frag or anchors[path])
-        kind = "tree" if path.endswith("/") else "blob"
-        url = "%s/%s/%s/%s" % (REPO_URL, kind, sha, path.rstrip("/"))
+        kind = "tree" if rel.endswith("/") or not posixpath.splitext(path)[1] else "blob"
+        url = "%s/%s/%s/%s" % (REPO_URL, kind, sha, path)
         return "](%s%s)" % (url, "#" + frag if frag else "")
 
     return LINK.sub(fix, text)
 
 
 def chapter(name, anchor, sha):
-    text = weight_tables(rewrite_links(_read(name), sha))
+    text = weight_tables(rewrite_links(_read(name), sha, name))
     lines = text.split("\n")
     for i, line in enumerate(lines):                            # give the first heading a stable anchor
         if line.startswith("# "):
