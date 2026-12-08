@@ -190,6 +190,10 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 - Expected: M_* tied to M_Pl with a coupling of order one is allowed. Result: M_* > 9·10⁵ M_Pl (L15). **Finding R31:** the fold of the corners without gravity (L4) rests on a tie that needs α > 9·10⁵ or small charges; L8 had left the charges at one, a simplification. Stated in the chapter next to L8.
 
+## Round 24 (2026-12-08, night): II3, the cosmological case
+
+- Expected: consistent, and Friedmann when φ′ = 0. Held (L16). Only the homogeneous dust case is done; Schwarzschild with ε ≠ 0, gravitational waves and rotating holes are not (leaves II3 to II5 stay open except this one case). Not claimed: the CMB effect.
+
 ## State at the end of 2026-12-07
 
 - **Coherent.** No two rows of TRANSLATION.md contradict each other (section 5). Every README proposition has a proof (automatic check). 27 findings were raised (R1 to R27); 26 are fixed, settled or recorded. One is open: R12 (the choice of O5's form, which is the author's; now laid out in DECISION-O5.md).

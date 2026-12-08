@@ -412,6 +412,35 @@ def l15_the_coupling_scale():
     return alpha_min
 
 
+def l16_flrw_with_varying_ratio():
+    """L16. II3 of the thesis tree (2026-12-08), the cosmological case. Dust of mass m(phi) = m0 (1 + f phi) with a light
+    field phi(t): rho_m = m n, n a^3 = const; field rho_phi = phi'^2/2 + V. Expected before computing: the system is
+    consistent (total energy conserved) and reduces to Friedmann's dust model when phi' = 0 (E7). Result: the
+    continuity equations are consistent exactly when the field's equation carries the matter source
+    (phi'' + 3 H phi' + V' = -f n m0), and then total rho obeys rho' = -3H(rho + p) with p = phi'^2/2 - V:
+    the Bianchi identity holds. With phi' = 0 (and V' = -f n m0 balanced, or f = 0) the equations are Friedmann's.
+    So an exact FLRW solution with a varying ratio exists wherever the field equation is solved, and the
+    ratio's drift enters only through phi'."""
+    t, a, m0, f, n0 = sp.symbols("t a m0 f n0", positive=True)
+    phi = sp.Function("phi")(t)
+    V = sp.Function("V")
+    a_t = sp.Function("a")(t)
+    H = sp.diff(a_t, t) / a_t
+    n = n0 / a_t ** 3
+    m = m0 * (1 + f * phi)
+    rho_m = m * n
+    rho_phi = sp.diff(phi, t) ** 2 / 2 + V(phi)
+    p_phi = sp.diff(phi, t) ** 2 / 2 - V(phi)
+    kg = sp.diff(phi, t, 2) + 3 * H * sp.diff(phi, t) + sp.diff(V(phi), phi) + f * n * m0       # field equation with the source
+    total = rho_m + rho_phi
+    cont = sp.diff(total, t) + 3 * H * (total + p_phi)                                           # dust has p = 0
+    # cont equals phi' * kg: it vanishes exactly when the field equation holds
+    assert sp.simplify(sp.expand(cont - sp.diff(phi, t) * kg)) == 0
+    # phi' = 0: constant ratio, dust conserves its own energy, Friedmann's model
+    assert sp.simplify((sp.diff(rho_m, t) + 3 * H * rho_m).subs(f, 0)) == 0
+    return True
+
+
 # The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
 # "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
 CORNERS = {
@@ -449,4 +478,5 @@ ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repair
        l13_atom_interferometer_corner,
        l14_what_f2_says,
        l15_the_coupling_scale,
+       l16_flrw_with_varying_ratio,
        corners_are_consistent]

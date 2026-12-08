@@ -124,7 +124,7 @@ Each proposition is a Python function in [`proofs/`](proofs/) that fails if the 
 | G1–G3 | what sequestering does to mass ratios | [`synthesis.py`](proofs/synthesis.py) |
 | H1–H13 | self-consistent histories, singular ends | [`selfconsistency.py`](proofs/selfconsistency.py) |
 | E1–E7 | the correspondence with general relativity | [`correspondence.py`](proofs/correspondence.py) |
-| L1–L15 | the space of theories: limits, dependency models, the desert as an edge and what can fill it | [`theory_space.py`](proofs/theory_space.py) |
+| L1–L16 | the space of theories: limits, dependency models, the desert as an edge and what can fill it | [`theory_space.py`](proofs/theory_space.py) |
 | N1–N11 | the numbers behind the observable O6 | [`core_numbers.py`](proofs/core_numbers.py) |
 | D1–D4 | the Higgs foundation and the desert | [`desert.py`](proofs/desert.py) |
 | B1–B7 | bridges to established results | [`bridges.py`](proofs/bridges.py) |
