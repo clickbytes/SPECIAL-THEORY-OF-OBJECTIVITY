@@ -1,13 +1,70 @@
 {
-  "note": "Hypothetical progress toward the thesis tree of docs/plan.md. Every leaf weighs the same; 'partial' counts one half. The weights are our choice, not a measurement. Update a leaf's status when its branch is merged.",
-  "updated": "2026-12-08",
-  "branches": {
-    "I. Statement exact": {"I1 axiom table": "done", "I2 formal model, independence": "now", "I3 extended consistency": "now"},
-    "II. Correspondence complete": {"II1 E1 to E7": "done", "II2 Newtonian limit": "done", "II3 exact solutions": "partial", "II4 waves, rotating holes": "now", "II5 perturbations, CMB": "now"},
-    "III. Difference testable": {"III1 O6 priced": "done", "III2 Model B shape": "done", "III3 coupling scale": "done", "III4 next tests": "now", "III5 Damour-Donoghue text": "text"},
-    "IV. Open choice made": {"IV1 both forms worked": "done", "IV2 O5 decision": "owner", "IV3 shape of final text": "now"},
-    "V. Foundation O4": {"V1 what F2 says": "done", "V2 F1 and F2 residents": "done", "V3 P13 in DESSERT": "ext", "V4 Shaposhnikov-Wetterich text": "text", "V5 postulate or hypothesis": "owner"},
-    "VI. Gap stated": {"VI1 map with mu": "done", "VI2 unknown corners": "now", "VI3 fifth level": "partial", "VI4 N7 to N11 statement": "owner"},
-    "VII. Survives readers": {"VII1 document released": "done", "VII2 specialist note": "ext", "VII3 preprint": "ext", "VII4 answer the review": "ext"}
+ "note": "Hypothetical progress toward the thesis tree of docs/plan.md. Every leaf weighs the same; 'partial' counts one half. A leaf with status 'auto' and a 'proof' counts as done as soon as that function is in a proof module's ALL list (so it turns itself on when the proof is merged and passes); every other leaf is moved by hand. The weights are our choice, not a measurement.",
+ "updated": "2026-12-08",
+ "branches": {
+  "I. Statement exact": {
+   "I1 axiom table": "done",
+   "I2 formal model, independence": "now",
+   "I3 extended consistency": "now"
+  },
+  "II. Correspondence complete": {
+   "II1 E1 to E7": "done",
+   "II2 Newtonian limit": {
+    "status": "auto",
+    "proof": "l12_newtonian_limit_of_objectivity"
+   },
+   "II3 exact solutions": "partial",
+   "II4 waves, rotating holes": "now",
+   "II5 perturbations, CMB": "now"
+  },
+  "III. Difference testable": {
+   "III1 O6 priced": {
+    "status": "auto",
+    "proof": "l9_free_fall_beats_clocks"
+   },
+   "III2 Model B shape": {
+    "status": "auto",
+    "proof": "l8_model_b_follows_from_the_trace_coupling"
+   },
+   "III3 coupling scale": {
+    "status": "auto",
+    "proof": "l15_the_coupling_scale"
+   },
+   "III4 next tests": "now",
+   "III5 Damour-Donoghue text": "text"
+  },
+  "IV. Open choice made": {
+   "IV1 both forms worked": "done",
+   "IV2 O5 decision": "owner",
+   "IV3 shape of final text": "now"
+  },
+  "V. Foundation O4": {
+   "V1 what F2 says": {
+    "status": "auto",
+    "proof": "l14_what_f2_says"
+   },
+   "V2 F1 and F2 residents": {
+    "status": "auto",
+    "proof": "l11_vev_singlet_plus_seesaw"
+   },
+   "V3 P13 in DESSERT": "ext",
+   "V4 Shaposhnikov-Wetterich text": "text",
+   "V5 postulate or hypothesis": "owner"
+  },
+  "VI. Gap stated": {
+   "VI1 map with mu": {
+    "status": "auto",
+    "proof": "l6_the_desert_is_an_edge_not_a_corner"
+   },
+   "VI2 unknown corners": "now",
+   "VI3 fifth level": "partial",
+   "VI4 N7 to N11 statement": "owner"
+  },
+  "VII. Survives readers": {
+   "VII1 document released": "done",
+   "VII2 specialist note": "ext",
+   "VII3 preprint": "ext",
+   "VII4 answer the review": "ext"
   }
+ }
 }

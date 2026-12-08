@@ -549,14 +549,22 @@ def progress_numbers():
     """(per-branch fractions, overall fraction, counts by status) from docs/progress.json; done = 1, partial = 1/2."""
     import json
     data = json.load(open(os.path.join(ROOT, "docs", "progress.json"), encoding="utf-8"))
+    import absolute, anomaly, bridges, closure, correspondence, duration, scale, selfconsistency, synthesis, theory_space, trace  # noqa: E401
+    proven = {f.__name__ for m in (absolute, anomaly, bridges, closure, correspondence, duration, scale, selfconsistency,
+                                   synthesis, theory_space, trace) for f in m.ALL}
     weight = {"done": 1.0, "partial": 0.5}
     per, counts = OrderedDict(), Counter()
     total = got = 0.0
     for branch, leaves in data["branches"].items():
-        g = sum(weight.get(s, 0.0) for s in leaves.values())
-        per[branch] = (g, len(leaves), list(leaves.values()))
-        got, total = got + g, total + len(leaves)
-        counts.update(leaves.values())
+        statuses = []
+        for leaf in leaves.values():
+            if isinstance(leaf, dict):                       # 'auto': done once its proof is in a module's ALL list
+                leaf = "done" if leaf["proof"] in proven else "now"
+            statuses.append(leaf)
+        g = sum(weight.get(st, 0.0) for st in statuses)
+        per[branch] = (g, len(statuses), statuses)
+        got, total = got + g, total + len(statuses)
+        counts.update(statuses)
     return per, got / total, counts
 
 
@@ -590,6 +598,8 @@ def thesis_progress(out):
     ax.set_title("Hypothetical progress toward completing the thesis (equal weights; 'partly done' counts half)",
                  fontsize=9, loc="left")
     _save(fig, out, "thesis-progress")
+    stamp = "overall %d%%; " % round(100 * overall) + ", ".join("%s %d" % (k, counts[k]) for k in sorted(counts))
+    open(os.path.join(out, "thesis-progress.txt"), "w", encoding="utf-8", newline="\n").write(stamp + "\n")
 
 
 FIGURES = [correspondence_map, singular_ends, o6_bounds, proof_kinds, theory_space_hypercube, theory_space_limits,

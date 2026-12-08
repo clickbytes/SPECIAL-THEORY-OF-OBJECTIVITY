@@ -77,6 +77,17 @@ jobs:
       - name: Figures (drawn from the proofs)
         run: python tools/figures.py
 
+      - name: Commit the refreshed progress bar (main only, when its numbers changed)
+        if: github.ref == 'refs/heads/main'
+        run: |
+          if ! git diff --quiet -- docs/figures/thesis-progress.txt; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/figures/thesis-progress.txt docs/figures/thesis-progress.svg docs/figures/thesis-progress.pdf
+            git commit -m "Refresh the progress bar [skip ci]"
+            git push origin HEAD:main || echo "::warning::progress bar not pushed (main moved); the next build will retry"
+          fi
+
       - name: Assemble the Markdown (figures as SVG for HTML, PDF for LaTeX, GitHub URLs for the released file)
         run: |
           for images in svg pdf url; do

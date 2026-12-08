@@ -341,6 +341,13 @@ def test_progress_file_is_well_formed():
     allowed = {"done", "partial", "now", "text", "owner", "ext"}
     names = [leaf for leaves in data["branches"].values() for leaf in leaves]
     assert len(names) == len(set(names)) and len(names) >= 20
-    assert all(s in allowed for leaves in data["branches"].values() for s in leaves.values())
+    proven = {f.__name__ for m in (absolute, anomaly, bridges, closure, correspondence, duration, scale, selfconsistency,
+                                   synthesis, theory_space, trace) for f in m.ALL}
+    for leaves in data["branches"].values():
+        for leaf in leaves.values():
+            if isinstance(leaf, dict):
+                assert leaf["status"] == "auto" and leaf["proof"] in proven, leaf
+            else:
+                assert leaf in allowed, leaf
     readme = open(os.path.join(root, "README.md"), encoding="utf-8").read()
     assert "thesis-progress.svg" in readme

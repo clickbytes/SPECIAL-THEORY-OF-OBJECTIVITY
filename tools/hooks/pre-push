@@ -7,5 +7,10 @@ cd "$(git rev-parse --show-toplevel)"
 PY=$(command -v python || command -v python3)
 echo "pre-push: running the proofs"
 "$PY" -m pytest -q -x
+echo "pre-push: redrawing the progress bar"
+"$PY" tools/figures.py > /dev/null
+if ! git diff --quiet -- docs/figures/thesis-progress.txt; then
+  echo "pre-push: the progress bar changed; commit docs/figures/thesis-progress.* (CI will do it on main otherwise)"
+fi
 echo "pre-push: assembling the document"
 "$PY" tools/build_document.py --out build/objectivity.md
