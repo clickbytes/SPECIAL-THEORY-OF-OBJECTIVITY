@@ -20,8 +20,24 @@ O5 says that the vacuum curvature is fixed by the history of matter. Vacuum-ener
 
 ## What each choice commits the theory to
 
-- **Global.** The theory makes two cosmological bets beyond GR: space is closed, and the present acceleration ends. Both are open to measurement now (Ω_K, w(z)). A robust detection of Ω_K > 0 (open space) would end the theory in this form; a flat universe can only be approached, never confirmed, so the test is one-sided. The current data allow it: Ω_K = 0.0007 ± 0.0019 (Planck 2018 with BAO). Whether recent claims of an evolving dark energy favour it has not been checked here; those papers have not been read.
+- **Global.** The theory makes two cosmological bets beyond GR: space is closed, and the present acceleration ends. Both are open to measurement now (Ω_K, w(z)). A robust detection of Ω_K > 0 (open space) would end the theory in this form; a flat universe can only be approached, never confirmed, so the test is one-sided. Planck 2018 with BAO allowed it (Ω_K = 0.0007 ± 0.0019). DESI DR2 with the CMB now leans the other way, 2.1σ toward open space (see *The data since*, below).
 - **Local.** The theory keeps every result that does not need ΔΛ = 0: the whole correspondence with Einstein (E1 to E7), duration as accumulated scale breaking (P1 to P3), the trace anomaly (A1 to A3), and its one observable, O6 (N2 to N11). It gives up the claim to explain the value of Λ.
+
+## The data since (checked 2026-12-08)
+
+DESI DR2 BAO (arXiv:2503.14738 v3, Phys. Rev. D 112, 083515; Table 5 and Table 6 read in the full text):
+
+| Quantity | Value | What it does to the global form |
+|---|---|---|
+| Ω_K, DESI + CMB, ΛCDM + Ω_K | (2.3 ± 1.1) × 10⁻³ | the closed region (Ω_K < 0) lies 2.1σ out; DESI itself says it finds no significant preference for non-flat. Not yet "beyond errors", but the first measurement on the wrong side of the bet. H8 at 3σ (Ω_K ≥ −1.0 × 10⁻³) tightens from 0.42 % to about 0.14 % of the observed Λ (u*(−Ω_K)/Ω_Λ, Ω_Λ ≈ 0.70) |
+| w₀, w_a, DESI + CMB + SNe | w₀ = −0.84 to −0.67, w_a = −0.62 to −1.09; 2.8σ to 4.2σ over ΛCDM, by SN sample | w₀ > −1 today: dark energy weakening, the direction the global form needs (a transient). It does not show that it decays to zero before the turnaround |
+
+Caveats, not yet resolved here:
+- The Ω_K figure assumes w = −1, which the global form denies. The curvature constraint with w₀w_a free has not been read.
+- CMB alone (Planck PR4 likelihoods) pulls the other way, 10³ Ω_K = −8.7 (+6.2/−5.6) [search summary, not read].
+- DESI DR2 Results IV (arXiv:2607.27410, abstract only) gives 2.7σ (DESI + CMB) and 3.2σ (with SNe) for w₀w_a; its Ω_K was not read.
+
+So the two bets of the global form now point in opposite directions: the w(z) data lean toward it, the curvature data against it, each at about 2 to 4σ. The fork remains the author's. These numbers change neither column's proofs.
 
 ## Recommendation (Claude's, not the author's)
 
