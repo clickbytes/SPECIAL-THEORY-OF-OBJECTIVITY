@@ -208,6 +208,8 @@ Dotted arrows: the node can go ahead and leave a slot for the decision.
 
 **III3 done (2026-12-08):** the coupling scale must exceed 9·10⁵ M_Pl if tied to the Planck mass (L15); with the charges kept at one this is the answer, and the leaf now reads "state the choice with its price".
 
+**II3, homogeneous case done (2026-12-08):** L16. Static Schwarzschild with ε ≠ 0 and the later leaves remain.
+
 **The critical path:** A1 → A3 → A4 → A5 → R. B runs alongside it. The first step to take is A1: it turns the assumption behind the whole map (Model B) into a derivation, or shows that it is not one.
 
 ## Done 2026-12-08: the space of theories (extends the ladder below)
