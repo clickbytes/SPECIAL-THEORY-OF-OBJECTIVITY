@@ -380,6 +380,23 @@ def l13_atom_interferometer_corner():
     return bound, bound / micro
 
 
+def l14_what_f2_says():
+    """L14. B1 of the graph plan (2026-12-08): what F2 means in this theory. For V = lambda phi^4 / 4 the classical
+    trace of the potential part, 4V - phi V', is zero for every lambda (the quartic is scale invariant). With
+    lambda running, the quantum trace is the anomaly term (beta_lambda / 4) phi^4, as in A1 to A3. So F1 (lambda = 0)
+    removes the quartic, and F2 (beta_lambda = 0) removes the quartic's contribution to the trace anomaly: at M_Pl
+    the Higgs quartic neither exists nor breaks scale. Expected before computing: F2 is motivated by the principle
+    but not implied by it. Held: nothing in the trace forces beta_lambda to vanish when lambda does not (
+    D3: the Standard Model has beta_lambda = 1.3e-4 at the top mass where lambda = 0), so F2 is an extra postulate."""
+    phi, lam, beta = sp.symbols("phi lambda beta_lambda")
+    V = lam * phi ** 4 / 4
+    assert sp.simplify(4 * V - phi * sp.diff(V, phi)) == 0                       # classically scale invariant
+    anomaly = sp.simplify(beta * sp.diff(V, lam))                                # (beta/4) phi^4
+    assert sp.simplify(anomaly - beta * phi ** 4 / 4) == 0
+    assert anomaly.subs(beta, 0) == 0 and sp.simplify(V.subs(lam, 0)) == 0
+    return True
+
+
 # The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
 # "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
 CORNERS = {
@@ -415,4 +432,5 @@ ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repair
        l9_free_fall_beats_clocks, l10_no_self_coupling_helps_f2,
        l11_vev_singlet_plus_seesaw, l12_newtonian_limit_of_objectivity,
        l13_atom_interferometer_corner,
+       l14_what_f2_says,
        corners_are_consistent]
