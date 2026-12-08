@@ -88,6 +88,8 @@ flowchart TD
 | D2 | BAO alone: the transcribed DR2 table gives flat ΛCDM Ω_m = 0.297, h·r_d = 101.55 Mpc (published 0.2975 ± 0.0086 and 101.54 ± 0.73, eq. 17); D_V from D_M, D_H agrees to 4 × 10⁻⁴. | **checked**; the table came from a model summary, not verbatim | `analysis/discharge_bao_fit.py` |
 | D3 | BAO + Planck 2018 distance priors (R, l_A, ω_b; Chen, Huang, Wang 2018 Table 1, wCDM block, read verbatim) + Pantheon+ (1590 SNe, z > 0.01, no Cepheid calibration, M marginalised); flat. χ²: ΛCDM 1420.2 (BAO 12.1, CMB 2.4, SN 1405.7; Ω_m = 0.302, h = 0.685). CPL 1413.0, Δχ² = 7.2 (w₀ = −0.86, w_a = −0.50; DESI's own DESI + CMB + Pantheon+ gives −0.84, −0.62). Step-down 1416.6, Δχ² = 3.6 (δ = 0.08, z_s = 0.30, h = 0.677). Profile over z_s: Δχ² = 3.0, 3.6, 1.3, 0.0 at z_s = 0.15, 0.3, 0.5, ≥ 0.8. | **computed** | `analysis/discharge_full_fit.py` |
 | D3b | The same with the DES-SN5YR Dovekie supernovae (1820 SNe, STAT+SYS inverse covariance, M marginalised): ΛCDM 1649.5 (Ω_m = 0.302, h = 0.685); CPL Δχ² = 10.4 (w₀ = −0.82, w_a = −0.62; about 2.9σ, near DESI's published 2.8 to 4.2σ for DES-based combinations); step-down Δχ² = 6.2 (δ = 0.079, z_s at the lower bound 0.1, h = 0.674). | **computed** | `discharge_full_fit.py ... des` |
+| D3c | The same with Union3 (UNITY1.5, compressed to 22 nodes, inverse covariance): ΛCDM 42.8; CPL Δχ² = 13.3 (w₀ = −0.69, w_a = −0.97; DESI's own 3.8σ for this sample); step-down Δχ² = 8.5 (δ = 0.16, z_s at the bound 0.1). | **computed** | `discharge_full_fit.py ... union3` |
+| D3d | The bound z_s ≥ 0.1 is binding. With z_s ≥ 0.03: Union3 Δχ² = 8.6 (δ = 0.18, z_s = 0.08), DES-Dovekie 7.1 (δ = 0.12, z_s = 0.03), BAO alone the same trend. Ratio step/CPL over the four data sets: 0.5 (BAO), 0.5 (Pantheon+), 0.6 (DES), 0.64 (Union3). | **computed** | same script, `ZS_MIN` |
 | D3 caveats | Compressed CMB priors without lensing (the full Planck likelihood, `clik`, was not run); r_d from a fitting formula [memory]; Pantheon+ without the SH0ES calibrators (it enters only the H₀ tension, not this comparison); Union3 not fetched. With Pantheon+ the CPL gain (7.2, about 2.1σ) is below DESI's 2.8σ, with DES-Dovekie (10.4) it is at it. With DES the step prefers z_s at the lower bound 0.1 and Δχ² = 6.2: the step is the more favoured the more the supernovae favour dynamical dark energy. | – | – |
 | D4 | The step prefers a late, small drop: ρ_DE about 8 % higher before z ≈ 0.3. In that regime the anisotropy of R3 is not O(1) in amplitude: δH/H ≈ ½ Ω_DE δ ≈ 3 %, modulated in redshift by (1 + η)/(1 − η). That is a prediction, not yet compared with a published limit. | **estimate** | – |
 | R2b | In the regime |q| > 1 the decay rate saturates: Kaloper–Westphal 2023 eq. 37 (read in full text), S ≈ 27π²T⁴/2(Δρ)³, "the decay rate saturates for a broad range of Λ". With Γ constant per 4-volume and H falling, Γ/H⁴ ∝ H⁻⁴ grows with time, so a discharge is naturally late. It still needs one number, T^(1/3) ≈ 2.5 meV, and that is the coincidence relocated, not solved (dimensionally T^(1/3) ~ ρ_Λ^(1/4) is what B ≈ 555 gives). Our case has |q| = 4M²Δρ/3T² ~ 10⁶⁰ ≫ 1 (own arithmetic from eq. 24, 25), so eq. 37 is the right regime. | **computed** | – |
@@ -121,6 +123,15 @@ So the two branches of G2b are not equal. The smooth-fluid branch is not availab
 
 Khoury–Muntz–Padilla 2026 (text of sections III.2 to V.3 searched and the relevant passage read): no late-time change of Λ and no nucleation; the only time dependence is an early phase transition whose effect is diluted. It is not a source for this plan.
 
+## What the preference for a very late step means
+
+The step wants to be at z ≲ 0.1 with δ = 8 to 18 %, and the preference hardly changes between 0.03 and 0.1. Three readings, none excluded:
+1. **A low-redshift calibration mode.** A drop at z ≈ 0 is degenerate with the normalisation E(0) = 1 and the marginalised supernova offset, and the lowest-redshift supernovae are where the known systematics sit. This is the cautious reading, and the first one to rule out.
+2. **A nearby wall.** In the geometry of R3 an observer close to a bubble wall sees the crossing at small look-back, in a direction-dependent way. Then a step at z ≲ 0.1 is what a discharge would look like to us, and the test is the direction dependence of the low-z Hubble diagram. This is consistent with the data; it is not evidence.
+3. **A real late transient** at the level CPL already finds. The data cannot tell it from 2 with the compressed samples.
+
+A direction-resolved fit of the low-z supernovae (hemisphere or dipole in H₀ and in the step amplitude) separates 1 from 2. It needs the supernova sky positions, which the Pantheon+ file has (RA, DEC); it was not done here.
+
 ## Puzzle pieces: what the awkward results turned out to say
 
 - **BAO alone pushed h·r_d to 82 to 91 Mpc (h ≈ 0.6).** Not an error: a degeneracy between the dark-energy shape and h·r_d. The CMB priors and the supernovae remove it (h = 0.677 to 0.685). The same sign shows that a step down in ρ_DE lowers H₀ a little (0.677 against 0.685), so it does not help the Hubble tension.
@@ -131,7 +142,8 @@ Khoury–Muntz–Padilla 2026 (text of sections III.2 to V.3 searched and the re
 
 ## What would reopen it
 
-- Kaloper–Westphal 2023 section 5 onwards, and the whole of Khoury–Muntz–Padilla 2026 beyond the passages named, were searched, not read line by line.
+- Khoury–Muntz–Padilla 2026 beyond the passages named was searched, not read line by line (it has no nucleation or late-time change of Λ). Kaloper–Westphal 2023 was read from section 3 to the conclusions (section 5), and its conclusions change nothing: the |q| > 1 channels have a uniform rate.
 - A Coleman–De Luccia calculation in an expanding background (the estimate of R3 is flat-space geometry).
-- The full Planck likelihood (lensing, polarisation), which needs the `clik` code and data and was not run here; Union3 supernovae.
+- The full Planck likelihood (lensing, polarisation), which needs the `clik` code and data and was not run here.
+- The direction-resolved fit of the low-z supernovae named above.
 - A published limit on the direction dependence of the transition redshift.

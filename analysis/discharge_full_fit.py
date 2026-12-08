@@ -21,6 +21,7 @@ from discharge_bao_fit import ROWS  # noqa: E402
 
 TCMB, NEFF = 2.7255, 3.044
 ZGRID = np.linspace(0, 2.5, 5001)
+ZS_MIN = 0.1                                             # lower bound of the step redshift
 
 
 def make_E(model, om, h, p):
@@ -104,6 +105,18 @@ class DataDES(Data):
         self.A = ci.sum()
 
 
+class DataUnion3(Data):
+    """Union3 + UNITY1.5, compressed to 22 distance-modulus nodes (github.com/rubind/union3_release,
+    mu_mat_union3_cosmo=2_mu.fits saved as mu.fits): first row = redshifts, first column = mu, the rest = INVERSE covariance."""
+
+    def __init__(self, d):
+        import astropy.io.fits as fits
+        a = fits.open(d + "/mu.fits")[0].data
+        self.z = a[0, 1:].copy(); self.zh = self.z.copy(); self.m = a[1:, 0].copy()
+        self.Ci = a[1:, 1:].copy()
+        self.A = self.Ci.sum()
+
+
 def bao_chi2(E, om, h, wb):
     wm = om * h * h
     rd = 147.05 * (wm / 0.1432) ** -0.23 * (NEFF / 3.04) ** -0.1 * (wb / 0.02236) ** -0.13
@@ -126,7 +139,7 @@ def total(model, x, data, parts=False):
     p = x[3:]
     if not (0.05 < om < 0.7 and 0.4 < h < 0.9 and 0.018 < wb < 0.027):
         return 1e9
-    if model == "step" and not (0 <= p[0] <= 3 and 0.1 <= p[1] <= 1.5):
+    if model == "step" and not (0 <= p[0] <= 3 and ZS_MIN <= p[1] <= 1.5):
         return 1e9
     if model == "cpl" and not (-3 < p[0] < 1 and -5 < p[1] < 2):
         return 1e9
@@ -153,7 +166,7 @@ def fit(model, starts, data):
 
 if __name__ == "__main__":
     np.seterr(all="ignore")
-    D = DataDES(sys.argv[1]) if len(sys.argv) > 2 and sys.argv[2] == "des" else Data(sys.argv[1])
+    D = {"des": DataDES, "union3": DataUnion3}.get(sys.argv[2] if len(sys.argv) > 2 else "", Data)(sys.argv[1])
     print("SNe kept:", len(D.z))
     res = {}
     res["lcdm"] = fit("lcdm", [[0.31, 0.68, 0.0224]], D)
