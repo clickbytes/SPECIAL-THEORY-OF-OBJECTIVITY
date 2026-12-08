@@ -26,6 +26,47 @@ Einstein's relativity is this principle for one change of description, the chang
 
 Read as a selection rule: **an objective theory contains no absolute structure except the causal class.** General relativity is this theory with changes 2 to 5 frozen. The theory departs from it in one observable (a composition-dependent drift of v/Λ_QCD, "O6"), which current experiments bound and a ²²⁹Th nuclear clock will test. It has one open choice, the form of the closure for Λ ([O5](docs/decision-o5.md)).
 
+![The principle, its five changes, general relativity inside it, and where the translation stops](docs/figures/translation-map.svg)
+
+## Einstein ↔ Objectivity at a glance
+
+Every row is proved in [`proofs/`](proofs/) unless its status says otherwise. The full dictionary is [docs/translation.md](docs/translation.md).
+
+| General relativity | Objectivity | Status | Ids |
+|---|---|---|---|
+| physical = independent of coordinates | objective = independent of all five changes of description | definition | |
+| constants G, Λ, masses | only dimensionless ratios are objective; a common change of units maps solutions to solutions | ✅ exact | E1, E1b, E1c |
+| the metric g | its causal class plus one scale, which carries no local content | ✅ exact | F1, F2 |
+| free fall on geodesics | free fall a = −c²∇ln m; a universal m(x) is a change of metric (Dicke) | ✅ exact | S3, E2 |
+| the equivalence principle | every scale ratio between kinds of matter is constant | ≠ differs: O6 allows a drift, now bounded | S2, N2 to N11 |
+| proper time τ | accumulated scale breaking, ∫(−T)d⁴x = Σmτ = ħΦ | ✅ exact (classical point matter) | P1, P2, E3 |
+| null curves have no proper time | matter with T = 0 carries no duration | ✅ exact | P3, T1, T3 |
+| a clock measures proper time | a bound clock reads its whole mass, binding included | ✅ exact (stationary, isolated; Dirac–Coulomb) | E6, E6b, E6c, E6d |
+| Λ, a constant | Λ = κ⟨T⟩/4 + ΔΛ: GR is the local form; the global form adds ΔΛ = 0 | ⚖ open choice (O5) | C5, E4 |
+| spatial curvature, free | closed space required, in the global form | ≠ differs (global form only) | H5, H6, H8 |
+| G, v, Λ_QCD: constants | the ratios v/M_Pl and Λ_QCD/M_Pl, frozen in GR | ✅ GR = the frozen sector | E7, F3 |
+| Hawking lifetime ∝ M³ | a pure number of the hole's own ticks, S²/(64π²g) | ✅ exact (given the imported loss law) | E5, E5b, E5c |
+| coordinate time in cosmology | a label of the history (change 4) | 📥 imported | time-matters D1, D5 |
+| — (no renormalisation scale in GR) | change 5: what moves with the regulator is not objective | ✅ exact | B6, B7 |
+
+## Not translated (yet)
+
+What of relativity, and of the physics around it, has no proved counterpart here. **Stops** means neither theory, as stated, says what happens; **open** means the work is not done; **not examined** means nobody has looked yet.
+
+| Region or topic | Standing | What exists now |
+|---|---|---|
+| Singularities (bang, crunch) | stops | only a cutoff-independent bound is objective (H11); in one model the cutoff is physics, a bounce at 4ρ_c (H12); a repeating bounce conflicts with a finite 4-volume |
+| Black-hole interiors | stops | nothing beyond the horizon; the lifetime outside is proved (E5 to E5c) |
+| The Planck regime | stops | a postulate about its boundary (O4: λ = β_λ = 0 at M_Pl), not a description |
+| Quantum fields in a general state | open | whether ⟨T⟩ counts ticks is not shown; energy eigenstates of closed systems follow E6's argument; frame equivalence (E2) may fail quantum mechanically |
+| Relativistic bound states beyond Dirac–Coulomb, non-stationary systems | open | E6d covers the Dirac ground state with an external nucleus, without radiative corrections |
+| Which form of Λ | open (the author's choice) | both forms are worked out; [docs/decision-o5.md](docs/decision-o5.md) |
+| Einstein's field equation itself, the limiting speed c, three dimensions | not derived | taken from GR; no sibling project derives them |
+| The hierarchy v/M_Pl | open | an input everywhere |
+| Microscopic origin of black-hole entropy | open | the entropy is imported; it needs no translation, being a pure number |
+| Coordinate time and history labelling | imported | from time-matters (D1, D5), not proved here |
+| Gravitational waves, rotating or charged black holes, cosmological perturbations | not examined | — |
+
 ## Chapters
 
 | | Chapter | What it holds |
@@ -64,6 +105,7 @@ git clone --recurse-submodules https://github.com/clickbytes/THEORY-OF-OBJECTIVI
 cd THEORY-OF-OBJECTIVITY
 pip install -r requirements.txt
 python -m pytest -q                    # every proof, and checks on the documents
+python tools/figures.py                # proofs -> docs/figures/*.svg, *.pdf
 python tools/build_document.py         # docs/ -> build/objectivity.md
 git config core.hooksPath tools/hooks  # optional: run both before every push
 ```
@@ -75,7 +117,7 @@ flowchart LR
   push["git push"] --> hook["pre-push hook<br/>proofs + assembly"]
   hook --> any["any branch"]
   any --> ci["proofs<br/>(ci.yml)"]
-  any --> doc["document<br/>(document.yml)<br/>PDF, HTML, MD"]
+  any --> doc["document<br/>(document.yml)<br/>figures, then PDF, HTML, MD"]
   doc --> art["workflow artifact<br/>(preview of the branch)"]
   doc -- "main" --> latest["release document-latest<br/>+ GitHub Pages"]
   doc -- "tag v*" --> ver["versioned release"]
@@ -96,13 +138,16 @@ THEORY-OF-OBJECTIVITY/
 │   ├── decision-o5.md        4  the one open choice
 │   ├── bridges.md            5  connections to established physics; novelty
 │   ├── plan.md               6  the order of work
-│   └── review.md             7  the self-review
+│   ├── review.md             7  the self-review
+│   └── figures/              figures drawn from the proofs (SVG for the web, PDF for LaTeX)
 ├── proofs/                   one module per group of propositions
 ├── tests/
 │   └── test_proofs.py        every proposition, plus checks on the documents
 ├── tools/
 │   ├── build_document.py     assembles docs/ into one Markdown file
+│   ├── figures.py            draws docs/figures/ from the proofs
 │   ├── document.css          style of the HTML
+│   ├── html-before.html      the HTML's top bar
 │   ├── pdf-header.tex        LaTeX settings of the PDF
 │   └── hooks/pre-push        the local check before a push
 ├── archive/                  kept records, not part of the theory

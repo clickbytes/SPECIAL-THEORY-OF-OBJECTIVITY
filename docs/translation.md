@@ -56,6 +56,8 @@ These are the places where one might expect the translation to break. Some turn 
 | **Infinite universes** | The 4-volume average is not defined. The global form excludes them (matter scales vanish, D'Amico et al. 2017); the local form allows them, with ΔΛ free. | **proved** as a dichotomy (C5); which holds is **open** |
 | **Horizons** | The causal class is the same in both theories; nothing in the five changes alters it. The Hawking lifetime translates into a pure number: a hole lives 3840π (M₀/m_Pl)⁴ of its own Compton ticks (E5), about 8 × 10¹⁵⁵ for a solar mass. Its radiation is massless and carries no duration (O2). The interior singularity is the edge of the row above. | **proved** given the imported evaporation law; the (M₀/m_Pl)⁴ scaling holds for any constant emission coefficient (E5b), only the prefactor depends on the species. With the imported Bekenstein–Hawking entropy, the lifetime in ticks is S²/(64π²g), i.e. 240 S²/π for E5's law (E5c). The entropy needs no translation (a pure number); its microscopic origin is **open**; the interior is **open** |
 
+![The singular ends (H10, H11). For three potentials the self-consistent residual Λ changes sign as the cutoff rises, so its value is not objective; it never passes the edge beyond which the history no longer recollapses, and that bound is. The steep rise of the exponential case between 10¹⁴⁰ and 10¹⁷⁰ is in the data, not an artefact of the grid.](figures/singular-ends.svg)
+
 ## 5. Coherence check
 
 Every row of section 1 is consistent with every other, by these checks:

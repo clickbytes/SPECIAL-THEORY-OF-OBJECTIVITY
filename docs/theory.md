@@ -57,6 +57,8 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 
 `python -m pytest -q` runs all of it (see the [README](../README.md) for setup). The bridges to established results, B1 to B7, are in [bridges.md](bridges.md). The dictionary between general relativity and this theory, with its edge cases, is in [translation.md](translation.md). The order of work is in [plan.md](plan.md); the self-review is in [review.md](review.md).
 
+![The propositions by group, and how each is proved: symbolic (exact algebra in sympy), numerical (integration or root finding), or both.](figures/proof-kinds.svg)
+
 | Id | Statement | Kind |
 |---|---|---|
 | S1 | A common change of the two mass scales multiplies every mass by one factor; every ratio is unchanged. | symbolic |
@@ -145,6 +147,8 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
   | CMB with BAO, z ≈ 1100 | total shift (m_e alone varied) | 1.9 × 10⁻² | N5 |
   | any free field | shift since recombination | about 2 × 10⁻⁶ | N7 |
   | a decaying field | shift of 10⁻² since recombination | allowed for lifetimes 0.37 Myr to 0.8 Gyr, coupling d > 0.026, universal coupling cancelled to about 4 × 10⁻⁸; decay through gravity is ~100 orders of magnitude too slow, so a hidden sector is needed | N9, N10, N4, N11 |
+
+  ![O6 against observation: each bound is computed in proofs/core_numbers.py. A free field cannot shift v/Λ_QCD since recombination by more than N7 allows; a percent-level shift needs a field that decays invisibly.](figures/o6-bounds.svg)
 
 - **O6 is a theorem, in a stated model.** If mass has two origins, everything observable about "time carried by matter" is one field, ln(v/Λ_QCD), multiplied by one difference, f_A − f_B. This is the refutable core: a bound on free fall (MICROSCOPE) and a bound on clock ratios are bounds on the same quantity (S2, S3).
 - **O4 predicts less than it seemed.** In the Standard Model alone F1 gives a top mass (SEED's row E1) and F2 then fails by a small, non-zero amount (D3). With new fields, F1 and F2 can always be met by choosing two couplings (D4). The foundation becomes a prediction only with a third, independent condition.

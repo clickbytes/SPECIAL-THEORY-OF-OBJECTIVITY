@@ -1,13 +1,62 @@
-/* HTML release of the theory; used by .github/workflows/document.yml */
-body { max-width: 60rem; margin: 2rem auto; padding: 0 1.25rem; font: 16px/1.55 "DejaVu Serif", Georgia, serif; color: #1d1d1f; }
-h1, h2, h3 { font-family: "DejaVu Sans", Helvetica, Arial, sans-serif; line-height: 1.25; }
-h1 { border-bottom: 2px solid #ddd; padding-bottom: .3rem; margin-top: 3rem; }
-header h1 { border: 0; margin-top: 0; }
-p.subtitle, p.author, p.date { color: #555; margin: .2rem 0; }
-table { border-collapse: collapse; width: 100%; font-size: .88rem; margin: 1rem 0; display: block; overflow-x: auto; }
-th, td { border: 1px solid #d0d0d0; padding: .35rem .5rem; vertical-align: top; text-align: left; }
-th { background: #f4f4f6; }
-code { font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: .9em; background: #f4f4f6; padding: 0 .2em; }
-blockquote { border-left: 4px solid #c9d7f0; margin: 1rem 0; padding: .2rem 1rem; color: #333; background: #f7f9fd; }
-nav#TOC { background: #fafafa; border: 1px solid #e3e3e3; padding: .5rem 1rem; font-size: .92rem; }
-a { color: #0b5cad; }
+/* HTML release of the theory (pandoc, --mathml, --embed-resources); used by .github/workflows/document.yml.
+   The look follows the PDF: a LaTeX-like serif text, numbered tables kept wide, figures as in print.
+   On a wide screen the table of contents stays on the left. Light and dark follow the reader's system. */
+:root {
+  --ink: #191919; --ink2: #5c5c5c; --rule: #d9d9d9; --wash: #f5f5f3; --link: #1f62b8; --page: #ffffff;
+  --serif: "Latin Modern Roman", "CMU Serif", "Computer Modern Serif", "STIX Two Text", "Charter", Georgia, serif;
+  --sans: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --mono: "JetBrains Mono", "DejaVu Sans Mono", Consolas, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --ink: #e8e8e6; --ink2: #a3a3a0; --rule: #3a3a3a; --wash: #232323; --link: #7fb0f0; --page: #161616; color-scheme: dark; }
+  figure img { background: #ffffff; border-radius: 6px; padding: .4rem; }
+}
+html { background: var(--page); }
+body { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.5rem 4rem; font: 17px/1.62 var(--serif); color: var(--ink);
+       background: var(--page); text-rendering: optimizeLegibility; hyphens: auto; }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 600; line-height: 1.25; }
+h1 { font-size: 1.7rem; margin: 3.5rem 0 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); }
+h2 { font-size: 1.3rem; margin: 2.4rem 0 .6rem; }
+h3 { font-size: 1.1rem; margin: 1.8rem 0 .5rem; }
+header#title-block-header { text-align: center; margin: 1rem 0 2.5rem; }
+header h1.title { border: 0; font-size: 2rem; margin: 0 0 .4rem; }
+p.subtitle { font-size: 1.05rem; color: var(--ink2); margin: .2rem 0; }
+p.author, p.date { color: var(--ink2); margin: .15rem 0; font-variant: small-caps; }
+a { color: var(--link); text-decoration: none; } a:hover { text-decoration: underline; }
+strong { font-weight: 600; }
+blockquote { margin: 1.2rem 0; padding: .3rem 1.1rem; border-left: 3px solid var(--rule); color: var(--ink2); background: var(--wash); }
+code { font: .86em var(--mono); background: var(--wash); padding: .05em .3em; border-radius: 3px; }
+pre { background: var(--wash); padding: .8rem 1rem; overflow-x: auto; border-radius: 4px; }
+pre code { background: none; padding: 0; }
+/* Tables: booktabs-like rules as in the PDF; wide tables scroll instead of breaking the page. */
+table { border-collapse: collapse; margin: 1.2rem 0; font-size: .86rem; line-height: 1.45; display: block; overflow-x: auto;
+        border-top: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); }
+thead th { border-bottom: 1px solid var(--ink); }
+th, td { padding: .38rem .6rem; vertical-align: top; text-align: left; }
+tbody tr:nth-child(even) { background: var(--wash); }
+/* Figures and mathematics. */
+figure { margin: 2rem 0; text-align: center; }
+figure img { max-width: 100%; height: auto; }
+figcaption { font-size: .88rem; color: var(--ink2); text-align: left; margin-top: .5rem; line-height: 1.45; }
+body { counter-reset: figure; }
+figure { counter-increment: figure; }
+figcaption::before { content: "Figure " counter(figure) ". "; font-weight: 600; color: var(--ink); }
+math { font-family: "Latin Modern Math", "STIX Two Math", "Cambria Math", math; font-size: 1.08em; }
+math[display="block"] { margin: 1rem 0; overflow-x: auto; overflow-y: hidden; }
+/* Top bar with the other formats. */
+.topbar { position: fixed; top: 0; left: 0; right: 0; z-index: 10; display: flex; gap: 1.2rem; align-items: center;
+          padding: .55rem 1.2rem; font: 14px var(--sans); background: var(--page); border-bottom: 1px solid var(--rule); }
+.topbar-title { font-weight: 600; margin-right: auto; }
+/* Table of contents: a block on narrow screens, a fixed column on wide ones. */
+nav#TOC { font: 14px/1.5 var(--sans); background: var(--wash); padding: .8rem 1.2rem; border-radius: 6px; margin-bottom: 2rem; }
+nav#TOC ul { list-style: none; padding-left: 1rem; margin: .2rem 0; }
+nav#TOC > ul { padding-left: 0; }
+nav#TOC > ul > li > a { font-weight: 600; }
+nav#TOC a { color: var(--ink); }
+@media (min-width: 1180px) {
+  body { margin-left: max(19rem, calc(50vw - 23rem + 6rem)); }
+  nav#TOC { position: fixed; top: 2.6rem; left: 0; bottom: 0; width: 16.5rem; overflow-y: auto; border-radius: 0;
+            margin: 0; border-right: 1px solid var(--rule); }
+}
+@media print { .topbar, nav#TOC { display: none; } body { margin: 0 auto; padding-top: 0; } }

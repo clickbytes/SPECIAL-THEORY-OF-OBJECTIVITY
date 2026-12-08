@@ -318,3 +318,16 @@ def test_every_relative_link_resolves():
             if not os.path.exists(os.path.join(root, path)):
                 broken.append((name, target))
     assert not broken, broken
+
+
+def test_every_figure_exists_in_both_formats():
+    """Each figure a chapter shows exists as SVG (web) and PDF (LaTeX); run tools/figures.py to redraw them."""
+    import re
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "tools"))
+    import build_document
+    doc = build_document.build(sha="0" * 40, tests="1", date="2026-01-01", images="pdf")
+    figures = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", doc)
+    assert len(figures) >= 4, figures
+    for path in figures:
+        assert os.path.exists(path), path
+        assert os.path.exists(path[:-4] + ".svg"), path

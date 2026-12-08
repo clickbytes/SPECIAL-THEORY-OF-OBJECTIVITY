@@ -1,6 +1,6 @@
 """Assemble the repository's documents into one Markdown file for release.
 
-Usage: python tools/build_document.py [--sha SHA] [--tests N] [--out build/objectivity.md]
+Usage: python tools/build_document.py [--sha SHA] [--tests N] [--out build/objectivity.md] [--images svg|pdf|url]
 
 The chapters are the files of docs/, in reading order. Nothing is rewritten except links: a link to
 another chapter becomes a link inside the document, and a link to a file or folder of the repository
@@ -24,7 +24,8 @@ CHAPTERS = [  # (file, anchor), in reading order; docs/README.md lists the same 
     ("docs/plan.md", "ch-plan"),
     ("docs/review.md", "ch-review"),
 ]
-LINK = re.compile(r"\]\(([^)\s]+)\)")
+LINK = re.compile(r"(!?\[(?:[^\[\]]|\[[^\]]*\])*\])\(([^)\s]+)\)")   # [text](target) or ![alt](target)
+IMAGES = ("svg", "pdf", "url")
 SEPARATOR = re.compile(r"^\s*\|(\s*:?-+:?\s*\|)+\s*$")
 
 
@@ -78,26 +79,38 @@ def resolve(name, target):
     return "" if path == "." else path
 
 
-def rewrite_links(text, sha, name="README.md"):
+def image_target(path, sha, images):
+    """Where a figure points in each build: a local SVG (HTML), a local PDF by absolute path (LaTeX runs in
+    build/), or the committed SVG on GitHub at the build commit (the released Markdown)."""
+    if images == "svg":
+        return path
+    if images == "pdf":
+        return os.path.join(ROOT, posixpath.splitext(path)[0] + ".pdf").replace(os.sep, "/")
+    return "https://raw.githubusercontent.com/%s/%s/%s" % (REPO_URL.split("github.com/")[1], sha, path)
+
+
+def rewrite_links(text, sha, name="README.md", images="url"):
     anchors = {chapter_name: anchor for chapter_name, anchor in CHAPTERS}
 
     def fix(m):
-        target = m.group(1)
+        label, target = m.group(1), m.group(2)
         if re.match(r"^[a-z]+:", target) or target.startswith("#"):
             return m.group(0)                                   # external link or in-page anchor
         rel, _, frag = target.partition("#")
         path = resolve(name, rel)
+        if label.startswith("!"):
+            return "%s(%s)" % (label, image_target(path, sha, images))
         if path in anchors:
-            return "](#%s)" % (frag or anchors[path])
+            return "%s(#%s)" % (label, frag or anchors[path])
         kind = "tree" if rel.endswith("/") or not posixpath.splitext(path)[1] else "blob"
         url = "%s/%s/%s/%s" % (REPO_URL, kind, sha, path)
-        return "](%s%s)" % (url, "#" + frag if frag else "")
+        return "%s(%s%s)" % (label, url, "#" + frag if frag else "")
 
     return LINK.sub(fix, text)
 
 
-def chapter(name, anchor, sha):
-    text = weight_tables(rewrite_links(_read(name), sha, name))
+def chapter(name, anchor, sha, images="url"):
+    text = weight_tables(rewrite_links(_read(name), sha, name, images))
     lines = text.split("\n")
     for i, line in enumerate(lines):                            # give the first heading a stable anchor
         if line.startswith("# "):
@@ -108,7 +121,8 @@ def chapter(name, anchor, sha):
     return "\n".join(lines).strip() + "\n"
 
 
-def build(sha=None, tests=None, date=None):
+def build(sha=None, tests=None, date=None, images="url"):
+    assert images in IMAGES, images
     sha = sha or _git_sha()
     date = date or datetime.date.today().isoformat()
     subtitle = "Built from commit %s on %s" % (sha[:7], date)
@@ -118,7 +132,7 @@ def build(sha=None, tests=None, date=None):
     note = ("> This document is assembled automatically from the files of [the repository](%s/tree/%s). "
             "The proofs are the Python files linked in the text; they are run by the test suite before every release.\n"
             % (REPO_URL, sha))
-    body = "\n\n".join(chapter(name, anchor, sha) for name, anchor in CHAPTERS)
+    body = "\n\n".join(chapter(name, anchor, sha, images) for name, anchor in CHAPTERS)
     return head + "\n" + note + "\n" + body
 
 
@@ -127,9 +141,11 @@ def main():
     ap.add_argument("--sha")
     ap.add_argument("--tests")
     ap.add_argument("--out", default=os.path.join(ROOT, "build", "objectivity.md"))
+    ap.add_argument("--images", choices=IMAGES, default="url",
+                    help="figures as local SVG (for HTML), local PDF (for LaTeX) or GitHub URLs (released Markdown)")
     a = ap.parse_args()
-    os.makedirs(os.path.dirname(a.out), exist_ok=True)
-    doc = build(a.sha, a.tests)
+    os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
+    doc = build(a.sha, a.tests, images=a.images)
     with open(a.out, "w", encoding="utf-8", newline="\n") as f:
         f.write(doc)
     print("wrote %s (%d lines)" % (a.out, doc.count("\n")))
