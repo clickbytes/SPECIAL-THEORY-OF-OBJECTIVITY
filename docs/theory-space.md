@@ -74,4 +74,4 @@ A tick count N = mc²τ/ħ diverges as c → ∞ or ħ → 0, but N times the Co
 | 3 | Every gap of the theory lies in one region: the corners where ħ and G are both non-zero, and the desert edge that leads there. | follows from L6 and chapter 3, section 4 |
 | 4 | The cube misses a coordinate, the scale μ. SEED and DESSERT work on exactly that coordinate, and O4 is a condition at its top end. | proved (L6); O4 itself is a postulate |
 | 5 | Time can be carried across the whole map as ticks times the Compton time, except for light and between kinds of matter when ε ≠ 0. | proved (L5, P3, S2) |
-| 6 | On that coordinate O4 splits: F1 can be met by a boson almost anywhere along μ (a singlet with a vacuum value, or SMASH between 10⁸ and 4·10¹⁰ GeV); F2 is met by none of the residents studied and fixes no mass. | numerical (L7, DESSERT P3, P9, P10) |
+| 6 | On the coordinate μ the foundation O4 splits: F1 can be met by a boson almost anywhere along μ (a singlet with a vacuum value, or SMASH between 10⁸ and 4·10¹⁰ GeV); F2 is met by none of the residents studied and fixes no mass. | numerical (L7, DESSERT P3, P9, P10) |
