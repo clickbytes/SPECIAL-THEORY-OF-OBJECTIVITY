@@ -352,3 +352,15 @@ def test_progress_file_is_well_formed():
                 assert leaf in allowed, leaf
     readme = open(os.path.join(root, "README.md"), encoding="utf-8").read()
     assert "thesis-progress.svg" in readme
+
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "analysis"))
+import discharge_bao_fit as bao  # noqa: E402
+
+
+def test_bao_fit_reproduces_the_published_lcdm_point():
+    """Stage 3 validation (D2): the transcribed DR2 table gives the published flat LCDM fit, Omega_m = 0.2975 +- 0.0086,
+    h r_d = 101.54 +- 0.73 Mpc (arXiv:2503.14738 eq. 17), and its D_V column agrees with (z D_M^2 D_H)^(1/3)."""
+    assert bao.consistency() < 1e-3
+    r = bao.best("lcdm", [[0.3, 101.5]])
+    assert abs(r.x[0] - 0.2975) < 0.005 and abs(r.x[1] - 101.54) < 0.2
