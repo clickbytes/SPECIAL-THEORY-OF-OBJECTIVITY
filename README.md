@@ -162,6 +162,21 @@ flowchart LR
 
 Nothing is published unless every proof passes. Each document carries the commit it was built from and the number of passing tests.
 
+<!-- related:start · generated from the relations registry of clickbytes/clickbytes; do not edit -->
+## Related projects
+
+Projects of the same lab that this one continues, uses or is used by. The list is generated from [`relations.toml`](https://github.com/clickbytes/clickbytes/blob/main/relations.toml); the terms are in the [glossary](https://github.com/clickbytes/clickbytes/blob/main/GLOSSARY.md).
+
+| Project | Relation | What it means here |
+|---|---|---|
+| [DESSERT](https://github.com/clickbytes/dessert) | imports from | Its D4 shows that the FOUNDATION conditions F1 and F2 select couplings with one scalar and one heavy neutrino and predict no observable; DESSERT studies which third condition could. |
+| [Mass Confusion](https://github.com/clickbytes/mass-confusion) | sibling of | Held as a submodule of the proposal; its translation is named correspondence there (Q-0006). |
+| [Quasars](https://github.com/clickbytes/quasars) | sibling of | Held as a submodule of the proposal; no results flow either way yet. |
+| [SEED](https://github.com/clickbytes/SEED) | imports from | Takes SEED's row E1 and the running of the Higgs self-coupling (change 5, the renormalisation scale); its proposition D3 reproduces E1. |
+| [HRCM (time-matters)](https://github.com/clickbytes/time-matters) | has part | The parent proposal holds this repository as a submodule and takes its results on time, units and clocks (changes 2 to 4); the two hold each other, so a clone is never recursive. |
+
+<!-- related:end -->
+
 ## Layout
 
 ```text
