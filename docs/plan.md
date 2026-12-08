@@ -206,6 +206,8 @@ Dotted arrows: the node can go ahead and leave a slot for the decision.
 
 > **Proposed study P13: the singlet with a vacuum value together with one seesaw neutrino.** Question: do F1 and F2 hold together for the pair, and what does it predict? *Written before running:* yes, at y_N between 0.25 and 0.29 (objectivity L11 found 0.273 at λ_s = 0.1 and 0.260 at λ_s = 0.03), M_N = y_N²v²/(2m_ν) between 4·10¹³ and 5·10¹³ GeV at 0.05 eV. *Gates:* P2's instrument gates (six) pass; the run reproduces P9's +6.96·10⁻⁵ for the singlet alone before the neutrino is added. *Inputs fixed before the run:* m_t = 172.60 GeV, λ_s ∈ {0.03, 0.1, 0.3}, M_S ∈ {10⁴, 10⁹, 10¹⁶} GeV, m_ν = 0.05 and 0.01 eV. *Decision rule:* a solution with M_N above 7.5·10¹³ GeV (N = 1) is reported as outside P3's budget even though the singlet compensates it. *What it does not show:* whether either particle exists.
 
+**III3 done (2026-12-08):** the coupling scale must exceed 9·10⁵ M_Pl if tied to the Planck mass (L15); with the charges kept at one this is the answer, and the leaf now reads "state the choice with its price".
+
 **The critical path:** A1 → A3 → A4 → A5 → R. B runs alongside it. The first step to take is A1: it turns the assumption behind the whole map (Model B) into a derivation, or shows that it is not one.
 
 ## Done 2026-12-08: the space of theories (extends the ladder below)

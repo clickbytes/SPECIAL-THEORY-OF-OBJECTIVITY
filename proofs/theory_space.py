@@ -397,6 +397,21 @@ def l14_what_f2_says():
     return True
 
 
+def l15_the_coupling_scale():
+    """L15. III3 of the thesis tree (2026-12-08): what the free-fall bound says about the scale M_* of L8. In L8 the
+    variation of ln(v/Lambda) per unit potential is d = 2 M_Pl^2 / M_*^2 (source and probe both with unit charge,
+    a simplification). MICROSCOPE bounds it at 2.5e-12 (N2). Expected before computing: M_* tied to M_Pl is allowed
+    with a coupling of order one. Result: no. d < 2.5e-12 needs M_* > 9e5 M_Pl, so a coupling 'tied to the Planck mass'
+    has to be about a million times weaker than gravity's own scale: M_* = alpha M_Pl with alpha > 9e5. Either the
+    scale is far above the Planck mass, or the charges f of source and probe are small, which L8 left at one. The
+    fold of the corners without gravity (L4) therefore needs that tie, and the tie needs an unexplained alpha."""
+    import core_numbers as C
+    d_max, _ = C.n2_bound_on_Dq()
+    alpha_min = (2.0 / d_max) ** 0.5
+    assert 8.5e5 < alpha_min < 9.5e5, alpha_min
+    return alpha_min
+
+
 # The corners of the hypercube (1/c, G, hbar, eps), each with its standing. Used by tools/figures.py and the tests.
 # "folds" marks corners that coincide with their eps = 0 neighbour in Model B (no gravity, no variation).
 CORNERS = {
@@ -433,4 +448,5 @@ ALL = [l1_sr_to_newton, l2_gr_to_sr_to_newton, l3_naive_axis_fails_and_c2_repair
        l11_vev_singlet_plus_seesaw, l12_newtonian_limit_of_objectivity,
        l13_atom_interferometer_corner,
        l14_what_f2_says,
+       l15_the_coupling_scale,
        corners_are_consistent]
