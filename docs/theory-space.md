@@ -106,6 +106,22 @@ The selection rule keeps one structure absolute: the causal class. A level that 
 
 **What this says for the thesis.** A fifth level exists as a research field, so the ladder is not closed above objectivity. It would relax the one structure this theory keeps. It lies in the corner with both ħ and G, where the map already has no theory (quantum gravity, quantum objectivity). Nothing here derives it from objectivity or excludes it. The standing of the leaf is "named, with literature, not worked".
 
+## 6d. The axioms, and which depend on which (I1, 2026-12-08)
+
+One list, from the postulate table of chapter 2. "Needs" means: the proposition is proved or stated only with that item in place, as the documents have it. This is a reading of the documents, not a new independence proof.
+
+| Item | Needs | Independent of the rest? |
+|---|---|---|
+| Selection rule (no absolute structure except the causal class) | nothing | the root; E7 shows GR is its frozen sector |
+| O1 two invariant structures | the rule | follows from T1 to T3 plus an import from time-matters (D3-001, D3-003) |
+| O2 time is broken scale | O1, classical point matter | a theorem there (P1 to P3); light carries none (P3) |
+| O3 two origins of mass | the Standard Model's scales | proved in a one-scale model (A1, A2) |
+| O6 observability | O2, O3 | proved in the two-origin model (S1 to S4); its size needs a source for the variation (Model B, L8) and a scale M* (L15) |
+| O5 closure Λ = κ⟨T⟩/4 | O2; global or local sequestering (C1, C5) | **independent**: the rule does not decide it (C5); the global form is refutable (H8) |
+| O4 Higgs foundation F1, F2 | nothing in the rule | **independent**: F2 does not follow from the trace (L14); F1 needs a boson on the desert edge (L7) |
+
+Two choices are not axioms but must be stated with the theory: the sourcing of the variation (Model B, with the scale M* of L8 and its price in L15) and the form of O5. The test suite checks that every proposition quoted in the README has a proof; it does not check this table, which a reader should re-derive from chapter 2 before relying on it.
+
 ## 7. Conclusions
 
 | # | Conclusion | Standing |
