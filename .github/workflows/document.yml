@@ -44,17 +44,27 @@ jobs:
           n=$(grep -oE '[0-9]+ passed' pytest.out | grep -oE '[0-9]+')
           echo "passed=$n" >> "$GITHUB_OUTPUT"
 
+      - name: Cache the TeX packages (a slow Ubuntu mirror must not hold the release)
+        uses: actions/cache@v4
+        with:
+          path: ~/apt-archives
+          key: apt-tex-${{ runner.os }}-${{ hashFiles('.github/workflows/document.yml') }}
+          restore-keys: apt-tex-${{ runner.os }}-
+
       - name: Install pandoc and XeLaTeX
-        timeout-minutes: 15
+        timeout-minutes: 25
         run: |
-          # A slow Ubuntu mirror once held this step for over ten minutes: limit each try and retry.
+          mkdir -p ~/apt-archives
+          sudo cp ~/apt-archives/*.deb /var/cache/apt/archives/ 2>/dev/null || true
+          # Limit each try and retry; with the cache warm nothing is downloaded.
           for try in 1 2 3; do
             if timeout 300 sudo apt-get update -q -o Acquire::Retries=3 && \
-               timeout 400 sudo apt-get install -y -q --no-install-recommends -o Acquire::Retries=3 poppler-utils pandoc \
+               timeout 600 sudo apt-get install -y -q --no-install-recommends -o Acquire::Retries=3 poppler-utils pandoc \
                  texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-plain-generic texlive-fonts-recommended \
                  lmodern fonts-dejavu fonts-noto-core fonts-noto-mono; then
+              cp /var/cache/apt/archives/*.deb ~/apt-archives/ 2>/dev/null || true   # saved by actions/cache
               exit 0
-            fi
+            fi                                                     # a partial download resumes on the next try
             echo "::warning::package install failed on try $try"
           done
           exit 1
