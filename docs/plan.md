@@ -27,6 +27,36 @@ The order of work, set on 2026-12-07 at the author's direction: **first bridges 
 | 19. Edges of the translation | `research/bound-clocks`, `research/horizon`, `research/cutoff-bound` | E5 (Hawking lifetime in ticks), E6 (bound clocks read the total mass), H11 (at the singular ends the objective content is a bound); review rounds 3 and 4 |
 | 10. Prior art for the closure | `main` | Lombriser 2019 and Avelino 2014 read in full; C4 and H3 known, kept as gates; the sign of Λ depends on the average taken (homogeneous: negative; Lombriser's cells: positive) |
 
+## Next (prepared 2026-12-08): the ladder of correspondences
+
+**The question (the author's, 2026-12-08).** Is the relation between Einstein and objectivity one step of a chain, like Newton and Einstein? Are there four theories, is one missing, and can time be carried freely between all of them?
+
+**The working hypothesis, stated before any computation.** The chain has four levels, and the one that is easy to miss is special relativity, between Newton and general relativity. Each level removes one absolute structure. In the language of Anderson and Friedman, already used for F1 to F3:
+
+| Level | What is still absolute | What becomes a field or a choice | Correspondence limit back to the level below | Time at this level |
+|---|---|---|---|---|
+| 1 Newton | space, time, simultaneity | — | — | absolute t |
+| 2 Special relativity | the flat metric (Minkowski) | simultaneity | v/c → 0 | proper time τ along a worldline; t depends on the frame |
+| 3 General relativity | G, Λ and the mass ratios | the metric | curvature → 0 locally (Gm/rc² → 0) | τ, which also depends on the potential |
+| 4 Objectivity | only the causal class | the scale ratios v/M_Pl, Λ_QCD/M_Pl (and Λ in the global O5) | the ratios frozen (E7) | the count of Compton ticks, Φ = ∫(−T) d⁴x / ħ: a pure number |
+| 5 ? | nothing | the causal order itself | causal order definite (a classical limit) | open |
+
+A fifth level would drop the last absolute structure, the causal class. Quantum superpositions of causal order (indefinite causal order) are a known candidate. Nothing in this repository says it exists; it is the place where the selection rule "no absolute structure except the causal class" would itself be relaxed.
+
+**Time transfer (hypothesis T).** A reading of time can be carried down the whole ladder without loss as a pure number of ticks. At each level it is the limit of the reading one level up: Φ = mc²τ/ħ in levels 2 to 4, and τ → t as v/c → 0 and Gm/rc² → 0. Two places break the transfer, and both are already proved locally: matter with T = 0 carries no ticks (P3), and two kinds of matter disagree on their ticks if v/Λ_QCD varies (O6, S2). So time is "freely transferable" exactly where scale is broken, and the same for every kind of matter.
+
+**Steps (each a branch; expected outcome written before computing):**
+
+1. **Literature, described.** Anderson 1967 and Friedman 1983 on absolute structure (Giulini 2007 already read); textbook correspondence limits (SR → Newton, GR → SR); indefinite causal order (Oreshkov, Costa and Brukner 2012; the quantum switch). Expected: the four-level ladder is known in pieces, with no single source putting objectivity on it; level 5 is discussed in quantum gravity, not as a step of this ladder.
+2. **Proofs, a new group L (the ladder).** L1: τ = t√(1 − v²/c²) → t as c → ∞ (sympy series). L2: the weak-field clock rate 1 + Φ/c² → 1 as G → 0, and the metric → Minkowski. L3: E7 restated as the step from level 4 to level 3. L4: the tick count Φ = mc²τ/ħ is invariant under a change of units (E1) at every level, and reduces level by level. L5: the two failures of transfer (P3, S2), stated as conditions. Expected: L1 to L4 hold exactly; L5 is a restatement, labelled so.
+3. **Figure 1, the ladder** (the map the author asked for): five columns, Newton → SR → GR → Objectivity → ?, each with its absolute structure and its time, arrows labelled with the correspondence limits, level 5 drawn dashed.
+4. **Figure 2, the hypothesis map:** O1 to O6, C5 or O5, T and the ladder as nodes, dependencies as edges, coloured by standing (proved, conditional, open, the author's choice).
+5. **Figure 3, time across the ladder:** the fractional rate difference of two clocks, by level, against what is measured. Newton gives zero; SR gives v²/2c²; GR adds ΔΦ/c²; objectivity adds (f_A − f_B) Δln(v/Λ_QCD), bounded by N2 and N5. Plotted with the precision of today's clocks. Every number is computed in `proofs/`.
+6. **A chapter, `docs/ladder.md`**, placed after the correspondence. It holds the table above, hypothesis T, the three figures, and the conclusions, each with its standing.
+7. **README.** A section "The ladder", with Figures 1 and 2 and five conclusions at most, each with its Id and standing. Then a review round, and a tag v0.2.0.
+
+**Conclusions expected (to be checked, not yet results).** (a) Objectivity is the fourth step of a known pattern, each step trading one absolute structure for one observable. (b) The observable of each step vanishes exactly in its correspondence limit: v/c for SR, Gm/rc² for GR, f_A − f_B for objectivity. (c) Time can be carried losslessly through all four levels as a pure number of ticks, except where T = 0 or O6 ≠ 0. (d) A fifth step would have to relax the causal class; this theory does not say whether one exists.
+
 ## Next (prepared 2026-12-07, after v0.1.0)
 
 Each step is a branch; the release pipeline publishes whatever passes. Two decisions are the author's and come first.
