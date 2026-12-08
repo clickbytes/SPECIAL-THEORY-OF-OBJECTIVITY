@@ -45,10 +45,19 @@ jobs:
           echo "passed=$n" >> "$GITHUB_OUTPUT"
 
       - name: Install pandoc and XeLaTeX
+        timeout-minutes: 15
         run: |
-          sudo apt-get update -q
-          sudo apt-get install -y -q --no-install-recommends poppler-utils pandoc texlive-xetex texlive-latex-recommended \
-            texlive-latex-extra texlive-plain-generic texlive-fonts-recommended lmodern fonts-dejavu fonts-noto-core fonts-noto-mono
+          # A slow Ubuntu mirror once held this step for over ten minutes: limit each try and retry.
+          for try in 1 2 3; do
+            if timeout 300 sudo apt-get update -q -o Acquire::Retries=3 && \
+               timeout 400 sudo apt-get install -y -q --no-install-recommends -o Acquire::Retries=3 poppler-utils pandoc \
+                 texlive-xetex texlive-latex-recommended texlive-latex-extra texlive-plain-generic texlive-fonts-recommended \
+                 lmodern fonts-dejavu fonts-noto-core fonts-noto-mono; then
+              exit 0
+            fi
+            echo "::warning::package install failed on try $try"
+          done
+          exit 1
 
       - name: Figures (drawn from the proofs)
         run: python tools/figures.py
