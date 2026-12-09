@@ -14,7 +14,7 @@ import re
 import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REPO_URL = "https://github.com/clickbytes/THEORY-OF-OBJECTIVITY"
+REPO_URL = "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY"
 CHAPTERS = [  # (file, anchor), in reading order; docs/README.md lists the same order for readers on GitHub
     ("docs/summary.md", "ch-summary"),
     ("docs/theory.md", "ch-theory"),

@@ -1,6 +1,6 @@
 # The chapters
 
-These files are the theory. The released document ([HTML](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/), [PDF](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/objectivity.pdf)) is these chapters in this order, assembled by [`tools/build_document.py`](../tools/build_document.py).
+These files are the theory. The released document ([HTML](https://clickbytes.github.io/SPECIAL-THEORY-OF-OBJECTIVITY/), [PDF](https://clickbytes.github.io/SPECIAL-THEORY-OF-OBJECTIVITY/objectivity.pdf)) is these chapters in this order, assembled by [`tools/build_document.py`](../tools/build_document.py).
 
 1. [The theory on one page](summary.md)
 2. [The theory in full](theory.md)
