@@ -22,7 +22,7 @@ State O4 as tangency: the Higgs quartic, run over all scales, touches zero and d
 
 ## What it would change, and what it would not
 
-- It would change the status of L11: from a result conditional on a convention to one that must be redone with tangency (a different condition, not a different number of the same kind).
+- It changes the status of L11. **Redone on 2026-12-09** (`analysis/l11-tangency/`, paragraph after L11 in `docs/theory-space.md`): under tangency two residents fix no neutrino mass; they leave a family, y_N from 0 to 0.27, and L11's y_N = 0.273 is its edge, where the touching point reaches M_Pl. At the reduced Planck mass the edge is 0.171 (M_N by a factor 2.6). So, if O4 is restated as tangency, "F1 and F2 predict no mass" holds for two residents as well, and the only statement left is an upper bound on y_N that depends on the end scale.
 - It would not change E1 or E14 (they are F1 at M_Pl and move by 0.03 GeV).
 - It does not say that FOUNDATION holds: at the measured top mass the quartic crosses zero at about 4 × 10¹⁰ to 10¹¹ GeV (see AVED C-0011 for the unresolved scale).
 
