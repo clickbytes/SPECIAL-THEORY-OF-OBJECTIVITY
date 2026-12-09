@@ -1,4 +1,4 @@
-# Potential contributors to the Theory of Objectivity
+# Potential contributors to the Special Theory of Objectivity
 
 People whose work the theory rests on, repeats, or should be compared with. Ranked within each section by how much of the theory's content they already hold. A name here is credit, not endorsement: none of these people has seen or approved this proposal.
 
