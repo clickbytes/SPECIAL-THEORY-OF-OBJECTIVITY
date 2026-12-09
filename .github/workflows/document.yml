@@ -5,7 +5,7 @@ name: document
 # MathML in the HTML.
 # - every push, to any branch, and every pull request keep the files as a workflow artifact (a preview);
 # - a push to main replaces the assets of the rolling pre-release "document-latest" and the GitHub Pages site
-#   https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/;
+#   https://clickbytes.github.io/SPECIAL-THEORY-OF-OBJECTIVITY/;
 # - a tag v* makes a versioned release.
 
 on:
@@ -149,7 +149,7 @@ jobs:
             echo ""
             echo "- Preview of this run: [objectivity-document](${{ steps.artifact.outputs.artifact-url }}) (PDF, HTML, Markdown)"
             if [ "$GITHUB_REF" = "refs/heads/main" ]; then
-              echo "- Published: [document-latest](https://github.com/$GITHUB_REPOSITORY/releases/tag/document-latest) and [the site](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/)"
+              echo "- Published: [document-latest](https://github.com/$GITHUB_REPOSITORY/releases/tag/document-latest) and [the site](https://clickbytes.github.io/SPECIAL-THEORY-OF-OBJECTIVITY/)"
             fi
             echo "- PDF pages: $(pdfinfo build/objectivity.pdf 2>/dev/null | awk '/^Pages/ {print $2}')"
           } >> "$GITHUB_STEP_SUMMARY"

@@ -1,8 +1,8 @@
 # Objectivity: the General Theory of Objectivity
 
-[![proofs](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/actions/workflows/ci.yml/badge.svg)](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/actions/workflows/ci.yml)
-[![document](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/actions/workflows/document.yml/badge.svg)](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/actions/workflows/document.yml)
-[![release](https://img.shields.io/github/v/release/clickbytes/THEORY-OF-OBJECTIVITY?label=release)](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/releases/latest)
+[![proofs](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/workflows/ci.yml/badge.svg)](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/workflows/ci.yml)
+[![document](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/workflows/document.yml/badge.svg)](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/workflows/document.yml)
+[![release](https://img.shields.io/github/v/release/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY?label=release)](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/releases/latest)
 
 **How far is the thesis? (hypothetical)**
 
@@ -12,7 +12,7 @@ The bar counts the leaves of the [plan tree](docs/plan.md): done, partly done, c
 
 **Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics. What is proposed is how the pieces fit together. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
 
-**Read it as one document:** [HTML](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/) · [PDF](https://clickbytes.github.io/THEORY-OF-OBJECTIVITY/objectivity.pdf) · [all releases](https://github.com/clickbytes/THEORY-OF-OBJECTIVITY/releases). The document is rebuilt from [`docs/`](docs/) on every push to `main`, after the proofs pass.
+**Read it as one document:** [HTML](https://clickbytes.github.io/SPECIAL-THEORY-OF-OBJECTIVITY/) · [PDF](https://clickbytes.github.io/SPECIAL-THEORY-OF-OBJECTIVITY/objectivity.pdf) · [all releases](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/releases). The document is rebuilt from [`docs/`](docs/) on every push to `main`, after the proofs pass.
 
 Author: Paweł Potępa (clickbytes).
 
@@ -139,8 +139,8 @@ Each proposition is a Python function in [`proofs/`](proofs/) that fails if the 
 ## Run it
 
 ```sh
-git clone --recurse-submodules https://github.com/clickbytes/THEORY-OF-OBJECTIVITY
-cd THEORY-OF-OBJECTIVITY
+git clone --recurse-submodules https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY
+cd SPECIAL-THEORY-OF-OBJECTIVITY
 pip install -r requirements.txt
 python -m pytest -q                    # every proof, and checks on the documents
 python tools/figures.py                # proofs -> docs/figures/*.svg, *.pdf
@@ -181,7 +181,7 @@ Projects of the same lab that this one continues, uses or is used by. The list i
 ## Layout
 
 ```text
-THEORY-OF-OBJECTIVITY/
+SPECIAL-THEORY-OF-OBJECTIVITY/
 ├── README.md                 this page
 ├── CONTRIBUTORS.md           whose work the theory rests on, and what still has to be read
 ├── docs/                     the theory: the chapters of the document, in reading order
