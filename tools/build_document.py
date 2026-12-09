@@ -129,7 +129,7 @@ def build(sha=None, tests=None, date=None, images="url"):
     subtitle = "Built from commit %s on %s" % (sha[:7], date)
     if tests:
         subtitle += "; %s tests pass" % tests
-    head = "---\ntitle: \"Objectivity: the General Theory of Objectivity\"\nsubtitle: \"%s\"\nauthor: \"Paweł Potępa (clickbytes)\"\ndate: \"%s\"\nlang: en\n---\n" % (subtitle, date)
+    head = "---\ntitle: \"Objectivity: the Special Theory of Objectivity\"\nsubtitle: \"%s\"\nauthor: \"Paweł Potępa (clickbytes)\"\ndate: \"%s\"\nlang: en\n---\n" % (subtitle, date)
     note = ("> This document is assembled automatically from the files of [the repository](%s/tree/%s). "
             "The proofs are the Python files linked in the text; they are run by the test suite before every release.\n"
             % (REPO_URL, sha))

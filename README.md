@@ -1,4 +1,4 @@
-# Objectivity: the General Theory of Objectivity
+# Objectivity: the Special Theory of Objectivity
 
 [![proofs](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/workflows/ci.yml/badge.svg)](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/workflows/ci.yml)
 [![document](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/workflows/document.yml/badge.svg)](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/workflows/document.yml)
