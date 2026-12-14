@@ -1,5 +1,8 @@
 # The theory in full
 
+> 2026-12-14 scope update: [SEED integration and proposed controls](o4-scope-audit.md). Existing hypotheses and sealed results are unchanged.
+
+
 **Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics; what is proposed is how the pieces are put together. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
 
 Author: Paweł Potępa (clickbytes). The research behind it lives in five sibling repositories, pinned here as submodules under [`related/`](../related/).
