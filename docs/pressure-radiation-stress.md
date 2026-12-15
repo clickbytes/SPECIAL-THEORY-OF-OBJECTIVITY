@@ -1,0 +1,11 @@
+# Pressure, radiation and closed-system stress
+
+2026-12-15 · External exploratory research intake. No native claim ID, release, preregistration, or accepted solver is asserted. [Canonical hypothesis and limits](https://github.com/clickbytes/OBJECTIVITY/blob/main/docs/middle-ground.md) · [Raw evidence and replay](https://github.com/clickbytes/HARMONY/tree/main/research/experiments) · [Lab coordination](https://github.com/clickbytes/clickbytes/blob/main/physics/MIDDLE_GROUND_HANDOFF.md).
+
+R-05/R-06: use total four-momentum, not pressure alone. A static isotropic 3 J radiation field in V=1 m³ has P=E/(3V)=1 Pa, balanced by integrated wall stress. Net external 3 J at zero net momentum into an initially resting closed system changes mass by ΔE/c²=3.338e-17 kg; internal battery-to-radiation transfer leaves total mass unchanged. Include supports, battery and emitted/absorbed energy; wall/field stresses must balance for the ideal static closed system. Three shell-law radial perturbation residuals at +1% radius: −0.02912, 0, +0.00951 Pa; no full stability claim.
+
+For total four-momentum, M²c⁴=E²−c²|Σp⃗|². Across 118,755 radiation configurations, 61 sorted principal stress sets allow different masses, with 172 distinct mass values in the grid (N-02). In (-,+,+,+), T=-ε+3P is invariant for observer-frame mean spatial stress; χ=-T/ε=1−3w is not generally invariant. An isolated ray has no rest frame; an entire multi-ray confined system can have one. N-03: same P/ε=0.1, two static star relative clock ratios 0.727273 and 0.545455. N-04: vacuum Schwarzschild P=0 but changing curvature. No pressure-only clock or metric. Separate proper time from stress integrals; preserve E6 and [moving calorimeter](moving-calorimeter.md). Next: compare inward/outward transfer with energy-momentum closure and independently specified clocks, local vs total stress and boost controls. Priority 9/10.
+
+## Integration gate
+
+Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.

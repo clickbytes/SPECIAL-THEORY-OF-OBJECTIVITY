@@ -62,3 +62,7 @@ Volume means of s² and f are 8/35 and 128/1155. The Laplacian integrates to zer
 Run **python analysis/moving_calorimeter.py** from the repository root with Python 3.10+ and the standard library. The 13 checks cover the four balances, moving packets, exact radial averages, and illustrative controls for phase shares and annual modulation. The latter are explained in the [companion note](https://github.com/clickbytes/time-matters/blob/main/reviews/moving-calorimeter.md). These are algebra and model checks. No fit or physical measurement is performed.
 
 Further work requires a specified matter law, explicit boundary terms for an open subsystem, and a map from the integrated quantity to an observable clock phase. Quantum states and curved backgrounds remain open.
+
+### Related external research intake (2026-12-15)
+
+[Middle Ground / Pressure research note](pressure-radiation-stress.md): exploratory external evidence, constraints, negative results and proposed follow-up; no new native claim or completed gate.
