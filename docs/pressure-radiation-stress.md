@@ -9,3 +9,23 @@ For total four-momentum, M²c⁴=E²−c²|Σp⃗|². Across 118,755 radiation c
 ## Integration gate
 
 Preserve original findings, nulls and evidence lineage. Imported IDs refer to the dated handoff, not this repo's registry. Native tests/build, allocation of IDs and fresh frozen protocol are pending; do not promote or change existing status until those gates and review pass. No code, generated registers, pins, or release versions changed by this intake.
+
+## Acceleration history, relative motion and energy accounting
+
+15 December 2026 · External exploratory follow-up · [Physical property inheritance and emergence](https://github.com/clickbytes/HARMONY/tree/b26041f075ef99eaebfa29c7800c3da161c0b605/research/experiments/R-PROPERTY-INHERITANCE). The linked HARMONY archive contains the cited paths, assumptions, proofs, numerical controls and negative results.
+
+Use flat spacetime, signature (−+++), constant mass m and u² = −c². For an inertial observer w, E = −p·w. Two velocities at one event define relative motion. Proper acceleration is du/dτ along one worldline. Internal interactions may accelerate a constituent while total four-momentum remains conserved for the isolated system including its fields.
+
+### Signed history
+
+For the same body at different events, Kᵢⱼ = −m uᵢ·uⱼ − mc² = m(uⱼ − uᵢ)²/2 measures the later kinetic energy in the initial comoving inertial frame. Expanding the square yields
+
+K₀₂ = K₀₁ + K₁₂ + m(u₁ − u₀)·(u₂ − u₁).
+
+For collinear motion from rest take two equal proper-time intervals with |α|T/c = ln 2. Both K₀₁ and K₁₂ equal mc²/4 in their own starting frames. Keeping or reversing acceleration gives K₀₂ = 9mc²/8 or 0. Second-interval lab work is 7mc²/8 or −mc²/4. Fixed-observer work adds. Coasting preserves lab energy at zero acceleration. In the smooth limit 2K(τ,τ+h)/(mh²) tends to α². No separate reservoir of acceleration energy is required.
+
+For two free equal masses coasting at 0.6c each, parallel versus opposite directions give Q = (M−2m)c² of 0 versus mc²/2. Q describes different bodies in their zero-momentum frame. It is distinct from a single trajectory's Kᵢⱼ. Newtonian kinetic energy is recovered at small v/c. No preferred observer is invoked.
+
+Keep proper time separate from exposure integrals and E6. Repeat with signed histories and then discard signs as a negative control. See acceleration/segments.md, acceleration/README.md and appendix/empirical.md for the Bertozzi measurements and their limits.
+
+**Evidence status.** Imported reference only. Reproduction in the source package does not confer native validation, independent peer review or release status. No accepted claim, version or runtime behaviour changes.
