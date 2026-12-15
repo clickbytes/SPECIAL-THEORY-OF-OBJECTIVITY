@@ -55,6 +55,8 @@ Every row is proved in [`proofs/`](proofs/) unless its status says otherwise. Th
 | coordinate time in cosmology | a label of the history (change 4) | 📥 imported | time-matters D1, D5 |
 | — (no renormalisation scale in GR) | change 5: what moves with the regulator is not objective | ✅ exact | B6, B7 |
 
+[A moving calorimeter and E6](docs/moving-calorimeter.md) covers finite intervals, a counterexample to instantaneous monotonicity and 13 reproducible checks.
+
 ## Beyond the correspondence (yet)
 
 What of relativity, and of the physics around it, has no proved counterpart here. **Stops** means neither theory, as stated, says what happens; **open** means the work is not done; **not examined** means nobody has looked yet.

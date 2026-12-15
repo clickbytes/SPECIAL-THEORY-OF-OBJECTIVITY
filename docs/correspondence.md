@@ -4,6 +4,8 @@ General relativity is the principle of objectivity for one change of description
 
 The two theories are not two languages for the same content: objectivity contains general relativity as a special case and says more in two places (O6, and O5 in its global form). Their relation is therefore a **correspondence**, in the sense of Bohr's correspondence principle: the new theory must give back the old one wherever the old one has been tested. This page has three parts. The **dictionary** (section 1) says how each statement of one theory reads in the other. The **correspondence limit** (section 2) is the condition under which the two make the same predictions: general relativity is the sector of objectivity in which changes 2 to 5 are frozen (E7). The **departures and edges** (sections 3 and 4) say where the theories differ, and where both are silent. Each row names the proposition that carries it; the propositions are in [`proofs/correspondence.py`](../proofs/correspondence.py) (E1 to E4) and the files the rows cite. Kinds of entry are kept apart: **proved** (a proposition fails if the statement is false), **identity** (true by definition, recorded for the dictionary), **imported**, **postulate** and **open**.
 
+[Finite-time E6 note](moving-calorimeter.md) derives the endpoint correction for a changing classical apparatus and tests when the accumulated trace can decrease. The general clock interpretation remains open.
+
 ## 1. The dictionary
 
 | Einstein (general relativity) | Objectivity | Standing |
