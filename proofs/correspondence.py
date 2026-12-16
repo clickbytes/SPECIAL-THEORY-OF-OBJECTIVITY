@@ -35,6 +35,8 @@ E6  A bound clock reads its total mass, binding included (von Laue's theorem for
     systems; known).
 E8  What light sees: null rays depend on the optical geometry h of ds^2 = N^2(-c^2 dt^2 + h), not on N; a universal
     scale share f of the potential gives gamma = 1 - 2f (2026-12-16). E8b: Cassini bounds f.
+E8c What space keeps when time is given to matter: the optical geometry, which fixes the causal order and is curved
+    by matter, R(h) = 32 pi (1 - f) G rho / c^2.
 E9  Inside matter the clock ratio follows from P and eps; across vacuum only geometry reads it (Middle Ground N-03, N-04).
 E10 E6 with gravity: a self-gravitating clock reads M c^2 - 6 integral P N dV; what gravitates is eps + 3P (Tolman).
 E11 Flat FRW is conformally flat: light sees no expansion; 1 + z is the ratio of the scale of matter (Wetterich 2013).
@@ -475,10 +477,54 @@ def e11_redshift_is_a_ratio_of_matter_scales():
     return True
 
 
+def _ricci_scalar_3d(h, X):
+    """Ricci scalar of a three-metric h (sympy Matrix) in coordinates X."""
+    hi = h.inv()
+    G = [[[sum(hi[m, l] * (sp.diff(h[l, i], X[j]) + sp.diff(h[l, j], X[i]) - sp.diff(h[i, j], X[l])) for l in range(3)) / 2
+           for j in range(3)] for i in range(3)] for m in range(3)]
+    Ric = sp.zeros(3, 3)
+    for i in range(3):
+        for j in range(3):
+            Ric[i, j] = sum(sp.diff(G[m][i][j], X[m]) - sp.diff(G[m][i][m], X[j])
+                            + sum(G[m][m][l] * G[l][i][j] - G[m][j][l] * G[l][i][m] for l in range(3)) for m in range(3))
+    return sum(hi[i, j] * Ric[i, j] for i in range(3) for j in range(3))
+
+
+def e8c_what_space_keeps():
+    """E8c. What space keeps when time is given to matter (2026-12-16). In ds^2 = N^2 (-c^2 dt^2 + h) the rate N is
+    what matter reads (E9) and the optical geometry h is what light reads (E8). (a) The causal order of events, which
+    can signal which, depends on h only: g(v, v) <= 0 exactly when -c^2 tdot^2 + h(xdot, xdot) <= 0, since N^2 > 0.
+    No clock is needed for it (MG-A06). (b) In the weak field h_ij = (1 + 4(1 - f)U) delta_ij in isotropic
+    coordinates, with f the universal scale share of E8. (c) To first order h is curved by matter: its Ricci scalar
+    is 32 pi (1 - f) G rho / c^2, twice that of the spatial metric g_ij of general relativity (16 pi G rho / c^2, the
+    Hamiltonian constraint, checked here). Light bending measures this curvature; Cassini (E8b) gives 1 - f >=
+    1 - 1.25e-5. Space cannot be flat when time is given to matter: it keeps a curved optical geometry."""
+    c, tdot, L, Nn = sp.symbols("c tdot L N", positive=True)
+    q = -c ** 2 * tdot ** 2 + L
+    assert sp.simplify(Nn ** 2 * q / Nn ** 2 - q) == 0 and (Nn ** 2).is_positive     # (a) sign of g(v,v) is the sign of q
+    U, f, eps = sp.symbols("U f epsilon")
+    gam = 1 - 2 * f
+    h = (1 + 2 * gam * eps * U) / (1 - 2 * eps * U)                    # g_ij / N^2
+    assert sp.simplify(sp.series(h, eps, 0, 2).removeO() - (1 + 4 * (1 - f) * eps * U)) == 0     # (b)
+    X = sp.symbols("x y z", real=True)
+    F = sp.Function("F")(*X)
+    lap = sum(sp.diff(F, xi, 2) for xi in X)
+    for k, label in ((4 * (1 - f), "optical"), (2, "spatial GR")):
+        hm = sp.eye(3) * (1 + k * eps * F)
+        R = _ricci_scalar_3d(hm, X)
+        R1 = sp.diff(R, eps).subs(eps, 0)
+        assert sp.simplify(R1 + 2 * k * lap) == 0, label                # R = -2k laplacian(F) to first order
+    G, rho = sp.symbols("G rho", positive=True)
+    lapU = -4 * sp.pi * G * rho / c ** 2                               # Poisson, U = G M / (r c^2) outside
+    assert sp.simplify(-2 * 4 * (1 - f) * lapU - 32 * sp.pi * (1 - f) * G * rho / c ** 2) == 0     # (c) optical
+    assert sp.simplify(-2 * 2 * lapU - 16 * sp.pi * G * rho / c ** 2) == 0                      # GR spatial check
+    return True
+
+
 
 ALL = [e6d_dirac_hydrogen_reads_its_energy, e6c_isolation_is_the_condition, e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering, e8_light_sees_the_optical_geometry, e8b_cassini_bounds_the_scale_share,
-       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity, e11_redshift_is_a_ratio_of_matter_scales]
+       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity, e11_redshift_is_a_ratio_of_matter_scales, e8c_what_space_keeps]
 
 if __name__ == "__main__":
     for f in ALL:
