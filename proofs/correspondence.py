@@ -33,6 +33,10 @@ E5  A horizon: a black hole's lifetime counted in its own Compton ticks is 3840 
     imported photon-only evaporation law), a pure number: the objective form of the Hawking lifetime.
 E6  A bound clock reads its total mass, binding included (von Laue's theorem for stationary closed
     systems; known).
+E8  What light sees: null rays depend on the optical geometry h of ds^2 = N^2(-c^2 dt^2 + h), not on N; a universal
+    scale share f of the potential gives gamma = 1 - 2f (2026-12-16). E8b: Cassini bounds f.
+E9  Inside matter the clock ratio follows from P and eps; across vacuum only geometry reads it (Middle Ground N-03, N-04).
+E10 E6 with gravity: a self-gravitating clock reads M c^2 - 6 integral P N dV; what gravitates is eps + 3P (Tolman).
 E7  The constants. GR with the Standard Model has two absolute dimensionless ratios (F3). The theory of
     objectivity asks that they be fields; GR is its sector where those fields are frozen. The translation
     is exact when they are constant, and O6 measures the departure.
@@ -310,9 +314,129 @@ def e6_bound_clock_reads_total_mass():
     assert sp.simplify((T00 - S).subs(S, 0) - T00) == 0
     return True
 
+def e8_light_sees_the_optical_geometry():
+    """E8. What light sees (2026-12-16). Write a static metric as ds^2 = N^2 (-c^2 dt^2 + h_ij dx^i dx^j):
+    a rate field N times an optical geometry h. (a) A null ray has c dt = sqrt(h_ij dx^i dx^j) whatever N
+    is, so light (T = 0, T3) reads h only; matter at rest reads N (its clock rate). (b) In the weak field
+    g_00 = -(1 - 2U), g_ij = (1 + 2 gamma U) delta_ij with U = GM/(r c^2), light is bent by
+    alpha = 2 (1 + gamma) GM/(b c^2). (c) If a share f of U is a universal scale variation (E2: for matter
+    a metric Omega^2 g, here Omega^2 = 1 - 2 f U) and the rest is metric of general-relativistic form, then
+    gamma = 1 - 2f. Pure scale gravity (f = 1) gives gamma = -1: no deflection at all, which the first
+    deflection measurements already exclude. Matter falls with the whole U; light sees 2(1 - f) U."""
+    lam, c = sp.symbols("lambda c", positive=True)
+    Nf = sp.Function("N")(lam)
+    # L = h_ij (dx^i/dlambda)(dx^j/dlambda) > 0: the optical length element of a spatial step, any h
+    L, tdot = sp.symbols("L tdot", positive=True)
+    null = Nf ** 2 * (-c ** 2 * tdot ** 2 + L)
+    sol = sp.solve(sp.Eq(null, 0), tdot)
+    assert len(sol) == 1 and sp.simplify(sp.diff(sol[0], Nf)) == 0           # (a) the travel time does not depend on N
+    # (b) deflection through the optical index n = sqrt(g_ij / -g_00) = 1 + (1 + gamma) U to first order
+    G, M, b, z, gam, eps = sp.symbols("G M b z gamma epsilon", positive=True)
+    U = eps * G * M / (c ** 2 * sp.sqrt(b ** 2 + z ** 2))
+    n = sp.sqrt((1 + 2 * gam * U) / (1 - 2 * U))
+    n1 = sp.series(n, eps, 0, 2).removeO()
+    alpha = -sp.integrate(sp.diff(n1, b), (z, -sp.oo, sp.oo))
+    assert sp.simplify(alpha - eps * 2 * (1 + gam) * G * M / (b * c ** 2)) == 0
+    # (c) a scale share f: g = (1 - 2 f U) * gbar, gbar of GR form (gamma = 1) with potential (1 - f) U
+    f, Uu = sp.symbols("f U")
+    Us, Um = f * Uu, (1 - f) * Uu
+    g00 = sp.expand(-(1 - 2 * Us) * (1 - 2 * Um))
+    gii = sp.expand((1 - 2 * Us) * (1 + 2 * Um))
+    U_newton = (sp.series(g00, Uu, 0, 2).removeO() + 1) / 2        # g_00 = -(1 - 2U): what a slow body falls with
+    gamma_eff = (sp.series(gii, Uu, 0, 2).removeO() - 1) / (2 * U_newton)
+    assert sp.simplify(U_newton - Uu) == 0
+    assert sp.simplify(gamma_eff - (1 - 2 * f)) == 0
+    assert gamma_eff.subs(f, 1) == -1 and sp.simplify((1 + gamma_eff).subs(f, 1)) == 0
+    return True
+
+
+def e8b_cassini_bounds_the_scale_share():
+    """E8b. The universal part of a scale variation is bounded by light. Cassini (Bertotti, Iess and Tortora
+    2003): gamma - 1 = (2.1 +- 2.3) x 10^-5 at one sigma. With gamma = 1 - 2f (E8), the share of the Sun's
+    potential that can be a universal scale variation is f <= 1.25 x 10^-5 at two sigma. In a Brans-Dicke
+    reading, gamma = (1 + omega)/(2 + omega) gives f = 1/(2 (2 + omega)), so omega >= 4.0 x 10^4. This
+    bounds the universal variation; MICROSCOPE (N2) bounds the composition-dependent one (O6)."""
+    gm1, err = sp.Rational(21, 10) * sp.Rational(1, 10 ** 5), sp.Rational(23, 10) * sp.Rational(1, 10 ** 5)
+    gamma_low = 1 + gm1 - 2 * err
+    f_max = (1 - gamma_low) / 2
+    assert f_max == sp.Rational(125, 10 ** 7)
+    om, f = sp.symbols("omega f", positive=True)
+    gamma_bd = (1 + om) / (2 + om)
+    assert sp.simplify((1 - gamma_bd) / 2 - 1 / (2 * (2 + om))) == 0
+    omega_min = sp.solve(sp.Eq(1 / (2 * (2 + om)), f_max), om)[0]
+    assert 39990 < omega_min < 40000
+    return True
+
+
+def e9_matter_reads_the_rate_inside_matter():
+    """E9. What matter reads and what only geometry reads (answers the Middle Ground handoff, N-03 and
+    N-04). (a) For any static spherical perfect fluid the clock rate N = sqrt(-g_00) obeys
+    d ln N = -dP/(eps + P) (the TOV balance), so the ratio of N between two places inside matter follows
+    from the ordered readings of P and eps alone, with no G, radius or clock. (b) For constant density
+    (Schwarzschild interior) N (eps + P) is constant exactly, so N/N_surface = 1/(1 + w) with w = P/eps.
+    (c) N-03: the stars with u = 2GM/(R c^2) = 9/25 and 16/25 both have w = 1/10 somewhere inside (at
+    r/R = sqrt(321)/33 and sqrt(94)/11). Their clock ratios to infinity are 8/11 and 6/11, as N-03 found,
+    but the part read from matter is 10/11 in both. The difference is the vacuum part sqrt(1 - u) = 4/5 and
+    3/5, where P = 0 (N-04): only geometry, light or orbits read it."""
+    r = sp.symbols("r", positive=True)
+    m, P, eps, nu = (sp.Function(k)(r) for k in ("m", "P", "eps", "nu"))
+    nup = 2 * (m + 4 * sp.pi * r ** 3 * P) / (r * (r - 2 * m))          # G = c = 1, N = exp(nu/2)
+    Pp = -(eps + P) * nup / 2
+    dlnN = nup / 2
+    assert sp.simplify(dlnN + Pp / (eps + P)) == 0                        # (a)
+    x, u = sp.symbols("x u", positive=True)
+    s, q = sp.sqrt(1 - u), sp.sqrt(1 - u * x ** 2)
+    N = sp.Rational(3, 2) * s - q / 2
+    w = (q - s) / (3 * s - q)
+    assert sp.simplify(sp.diff(N * (1 + w), x)) == 0                      # (b)
+    assert sp.simplify(N * (1 + w) - s) == 0
+    for uu, xx, total, matter, vacuum in ((sp.Rational(9, 25), sp.sqrt(321) / 33, sp.Rational(8, 11), sp.Rational(10, 11), sp.Rational(4, 5)),
+                                          (sp.Rational(16, 25), sp.sqrt(94) / 11, sp.Rational(6, 11), sp.Rational(10, 11), sp.Rational(3, 5))):
+        sub = {u: uu, x: xx}
+        assert sp.simplify(w.subs(sub) - sp.Rational(1, 10)) == 0
+        assert sp.simplify(N.subs(sub) - total) == 0
+        assert sp.simplify((N / s).subs(sub) - matter) == 0 and sp.simplify(s.subs(u, uu) - vacuum) == 0
+    return True
+
+
+def e10_bound_clock_with_gravity():
+    """E10. E6 with gravity (2026-12-16). E6 sets d_k T^ik = 0; with gravity the force density is not zero
+    and E6's step fails by the virial. For a static spherical star (G = c = 1): (a) the field equation gives
+    (r^2 e^(-lambda/2) N')' = 4 pi r^2 e^(lambda/2) N (eps + 3P), so the Tolman integral of (eps + 3P) N over
+    proper volume is the flux at the surface, which is M: what gravitates is eps + 3P. (b) The trace
+    integral, what keeps time by O2, is then M - 6 integral P N dV: a self-gravitating clock reads less than
+    its mass. (c) Weak field: for the uniform sphere 6 integral P dV = 2|W| with W = -3M^2/(5R), so the
+    deficit is 2|W|/M = (6/5) M/R, of order 1e-9 for the Earth and tens of percent for a neutron star.
+    E6 therefore holds when gravitational binding is negligible, and E6b to E6d (atoms) are unaffected."""
+    r = sp.symbols("r", positive=True)
+    m, P, eps = (sp.Function(k)(r) for k in ("m", "P", "eps"))
+    N = sp.Function("N")(r)
+    el = 1 / sp.sqrt(1 - 2 * m / r)                                       # e^(lambda/2)
+    Np = N * (m + 4 * sp.pi * r ** 3 * P) / (r * (r - 2 * m))             # N' = N nu'/2
+    Pp = -(eps + P) * (m + 4 * sp.pi * r ** 3 * P) / (r * (r - 2 * m))    # TOV
+    mp = 4 * sp.pi * r ** 2 * eps
+    flux = r ** 2 * Np / el
+    dflux = sp.diff(flux, r).subs({sp.Derivative(m, r): mp, sp.Derivative(P, r): Pp, sp.Derivative(N, r): Np})
+    assert sp.simplify(dflux - 4 * sp.pi * r ** 2 * el * N * (eps + 3 * P)) == 0      # (a)
+    R, M = sp.symbols("R M", positive=True)
+    N_out = sp.sqrt(1 - 2 * M / r)
+    flux_out = (r ** 2 * sp.diff(N_out, r) * sp.sqrt(1 - 2 * M / r)).subs(r, R)
+    assert sp.simplify(flux_out - M) == 0                                  # the flux is the mass
+    E, Pint = sp.symbols("E Pint")
+    assert sp.expand((E + 3 * Pint) - 6 * Pint - (E - 3 * Pint)) == 0      # (b) ticks = Tolman - 6 int P N dV
+    rho, Gn = sp.symbols("rho G", positive=True)
+    Pu = sp.Rational(2, 3) * sp.pi * Gn * rho ** 2 * (R ** 2 - r ** 2)    # (c) uniform sphere, Newtonian
+    Mu = sp.Rational(4, 3) * sp.pi * rho * R ** 3
+    W = -sp.Rational(3, 5) * Gn * Mu ** 2 / R
+    assert sp.simplify(6 * sp.integrate(Pu * 4 * sp.pi * r ** 2, (r, 0, R)) - 2 * (-W)) == 0
+    assert sp.simplify(2 * (-W) / Mu - sp.Rational(6, 5) * Gn * Mu / R) == 0
+    return True
+
+
 
 ALL = [e6d_dirac_hydrogen_reads_its_energy, e6c_isolation_is_the_condition, e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
-       e4_gr_lambda_is_local_sequestering]
+       e4_gr_lambda_is_local_sequestering, e8_light_sees_the_optical_geometry, e8b_cassini_bounds_the_scale_share,
+       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity]
 
 if __name__ == "__main__":
     for f in ALL:

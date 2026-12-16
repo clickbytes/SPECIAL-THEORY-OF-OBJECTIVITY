@@ -47,7 +47,9 @@ Every row is proved in [`proofs/`](proofs/) unless its status says otherwise. Th
 | the equivalence principle | every scale ratio between kinds of matter is constant | ≠ differs: O6 allows a drift, now bounded | S2, N2 to N11 |
 | proper time τ | accumulated scale breaking, ∫(−T)d⁴x = Σmτ = ħΦ | ✅ exact (classical point matter) | P1, P2, E3 |
 | null curves have no proper time | matter with T = 0 carries no duration | ✅ exact | P3, T1, T3 |
-| a clock measures proper time | a bound clock reads its whole mass, binding included | ✅ exact (stationary, isolated; Dirac–Coulomb) | E6, E6b, E6c, E6d |
+| light bending, Shapiro delay (γ = 1) | light reads the optical geometry, matter the rate field; a universal scale share f gives γ = 1 − 2f, Cassini: f ≤ 1.25 × 10⁻⁵ | ✅ exact, one measured input | E8, E8b |
+| g₀₀ inside a static star | the rate ratio inside matter follows from P and ε alone; across vacuum only geometry reads it | ✅ exact | E9 |
+| a clock measures proper time | a bound clock reads its whole mass, binding included | ✅ exact (stationary, isolated; Dirac–Coulomb; without self-gravity: then it reads Mc² − 6∫PN dV, E10) | E6, E6b, E6c, E6d; E10 |
 | Λ, a constant | Λ = κ⟨T⟩/4 + ΔΛ: GR is the local form; the global form adds ΔΛ = 0 | ⚖ open choice (O5) | C5, E4 |
 | spatial curvature, free | closed space required, in the global form | ≠ differs (global form only) | H5, H6, H8 |
 | G, v, Λ_QCD: constants | the ratios v/M_Pl and Λ_QCD/M_Pl, frozen in GR | ✅ GR = the frozen sector | E7, F3 |
