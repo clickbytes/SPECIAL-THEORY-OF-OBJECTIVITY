@@ -148,6 +148,6 @@ The magnitude stays tiny: with H8's argument, |Λ_res|/Λ_obs < 0.884 × 0.0031 
 | C6 | ours as a statement; the identity itself (a volume-weighted mean) is elementary |
 | E1 to E7 | E1 to E1c, E3, E7: elementary; E2: known (Dicke 1962); E4: follows from KPSZ 2016; E5, E5b: elementary with an imported evaporation law; E5c: elementary, not found stated in one search; E6: known (von Laue); E6b: known (quantum virial theorem); E6c: elementary, an illustration of E6's condition; E6d: known (Dirac–Coulomb virial theorem) |
 | N6 | arithmetic on published numbers (Fadeev, Berengut and Flambaum 2021; Zhang et al. 2024; Lange et al. 2021) |
-| N7 to N10 | calculations of a known kind (ultralight and decaying scalar fields, the Damour–Nordtvedt attractor) for this ratio; no search was made for these specific bounds; N9 and N10 are estimates |
+| N7 to N10 | calculations of a known kind (ultralight and decaying scalar fields, the Damour–Nordtvedt attractor) for this ratio; no search was made for these specific bounds; N9 and N10 are estimates; N7 to N11 assume a coupling linear in the field, N12 treats the quadratic case (the axi-Higgs model, Fung et al. 2021), which allows the shift with no decay |
 
 Nothing in this repository is marked *new*.

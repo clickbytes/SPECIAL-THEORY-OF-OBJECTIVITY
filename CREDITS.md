@@ -23,4 +23,8 @@ This project is in the public domain (CC0 1.0, see [`LICENSE`](LICENSE)). It sta
 - D. Giulini (2007), arXiv:gr-qc/0603087: absolute structure, after Kretschmann (1917).
 - M. Buttazzo et al. (2013), arXiv:1307.3536: near-criticality of the Higgs boson (cited in `CONTRIBUTORS.md`).
 - Planck Collaboration (2018), arXiv:1807.06209; DESI DR2 results, arXiv:2503.14738; supernova and Union3 data releases as named in `docs/discharge-literature.md`.
+- H. N. Luu (2022), arXiv:2111.01347, and Fung, Li, Liu, Luu, Qiu and Tye (2021), arXiv:2102.11257: the axi-Higgs model (a quadratic coupling of an ultralight axion to the Higgs), the prior art of N12.
+- A. Smith, E. Özülker, E. Di Valentino and C. van de Bruck (2025), arXiv:2510.21931; Schöneberg and Vacher (2024), arXiv:2407.16845; Sekiguchi and Takahashi (2020), arXiv:2007.03381: a varying electron mass and the Hubble tension.
+- Feng et al. (2026), arXiv:2609.18168; Burns et al. (2024), arXiv:2402.08626: big bang nucleosynthesis with a varying Higgs vev.
+- B. R. Dinda and R. Maartens (2025), arXiv:2504.15190; DESI, Lodha et al. (2025), arXiv:2503.14743: thawing quintessence and the crossing of w = −1.
 - The other works the theory rests on, repeats or should be compared with (Zych, Costa, Pikovski and Brukner; Brown and Teitelboim; Okun and Veneziano; and the rest), are listed in [`CONTRIBUTORS.md`](CONTRIBUTORS.md), with the reading level of each.

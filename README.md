@@ -142,6 +142,7 @@ Each proposition is a Python function in [`proofs/`](proofs/) that fails if the 
 | E1–E7 | the correspondence with general relativity | [`correspondence.py`](proofs/correspondence.py) |
 | L1–L16 | the space of theories: limits, dependency models, the desert as an edge and what can fill it | [`theory_space.py`](proofs/theory_space.py) |
 | N1–N11 | the numbers behind the observable O6 | [`core_numbers.py`](proofs/core_numbers.py) |
+| N12 | a field with a coupling quadratic in v can carry a percent-level shift at recombination (the window in mass) | [`quadratic_field.py`](proofs/quadratic_field.py) |
 | D1–D4 | the Higgs foundation and the desert | [`desert.py`](proofs/desert.py) |
 | B1–B7 | bridges to established results | [`bridges.py`](proofs/bridges.py) |
 

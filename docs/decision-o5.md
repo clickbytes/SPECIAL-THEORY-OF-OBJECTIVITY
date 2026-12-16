@@ -39,6 +39,12 @@ Caveats, not yet resolved here:
 
 So, corrected: **the curvature pull against the global form exists only if the dark energy is a constant.** With the dark energy free, as the global form requires, closed space is not disfavoured and the w(z) data lean toward the transient. DESI DR2 does not refute the global form. The fork remains the author's. These numbers change neither column's proofs. The question of whether the transient can be a vacuum that steps down is worked in [discharge-plan.md](discharge-plan.md): a discharge changes the flux that ΔΛ is made of, so it belongs to the local form, and a late step fits the data half as well as CPL.
 
+## What the electron literature and the crossing add (2026-12-16, SIRA K173, R178; for the author's decision, not a decision)
+
+- **The crossing.** DESI's extended dark-energy paper (arXiv:2503.14743, text) says models without a crossing cannot yet be ruled out; flat thawing models trail w₀w_a by 7.8 to 14.9 in χ² (our subtraction of its Table 3), and reconstructions that assume no parametrisation also cross near z ≈ 0.5. The minimal global form (a negative constant plus fields with w ≥ −1, H13) cannot cross. So in flat space it costs 4 to 15 in χ² against CPL (3.6 to 8.5 for the late step-down fitted here).
+- **What closes the gap in the literature.** (i) Curvature: Dinda and Maartens fit thawing quintessence in a curved background as well as w₀w_a; they call the models "open" and the sign of their Ω_K is in figures not read. The global form allows only closed space (Ω_K < 0): if their fits use open space, this route is not available to it. DESI's own Ω_K for ΛCDM + Ω_K is on the open side (2.3 ± 1.1 · 10⁻³), and the H₀ world cup II gives Ω_K = 0.0015 ± 0.0016 for the electron-mass model. (ii) A varying electron mass: with Smith et al., thawing dark energy plus Δm_e/m_e ≈ 1 % trails CPL + m_e by about 1.5 to 3 in χ². N12 shows a quadratic coupling can carry such a shift without a hidden sector (window 4·10⁻³⁰ to 10⁻²⁸ eV).
+- **What this does to the choice.** Nothing is decided. If the global form is chosen, its test now has three parts that can be fitted together (thawing dark energy with a negative constant, closed space, Δm_e at recombination; SIRA M181, not yet run). If any of the fits needs open space or a crossing, the global form loses and the local form (C5) remains.
+
 ## Recommendation (Claude's, not the author's)
 
 Adopt the **global form as the theory's main statement**, and keep the local form as the declared fallback. The reasons, in the order of the repository's rules:
