@@ -51,7 +51,7 @@ Every row is proved in [`proofs/`](proofs/) unless its status says otherwise. Th
 | space and time | time (the rate N) is carried by matter; space keeps the optical geometry, which fixes the causal order with no clock and is curved by matter, 32π(1 − f)Gρ/c² | ✅ exact (weak field) | E8c |
 | photon sphere 3M, innermost stable orbit 6M | the photon sphere belongs to the optical geometry alone; the innermost stable orbit needs the rate field (the rest-mass term of matter) | ✅ exact (Schwarzschild exterior) | E8d |
 | cosmological redshift | light sees flat space; 1 + z is the ratio of the scale of matter at observation and emission (expansion or growing masses: one number) | ✅ exact (flat FRW) | E11 |
-| g₀₀ inside a static star | the rate ratio inside matter follows from P and ε alone; across vacuum only geometry reads it | ✅ exact | E9 |
+| g₀₀ inside a static star | the rate ratio inside matter follows from P and ε alone; across vacuum only geometry reads it; in a cold star the clock rate is the inverse energy per particle | ✅ exact | E9, E9b |
 | a clock measures proper time | a bound clock reads its whole mass, binding included | ✅ exact (stationary, isolated; Dirac–Coulomb; without self-gravity: then it reads Mc² − 6∫PN dV, E10) | E6, E6b, E6c, E6d; E10 |
 | Λ, a constant | Λ = κ⟨T⟩/4 + ΔΛ: GR is the local form; the global form adds ΔΛ = 0 | ⚖ open choice (O5) | C5, E4 |
 | spatial curvature, free | closed space required, in the global form | ≠ differs (global form only) | H5, H6, H8 |

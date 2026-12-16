@@ -39,6 +39,7 @@ E8c What space keeps when time is given to matter: the optical geometry, which f
     by matter, R(h) = 32 pi (1 - f) G rho / c^2.
 E8d Strong gravity: the photon sphere at 3M is a geodesic circle of the optical geometry; the ISCO at 6M needs N.
 E9  Inside matter the clock ratio follows from P and eps; across vacuum only geometry reads it (Middle Ground N-03, N-04).
+E9b In a cold star mu N is constant (Klein): the clock rate is the inverse energy per particle.
 E10 E6 with gravity: a self-gravitating clock reads M c^2 - 6 integral P N dV; what gravitates is eps + 3P (Tolman).
 E11 Flat FRW is conformally flat: light sees no expansion; 1 + z is the ratio of the scale of matter (Wetterich 2013).
 E7  The constants. GR with the Standard Model has two absolute dimensionless ratios (F3). The theory of
@@ -553,10 +554,38 @@ def e8d_light_in_strong_gravity():
     return True
 
 
+def e9b_clock_rate_is_inverse_energy_per_particle():
+    """E9b. Time read from matter in a cold star (2026-12-16; Klein 1949, Rev. Mod. Phys. 21, 531: mu sqrt(g_00) is
+    constant, abstract read by search). For one species at zero temperature, eps = eps(n) and the chemical potential
+    is mu = d eps/d n = (eps + P)/n (Gibbs-Duhem). Then d ln mu = dP/(eps + P), and with the TOV balance d ln N =
+    -dP/(eps + P) (E9a) the product mu N is constant: the clock rate at a place is the inverse of the energy per
+    particle there, N(b)/N(a) = mu(a)/mu(b). Checked on a polytrope P = K n^Gamma. The incompressible limit (n fixed,
+    E9b's mu replaced by eps + P) is E9's N(eps + P) = const."""
+    nn, K, Gam, m0 = sp.symbols("n K Gamma m0", positive=True)
+    P = K * nn ** Gam
+    eps = m0 * nn + K * nn ** Gam / (Gam - 1)                          # rest mass plus internal energy
+    # first law at T = 0: d eps = (eps + P) dn / n
+    assert sp.simplify(sp.diff(eps, nn) - (eps + P) / nn) == 0
+    mu = (eps + P) / nn
+    assert sp.simplify(sp.diff(sp.log(mu), nn) - sp.diff(P, nn) / (eps + P)) == 0          # d ln mu = dP/(eps + P)
+    # with d ln N = -dP/(eps + P) along the star, d ln(mu N) = 0
+    lnN = sp.Function("lnN")
+    r = sp.symbols("r", positive=True)
+    nr = sp.Function("n_r", positive=True)(r)
+    Pr, er = P.subs(nn, nr), eps.subs(nn, nr)
+    dlnN = -sp.diff(Pr, r) / (er + Pr)
+    dlnmu = sp.diff(sp.log((er + Pr) / nr), r)
+    assert sp.simplify(dlnmu + dlnN) == 0
+    # incompressible limit: with n = n0 fixed, mu N = (eps + P) N / n0, so mu N constant is E9's N (eps + P) constant
+    n0, E, Pv, Nv = sp.symbols("n0 E P N", positive=True)
+    assert sp.simplify(((E + Pv) / n0) * Nv * n0 - (E + Pv) * Nv) == 0
+    return True
+
+
 
 ALL = [e6d_dirac_hydrogen_reads_its_energy, e6c_isolation_is_the_condition, e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering, e8_light_sees_the_optical_geometry, e8b_cassini_bounds_the_scale_share,
-       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity, e11_redshift_is_a_ratio_of_matter_scales, e8c_what_space_keeps, e8d_light_in_strong_gravity]
+       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity, e11_redshift_is_a_ratio_of_matter_scales, e8c_what_space_keeps, e8d_light_in_strong_gravity, e9b_clock_rate_is_inverse_energy_per_particle]
 
 if __name__ == "__main__":
     for f in ALL:
