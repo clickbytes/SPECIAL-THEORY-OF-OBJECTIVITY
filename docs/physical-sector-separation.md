@@ -41,6 +41,22 @@ A: one common generator with a full decoder; B: multiple independent sector/fami
 
 Research priority judgments: PSS-01/02/09 10/10; 03/04/05 9.5; 06/07 9; 08 8. These do not assert novelty, validity or observed effect.
 
+## What each role reads of the metric (2026-12-16; proved rows, not a new claim)
+
+These rows give the R, M and G tags a precise meaning in the static weak field and in flat FRW. They do not change the roadmap or the verdicts above.
+
+| Role | Reads | Does not read | Row |
+|---|---|---|---|
+| R, a traceless radiation field in four dimensions | the conformal class only: in a static metric N²(−c²dt² + h) its rays depend on h alone, and in flat FRW it obeys flat Maxwell | the conformal factor N, and the expansion a | E8, E11, T3 |
+| M, matter with a nonzero trace | N, through its rest-mass term, together with h | — | E8d, E9 |
+| G, geometry | splits into a causal part (h, the conformal class: the causal order, no clock needed) and a scale part (N, the factor) | — | E8c |
+| C, coupling across the split | a universal scale share f of the potential acts on M and not on R; light bounds it, f ≤ 1.25 × 10⁻⁵ | — | E8, E8b |
+
+Consequences for the roadmap:
+
+- **PSS-06, radiation/matter exchange.** The cosmological redshift is not something R does by itself. It is the ratio of M's scale between emission and observation (E11).
+- **PSS-07, criticality.** Two domain thresholds with stated observations replace a universal pressure. The first is Toomre's Q = 1 in an accretion disc, which gives King's maximum luminous mass, 5 × 10¹⁰ to 2.7 × 10¹¹ M☉ (quasars repository, H_E). The second is the Hills mass for tidal flares, 1.1 × 10⁸ M☉ for the Sun.
+
 ## Reference starting points
 
 - CERN, Standard Model: https://home.cern/science/physics/standard-model/
