@@ -87,7 +87,7 @@ The static metric is ds² = N²(−c²dt² + h): a rate field N times an optical
 | Reader | Reads | Does not see | Row |
 |---|---|---|---|
 | a clock at rest | N | h | E9 |
-| the ordered readings of P and ε inside matter | ln N(b)/N(a) = ∫(−dP)/(ε + P), with no G or radius | the vacuum part of a path (P = 0) | E9 |
+| the ordered readings of P and ε inside matter | ln N(b)/N(a) = ∫(−dP)/(ε + P), with no G or radius; SIRA's certified intervals on published tables give the Earth's centre 2.4 to 2.5 years younger than its surface (PREM; as Uggerhøj et al. 2016), the Sun's about 39,000 years (Model S), and a 1.4 M☉ SLy neutron star's interior ln N = 0.242, where the Newtonian route is 37 % low | the vacuum part of a path (P = 0) | E9 |
 | local P/ε at one place | w | the clock ratio to infinity (Middle Ground N-03) | E9 |
 | the energy per particle μ in a cold star | N up to a constant: μN is constant | hot or mixed matter | E9b |
 | a light ray, and the causal order | h | N, and a universal scale share f of the potential | E8, E8c |
