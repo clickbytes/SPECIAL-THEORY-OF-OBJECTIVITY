@@ -37,6 +37,7 @@ E8  What light sees: null rays depend on the optical geometry h of ds^2 = N^2(-c
     scale share f of the potential gives gamma = 1 - 2f (2026-12-16). E8b: Cassini bounds f.
 E9  Inside matter the clock ratio follows from P and eps; across vacuum only geometry reads it (Middle Ground N-03, N-04).
 E10 E6 with gravity: a self-gravitating clock reads M c^2 - 6 integral P N dV; what gravitates is eps + 3P (Tolman).
+E11 Flat FRW is conformally flat: light sees no expansion; 1 + z is the ratio of the scale of matter (Wetterich 2013).
 E7  The constants. GR with the Standard Model has two absolute dimensionless ratios (F3). The theory of
     objectivity asks that they be fields; GR is its sector where those fields are frozen. The translation
     is exact when they are constant, and O6 measures the departure.
@@ -433,10 +434,51 @@ def e10_bound_clock_with_gravity():
     return True
 
 
+def e11_redshift_is_a_ratio_of_matter_scales():
+    """E11. What light sees in an expanding universe (2026-12-16). Flat FRW is ds^2 = a(eta)^2 (-d eta^2 + dx^2),
+    a conformal factor times Minkowski. (a) Maxwell's equations d_mu(sqrt(-g) F^{mu nu}) = 0 are exactly the flat
+    ones, because sqrt(-g) g^{mu alpha} g^{nu beta} = eta^{mu alpha} eta^{nu beta} in four dimensions (T3). (b) Null
+    rays are straight lines of Minkowski: Gamma^mu_{alpha beta} k^alpha k^beta is proportional to k^mu (a change of
+    affine parameter). (c) A plane wave has constant omega in (eta, x); a comoving observer, u = (1/a) d_eta,
+    measures E = omega/a, so 1 + z = a_obs/a_em. (d) In the other description, flat space with every mass
+    proportional to a (E2; Wetterich 2013, arXiv:1303.6878), the photon keeps omega and an atomic line scales as
+    m c^2/hbar, proportional to a: the dimensionless ratio omega/nu_atom is again proportional to 1/a. Light alone
+    does not see the expansion; the redshift is the ratio of the scale of matter at observation and at emission."""
+    eta, x, y, z = sp.symbols("eta x y z", real=True)
+    X = [eta, x, y, z]
+    a = sp.Function("a", positive=True)(eta)
+    g = sp.diag(-a ** 2, a ** 2, a ** 2, a ** 2)
+    gi = g.inv()
+    sqrtg = a ** 4
+    flat = sp.diag(-1, 1, 1, 1)
+    for m in range(4):
+        for al in range(4):
+            for n in range(4):
+                for b in range(4):
+                    assert sp.simplify(sqrtg * gi[m, al] * gi[n, b] - flat[m, al] * flat[n, b]) == 0     # (a)
+    Gam = [[[sum(gi[m, l] * (sp.diff(g[l, i], X[j]) + sp.diff(g[l, j], X[i]) - sp.diff(g[i, j], X[l])) for l in range(4)) / 2
+             for j in range(4)] for i in range(4)] for m in range(4)]
+    k = [1, 1, 0, 0]                                                       # a null direction along x
+    acc = [sp.simplify(sum(Gam[m][i][j] * k[i] * k[j] for i in range(4) for j in range(4))) for m in range(4)]
+    lam = sp.simplify(acc[0] / k[0])
+    assert all(sp.simplify(acc[m] - lam * k[m]) == 0 for m in range(4))    # (b) straight, only reparametrised
+    om = sp.symbols("omega", positive=True)
+    kcov = [-om, om, 0, 0]                                                 # constant: the metric does not depend on x
+    u = [1 / a, 0, 0, 0]
+    E = -sum(kcov[i] * u[i] for i in range(4))
+    assert sp.simplify(E - om / a) == 0                                    # (c)
+    a1, a2, m0, hbar, c = sp.symbols("a1 a2 m0 hbar c", positive=True)
+    z_metric = (om / a1) / (om / a2) - 1                                   # emitted at a1, observed at a2
+    nu = lambda aa: m0 * aa * c ** 2 / hbar                                 # (d) atomic line with mass m0 a
+    z_mass = (om / nu(a1)) / (om / nu(a2)) - 1
+    assert sp.simplify(z_metric - (a2 / a1 - 1)) == 0 and sp.simplify(z_metric - z_mass) == 0
+    return True
+
+
 
 ALL = [e6d_dirac_hydrogen_reads_its_energy, e6c_isolation_is_the_condition, e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering, e8_light_sees_the_optical_geometry, e8b_cassini_bounds_the_scale_share,
-       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity]
+       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity, e11_redshift_is_a_ratio_of_matter_scales]
 
 if __name__ == "__main__":
     for f in ALL:
