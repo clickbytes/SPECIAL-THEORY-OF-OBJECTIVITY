@@ -12,8 +12,13 @@ arXiv:2111.01347; their equations were read through a fetch agent, text level, S
 phi couples to the Higgs vev through F = 1 + C phi^2 / M_Pl^2, so
         dv := delta ln v = C phi^2 / (2 M_Pl^2)                                        (Fung et al. Eq. 4.19)
 and, with the theory's mapping (N1, two-origin model), ln(v/Lambda_QCD) shifts by dv (Lambda_QCD fixed). The
-field is frozen at phi_ini until H(z_osc) = m / xi (xi between 1 and 3; Luu takes 3), then oscillates,
-phi = A cos(m t), with A proportional to a^(-3/2) (Luu Eq. 23).
+field is frozen at phi_ini until H(z_osc) = m / xi, then oscillates, phi = A cos(m t), with A proportional to
+a^(-3/2) (Luu Eq. 23). xi is NOT a free parameter of this model: for the free field phi'' + 3 H phi' + m^2 phi = 0
+the matter era has the exact solution phi = phi_ini sin(m t) / (m t), whose envelope phi_ini H / (m xi) with
+H = 2/(3t) matches the switch with xi = 3/2 exactly (QF6; the full equation in flat LCDM gives 1.51 to 1.55 for
+m = 3e-30 to 1e-28 eV, SIRA V185 F1). Fung et al. use 1.5 in their examples; their range 1 to 3 and Luu's 3 are
+conventions for a sudden switch. The window is therefore the xi = 1.5 row; xi = 1 and 3 only bracket it (a switch
+model, not the field's own equation).
 
 QF1 What oscillates. dv = (C A^2 / 4 M^2)(1 + cos 2 m t): the time-varying part has half the frozen amplitude
     and frequency 2 m, so its drift amplitude today is  m * dv_frozen / (1 + z_osc)^3. (N8's Delta is the
@@ -24,16 +29,24 @@ QF2 The clock bound (N5, drift today, 2 sigma, Yb+ against Cs) allows, for a fie
     The power of (1 + z_osc) doubles; that is the whole difference.
 QF3 The quasar bound (5.3e-6, z 2 to 4.2) is satisfied wherever QF2 is, by a margin of about 80 or more.
 QF4 The energy of the field at onset, as a fraction of the matter density (constant afterwards, the field then
-    dilutes as matter): x = xi^2 dv_rec / (3 C) in the matter era. With Planck's bound x <= 3 percent (imported:
-    Fung et al. Sec. 6, "x <~ (2.2 - 3.0) percent at 95 percent" for axions of this kind; text level) this needs
-    C >= xi^2 dv_rec / 0.09: 0.11 for xi = 1, 1.0 for xi = 3 (dv_rec = 1 percent).
+    dilutes as matter): x = xi^2 dv_rec / (3 C) in the matter era. With the bound x <= 3 percent (imported:
+    Fung et al. Sec. 6, "x <~ (2.2 - 3.0) percent at 95 percent C.L. for m_a ~ 1e-30 - 1e-29 eV", from their refs
+    [91, 92] on ultralight axions, NOT an axi-Higgs result: they write that it "could be relaxed in the axi-Higgs
+    model"; the windows here run to 1e-28 eV, beyond the stated mass range; V185 F5) this needs
+    C >= xi^2 dv_rec / 0.09: 0.11 for xi = 1, 0.25 for xi = 1.5, 1.0 for xi = 3 (dv_rec = 1 percent).
 QF5 The window. For dv_rec = 1 percent, the masses allowed lie between m_lo(xi), where QF2 saturates, and
     m_hi(xi) = xi H(z_rec), where the onset reaches recombination. Computed below by `window`.
 Not computed (stated as limits of this module): oscillation during recombination (m > xi H_rec: the CMB then
-sees the average, at most half the envelope); the exact onset (a factor of order one in the amplitude); the
-phase today (the bound is on the envelope, so it is conservative, N7's remark); the equivalence-principle and
-fifth-force bounds of a field with this coupling (the background is a dark-matter-like oscillation of tiny
-amplitude today); big bang nucleosynthesis (dv_BBN = dv_rec when the field is frozen): see SIRA M180.
+sees the average, at most half the envelope; the upper edge is soft: at the xi = 1 edge the exact field has
+phi^2(z_rec) = 0.88 phi_ini^2, SIRA V185 F1); the phase today (the bound is on the envelope: conservative for
+"does a window exist", but a trend bound b excludes only the phases with |sin 2 theta| > b/A, so closing the
+window by a trend measurement needs b of order 0.08 A, V185 F7); the equivalence-principle and fifth-force
+bounds of a field with this coupling: NOT computed, and an order-of-magnitude estimate by the independent
+reviewer (V185 F4: universal charge 0.083, N2's bound, quasi-static, unverified Poisson factor 2) puts the
+needed coupling about 3 to 6 times above N2's bound, uncertain by a factor of a few. So this module shows that
+the window passes the clock and quasar bounds and the energy condition; it does NOT show that the field passes
+every test (SIRA M187 is the node for the missing one). Big bang nucleosynthesis (dv_BBN = dv_rec when the
+field is frozen): see SIRA M180.
 
 Prior art: all of QF1 to QF4 is the axi-Higgs analysis of Fung et al. (2021) and Luu (2022) restated in this
 repository's N5 bounds; what is the repository's own is the general statement of QF2 (the exponent), that
@@ -171,20 +184,41 @@ def qf4_energy_needs_coupling_of_order_one():
     return abs(min_coupling(1e-2, 1.0) - 0.111) < 0.002 and abs(min_coupling(1e-2, 3.0) - 1.0) < 0.001
 
 
+XI_FREE = 1.5      # the onset factor of the free field in the matter era (QF6)
+
+
+def qf6_free_field_has_xi_three_halves():
+    """Matter era, phi'' + (2/t) phi' + m^2 phi = 0 with phi -> phi_ini as t -> 0 has the exact solution
+    phi = phi_ini sin(m t) / (m t). Check that it solves the equation and that its envelope phi_ini / (m t), with
+    H = 2/(3t), equals the switch envelope phi_ini H / (m / xi) for xi = 3/2 only."""
+    m, h = 1.0, 1e-4
+    f = lambda t: math.sin(m * t) / (m * t)
+    for t in (3.0, 10.0, 40.0):
+        d1 = (f(t + h) - f(t - h)) / (2 * h)
+        d2 = (f(t + h) - 2 * f(t) + f(t - h)) / h ** 2
+        if abs(d2 + 2.0 / t * d1 + m * m * f(t)) > 1e-5:
+            return False
+    t = 50.0
+    envelope = 1.0 / (m * t)
+    hubble = 2.0 / (3.0 * t)
+    switch = lambda xi: hubble * xi / m
+    return abs(switch(1.5) - envelope) < 1e-12 and abs(switch(1.0) / envelope - 2.0 / 3.0) < 1e-12 and abs(switch(3.0) / envelope - 2.0) < 1e-12
+
+
 def qf5_window_exists_for_small_xi():
     """A window exists for xi up to about 7 (top shift 0.070/xi), none for xi = 8."""
     return window(1.0) is not None and window(3.0) is not None and window(8.0) is None
 
 
 ALL = [qf2_exponent_is_the_difference, qf3_quasars_pass, qf4_energy_needs_coupling_of_order_one,
-       qf5_window_exists_for_small_xi]
+       qf5_window_exists_for_small_xi, qf6_free_field_has_xi_three_halves]
 
 
 if __name__ == "__main__":
     print("drift bound N5 = %.2e per year, quasar bound = %.2e" % (drift_bound(), quasar_bound()))
     print("H_rec = %.2e eV" % m_ev(hubble_per_year(cn.Z_REC)))
     print("xi | m_lo (eV) | m_hi (eV) | hi/lo | top shift at m_hi | z_osc(lo) | drift at lo / N5 bound | C_min | phi/M_Pl(C_min)")
-    for xi in (1.0, 2.0, 3.0, 5.0, 7.0):
+    for xi in (1.0, XI_FREE, 2.0, 3.0, 5.0, 7.0):
         w = window(xi)
         if w is None:
             print("%.0f | none" % xi)

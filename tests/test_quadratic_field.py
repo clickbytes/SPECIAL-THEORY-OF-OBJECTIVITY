@@ -58,3 +58,23 @@ def test_failure_a_linear_coupling_closes_the_window():
 def test_energy_condition_is_independent_of_mass():
     assert qf.energy_fraction(1e-2, 1.0, 0.37) == pytest.approx(0.009, rel=0.02)   # Fung et al.: dv 1 percent, x about 1 percent
     assert qf.phi_ini_over_mpl(1e-2, 1.0) == pytest.approx(0.141, rel=0.01)
+
+
+def test_free_field_has_onset_factor_three_halves():
+    assert qf.qf6_free_field_has_xi_three_halves()
+
+
+def test_window_of_the_free_field_xi_one_and_a_half():
+    # V185 F1: independent root-finder gives 9.265e-30 and 5.077e-29 eV; top shift 0.046; C_min 0.25
+    lo, hi = qf.window(qf.XI_FREE)
+    assert lo == pytest.approx(9.27e-30, rel=0.02)
+    assert hi == pytest.approx(5.08e-29, rel=0.02)
+    assert qf.max_shift_at_upper_edge(qf.XI_FREE) == pytest.approx(0.0461, rel=0.02)
+    assert qf.min_coupling(1e-2, qf.XI_FREE) == pytest.approx(0.25, rel=0.01)
+
+
+def test_failure_xi_is_not_free_a_sudden_switch_with_xi_one_overstates_the_window():
+    # at xi = 1 the low edge 4.0e-30 eV is below the free field's 9.3e-30: it would need 2.25 times the drift
+    lo1 = qf.window(1.0)[0]
+    lo15 = qf.window(qf.XI_FREE)[0]
+    assert lo15 / lo1 > 2.0
