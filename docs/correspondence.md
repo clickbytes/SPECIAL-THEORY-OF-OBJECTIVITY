@@ -93,7 +93,7 @@ The static metric is ds² = N²(−c²dt² + h): a rate field N times an optical
 | a light ray, and the causal order | h | N, and a universal scale share f of the potential | E8, E8c |
 | light bending, Shapiro delay | the curvature of h, 2(1 + γ)GM/(bc²), with γ = 1 − 2f | f except through γ; Cassini gives f ≤ 1.25 × 10⁻⁵ | E8, E8b |
 | the photon sphere | a geodesic circle of h at 3M | the innermost stable orbit (6M), which needs N | E8d |
-| an orbiting or falling body | N and h; its rest-mass term is N² | — | E8d |
+| an orbiting or falling body | N and h: its effective potential is N²(1 + L²/r²); the rest-mass part, N² alone, is what light lacks | — | E8d |
 | the redshift across cosmic time | the ratio of the scale of matter at observation and at emission | expansion and growing masses separately | E11 |
 | what gravitates | ∫(ε + 3P)N dV = Mc² (Tolman) | — | E10 |
 | what keeps time, the trace | ∫(ε − 3P)N dV = Mc² − 6∫PN dV | radiation, which is traceless; it is not without energy or mass in a closed box | E10, E6c |
