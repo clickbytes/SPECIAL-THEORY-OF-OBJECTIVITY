@@ -20,6 +20,8 @@ Author: Paweł Potępa (clickbytes).
 
 > A statement about the world is **objective** exactly when it stays the same under every admissible change of description at once.
 
+Earlier statements of this idea for one change at a time: Klein (1872, and his 1910 proposal to call relativity "Invariantentheorie"), Minkowski (1908, the "postulate of the absolute world"), Weyl (1918; *Symmetry*, 1952) and Nozick (2001). They are listed with their reading levels in [`CONTRIBUTORS.md`](CONTRIBUTORS.md), section 2; most are recalled, not yet read.
+
 Einstein's relativity is this principle for one change of description, the change of coordinates. The proposal is that five changes belong together:
 
 | # | Change of description | What stays the same |

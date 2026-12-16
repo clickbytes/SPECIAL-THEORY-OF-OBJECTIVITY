@@ -1,71 +1,87 @@
 # Potential contributors to the Special Theory of Objectivity
 
-People whose work the theory rests on, repeats, or should be compared with. Ranked within each section by how much of the theory's content they already hold. A name here is credit, not endorsement: none of these people has seen or approved this proposal.
+People whose work the theory rests on, repeats, or should be compared with. Ranked within each section by how much of the theory's content they already hold; rows added later are appended at the end of their section. A name here is credit, not endorsement: none of these people has seen or approved this proposal.
 
-Marks follow [`docs/bridges.md`](docs/bridges.md): **[cited]** the repository already cites and uses the work, with the reading level recorded there; **[abstract]** an abstract or summary was read on the date given; **[memory]** recalled, not read: a pointer to what must be read, never a support.
+Marks follow [`docs/bridges.md`](docs/bridges.md): **[cited]** the repository already cites and uses the work, with the reading level recorded there; **[abstract]** an abstract or summary was read on the date given; **[memory]** recalled, not read: a pointer to what must be read, never a support. The year is the year of the work used here (for a preprint published later: arXiv year, then journal year). A year marked † is recalled, not checked.
 
-Compiled 2026-12-08 from every author the repository cites (`docs/`, `proofs/`), from `docs/bridges.md`, time-matters (`directions/d1-duration/literature-common-time/screen.md`, `directions/d3-time-and-matter/`) and a comparison with HRCM.
+Compiled 2026-12-08 from every author the repository cites (`docs/`, `proofs/`), from `docs/bridges.md`, time-matters (`directions/d1-duration/literature-common-time/screen.md`, `directions/d3-time-and-matter/`) and a comparison with HRCM. **Updated 2026-12-16:** a year column; the works cited since in rows E8 to E11, E9b, E10, the reader table and N6 (section 1, rows 28 to 36); historical statements of the principle (section 2, rows 25 to 29); a consistency check against `docs/`, `proofs/` and `CREDITS.md` (section 5).
 
 ## 1. Already in the theory
 
-| # | Who | What they hold | Where it enters here | Change |
-|--:|---|---|---|:-:|
-| 1 | **Robert H. Dicke** (1962) | Physics is unchanged under a change of units, and Mach's principle read through it. The founding result of time-matters (D3-001, D3-002) is this change of units. | E2; row 2 of the five changes; time-matters D3 | 2 |
-| 2 | **Nemanja Kaloper, Antonio Padilla** (2014), with Stefanyszyn and Zahariade (2016) | Vacuum energy sequestering: Λ = κ⟨T⟩/4, closed universe, the ΔΛ fork. | C1, C2, C5, G1–G3, H5–H10; decision O5 | 5 |
-| 3 | **Thibault Damour, John Donoghue** (2010) | Dilaton couplings and composition-dependent charges; the mapping behind the observable O6. | N1–N5 | 2, 5 |
-| 4 | **Pedro P. Avelino** (2014) | Self-consistent closed histories under sequestering; the sign rule for w < 1/3. | H2, H3, H7, H9, C3 | 5 |
-| 5 | **Lucas Lombriser** (2019) | The size of the sequestered Λ, 0.41 with factor ¼. | C4 | 5 |
-| 6 | **Jean-Philippe Uzan** (2011) | A varying constant implies a light field and a violation of free-fall universality. | S2, S3 (known mechanism) | 2 |
-| 7 | **Domenico Giulini** (2007), after **Erich Kretschmann** (1917) | Absolute structure (Definition 7); the objection that any theory can be made invariant. | F1–F3; bridges §2(b) | 1 |
-| 8 | **Magdalena Zych, Fabio Costa, Igor Pikovski, Časlav Brukner** (2011) | A clock's proper time as a quantum observable; the two-path visibility. | row 3; time-matters D3-015 | 3 |
-| 9 | **Michael Duff; Lev Okun; Gabriele Veneziano** (2002) | Variation of dimensional constants has no operational meaning. | row 2, B2 | 2 |
-| 10 | **David Rideout, Rafael Sorkin** (2000) | Causal sets; a discrete form of general covariance. | row 4, B5 | 4 |
-| 11 | **Victor Flambaum** and co-authors (Fadeev, Berengut 2021) | Sensitivity of the ²²⁹Th nuclear clock to varying constants. | N6; the test of O6 | 2, 5 |
-| 12 | **Max von Laue** | Virial condition on the trace for stable bodies. | E6 | — |
-| 13 | **Curtis Callan, Kurt Symanzik** | RG equation; dimensional transmutation. | row 5, B6 [textbook] | 5 |
-| 14 | **Alexander Friedmann** (1922, 1924), with **Georges Lemaître** (1927), **Howard P. Robertson** and **Arthur G. Walker** (FLRW) [textbook; the original papers not read] | The equations of a homogeneous universe whose scale changes in time. Every cosmological statement here is computed in them: the units map E1 is worked through on the Friedmann equation, T5 checks them against T4's identity, B3 puts a field on a Friedmann background, L16 extends them to a varying ratio of scales, and the self-consistent histories H1–H10 are Friedmann histories under sequestering. | T5, E1, B3, L16, H1–H10; plan II3 (FLRW with ε ≠ 0) | 2, 5 |
-| 15 | **Valerio Faraoni, Sebastien Nadeau** (2007) | The form of Dicke's change of units used here ("units of time, length, mass … are allowed to scale"), sections 1 and 3.1 read. | E2; correspondence | 2 |
-| 16 | **Matvei Bronstein** (1933); **Abraham Zelmanov** (1967); **Lev Okun** (1991; the hypercube with k, 2002) | The cube of theories spanned by c, G and ħ, its corners and edges as limits. | theory space L1, L2 | 1, 2 |
-| 17 | **Mordehai Milgrom** | a₀ proposed as a further constant beside c, G, ħ (2024 proposal cited). | theory space, the cube's extension | 2 |
-| 18 | **Pierre Touboul** et al., MICROSCOPE (2022) | η(Ti, Pt) = (−1.5 ± 2.3 ± 1.5) × 10⁻¹⁵, the free-fall bound. | N2 | 2 |
-| 19 | **Lange** et al. (2021); **Zhang** et al. (2024) | Atomic and ²²⁹Th clock comparisons: the bounds on a coupling to the potential and on drifts. | N1–N6 | 2 |
-| 20 | **Wim Ubachs** et al. (2016); **Luke Hart, Jens Chluba** (2018); **Vivian Poulin, Pasquale Serpico, Julien Lesgourgues** (2016) | Bounds on varying ratios from quasar H₂, from the CMB with BAO, and on energy injection after recombination. | bridges §3 table; N-series in `proofs/core_numbers.py` | 2 |
-| 21 | **Thibault Damour, Kenneth Nordtvedt** (1993) | Attraction of scalar–tensor theories towards general relativity; its exponent p = 3/4 is tested and fails. | O6 (the attractor case) | 2 |
-| 22 | **Guido D'Amico, Nemanja Kaloper, Antonio Padilla, David Stefanyszyn, Alexander Westphal, George Zahariade** (2017) | Sequestering needs compact spatial sections; settles review item R11. | H5, H6; R11 | 5 |
-| 23 | **Caputo, Gazit, Hammer, Kopp, Paz, Perez, Springmann** (2025); **Beeks** et al. (2024) | The ²²⁹Th nuclear clock's enhancement for α (HTML body read) and its measured value. | N6; the test of O6 | 2 |
-| 24 | **Peter Asenbaum** et al. (2020) | ⁸⁵Rb against ⁸⁷Rb free fall in an atom interferometer (abstract). | theory space, `proofs/theory_space.py` | 2, 3 |
-| 25 | **Ognyan Oreshkov, Fabio Costa, Časlav Brukner** (2012) | Indefinite causal order; the quantum switch. | theory space; plan (row 4) | 4 |
-| 26 | **Planck Collaboration** (2018, paper VI) | Ω_K = 0.0007 ± 0.0019, the curvature bound. | H8 | 5 |
-| 27 | **Edgar Buckingham** (π theorem, 1914); **Jürgen Moser** (1965, volume forms); **Paul Dirac** (constrained systems; the bound electron); **Richard Feynman, Hans Hellmann**; **Jacob Bekenstein, Stephen Hawking** [textbook] | Tools the proofs use: three invariants from six constants; the volume element as absolute structure; reparametrisation as a constraint; mass from the β-function; black-hole entropy. | B2; F1–F3; row 3, E6d; A1; E5 | 1–5 |
+| # | Who | Year | What they hold | Where it enters here | Change |
+|--:|---|:-:|---|---|:-:|
+| 1 | **Robert H. Dicke** | 1962 | Physics is unchanged under a change of units, and Mach's principle read through it. The founding result of time-matters (D3-001, D3-002) is this change of units. | E2; row 2 of the five changes; time-matters D3 | 2 |
+| 2 | **Nemanja Kaloper, Antonio Padilla**, with Stefanyszyn and Zahariade | 2014; 2016 | Vacuum energy sequestering: Λ = κ⟨T⟩/4, closed universe, the ΔΛ fork. | C1, C2, C5, G1–G3, H5–H10; decision O5 | 5 |
+| 3 | **Thibault Damour, John Donoghue** | 2010 | Dilaton couplings and composition-dependent charges; the mapping behind the observable O6. Eqs. 12, 18, 26, 27 and section 3.3 read in the PDF on 2026-12-16 (SIRA S128): a pure trace coupling (d_mi = d_g) leaves v/Λ_QCD unchanged at linear order, which raises the open question on L15. | N1–N5; L15 (open question) | 2, 5 |
+| 4 | **Pedro P. Avelino** | 2014 | Self-consistent closed histories under sequestering; the sign rule for w < 1/3. | H2, H3, H7, H9, C3 | 5 |
+| 5 | **Lucas Lombriser** | 2019 | The size of the sequestered Λ, 0.41 with factor ¼. | C4 | 5 |
+| 6 | **Jean-Philippe Uzan** | 2011 | A varying constant implies a light field and a violation of free-fall universality. | S2, S3 (known mechanism) | 2 |
+| 7 | **Domenico Giulini**, after **Erich Kretschmann** | 2007; 1917 | Absolute structure (Definition 7); the objection that any theory can be made invariant. | F1–F3; bridges §2(b) | 1 |
+| 8 | **Magdalena Zych, Fabio Costa, Igor Pikovski, Časlav Brukner** | 2011 | A clock's proper time as a quantum observable; the two-path visibility. | row 3; time-matters D3-015 | 3 |
+| 9 | **Michael Duff; Lev Okun; Gabriele Veneziano** | 2002 | Variation of dimensional constants has no operational meaning. | row 2, B2 | 2 |
+| 10 | **David Rideout, Rafael Sorkin** | 2000 | Causal sets; a discrete form of general covariance. | row 4, B5 | 4 |
+| 11 | **Victor Flambaum** and co-authors (**Pavel Fadeev, Julian Berengut**) | 2020; 2021 | Sensitivity of the ²²⁹Th nuclear clock to varying constants: K_α = −0.82 × 10⁴ (arXiv:2007.00408, 2020) and K_q = −1.19 × 10⁴ (arXiv:2112.13195, 2021, read). | N6; the test of O6 | 2, 5 |
+| 12 | **Max von Laue** | 1911† | Virial condition on the trace for stable bodies. | E6 | — |
+| 13 | **Curtis Callan, Kurt Symanzik** | 1970† | RG equation; dimensional transmutation. | row 5, B6 [textbook] | 5 |
+| 14 | **Alexander Friedmann**, with **Georges Lemaître**, **Howard P. Robertson** and **Arthur G. Walker** (FLRW) [textbook; the original papers not read] | 1922, 1924; 1927; 1935–1936† | The equations of a homogeneous universe whose scale changes in time. Every cosmological statement here is computed in them: the units map E1 is worked through on the Friedmann equation, T5 checks them against T4's identity, B3 puts a field on a Friedmann background, L16 extends them to a varying ratio of scales, and the self-consistent histories H1–H10 are Friedmann histories under sequestering. | T5, E1, B3, L16, H1–H10; plan II3 (FLRW with ε ≠ 0) | 2, 5 |
+| 15 | **Valerio Faraoni, Sebastien Nadeau** | 2007 | The form of Dicke's change of units used here ("units of time, length, mass … are allowed to scale"), sections 1 and 3.1 read. | E2; correspondence | 2 |
+| 16 | **Matvei Bronstein**; **Abraham Zelmanov**; **Lev Okun** | 1933; 1967; 1991, 2002 | The cube of theories spanned by c, G and ħ, its corners and edges as limits (Okun 2002: the hypercube with k). | theory space L1, L2 | 1, 2 |
+| 17 | **Mordehai Milgrom** | 2024 | a₀ proposed as a further constant beside c, G, ħ (2024 proposal cited). | theory space, the cube's extension | 2 |
+| 18 | **Pierre Touboul** et al., MICROSCOPE | 2022 | η(Ti, Pt) = (−1.5 ± 2.3 ± 1.5) × 10⁻¹⁵, the free-fall bound. | N2 | 2 |
+| 19 | **Lange** et al.; **Zhang** et al. | 2021; 2024 | Atomic and ²²⁹Th clock comparisons: the bounds on a coupling to the potential and on drifts. | N1–N6 | 2 |
+| 20 | **Wim Ubachs** et al.; **Luke Hart, Jens Chluba**; **Vivian Poulin, Pasquale Serpico, Julien Lesgourgues** | 2016; 2018; 2016 | Bounds on varying ratios from quasar H₂, from the CMB with BAO, and on energy injection after recombination. | bridges §3 table; N-series in `proofs/core_numbers.py` | 2 |
+| 21 | **Thibault Damour, Kenneth Nordtvedt** | 1993 | Attraction of scalar–tensor theories towards general relativity; its exponent p = 3/4 is tested and fails. | O6 (the attractor case) | 2 |
+| 22 | **Guido D'Amico, Nemanja Kaloper, Antonio Padilla, David Stefanyszyn, Alexander Westphal, George Zahariade** | 2017 | Sequestering needs compact spatial sections; settles review item R11. | H5, H6; R11 | 5 |
+| 23 | **Caputo, Gazit, Hammer, Kopp, Paz, Perez, Springmann**; **Beeks** et al. | 2024, 2025; 2024, 2025 | The ²²⁹Th nuclear clock's enhancement for α (Caputo et al., arXiv:2407.17526, Phys. Rev. C 112, L031302 (2025), HTML body read) and its measured value (Beeks et al., arXiv:2407.17300, Nat. Commun. 16, 9147 (2025): K = 5900(2300)). | N6; the test of O6 | 2 |
+| 24 | **Peter Asenbaum** et al. | 2020 | ⁸⁵Rb against ⁸⁷Rb free fall in an atom interferometer (abstract). | theory space, `proofs/theory_space.py` | 2, 3 |
+| 25 | **Ognyan Oreshkov, Fabio Costa, Časlav Brukner** | 2012 | Indefinite causal order; the quantum switch. | theory space; plan (row 4) | 4 |
+| 26 | **Planck Collaboration** (paper VI) | 2018 | Ω_K = 0.0007 ± 0.0019, the curvature bound. | H8 | 5 |
+| 27 | **Edgar Buckingham** (π theorem); **Jürgen Moser** (volume forms); **Paul Dirac** (constrained systems; the bound electron); **Richard Feynman, Hans Hellmann**; **Jacob Bekenstein, Stephen Hawking** [textbook] | 1914; 1965; — | Tools the proofs use: three invariants from six constants; the volume element as absolute structure; reparametrisation as a constraint; mass from the β-function; black-hole entropy. | B2; F1–F3; row 3, E6d; A1; E5 | 1–5 |
+| 28 | **Richard C. Tolman** | 1930 | The Tolman mass ∫(ε + 3P)N dV = Mc² of a static body: what gravitates is ε + 3P (checked for SLy stars to 3 × 10⁻⁶, SIRA T98). | E10 | 1, 2 |
+| 29 | **Oskar Klein** | 1949 | In a cold star the chemical potential per particle times the clock rate is constant (μ√g₀₀ = const), so the clock rate is the inverse of the energy per particle [abstract]. | E9b | 2, 3 |
+| 30 | **Gary Gibbons, Marcus Werner** | 2008 | Optical geometry of static spacetimes: light reads h alone (arXiv:0807.0854, by search). | E8c; the reader table | 1 |
+| 31 | **Ulrik Uggerhøj, Rune Mikkelsen, Jan Faye** | 2016 | The centre of the Earth is about 2.5 years younger than the surface (Eq. 12: 2.49 years) and the Sun's centre about 39,000 years younger (Eq. 15); the same GR formula the matter route reproduces (read in the PDF, SIRA R74). | E9, the reader table | 2, 3 |
+| 32 | **Jocelyn Read, Benjamin Lackey, Benjamin Owen, John Friedman** | 2009 | Piecewise polytropes of nuclear equations of state; the SLy tables used for the neutron star of the reader table (Tables II and III read in the PDF, SIRA T98). | E10; the reader table | 2 |
+| 33 | **Simon Joyce** et al. | 2018 | Gravitational redshift of Sirius B, 80.65 ± 0.77 km/s, with its dynamical mass (read in the PDF, SIRA W99). | the reader table | 2 |
+| 34 | **Jørgen Christensen-Dalsgaard** et al. (Model S) | 1996 | The standard solar model whose (P, ε) table gives the Sun's interior clock ratio (Science 272, 1286; the table read as data, SIRA S97). | the reader table | 2 |
+| 35 | **Adam Dziewoński, Don L. Anderson** (PREM) | 1981† | The Earth model whose density profile gives the Earth's interior clock ratio. | the reader table | 2 |
+| 36 | **Ooi** et al. | 2025 | The first repeat of the ²²⁹Th/⁸⁷Sr comparison in the same laboratory: a standard error of 280 Hz on the mean frequency over four months (arXiv:2507.01180, read; SIRA B108, B109). | N6 (follow-up) | 2 |
+| 37 | **DESI Collaboration** (DR2) | 2025 | BAO distances; Ω_K and w₀, w_a with the dark energy free (arXiv:2503.14738, Tables 5 and 6 read). | decision O5; H8 | 5 |
+| 38 | **Nemanja Kaloper**; **Kaloper, Alexander Westphal**; **Justin Khoury, Muntz, Padilla**; **Liu, Padilla** | 2018; 2023; 2026; 2023 | Discharge of the cosmological constant by membranes, and its later forms (arXiv:1806.03308, 2309.07223, 2608.12460; Liu and Padilla abstract only). | `docs/discharge-plan.md`; decision O5 | 5 |
 
 ## 2. Missing, and should be read
 
-| # | Who | Why they belong | Bears on | Change |
-|--:|---|---|---|:-:|
-| 1 | **Hermann Weyl** (1918; *Symmetry*, 1952) [memory] | The principle itself: objectivity as invariance under the group of automorphisms. Also the author of local rescalings g → Ω²g (row 2). Einstein's 1918 objection (the "second clock effect": clock rates would depend on their history) is the historical form of the question this theory asks. | the README's opening definition; row 2; D3-003 fails through the Weyl tensor | 1, 2 |
-| 2 | **Robert Nozick**, *Invariances: The Structure of the Objective World* (2001) [memory] | A book-length defence of the same definition: the objective is what is invariant under admissible transformations. | the principle | all |
-| 3 | **Felix Klein**, Erlangen programme (1872) [memory] | A geometry is the study of the invariants of a group. The common shape of the five rows (bridges §2(a)) is this idea. | bridges §2(a) | all |
-| 4 | **James L. Anderson** (1967) [memory] | Origin of the distinction between absolute and dynamical objects that Giulini refines. | F1–F3 | 1 |
-| 5 | **Christof Wetterich** (2013, *A Universe without expansion*; with **Mikhail Shaposhnikov**, 2009, Higgs mass from asymptotic safety) [memory] | 2013: expansion traded for growing masses, which is time-matters D3-006. 2009: the prediction λ(M_Pl) ≈ 0 behind SEED E14 and DESSERT. | row 2; D1–D4; DESSERT | 2, 5 |
-| 6 | **Degrassi, Di Vita, Elias-Miró, Espinosa, Giudice, Isidori, Strumia** (2012); **Buttazzo et al.** (2013) [memory] | Near-criticality of the Higgs quartic at the Planck scale, the numbers DESSERT's meter is built on. | D1–D4 | 5 |
-| 7 | **William Bardeen** (1995) [memory] | Classical scale invariance as a solution of the hierarchy problem: no fixed scale except one. | O1, O2; F3 | 5 |
-| 8 | **Kenneth Wilson** [memory] | The renormalisation group as a change of description; flow as the invariant. | row 5 | 5 |
-| 9 | **Don Page, William Wootters** (1983) [memory] | Time as correlation inside a stationary state: a clock is a relation between subsystems. | row 3; time-matters D1-053 | 3 |
-| 10 | **Carlo Rovelli** (relational QM 1996; thermal time with Connes 1994) [memory] | No privileged observer; time from the state. | rows 3, 4 | 3, 4 |
-| 11 | **Julian Barbour** [memory] | Time as an abstraction from change of configuration; Machian dynamics with no fixed scale (shape dynamics). | rows 2, 4; O1 | 2, 4 |
-| 12 | **Ernst Mach** (1883) [memory] | Time abstracted from change; inertia from relations to matter. The source of Dicke and Brans–Dicke. | O2 ("duration is accumulated scale breaking") | 2, 3 |
-| 13 | **Carl Brans** with Dicke (1961) [memory] | Scalar–tensor gravity; the comparison model for a scale field that matter carries. | S2, S3 | 2 |
-| 14 | **Leonard Schiff; Kenneth Nordtvedt; Mark Haugan** (1979) [memory in this repo; screened in time-matters] | Non-universal coupling of an energy breaks free fall and makes the red shift clock-dependent. | O6; S2, S3 | 2 |
-| 15 | **Daniel Greenberger** [memory] | Proper time conjugate to mass. | P1–P3 (time as accumulated scale breaking) | 3 |
-| 16 | **Lajos Diósi, Roger Penrose** [memory] | Decoherence growing as the square of the mass, close to time-matters D1-115. | an observable beside O6 | 3 |
-| 17 | **Michael Hobson, Anthony Lasenby** (2020), arXiv:2009.06407 [abstract, 2026-12-08] | Weyl gauge theories need not predict the second clock effect: the 1918 objection revisited. | row 2; the Weyl item above | 2 |
-| 18 | **Gottfried Wilhelm Leibniz** [memory] | Time as the order of succession, not a container. | row 4, B5 | 4 |
-| 19 | **Harvey Brown**; **Marco Giovanelli**, "But one must not legalize the mentioned sin" (PhilSci 10922) [abstract, 2026-12-08] | Einstein's own unease (Autobiographical Notes, 1949) that rods and clocks enter relativity as given objects rather than as solutions of the equations of matter. The historical statement of the debt that time carried by matter tries to pay. | rows 2 and 3; P1–P3 | 2, 3 |
-| 20 | **Wolfhart Zimmermann** (1985), **Reinhard Oehme**; **Jisuke Kubo, Myriam Mondragón, George Zoupanos** [abstract, 2026-12-08: the review arXiv:1411.7155] | Reduction of couplings: relations between couplings that hold at every scale, as solutions of the renormalisation-group equations; used to predict the top and Higgs masses before they were measured, and shown to be scheme independent. A relation invariant under the flow is an objective statement under change 5; one that holds at one scale only is a boundary condition or a coincidence. | row 5, B6, B7; SEED's `docs/seed-function.md` §4 already uses it | 5 |
-| 21 | **Charles Lineweaver, Vihan Patel**, "All objects and some questions", Am. J. Phys. 91, 819 (2023) [abstract, 2026-12-08] | The mass–size plot of all objects, bounded by the Compton and Schwarzschild lines that meet at the Planck point; they name the gap between the top quark and the Planck mass on the Compton line. The picture in which the theory's objective coordinates are m/M_Pl and r/l_Pl. | F1–F3; DESSERT; time-matters | 1, 2, 5 |
-| 22 | **Valery Nesvizhevsky** et al., Nature 415, 297 (2002) [abstract, 2026-12-08] | Quantum states of neutrons in the Earth's gravitational field: the G + ħ corner of the cube of theories observed. | the edges of the translation; time-will-tell | 3 |
-| 23 | **Michael Friedman**, *Foundations of Space-Time Theories* (1983) [memory; listed for reading in `docs/plan.md`] | With Anderson, the standard account of absolute and dynamical objects; the test of whether F1–F3 add anything to it. | F1–F3 | 1 |
-| 24 | **Časlav Brukner**, "Quantum causality", Nature Physics (2014), and the experimental reviews arXiv:2009.00515, arXiv:2405.00767 [memory; listed for reading in `docs/plan.md`] | The state of indefinite causal order before row 4 cites it. | row 4 | 4 |
+| # | Who | Year | Why they belong | Bears on | Change |
+|--:|---|:-:|---|---|:-:|
+| 1 | **Hermann Weyl** [memory] | 1918; 1952 | The principle itself: objectivity as invariance under the group of automorphisms (*Symmetry*, 1952). Also the author of local rescalings g → Ω²g (row 2). Einstein's 1918 objection (the "second clock effect": clock rates would depend on their history) is the historical form of the question this theory asks. | the README's opening definition; row 2; D3-003 fails through the Weyl tensor | 1, 2 |
+| 2 | **Robert Nozick**, *Invariances: The Structure of the Objective World* [memory] | 2001 | A book-length defence of the same definition: the objective is what is invariant under admissible transformations. | the principle | all |
+| 3 | **Felix Klein** | 1872; 1910 | Erlangen programme (1872) [memory]: a geometry is the study of the invariants of a group. In 1910 he proposed to call relativity "Invariantentheorie", the theory of invariants relative to a group [abstract, 2026-12-16: the editorial notes of the Collected Papers of Albert Einstein, vol. 12, to Einstein's correspondence with Eberhard Zschimmer, 1921]. The common shape of the five rows (bridges §2(a)) is this idea, and the README's definition is its general form. | bridges §2(a); the README's opening definition | all |
+| 4 | **James L. Anderson** [memory] | 1967 | Origin of the distinction between absolute and dynamical objects that Giulini refines. | F1–F3 | 1 |
+| 5 | **Christof Wetterich**; with **Mikhail Shaposhnikov** [memory; Shaposhnikov and Wetterich 2009 is listed with its arXiv number in `CREDITS.md`] | 2013; 2009 | 2013 (*A Universe without expansion*): expansion traded for growing masses, which is time-matters D3-006. 2009: the prediction λ(M_Pl) ≈ 0 behind SEED E14 and DESSERT. | row 2; D1–D4; DESSERT | 2, 5 |
+| 6 | **Degrassi, Di Vita, Elias-Miró, Espinosa, Giudice, Isidori, Strumia**; **Buttazzo et al.** [memory] | 2012; 2013 | Near-criticality of the Higgs quartic at the Planck scale, the numbers DESSERT's meter is built on. | D1–D4 | 5 |
+| 7 | **William Bardeen** [memory] | 1995 | Classical scale invariance as a solution of the hierarchy problem: no fixed scale except one. | O1, O2; F3 | 5 |
+| 8 | **Kenneth Wilson** [memory] | 1971–1974† | The renormalisation group as a change of description; flow as the invariant. | row 5 | 5 |
+| 9 | **Don Page, William Wootters** [memory] | 1983 | Time as correlation inside a stationary state: a clock is a relation between subsystems. | row 3; time-matters D1-053 | 3 |
+| 10 | **Carlo Rovelli** (relational QM; thermal time with Connes) [memory] | 1996; 1994 | No privileged observer; time from the state. | rows 3, 4 | 3, 4 |
+| 11 | **Julian Barbour** [memory] | 1982–2014† | Time as an abstraction from change of configuration; Machian dynamics with no fixed scale (shape dynamics). | rows 2, 4; O1 | 2, 4 |
+| 12 | **Ernst Mach** [memory] | 1883 | Time abstracted from change; inertia from relations to matter. The source of Dicke and Brans–Dicke. | O2 ("duration is accumulated scale breaking") | 2, 3 |
+| 13 | **Carl Brans** with Dicke [memory] | 1961 | Scalar–tensor gravity; the comparison model for a scale field that matter carries. | S2, S3; E8 | 2 |
+| 14 | **Leonard Schiff; Kenneth Nordtvedt; Mark Haugan** [memory in this repo; screened in time-matters] | 1960†; 1968†; 1979 | Non-universal coupling of an energy breaks free fall and makes the red shift clock-dependent. | O6; S2, S3 | 2 |
+| 15 | **Daniel Greenberger** [memory] | 1970† | Proper time conjugate to mass. | P1–P3 (time as accumulated scale breaking) | 3 |
+| 16 | **Lajos Diósi, Roger Penrose** [memory] | 1987†; 1996† | Decoherence growing as the square of the mass, close to time-matters D1-115. | an observable beside O6 | 3 |
+| 17 | **Michael Hobson, Anthony Lasenby**, arXiv:2009.06407 [abstract, 2026-12-08] | 2020 | Weyl gauge theories need not predict the second clock effect: the 1918 objection revisited. | row 2; the Weyl item above | 2 |
+| 18 | **Gottfried Wilhelm Leibniz** [memory] | 1715–1716 | Time as the order of succession, not a container (correspondence with Clarke). | row 4, B5 | 4 |
+| 19 | **Harvey Brown**; **Marco Giovanelli**, "But one must not legalize the mentioned sin" (PhilSci 10922) [abstract, 2026-12-08] | 2005†; 2014† | Einstein's own unease (Autobiographical Notes, 1949) that rods and clocks enter relativity as given objects rather than as solutions of the equations of matter. The historical statement of the debt that time carried by matter tries to pay. | rows 2 and 3; P1–P3 | 2, 3 |
+| 20 | **Wolfhart Zimmermann**, **Reinhard Oehme**; **Jisuke Kubo, Myriam Mondragón, George Zoupanos** [abstract, 2026-12-08: the review arXiv:1411.7155] | 1985; 2014 | Reduction of couplings: relations between couplings that hold at every scale, as solutions of the renormalisation-group equations; used to predict the top and Higgs masses before they were measured, and shown to be scheme independent. A relation invariant under the flow is an objective statement under change 5; one that holds at one scale only is a boundary condition or a coincidence. | row 5, B6, B7; SEED's `docs/seed-function.md` §4 already uses it | 5 |
+| 21 | **Charles Lineweaver, Vihan Patel**, "All objects and some questions", Am. J. Phys. 91, 819 [abstract, 2026-12-08] | 2023 | The mass–size plot of all objects, bounded by the Compton and Schwarzschild lines that meet at the Planck point; they name the gap between the top quark and the Planck mass on the Compton line. The picture in which the theory's objective coordinates are m/M_Pl and r/l_Pl. | F1–F3; DESSERT; time-matters | 1, 2, 5 |
+| 22 | **Valery Nesvizhevsky** et al., Nature 415, 297 [abstract, 2026-12-08] | 2002 | Quantum states of neutrons in the Earth's gravitational field: the G + ħ corner of the cube of theories observed. | the edges of the translation; time-will-tell | 3 |
+| 23 | **Michael Friedman**, *Foundations of Space-Time Theories* [memory; listed for reading in `docs/plan.md`] | 1983 | With Anderson, the standard account of absolute and dynamical objects; the test of whether F1–F3 add anything to it. | F1–F3 | 1 |
+| 24 | **Časlav Brukner**, "Quantum causality", Nature Physics, and the experimental reviews arXiv:2009.00515, arXiv:2405.00767 [memory; listed for reading in `docs/plan.md`] | 2014; 2020; 2024 | The state of indefinite causal order before row 4 cites it. | row 4 | 4 |
+| 25 | **Hermann Minkowski**, "Raum und Zeit" [memory] | 1908 | Found the name "relativity postulate" weak and preferred "postulate of the absolute world": what the phenomena give is the four-dimensional world, the same under every change of frame. The closest early statement of the opening definition for change 1. (The repository already uses his metric; the lecture itself is not cited.) | the README's opening definition; row 1 | 1 |
+| 26 | **Henri Poincaré**, "La mesure du temps" [memory] | 1898 | The measure of duration and of simultaneity is a convention, chosen for convenience: duration belongs to the description, not to the world. | row 3; O2 | 3 |
+| 27 | **Kurt Gödel** [memory] | 1949 | Rotating solutions of Einstein's equations have no objective lapse of time (written for Einstein's seventieth birthday). The same question as O2, with the opposite conclusion: that time is not objective at all, rather than carried by matter. | O2; row 3 | 3 |
+| 28 | **Arthur S. Eddington** [memory] | 1920; 1923 | Relativity of scale and of length standards (*Space, Time and Gravitation*, 1920; *The Mathematical Theory of Relativity*, 1923, with his reading of Weyl): only ratios to the standards carried by matter are measured. | row 2; E7 | 2 |
+| 29 | **Pascual Jordan** [memory] | 1937–1955† | A varying gravitational coupling carried by a scalar field; the Jordan frame that the repository names in `docs/review.md` and `docs/bridges.md`, the frame in which matter carries the scale. | row 2; S2, S3; E7 | 2 |
 
 ## 3. A note on naming
 
@@ -73,6 +89,16 @@ If the residents of the desert (DESSERT, `D1–D4`) get a name, the historical c
 
 ## 4. What to do with this list
 
-- Each name in section 2 marked [memory] needs a reading at a recorded level before it supports anything, by the repository's rule.
-- Weyl, Nozick and Klein bear on the principle itself, not on one proposition. If they hold the principle as stated, the README's claim "what is proposed is how the pieces fit together" stands, but the opening definition should cite them.
-- Living authors in section 1 (Kaloper, Padilla, Avelino, Lombriser, Damour, Donoghue, Uzan, Giulini, Flambaum) are the natural first reviewers, especially of H5, which contradicts a sentence of Kaloper and Padilla 2014.
+- Each name in section 2 marked [memory] needs a reading at a recorded level before it supports anything, by the repository's rule. Each year marked † needs the same check.
+- Weyl, Nozick, Klein and Minkowski bear on the principle itself, not on one proposition. If they hold the principle as stated, the README's claim "what is proposed is how the pieces fit together" stands, and the opening definition cites them (done 2026-12-16 as a pointer to this section, at the reading levels given here).
+- Living authors in section 1 (Kaloper, Padilla, Avelino, Lombriser, Damour, Donoghue, Uzan, Giulini, Flambaum) are the natural first reviewers, especially of H5, which contradicts a sentence of Kaloper and Padilla 2014, and of the open question on L15 (Damour, Donoghue).
+
+## 5. Consistency check (2026-12-16)
+
+Checked against the citations in `docs/`, `proofs/`, `README.md` and `CREDITS.md`:
+
+- **Fixed here.** Row 11 gave "Fadeev, Berengut 2021"; the theory uses two papers, 2020 (K_α, arXiv:2007.00408) and 2021 (K_q, arXiv:2112.13195). Row 23 gave "Beeks et al. (2024)"; the paper the theory cites is arXiv:2407.17300 (2024), published in Nat. Commun. 16, 9147 (2025), with K = 5900(2300). Both now carry both years.
+- **Added here.** Works the theory rows cite but this list did not hold: Tolman 1930, Klein 1949, Gibbons and Werner 2008, Uggerhøj et al. 2016, Read et al. 2009, Joyce et al. 2018, Christensen-Dalsgaard et al. 1996, PREM 1981, Ooi et al. 2025, DESI DR2 2025, and the discharge papers of `CREDITS.md` (section 1, rows 28 to 38).
+- **Not consistent yet.** `CREDITS.md` lists Froggatt and Nielsen (1995) and Shaposhnikov and Wetterich (2009) among the works "this project builds on", while this list holds Wetterich only at [memory] and Froggatt and Nielsen not at all. Either they are read and moved to section 1, or `CREDITS.md` should say they are not yet read.
+- **Reading levels kept as the theory states them:** Klein 1949 [abstract]; Gibbons and Werner 2008 by search; the rest of rows 28 to 37 read in the PDF or used as data in SIRA (the SIRA notes named in each row). PREM's year is recalled (†).
+- Years marked † were not checked in this pass.
