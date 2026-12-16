@@ -37,6 +37,7 @@ E8  What light sees: null rays depend on the optical geometry h of ds^2 = N^2(-c
     scale share f of the potential gives gamma = 1 - 2f (2026-12-16). E8b: Cassini bounds f.
 E8c What space keeps when time is given to matter: the optical geometry, which fixes the causal order and is curved
     by matter, R(h) = 32 pi (1 - f) G rho / c^2.
+E8d Strong gravity: the photon sphere at 3M is a geodesic circle of the optical geometry; the ISCO at 6M needs N.
 E9  Inside matter the clock ratio follows from P and eps; across vacuum only geometry reads it (Middle Ground N-03, N-04).
 E10 E6 with gravity: a self-gravitating clock reads M c^2 - 6 integral P N dV; what gravitates is eps + 3P (Tolman).
 E11 Flat FRW is conformally flat: light sees no expansion; 1 + z is the ratio of the scale of matter (Wetterich 2013).
@@ -521,10 +522,41 @@ def e8c_what_space_keeps():
     return True
 
 
+def e8d_light_in_strong_gravity():
+    """E8d. What light sees in strong gravity (2026-12-16; known physics: the optical geometry). Outside a static star
+    of any compactness, ds^2 = -(1 - 2M/r) dt^2 + dr^2/(1 - 2M/r) + r^2 dOmega^2 (G = c = 1), so N^2 = 1 - 2M/r and
+    h = dr^2/(1 - 2M/r)^2 + r^2 dOmega^2/(1 - 2M/r). (a) Circles of h have circumference radius r/sqrt(1 - 2M/r),
+    smallest at r = 3M, where the circle is a geodesic of h: the photon sphere is a property of h alone, the same
+    condition as the extremum of the null effective potential (1 - 2M/r)/r^2. (b) The optical distance to the
+    horizon diverges logarithmically. (c) A massive body feels V = (1 - 2M/r)(1 + L^2/r^2): its rest-mass term is N^2
+    itself, and its innermost stable orbit is at 6M, which h alone does not give. Light reads h; matter reads N and h."""
+    r, M, L = sp.symbols("r M L", positive=True)
+    A = 1 - 2 * M / r
+    rho = r / sp.sqrt(A)
+    crit = sp.solve(sp.Eq(sp.diff(rho, r), 0), r)
+    assert crit == [3 * M] and sp.simplify(sp.diff(rho, r, 2).subs(r, 3 * M)) > 0        # (a) minimum at 3M
+    phi = sp.symbols("phi")
+    # equatorial optical metric diag(1/A^2, r^2/A): Gamma^r_phiphi = -(1/2) h^rr d_r h_phiphi vanishes at 3M
+    g_rr, g_pp = 1 / A ** 2, r ** 2 / A
+    Gam = -sp.Rational(1, 2) * (1 / g_rr) * sp.diff(g_pp, r)
+    assert sp.simplify(Gam.subs(r, 3 * M)) == 0
+    Vnull = A / r ** 2
+    assert sp.solve(sp.Eq(sp.diff(Vnull, r), 0), r) == [3 * M]                            # the same circle
+    d = sp.symbols("delta", positive=True)
+    dist = sp.integrate(1 / (1 - 2 * M / r), (r, 2 * M + d, 4 * M))                        # (b)
+    assert sp.limit(dist, d, 0) == sp.oo
+    assert sp.limit(dist / sp.log(1 / d), d, 0) == 2 * M
+    V = A * (1 + L ** 2 / r ** 2)                                                           # (c)
+    sol = sp.solve([sp.diff(V, r), sp.diff(V, r, 2)], [r, L], dict=True)
+    assert any(sp.simplify(x[r] - 6 * M) == 0 for x in sol)
+    assert sp.simplify(sp.limit(V / L ** 2, L, sp.oo) - Vnull) == 0                        # light: the rest-mass term drops
+    return True
+
+
 
 ALL = [e6d_dirac_hydrogen_reads_its_energy, e6c_isolation_is_the_condition, e6b_quantum_bound_clock_hydrogen, e7_gr_is_the_frozen_sector, e5c_lifetime_is_entropy_squared, e5b_any_emission_law, e6_bound_clock_reads_total_mass, e1c_units_any_metric, e5_black_hole_lifetime_in_ticks, e1b_units_general, e1_units_map_solutions, e2_universal_mass_is_a_metric, e3_proper_time_is_phase,
        e4_gr_lambda_is_local_sequestering, e8_light_sees_the_optical_geometry, e8b_cassini_bounds_the_scale_share,
-       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity, e11_redshift_is_a_ratio_of_matter_scales, e8c_what_space_keeps]
+       e9_matter_reads_the_rate_inside_matter, e10_bound_clock_with_gravity, e11_redshift_is_a_ratio_of_matter_scales, e8c_what_space_keeps, e8d_light_in_strong_gravity]
 
 if __name__ == "__main__":
     for f in ALL:
