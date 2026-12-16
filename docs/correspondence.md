@@ -59,7 +59,7 @@ These are the places where one might expect the correspondence to break. Some tu
 | **The Planck regime** (ρ ≳ ρ_Pl) | Both the metric description and the unit M_Pl lose their meaning. O4 (λ = β_λ = 0 at M_Pl) is a postulate about this boundary, not a description of it. | **postulate** (O4), otherwise open |
 | **Conformal matter** (radiation, massless fields, a theory at a fixed point) | T = 0 classically, so there is no duration carried by this matter (P3). GR agrees: null curves have no proper time. With interactions the anomaly restores T ∝ β (A3). | **proved** (classical, one loop) |
 | **Quantum states of fields** | P1 is proved for classical point matter only. Whether ⟨T⟩ in a quantum state counts ticks is not shown. For an energy eigenstate of a closed system, the stationarity argument of E6 applied to expectation values gives ⟨∫T^ij⟩ = 0 and so ⟨∫(−T)⟩ = E. This is the basis of the trace-anomaly decomposition of the proton mass, which connects to A1 and A2 (imported, not proved here; normalisation of momentum eigenstates needs care). The equivalence of frames that E2 relies on may also fail at the quantum level (Faraoni and Nadeau 2007). | **open** |
-| **Bound clocks** (atoms, nuclei) | For a stationary, closed system the stresses integrate to zero (von Laue 1911), so ∫(−T)d³x = Mc² with M the total mass, binding energy included (E6). By P1 the clock's accumulated scale breaking is Mτ: a bound clock reads its whole mass, not the sum of its parts' rest masses. | **proved** classically for stationary systems (E6; the theorem is known), and for non-relativistic hydrogen in any energy eigenstate (E6b, the quantum virial theorem). Relativistically too: the Dirac electron's ticks equal its energy to all orders in Zα (E6d). The condition is isolation: light in a periodic box is stationary but reads no mass (E6c, consistent with P3). Relativistic quantum bound states and non-stationary systems: **open** |
+| **Bound clocks** (atoms, nuclei) | For a stationary, closed system the stresses integrate to zero (von Laue 1911), so ∫(−T)d³x = Mc² with M the total mass, binding energy included (E6). By P1 the clock's accumulated scale breaking is Mτ: a bound clock reads its whole mass, not the sum of its parts' rest masses. | **proved** classically for stationary systems (E6; the theorem is known), and for non-relativistic hydrogen in any energy eigenstate (E6b, the quantum virial theorem). Relativistically too: the Dirac electron's ticks equal its energy to all orders in Zα (E6d). The condition is isolation: light in a periodic box is stationary but reads no mass (E6c, consistent with P3). Self-gravity is a second condition: a star reads Mc² − 6∫PN dV (E10). Relativistic quantum bound states and non-stationary systems: **open** |
 | **Infinite universes** | The 4-volume average is not defined. The global form excludes them (matter scales vanish, D'Amico et al. 2017); the local form allows them, with ΔΛ free. | **proved** as a dichotomy (C5); which holds is **open** |
 | **Horizons** | The causal class is the same in both theories; nothing in the five changes alters it. The Hawking lifetime corresponds to a pure number: a hole lives 3840π (M₀/m_Pl)⁴ of its own Compton ticks (E5), about 8 × 10¹⁵⁵ for a solar mass. Its radiation is massless and carries no duration (O2). The interior singularity is the edge of the row above. | **proved** given the imported evaporation law; the (M₀/m_Pl)⁴ scaling holds for any constant emission coefficient (E5b), only the prefactor depends on the species. With the imported Bekenstein–Hawking entropy, the lifetime in ticks is S²/(64π²g), i.e. 240 S²/π for E5's law (E5c). The entropy needs no translation (a pure number); its microscopic origin is **open**; the interior is **open** |
 
@@ -79,3 +79,23 @@ Every row of section 1 is consistent with every other, by these checks:
 - C6 and change 4: cutting a history into cells is a labelling of the history. C6 shows that the 4-volume average, and so Λ in the global form, does not depend on it. Other averaging rules do, so change 4 selects this rule.
 
 A contradiction between rows would be a defect of the theory; none is known. The review of the repository as a whole is [review.md](review.md).
+
+## 6. What each reader sees (2026-12-16)
+
+The static metric is ds² = N²(−c²dt² + h): a rate field N times an optical geometry h. Each reader sees one part and misses another. The misses are stated counterexamples or bounds. The same table, with SIRA's numerical results, is in SIRA `research/notes/A94-readers.md`.
+
+| Reader | Reads | Does not see | Row |
+|---|---|---|---|
+| a clock at rest | N | h | E9 |
+| the ordered readings of P and ε inside matter | ln N(b)/N(a) = ∫(−dP)/(ε + P), with no G or radius | the vacuum part of a path (P = 0) | E9 |
+| local P/ε at one place | w | the clock ratio to infinity (Middle Ground N-03) | E9 |
+| the energy per particle μ in a cold star | N up to a constant: μN is constant | hot or mixed matter | E9b |
+| a light ray, and the causal order | h | N, and a universal scale share f of the potential | E8, E8c |
+| light bending, Shapiro delay | the curvature of h, 2(1 + γ)GM/(bc²), with γ = 1 − 2f | f except through γ; Cassini gives f ≤ 1.25 × 10⁻⁵ | E8, E8b |
+| the photon sphere | a geodesic circle of h at 3M | the innermost stable orbit (6M), which needs N | E8d |
+| an orbiting or falling body | N and h; its rest-mass term is N² | — | E8d |
+| the redshift across cosmic time | the ratio of the scale of matter at observation and at emission | expansion and growing masses separately | E11 |
+| what gravitates | ∫(ε + 3P)N dV = Mc² (Tolman) | — | E10 |
+| what keeps time, the trace | ∫(ε − 3P)N dV = Mc² − 6∫PN dV | radiation, which is traceless; it is not without energy or mass in a closed box | E10, E6c |
+
+In the static case the middle ground between relativity and objectivity is this split. Time, N, can be carried by matter: inside matter the ordered tensor fixes it. Space keeps h, which fixes the causal order without any clock, which matter curves, and which light measures.

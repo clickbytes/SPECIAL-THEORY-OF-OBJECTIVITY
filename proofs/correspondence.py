@@ -305,7 +305,9 @@ def e6_bound_clock_reads_total_mass():
     integrate to zero: with d_k T^ik = 0 (static conservation) one has T^ij = d_k (T^ik x^j), a total
     divergence, whose integral vanishes for compact support. Hence integral(-T) d^3x = integral T^00 d^3x
     = M c^2 with M the total mass, binding energy included, and by P1 the system's accumulated scale
-    breaking is M tau: a bound clock reads its whole mass, not the sum of its parts' rest masses."""
+    breaking is M tau: a bound clock reads its whole mass, not the sum of its parts' rest masses. The step d_k T^ik = 0
+    is flat-space conservation, without self-gravity; for a self-gravitating body the force density is the virial term
+    and the clock reads M c^2 - 6 integral P N dV (E10)."""
     x = sp.symbols("x1:4")
     Tm = [[sp.Function("T%d%d" % (min(i, k), max(i, k)))(*x) for k in range(3)] for i in range(3)]
     for i in range(3):

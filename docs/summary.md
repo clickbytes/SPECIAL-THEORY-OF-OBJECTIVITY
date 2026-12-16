@@ -23,7 +23,7 @@ Time is accumulated scale breaking, for any motion of point matter (P1):
 
 $$\int (-T)\,\mathrm{d}^4x \;=\; \sum_i m_i\,\tau_i \;=\; \hbar\,\Phi_{\text{Compton}}$$
 
-A stationary, isolated bound system reads its whole mass, binding included (E6; E6b, E6d for hydrogen):
+A stationary, isolated bound system reads its whole mass, binding included, when its own gravity is negligible (E6; E6b, E6d for hydrogen). With self-gravity it reads Mc² − 6∫PN dV, short of its mass by about 2|W| (E10):
 
 $$\int (-T)\,\mathrm{d}^3x \;=\; M c^2$$
 
