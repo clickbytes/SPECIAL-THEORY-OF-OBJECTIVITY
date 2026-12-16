@@ -296,6 +296,27 @@ def regression(dirs):
     return out
 
 
+def summary(rows):
+    """Markdown tables from the rows written by the run: chi2, delta chi2 against flat CPL and flat LCDM (same sample,
+    same CMB block, Lambda_res = 0), best-fit Omega_K (10^3), sign, and whether it sits at the Omega_K = 0 boundary."""
+    out = []
+    for block in ("B", "A"):
+        out.append("CMB block %s (%s)" % (block, CMB_BLOCKS[block]["name"]))
+        out.append("| sample | model | Lres | chi2 | d vs CPL flat | d vs LCDM flat | 10^3 Omega_K | sign | at boundary |")
+        out.append("|---|---|---|---|---|---|---|---|---|")
+        for smp in ("pp", "des", "union3"):
+            R = [r for r in rows if r["sample"] == smp and r["block"] == block]
+            ref = {k: next(r["chi2"] for r in R if r["shape"] == k and r["curv"] == "flat" and r["eps"] == 0) for k in ("lcdm", "cpl")}
+            for r in R:
+                ok = r["par"]["ok"]
+                sign = "flat" if r["curv"] == "flat" else ("open" if ok > 5e-6 else "closed" if ok < -5e-6 else "0")
+                edge = "-" if r["curv"] == "flat" else ("yes" if abs(ok) < 5e-5 else "no")
+                out.append("| %s | %s | %s | %.2f | %+.2f | %+.2f | %.2f | %s | %s |" % (
+                    smp, r["label"], "0" if not r["eps"] else "-0.42%", r["chi2"], r["chi2"] - ref["cpl"], r["chi2"] - ref["lcdm"],
+                    1e3 * ok, sign, edge))
+    return "\n".join(out)
+
+
 if __name__ == "__main__":
     import multiprocessing as mp
     dirs = {"pp": sys.argv[1], "des": sys.argv[2], "union3": sys.argv[3]}
@@ -307,3 +328,4 @@ if __name__ == "__main__":
     allrows = [r for part in res for r in part]
     json.dump(allrows, open(outfile, "w"), indent=1)
     print("written", outfile, len(allrows), "rows")
+    print(summary(allrows))
