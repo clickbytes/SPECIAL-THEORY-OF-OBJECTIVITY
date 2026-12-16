@@ -196,6 +196,10 @@ Read with the notion of absolute structure (a field that is not dynamical, or wh
 - **H5 against Kaloper and Padilla 2014**: our exact result contradicts one sentence of theirs (existence for k ≤ 0). No prior statement of H5 was found. Their group later requires compact spatial sections (D'Amico et al. 2017). H5 and H6 do not depend on the topology, so they say more: a compact space with k ≤ 0, a flat torus for instance, is not enough for ordinary fluids (review.md, R11).
 - **The singular ends**: the residual Λ is objective only as a bound (H11). In one model the cutoff is physics: an effective bounce acts as a cutoff at 4ρ_c (H12). Whether the world bounces, and how a repeating bounce fits a finite 4-volume, is not shown.
 - **Which form of O5**: global or local. Laid out for the author in [decision-o5.md](decision-o5.md); not decided.
+- **The reach of E8 to E11** (added 2026-12-16). They are statements about static metrics, the weak field, the Schwarzschild exterior and flat FRW.
+  - f is the share of a universal, composition-independent scale variation that acts as a conformal factor. A screened or scale-dependent slip, as in modified-gravity models, is not covered; on cluster scales it is degenerate with non-thermal pressure (SIRA S84).
+  - The Cassini number is used at the level of a search summary, and a published critique of its error budget would weaken E8b about fivefold.
+  - E8c's curvature is first order. E9b assumes one species at zero temperature.
 - **The hierarchy v/M_Pl**: an input everywhere; new heavy fields make it worse (naturalness).
 - **Dynamics of general relativity, the limiting speed, three dimensions**: none of the sibling projects derives them.
 - **An arrow of time from the irreversibility of renormalisation-group flow**: the a-theorem orders theories by scale, not states by time; as stated it inherits its asymmetry from the expansion.
