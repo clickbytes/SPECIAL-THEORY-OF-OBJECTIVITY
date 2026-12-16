@@ -99,3 +99,15 @@ The static metric is ds² = N²(−c²dt² + h): a rate field N times an optical
 | what keeps time, the trace | ∫(ε − 3P)N dV = Mc² − 6∫PN dV | radiation, which is traceless; it is not without energy or mass in a closed box | E10, E6c |
 
 In the static case the middle ground between relativity and objectivity is this split. Time, N, can be carried by matter: inside matter the ordered tensor fixes it. Space keeps h, which fixes the causal order without any clock, which matter curves, and which light measures.
+
+One dimensionless number compares the two readers on the same body. It is the interior part of the clock ratio, read from matter, divided by the exterior part, read by light or orbits: ln(N_surface/N_centre) / ln(N_∞/N_surface). Being a ratio of two clock ratios, it does not depend on units or description.
+
+| Body | Interior/exterior | Note |
+|---|---|---|
+| uniform Newtonian sphere | 0.5 | |
+| Earth (PREM) | 0.79 | |
+| 1.4 M☉ SLy neutron star | 1.11 | |
+| Sirius B | 1.76 | against its measured redshift |
+| Sun (Model S) | 4.02 | |
+
+It measures how far the mass is concentrated toward the centre. SIRA computes it in `research/notes/A94-readers.md`.
