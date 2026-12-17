@@ -91,3 +91,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ## 2026-12-18 continuation: laboratory data acquired and reanalysed
 
 [Summary and reproducibility instructions](material-time/hour-data-audit/readout.md): Xe-124 RDDS summary-table reproduction (one upstream decay length, not two velocities independently measured), Th-229 solid-state clock figure-source data (actual download, frequency fits reproduced and lifetime sensitivity retained), and CERN LHCb D0 educational ROOT sample (actual download, checksum, schema and fixed selection diagnostic). All three outputs reproduced identically in one environment. The LHCb file has 91,583 candidate entries despite metadata 53,948; only four populated branches. No new empirical universality claim; full collider boost/selection gate remains closed.
+
+### R09/R10 geometry and prospective design — 2026-12-18
+
+[Follow-up readout](material-time/hour-data-audit/followup.md): ALICE educational V0 corpus (287 event directories, 346 records; repeated records and absent primary vertices) allows reconstruction proxies but not an unbiased transport exponent. Synthetic independent two-speed Xe-124 RDDS design establishes the calibration/counting gate. Molecular Sr2 clock and quantum proper-time literature are prospective bridges, not detected anomalies. No accepted claim promoted.
