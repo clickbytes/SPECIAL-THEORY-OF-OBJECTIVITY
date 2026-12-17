@@ -47,7 +47,7 @@ From 2025 Ru paper sections III–IV, lambda_isomer = 0.00824(26)/us and lambda_
 
 - [GSI 2019](https://arxiv.org/abs/1907.06920), abstract: modulation amplitude 0.019 ± 0.015 versus original 0.23 ± 0.04; roughly 9000 measured decays. A follow-up result differs from the original by 4.9 combined standard deviations. The modulation observable is distinct from the mean hazard. Same apparatus lineage prevents treating all runs as independent laboratories.
 - [Friedman et al. 2019](https://doi.org/10.1107/S1600577519000857), abstract: a slit and nuclear lighthouse effect affect the rotor spectral shift; their first-order correction leaves zero within the errors. This is a concrete instrument confound. Other rotor interpretations remain disputed; compare raw lines and full forward models.
-- [CERN 2012 update](https://home.cern/opera-experiment-reports-anomaly-flight-time-neutrinos-cern-gran-sasso/): four experiments found flight times consistent with light speed after the earlier timing defect. Propagation speed and internal decay rates are different observables.
+- [CERN 2012 update](https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/): four experiments found flight times consistent with light speed after the earlier timing defect. Propagation speed and internal decay rates are different observables.
 
 ## Data access and next step
 
