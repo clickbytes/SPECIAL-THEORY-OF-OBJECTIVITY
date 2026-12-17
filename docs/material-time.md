@@ -75,3 +75,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ### Follow-up: kaon literature tension and NA62 thesis
 
 [Source screen and scale analysis](material-time/kaon-anomaly-screen.md), [deterministic code](material-time/kaon_acceptance.py), [JSON](material-time/kaon-acceptance.json). An exploratory 2024 thesis fit using CERN NA62 data returned a candidate lifetime lower than stopped kaons in one selected window; it is not a completed collaboration lifetime measurement. The fit-window instability and a small hypothetical residual efficiency slope motivate a specific acceptance-validation agenda. This is now a priority data procurement lead alongside LHCb.
+
+### Additional particle data and local-agent work packet
+
+[Particle-scale data and archival DELPHI path](material-time/particle-scale-data.md) screens tau, neutral kaon, hyperon and neutron lifetime comparisons. It identifies recorded LEP1/LEP2 DST datasets and an official reproducible software environment, and specifies T01–T05 local work before any boost-inference claim. No binary data have been acquired.
