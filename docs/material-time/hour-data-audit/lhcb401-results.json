@@ -1,0 +1,1634 @@
+{
+  "doi": "10.7483/OPENDATA.LHCb.E7EJ.JUWR",
+  "metadata": "https://opendata.cern.ch/api/records/lhcb-401",
+  "file_url": "https://opendata.cern.ch/record/lhcb-401/files/MasterclassData.root",
+  "bytes": 1289541,
+  "sha256": "8694a2ed518472b02994629154de3077fdff4aef1065691fa13ae9f6b23b039b",
+  "adler32": "2ebf133a",
+  "uproot": "5.7.9",
+  "metadata_entry_count": 53948,
+  "cycles": {
+    "DecayTree;3": {
+      "entries": 91583,
+      "named_branches": 152,
+      "populated": {
+        "D0_MINIPCHI2": {
+          "entries": 91583,
+          "finite": 91583,
+          "baskets": 4,
+          "sha256": "39baaf5f683208b92148ae53a465a5c3d269bd4d7c60572d498a4348cbf1baaa",
+          "min": 1.3600340935226995e-05,
+          "max": 891711.0625
+        },
+        "D0_PT": {
+          "entries": 91583,
+          "finite": 91583,
+          "baskets": 4,
+          "sha256": "1bf727f157db1a955c3d144c2d57dcabb8d32c350249b349e9fd82250823f5b6",
+          "min": 755.2686157226562,
+          "max": 64509.94921875
+        },
+        "D0_MM": {
+          "entries": 91583,
+          "finite": 91583,
+          "baskets": 4,
+          "sha256": "bb73bebdf6f71aabb445aa2a78bf4719c3b04f0099e1dd1cb90207f43e3ddd8e",
+          "min": 1766.2095947265625,
+          "max": 2453.658447265625
+        },
+        "D0_TAU": {
+          "entries": 91583,
+          "finite": 91583,
+          "baskets": 4,
+          "sha256": "1d3d11257d691f4f4d9d61ad26ba7eea9895f403a409ba02620a3bda6c491440",
+          "min": -100.0,
+          "max": 0.5787994265556335
+        }
+      }
+    },
+    "DecayTree;2": {
+      "entries": 0,
+      "named_branches": 0,
+      "populated": {}
+    },
+    "DecayTree;1": {
+      "entries": 91583,
+      "named_branches": 152,
+      "populated": {
+        "D0_MINIPCHI2": {
+          "entries": 91583,
+          "finite": 91583,
+          "baskets": 4,
+          "sha256": "39baaf5f683208b92148ae53a465a5c3d269bd4d7c60572d498a4348cbf1baaa",
+          "min": 1.3600340935226995e-05,
+          "max": 891711.0625
+        },
+        "D0_PT": {
+          "entries": 91583,
+          "finite": 91583,
+          "baskets": 4,
+          "sha256": "1bf727f157db1a955c3d144c2d57dcabb8d32c350249b349e9fd82250823f5b6",
+          "min": 755.2686157226562,
+          "max": 64509.94921875
+        },
+        "D0_MM": {
+          "entries": 91583,
+          "finite": 91583,
+          "baskets": 4,
+          "sha256": "bb73bebdf6f71aabb445aa2a78bf4719c3b04f0099e1dd1cb90207f43e3ddd8e",
+          "min": 1766.2095947265625,
+          "max": 2453.658447265625
+        },
+        "D0_TAU": {
+          "entries": 91583,
+          "finite": 91583,
+          "baskets": 4,
+          "sha256": "1d3d11257d691f4f4d9d61ad26ba7eea9895f403a409ba02620a3bda6c491440",
+          "min": -100.0,
+          "max": 0.5787994265556335
+        }
+      }
+    }
+  },
+  "negative_times": 52,
+  "sentinel_minus100_ns": 49,
+  "analysis_entries": 91583,
+  "rows": [
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 17416,
+      "n_sideband": 1940,
+      "net": 15476,
+      "nominal_purity": 0.8886081763895268,
+      "mean_ps": 0.5866420777058965,
+      "valid": true,
+      "tau_ps": 0.3866615730154704,
+      "nominal_se_ps": 0.0036703415284626835,
+      "delta_ref_fraction": -0.05761254444194397
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 17416,
+      "n_sideband": 0,
+      "net": 17416,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.5561165001151402,
+      "valid": true,
+      "tau_ps": 0.3561232238728225,
+      "nominal_se_ps": 0.003118180206312654,
+      "delta_ref_fraction": -0.13204186236211912
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 11837,
+      "n_sideband": 536,
+      "net": 11301,
+      "nominal_purity": 0.9547182563149447,
+      "mean_ps": 0.7133550556921641,
+      "valid": true,
+      "tau_ps": 0.4134093384924274,
+      "nominal_se_ps": 0.004187917376023058,
+      "delta_ref_fraction": 0.007578207390756431
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 11837,
+      "n_sideband": 0,
+      "net": 11837,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7044280484880343,
+      "valid": true,
+      "tau_ps": 0.404470270637169,
+      "nominal_se_ps": 0.0039039756419088118,
+      "delta_ref_fraction": -0.014208455673485276
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 26284,
+      "n_sideband": 4066,
+      "net": 22218,
+      "nominal_purity": 0.8453051285953431,
+      "mean_ps": 0.5734052512695305,
+      "valid": true,
+      "tau_ps": 0.37341780345288855,
+      "nominal_se_ps": 0.0031750102611531623,
+      "delta_ref_fraction": -0.08989080318574572
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 26284,
+      "n_sideband": 0,
+      "net": 26284,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.5396118114148523,
+      "valid": true,
+      "tau_ps": 0.33961530346323093,
+      "nominal_se_ps": 0.0025100945499899664,
+      "delta_ref_fraction": -0.17227564352125047
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 17391,
+      "n_sideband": 1492,
+      "net": 15899,
+      "nominal_purity": 0.9142084986487263,
+      "mean_ps": 0.7044970372406947,
+      "valid": true,
+      "tau_ps": 0.40453934324531776,
+      "nominal_se_ps": 0.003716893951916146,
+      "delta_ref_fraction": -0.014040109077948393
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 17391,
+      "n_sideband": 0,
+      "net": 17391,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.691930972788276,
+      "valid": true,
+      "tau_ps": 0.39196011137155745,
+      "nominal_se_ps": 0.0032309991579366113,
+      "delta_ref_fraction": -0.04469872929184149
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 30766,
+      "n_sideband": 6026,
+      "net": 24740,
+      "nominal_purity": 0.8041344341155822,
+      "mean_ps": 0.5913254167230658,
+      "valid": true,
+      "tau_ps": 0.39134803671093593,
+      "nominal_se_ps": 0.003643244823992073,
+      "delta_ref_fraction": -0.04619050277617365
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 30766,
+      "n_sideband": 0,
+      "net": 30766,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.5680000420681401,
+      "valid": true,
+      "tau_ps": 0.3680104339014075,
+      "nominal_se_ps": 0.002628522518281245,
+      "delta_ref_fraction": -0.1030698661920364
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 20692,
+      "n_sideband": 2909,
+      "net": 17783,
+      "nominal_purity": 0.8594142663831432,
+      "mean_ps": 0.7273731900443138,
+      "valid": true,
+      "tau_ps": 0.42745205244546325,
+      "nominal_se_ps": 0.0043853592140768215,
+      "delta_ref_fraction": 0.04180368619415864
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 20692,
+      "n_sideband": 0,
+      "net": 20692,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7266709401797985,
+      "valid": true,
+      "tau_ps": 0.4267483856397628,
+      "nominal_se_ps": 0.003402098643671228,
+      "delta_ref_fraction": 0.04008868057461079
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 35058,
+      "n_sideband": 7904,
+      "net": 27154,
+      "nominal_purity": 0.7745450396485823,
+      "mean_ps": 0.6860967981710316,
+      "valid": true,
+      "tau_ps": 0.48634509953074423,
+      "nominal_se_ps": 0.005627912568931931,
+      "delta_ref_fraction": 0.18534023770593278
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 35058,
+      "n_sideband": 0,
+      "net": 35058,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6929622740760872,
+      "valid": true,
+      "tau_ps": 0.4932473512888159,
+      "nominal_se_ps": 0.0037653743856952667,
+      "delta_ref_fraction": 0.2021626889807846
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 24595,
+      "n_sideband": 4598,
+      "net": 19997,
+      "nominal_purity": 0.8130514332181338,
+      "mean_ps": 0.8443758645915294,
+      "valid": true,
+      "tau_ps": 0.5452239166170858,
+      "nominal_se_ps": 0.006992198901636157,
+      "delta_ref_fraction": 0.3288421072802481
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        20
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 24595,
+      "n_sideband": 0,
+      "net": 24595,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.884641811213206,
+      "valid": true,
+      "tau_ps": 0.5861910814339726,
+      "nominal_se_ps": 0.004948902971822533,
+      "delta_ref_fraction": 0.4286889627930115
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 14617,
+      "n_sideband": 1859,
+      "net": 12758,
+      "nominal_purity": 0.872819319969898,
+      "mean_ps": 0.5803961033837072,
+      "valid": true,
+      "tau_ps": 0.38041200198863573,
+      "nominal_se_ps": 0.004060823751424226,
+      "delta_ref_fraction": -0.07284425545055884
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 14617,
+      "n_sideband": 0,
+      "net": 14617,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.545786986542408,
+      "valid": true,
+      "tau_ps": 0.34579148137969873,
+      "nominal_se_ps": 0.003368352603384953,
+      "delta_ref_fraction": -0.1572228092135054
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 9674,
+      "n_sideband": 497,
+      "net": 9177,
+      "nominal_purity": 0.9486251808972503,
+      "mean_ps": 0.7120157908680728,
+      "valid": true,
+      "tau_ps": 0.41206810165207053,
+      "nominal_se_ps": 0.0046555492931084075,
+      "delta_ref_fraction": 0.004309289914868453
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 9674,
+      "n_sideband": 0,
+      "net": 9674,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7016318410894011,
+      "valid": true,
+      "tau_ps": 0.4016707785320041,
+      "nominal_se_ps": 0.004297451693231283,
+      "delta_ref_fraction": -0.021031492732137225
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 22315,
+      "n_sideband": 3910,
+      "net": 18405,
+      "nominal_purity": 0.8247815370826798,
+      "mean_ps": 0.5661683044284321,
+      "valid": true,
+      "tau_ps": 0.366178039655503,
+      "nominal_se_ps": 0.0035259029399187366,
+      "delta_ref_fraction": -0.1075358526553668
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 22315,
+      "n_sideband": 0,
+      "net": 22315,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.5286724454353263,
+      "valid": true,
+      "tau_ps": 0.32867462694722094,
+      "nominal_se_ps": 0.002699373569319881,
+      "delta_ref_fraction": -0.1989407093657789
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 14356,
+      "n_sideband": 1418,
+      "net": 12938,
+      "nominal_purity": 0.9012259682362775,
+      "mean_ps": 0.7027411209744915,
+      "valid": true,
+      "tau_ps": 0.4027813351342211,
+      "nominal_se_ps": 0.004174617476358153,
+      "delta_ref_fraction": -0.01832479860048475
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 14356,
+      "n_sideband": 0,
+      "net": 14356,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6880746277363949,
+      "valid": true,
+      "tau_ps": 0.38810049072736313,
+      "nominal_se_ps": 0.003553778896482139,
+      "delta_ref_fraction": -0.05410555513681903
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 26466,
+      "n_sideband": 5781,
+      "net": 20685,
+      "nominal_purity": 0.7815688052595783,
+      "mean_ps": 0.5857154747967547,
+      "valid": true,
+      "tau_ps": 0.3857343969770943,
+      "nominal_se_ps": 0.004113444156853672,
+      "delta_ref_fraction": -0.059872295936889364
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 26466,
+      "n_sideband": 0,
+      "net": 26466,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.5612330364425279,
+      "valid": true,
+      "tau_ps": 0.3612411749462187,
+      "nominal_se_ps": 0.002855204785140559,
+      "delta_ref_fraction": -0.11956818194925978
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 17403,
+      "n_sideband": 2782,
+      "net": 14621,
+      "nominal_purity": 0.8401425041659484,
+      "mean_ps": 0.7278940473729136,
+      "valid": true,
+      "tau_ps": 0.4279739743853709,
+      "nominal_se_ps": 0.005027133789932926,
+      "delta_ref_fraction": 0.0430757357674163
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 17403,
+      "n_sideband": 0,
+      "net": 17403,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.727721423784511,
+      "valid": true,
+      "tau_ps": 0.42780099666430565,
+      "nominal_se_ps": 0.003771684679399499,
+      "delta_ref_fraction": 0.0426541473660873
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 30423,
+      "n_sideband": 7569,
+      "net": 22854,
+      "nominal_purity": 0.7512079676560497,
+      "mean_ps": 0.6861948849521944,
+      "valid": true,
+      "tau_ps": 0.48644368348358347,
+      "nominal_se_ps": 0.006418825874509895,
+      "delta_ref_fraction": 0.18558051056198743
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 30423,
+      "n_sideband": 0,
+      "net": 30423,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6940015612009584,
+      "valid": true,
+      "tau_ps": 0.49429256579300823,
+      "nominal_se_ps": 0.004132095466619601,
+      "delta_ref_fraction": 0.2047101286692865
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 20994,
+      "n_sideband": 4390,
+      "net": 16604,
+      "nominal_purity": 0.7908926359912356,
+      "mean_ps": 0.8529296303848454,
+      "valid": true,
+      "tau_ps": 0.5539003116840789,
+      "nominal_se_ps": 0.008081169112723602,
+      "delta_ref_fraction": 0.349988573444014
+    },
+    {
+      "pt_GeV": [
+        2.5,
+        5
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 20994,
+      "n_sideband": 0,
+      "net": 20994,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.8970629788562637,
+      "valid": true,
+      "tau_ps": 0.598899703305452,
+      "nominal_se_ps": 0.005526779207261414,
+      "delta_ref_fraction": 0.45966293761991706
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 2637,
+      "n_sideband": 72,
+      "net": 2565,
+      "nominal_purity": 0.9726962457337884,
+      "mean_ps": 0.6149747710006465,
+      "valid": true,
+      "tau_ps": 0.41502030397416734,
+      "nominal_se_ps": 0.008375161982688364,
+      "delta_ref_fraction": 0.011504518581933576
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 2637,
+      "n_sideband": 0,
+      "net": 2637,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6085373709186404,
+      "valid": true,
+      "tau_ps": 0.40857531047429485,
+      "nominal_se_ps": 0.008061639504734886,
+      "delta_ref_fraction": -0.004203484098720844
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 2039,
+      "n_sideband": 32,
+      "net": 2007,
+      "nominal_purity": 0.9843060323688082,
+      "mean_ps": 0.7171194470131619,
+      "valid": true,
+      "tau_ps": 0.4171796038457478,
+      "nominal_se_ps": 0.00938730453904193,
+      "delta_ref_fraction": 0.016767252853394643
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 2039,
+      "n_sideband": 0,
+      "net": 2039,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7145295365859241,
+      "valid": true,
+      "tau_ps": 0.41458559888347485,
+      "nominal_se_ps": 0.009181615025710148,
+      "delta_ref_fraction": 0.010445037493236331
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 3738,
+      "n_sideband": 139,
+      "net": 3599,
+      "nominal_purity": 0.9628143392188336,
+      "mean_ps": 0.6073765717972113,
+      "valid": true,
+      "tau_ps": 0.407413261099367,
+      "nominal_se_ps": 0.007138604000323302,
+      "delta_ref_fraction": -0.007035678529449196
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 3738,
+      "n_sideband": 0,
+      "net": 3738,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6001934880167338,
+      "valid": true,
+      "tau_ps": 0.40022317843216343,
+      "nominal_se_ps": 0.00673073934620737,
+      "delta_ref_fraction": -0.0245596431095213
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 2857,
+      "n_sideband": 64,
+      "net": 2793,
+      "nominal_purity": 0.9775988799439972,
+      "mean_ps": 0.711075745890103,
+      "valid": true,
+      "tau_ps": 0.41112670814164465,
+      "nominal_se_ps": 0.008053154271645277,
+      "delta_ref_fraction": 0.002014887013513711
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 2857,
+      "n_sideband": 0,
+      "net": 2857,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7090147147436767,
+      "valid": true,
+      "tau_ps": 0.4090628206770927,
+      "nominal_se_ps": 0.007739047503738619,
+      "delta_ref_fraction": -0.003015304223512816
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 4044,
+      "n_sideband": 225,
+      "net": 3819,
+      "nominal_purity": 0.9443620178041543,
+      "mean_ps": 0.6181672987677269,
+      "valid": true,
+      "tau_ps": 0.41821704042061125,
+      "nominal_se_ps": 0.007194931298668345,
+      "delta_ref_fraction": 0.019295735853305462
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 4044,
+      "n_sideband": 0,
+      "net": 4044,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6073465956217307,
+      "valid": true,
+      "tau_ps": 0.4073832530969876,
+      "nominal_se_ps": 0.006623815474833686,
+      "delta_ref_fraction": -0.007108815264470936
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 3091,
+      "n_sideband": 116,
+      "net": 2975,
+      "nominal_purity": 0.9624716920090586,
+      "mean_ps": 0.7229974345370594,
+      "valid": true,
+      "tau_ps": 0.42306780387850984,
+      "nominal_se_ps": 0.008085316294201882,
+      "delta_ref_fraction": 0.031118215643455516
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 3091,
+      "n_sideband": 0,
+      "net": 3091,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7182579690356842,
+      "valid": true,
+      "tau_ps": 0.4183200021573134,
+      "nominal_se_ps": 0.007626292059827971,
+      "delta_ref_fraction": 0.019546678423868924
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 4349,
+      "n_sideband": 313,
+      "net": 4036,
+      "nominal_purity": 0.9280294320533456,
+      "mean_ps": 0.683803971983401,
+      "valid": true,
+      "tau_ps": 0.4840408766875137,
+      "nominal_se_ps": 0.01015959234581528,
+      "delta_ref_fraction": 0.17972429121987266
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 4349,
+      "n_sideband": 0,
+      "net": 4349,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6842973498499537,
+      "valid": true,
+      "tau_ps": 0.48453667076286083,
+      "nominal_se_ps": 0.008872284360057622,
+      "delta_ref_fraction": 0.18093266088925386
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 3376,
+      "n_sideband": 195,
+      "net": 3181,
+      "nominal_purity": 0.942239336492891,
+      "mean_ps": 0.8007786888954912,
+      "valid": true,
+      "tau_ps": 0.5011761981715523,
+      "nominal_se_ps": 0.011816438333746895,
+      "delta_ref_fraction": 0.2214872000281558
+    },
+    {
+      "pt_GeV": [
+        5,
+        10
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 3376,
+      "n_sideband": 0,
+      "net": 3376,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.8101803432768393,
+      "valid": true,
+      "tau_ps": 0.510653430514827,
+      "nominal_se_ps": 0.01049627259082603,
+      "delta_ref_fraction": 0.244585499670551
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 162,
+      "n_sideband": 9,
+      "net": 153,
+      "nominal_purity": 0.9444444444444444,
+      "mean_ps": 0.632477254839614,
+      "valid": true,
+      "tau_ps": 0.43255001430430745,
+      "nominal_se_ps": 0.053573096738170796,
+      "delta_ref_fraction": 0.05422864807289174
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 162,
+      "n_sideband": 0,
+      "net": 162,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6348366456941333,
+      "valid": true,
+      "tau_ps": 0.4349139288523891,
+      "nominal_se_ps": 0.049357535008463856,
+      "delta_ref_fraction": 0.05999007763194997
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 124,
+      "n_sideband": 7,
+      "net": 117,
+      "nominal_purity": 0.9435483870967742,
+      "mean_ps": 0.7538277044908231,
+      "valid": true,
+      "tau_ps": 0.4539776350205856,
+      "nominal_se_ps": 0.06564634942430614,
+      "delta_ref_fraction": 0.1064529247394237
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 5,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 124,
+      "n_sideband": 0,
+      "net": 124,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.756473017381429,
+      "valid": true,
+      "tau_ps": 0.45663224908700867,
+      "nominal_se_ps": 0.06047883206604246,
+      "delta_ref_fraction": 0.11292285909580468
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 231,
+      "n_sideband": 17,
+      "net": 214,
+      "nominal_purity": 0.9264069264069265,
+      "mean_ps": 0.6244950831914539,
+      "valid": true,
+      "tau_ps": 0.4245541199154609,
+      "nominal_se_ps": 0.04140372048453926,
+      "delta_ref_fraction": 0.03474072609178869
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 231,
+      "n_sideband": 0,
+      "net": 231,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6160518317407772,
+      "valid": true,
+      "tau_ps": 0.41609875028834764,
+      "nominal_se_ps": 0.03732061435126005,
+      "delta_ref_fraction": 0.014132952201675986
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 178,
+      "n_sideband": 10,
+      "net": 168,
+      "nominal_purity": 0.9438202247191011,
+      "mean_ps": 0.7303524622070005,
+      "valid": true,
+      "tau_ps": 0.4304375743806966,
+      "nominal_se_ps": 0.04891381904672081,
+      "delta_ref_fraction": 0.04908012278990137
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 20,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 178,
+      "n_sideband": 0,
+      "net": 178,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7287480446884116,
+      "valid": true,
+      "tau_ps": 0.4288297427088991,
+      "nominal_se_ps": 0.045122669460285855,
+      "delta_ref_fraction": 0.04516144944893763
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 256,
+      "n_sideband": 20,
+      "net": 236,
+      "nominal_purity": 0.921875,
+      "mean_ps": 0.6486665235755381,
+      "valid": true,
+      "tau_ps": 0.44877519956787554,
+      "nominal_se_ps": 0.04537391658206259,
+      "delta_ref_fraction": 0.0937733355297965
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 256,
+      "n_sideband": 0,
+      "net": 256,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.6460395276803865,
+      "valid": true,
+      "tau_ps": 0.44614155397985583,
+      "nominal_se_ps": 0.0397766879453891,
+      "delta_ref_fraction": 0.08735450640959264
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 198,
+      "n_sideband": 11,
+      "net": 187,
+      "nominal_purity": 0.9444444444444444,
+      "mean_ps": 0.756263123908613,
+      "valid": true,
+      "tau_ps": 0.4564216009813078,
+      "nominal_se_ps": 0.05352393632506296,
+      "delta_ref_fraction": 0.1124094588869311
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": 100,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 198,
+      "n_sideband": 0,
+      "net": 198,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7656756251982196,
+      "valid": true,
+      "tau_ps": 0.4658709147004925,
+      "nominal_se_ps": 0.04828505094865682,
+      "delta_ref_fraction": 0.13543971411282607
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 286,
+      "n_sideband": 22,
+      "net": 264,
+      "nominal_purity": 0.9230769230769231,
+      "mean_ps": 0.7126580527035526,
+      "valid": true,
+      "tau_ps": 0.5130732792212768,
+      "nominal_se_ps": 0.04688128640403924,
+      "delta_ref_fraction": 0.2504832542560975
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.2,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 286,
+      "n_sideband": 0,
+      "net": 286,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.7141703973610566,
+      "valid": true,
+      "tau_ps": 0.514597290267854,
+      "nominal_se_ps": 0.04055211620097505,
+      "delta_ref_fraction": 0.25419763652901284
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        40,
+        60
+      ],
+      "n_signal_window": 225,
+      "n_sideband": 13,
+      "net": 212,
+      "nominal_purity": 0.9422222222222222,
+      "mean_ps": 0.8286017544824578,
+      "valid": true,
+      "tau_ps": 0.529255562818044,
+      "nominal_se_ps": 0.05446265398974472,
+      "delta_ref_fraction": 0.2899233800098562
+    },
+    {
+      "pt_GeV": [
+        10,
+        20
+      ],
+      "IPCHI2_max": null,
+      "proper_time_window_ps": [
+        0.3,
+        5
+      ],
+      "abs_mass_sideband_MeV": [
+        60,
+        80
+      ],
+      "n_signal_window": 225,
+      "n_sideband": 0,
+      "net": 225,
+      "nominal_purity": 1.0,
+      "mean_ps": 0.8429170212346233,
+      "valid": true,
+      "tau_ps": 0.5437454231067922,
+      "nominal_se_ps": 0.04827752491866834,
+      "delta_ref_fraction": 0.3252386622149457
+    }
+  ]
+}
