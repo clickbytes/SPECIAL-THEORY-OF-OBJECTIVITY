@@ -87,3 +87,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ## Cross-repository checkpoint MT-2026-12-18
 
 [Cross-repository maintenance and verified receipts](material-time-maintenance.md) · [machine-readable register](material-time-register.json). Local updates and scope decisions are tracked separately from evidence; this is the distribution checkpoint for the previous exploratory results, not a new experiment or a change to the proof tree.
+
+## 2026-12-18 continuation: laboratory data acquired and reanalysed
+
+[Summary and reproducibility instructions](material-time/hour-data-audit/readout.md): Xe-124 RDDS summary-table reproduction (one upstream decay length, not two velocities independently measured), Th-229 solid-state clock figure-source data (actual download, frequency fits reproduced and lifetime sensitivity retained), and CERN LHCb D0 educational ROOT sample (actual download, checksum, schema and fixed selection diagnostic). All three outputs reproduced identically in one environment. The LHCb file has 91,583 candidate entries despite metadata 53,948; only four populated branches. No new empirical universality claim; full collider boost/selection gate remains closed.
