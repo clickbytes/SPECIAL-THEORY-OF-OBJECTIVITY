@@ -71,3 +71,7 @@ The following artifacts are research results with frozen toy protocols, not prom
 - [Mechanism, scale and clock design](material-time/scale-and-clock-design.md) — quantum preparation, finite extent, same-ion interleaving, SEED sensitivity and thermal feasibility.
 
 Priority next steps: acquire matched boost/channel data; establish event-level collider selection and control samples; independently reproduce simulations; contact nuclear/optical clock laboratories about matched-trajectory ratios. The data gate remains closed for a new empirical universality bound. No claim has been promoted.
+
+### Follow-up: kaon literature tension and NA62 thesis
+
+[Source screen and scale analysis](material-time/kaon-anomaly-screen.md), [deterministic code](material-time/kaon_acceptance.py), [JSON](material-time/kaon-acceptance.json). An exploratory 2024 thesis fit using CERN NA62 data returned a candidate lifetime lower than stopped kaons in one selected window; it is not a completed collaboration lifetime measurement. The fit-window instability and a small hypothetical residual efficiency slope motivate a specific acceptance-validation agenda. This is now a priority data procurement lead alongside LHCb.
