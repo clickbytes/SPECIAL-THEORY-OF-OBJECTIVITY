@@ -79,3 +79,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ### Additional particle data and local-agent work packet
 
 [Particle-scale data and archival DELPHI path](material-time/particle-scale-data.md) screens tau, neutral kaon, hyperon and neutron lifetime comparisons. It identifies recorded LEP1/LEP2 DST datasets and an official reproducible software environment, and specifies T01–T05 local work before any boost-inference claim. No binary data have been acquired.
+
+### Molecular beam extension
+
+[Molecular internal lifetimes](material-time/molecular-beams.md) records independent OH⁻ rotational population experiments at 10 and 60 keV, quantifies their insufficient boost leverage, and specifies a same-ring multi-energy design. No new empirical bound.
