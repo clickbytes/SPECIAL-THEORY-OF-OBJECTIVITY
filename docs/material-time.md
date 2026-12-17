@@ -83,3 +83,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ### Molecular beam extension
 
 [Molecular internal lifetimes](material-time/molecular-beams.md) records independent OH⁻ rotational population experiments at 10 and 60 keV, quantifies their insufficient boost leverage, and specifies a same-ring multi-energy design. No new empirical bound.
+
+## Cross-repository checkpoint MT-2026-12-18
+
+[Cross-repository maintenance and verified receipts](material-time-maintenance.md) · [machine-readable register](material-time-register.json). Local updates and scope decisions are tracked separately from evidence; this is the distribution checkpoint for the previous exploratory results, not a new experiment or a change to the proof tree.
