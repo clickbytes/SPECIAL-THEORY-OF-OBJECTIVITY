@@ -59,3 +59,15 @@ Run R04–R09 in parallel with data acquisition where independent. A failed data
 - [D1-085 and original ion tables](https://github.com/clickbytes/time-matters/blob/main/directions/d1-duration/stored-ion-rates/README.md) and [D1-092](https://github.com/clickbytes/time-matters/blob/main/directions/d1-duration/stored-ion-rates/pion-muon.md).
 - [Sr₂ clock characterization](https://arxiv.org/abs/2209.10864) motivates a molecular channel. Its uncertainty alone cannot establish a two-speed bound.
 - [Frequency ratios and boost tests](https://arxiv.org/abs/1306.1571) and [Lorentz violation tables](https://arxiv.org/abs/0801.0287) provide comparison targets. Translate conventions and coefficients before comparing limits.
+
+## 2026-12-17 exploratory research checkpoint
+
+The following artifacts are research results with frozen toy protocols, not promoted evidence or accepted claims.
+
+- [Primary-source and data-availability screen](material-time/evidence-screen.md) — nuclear, molecular, electronic, macroscopic apparatus and anomaly candidates.
+- [Differential rate protocol](material-time/pilot-protocol.md), [results](material-time/pilot-results.md), [script](material-time/pilot.py), [JSON](material-time/results.json) — 40/40 synthetic checks, drift identifiability and covariance.
+- [Branching protocol](material-time/branching-protocol.md), [results](material-time/branching-results.md), [script](material-time/branching.py), [JSON](material-time/branching-results.json) — same-parent contrast and selection counterexample.
+- [Collider protocol and procurement gate](material-time/collider-protocol.md), [results](material-time/collider-results.md), [script](material-time/collider.py), [JSON](material-time/collider-results.json) — LHCb open-data route and truncated flight length demonstration.
+- [Mechanism, scale and clock design](material-time/scale-and-clock-design.md) — quantum preparation, finite extent, same-ion interleaving, SEED sensitivity and thermal feasibility.
+
+Priority next steps: acquire matched boost/channel data; establish event-level collider selection and control samples; independently reproduce simulations; contact nuclear/optical clock laboratories about matched-trajectory ratios. The data gate remains closed for a new empirical universality bound. No claim has been promoted.
