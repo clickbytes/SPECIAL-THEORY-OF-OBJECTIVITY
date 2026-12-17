@@ -1,0 +1,178 @@
+{
+  "seed": 20261218,
+  "trials": 50000,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "rows": [
+    {
+      "n": 1000,
+      "case": "null",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": -0.0011878287867144348,
+      "true_logK": 0,
+      "rejection": 0.04864,
+      "coverage": 0.95136,
+      "approx_rejection": 0.05,
+      "null_pass": true,
+      "coverage_pass": true
+    },
+    {
+      "n": 1000,
+      "case": "common",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": -0.0006843590656014615,
+      "true_logK": 0,
+      "rejection": 0.05072,
+      "coverage": 0.94928,
+      "approx_rejection": 0.05,
+      "null_pass": true,
+      "coverage_pass": true
+    },
+    {
+      "n": 1000,
+      "case": "physical",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": 0.019124368843185243,
+      "true_logK": 0.02,
+      "rejection": 0.05206,
+      "coverage": 0.95026,
+      "approx_rejection": 0.05271246032863975,
+      "null_pass": null,
+      "coverage_pass": true
+    },
+    {
+      "n": 1000,
+      "case": "efficiency",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": 0.019650549590292537,
+      "true_logK": 0,
+      "rejection": 0.05162,
+      "coverage": 0.94838,
+      "approx_rejection": 0.0527173062704306,
+      "null_pass": null,
+      "coverage_pass": null
+    },
+    {
+      "n": 10000,
+      "case": "null",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": -0.00013962820190030085,
+      "true_logK": 0,
+      "rejection": 0.05026,
+      "coverage": 0.94974,
+      "approx_rejection": 0.05,
+      "null_pass": true,
+      "coverage_pass": true
+    },
+    {
+      "n": 10000,
+      "case": "common",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": -8.573525852355247e-06,
+      "true_logK": 0,
+      "rejection": 0.04986,
+      "coverage": 0.95014,
+      "approx_rejection": 0.05,
+      "null_pass": true,
+      "coverage_pass": true
+    },
+    {
+      "n": 10000,
+      "case": "physical",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": 0.019993190458364497,
+      "true_logK": 0.02,
+      "rejection": 0.07818,
+      "coverage": 0.9494,
+      "approx_rejection": 0.07749337976759688,
+      "null_pass": null,
+      "coverage_pass": true
+    },
+    {
+      "n": 10000,
+      "case": "efficiency",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": 0.019982762545833747,
+      "true_logK": 0,
+      "rejection": 0.07556,
+      "coverage": 0.92444,
+      "approx_rejection": 0.07754309422053786,
+      "null_pass": null,
+      "coverage_pass": null
+    },
+    {
+      "n": 100000,
+      "case": "null",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": 5.055490952308581e-06,
+      "true_logK": 0,
+      "rejection": 0.04902,
+      "coverage": 0.95098,
+      "approx_rejection": 0.05,
+      "null_pass": true,
+      "coverage_pass": true
+    },
+    {
+      "n": 100000,
+      "case": "common",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": 1.0773918179677367e-05,
+      "true_logK": 0,
+      "rejection": 0.04984,
+      "coverage": 0.95016,
+      "approx_rejection": 0.05,
+      "null_pass": true,
+      "coverage_pass": true
+    },
+    {
+      "n": 100000,
+      "case": "physical",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": 0.020095342423601347,
+      "true_logK": 0.02,
+      "rejection": 0.33794,
+      "coverage": 0.94904,
+      "approx_rejection": 0.33659328561806134,
+      "null_pass": null,
+      "coverage_pass": true
+    },
+    {
+      "n": 100000,
+      "case": "efficiency",
+      "valid": 50000,
+      "zero_count_rate": 0.0,
+      "mean": 0.019962355976316914,
+      "true_logK": 0,
+      "rejection": 0.33676,
+      "coverage": 0.66324,
+      "approx_rejection": 0.33709234474954297,
+      "null_pass": null,
+      "coverage_pass": null
+    }
+  ],
+  "mixture_probabilities": [
+    [
+      0.30947109014836194,
+      0.3198193750970725,
+      0.37070953475456564
+    ],
+    [
+      0.23208412977903212,
+      0.2362241879478455,
+      0.5316916822731225
+    ]
+  ],
+  "mixture_K": 1.0153266012241076
+}
