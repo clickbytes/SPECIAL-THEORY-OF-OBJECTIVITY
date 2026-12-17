@@ -244,3 +244,7 @@ If you think I deserve a contribution, please put my name somewhere in credits l
 ## Proposed research follow-up (2026-12-16)
 
 [Physical Sector Separation](docs/physical-sector-separation.md) records a proposed cross-sector invariance control. It does not change the thesis postulates, proof status or release progress.
+
+## Related research proposal
+
+[Material time — universality of material time](docs/material-time.md) describes the proposed comparison and its limits.
