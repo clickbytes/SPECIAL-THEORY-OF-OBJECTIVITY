@@ -56,3 +56,42 @@ Their canonical records/build pipeline must remain authoritative; these are repo
 ## Completion definition
 
 A checkpoint is distributed when every scoped project has a verified receipt; it is fully incorporated only when required local source/build records have been updated and checked. Preserve any outstanding data/build gates. Source revisions can change; compare the evidence subtree, not unrelated README or maintenance-only commits. No scheduled auditor or automated PR merger is enabled by this document.
+
+
+## Checkpoint MT-2026-12-18-R2 — continuation
+
+Source [`5f8afc7c515d`](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/tree/5f8afc7c515d2ef3d7b2aedd6cac7a596c4cea51/docs/material-time/hour-data-audit), merged evidence PRs [#22](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/22), [#23](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/23), [#24](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/24). Previous receipt table preserved above; live register now points to R2. The evidence revision predates this distribution-only update. No accepted claim, submodule or release change. Local deterministic reproduction confirmed; no independent replication or remote CI pass asserted.
+
+| Repository | Receipt | Result |
+| --- | --- | --- |
+| clickbytes/objectivity | [PR #11](https://github.com/clickbytes/objectivity/pull/11) | Merged and verified default branch |
+| clickbytes/time-matters | [PR #53](https://github.com/clickbytes/time-matters/pull/53) | Merged and verified default branch |
+| clickbytes/time-matters-paradox-studies | [PR #39](https://github.com/clickbytes/time-matters-paradox-studies/pull/39) | Merged and verified default branch |
+| clickbytes/mass-confusion | [PR #12](https://github.com/clickbytes/mass-confusion/pull/12) | Merged and verified default branch |
+| clickbytes/SIRA | [PR #6](https://github.com/clickbytes/SIRA/pull/6) | Merged and verified default branch |
+| clickbytes/HARMONY | [PR #8](https://github.com/clickbytes/HARMONY/pull/8) | Merged and verified default branch |
+| clickbytes/ASAP | [PR #5](https://github.com/clickbytes/ASAP/pull/5) | Merged and verified default branch |
+| clickbytes/DFID | [PR #5](https://github.com/clickbytes/DFID/pull/5) | Merged and verified default branch |
+| clickbytes/SEED-G | [PR #8](https://github.com/clickbytes/SEED-G/pull/8) | Merged and verified default branch |
+| clickbytes/AVED | [PR #28](https://github.com/clickbytes/AVED/pull/28) | Merged and verified default branch |
+| clickbytes/SEED | [PR #206](https://github.com/clickbytes/SEED/pull/206) | Merged and verified default branch |
+| clickbytes/dessert | [PR #11](https://github.com/clickbytes/dessert/pull/11) | Merged and verified default branch |
+| clickbytes/quasars | [PR #12](https://github.com/clickbytes/quasars/pull/12) | Merged and verified default branch |
+| clickbytes/MATTER | [PR #73](https://github.com/clickbytes/MATTER/pull/73) | Merged and verified default branch |
+| clickbytes/BABE | [PR #29](https://github.com/clickbytes/BABE/pull/29) | Merged and verified default branch |
+| clickbytes/PRISM | [PR #6](https://github.com/clickbytes/PRISM/pull/6) | Merged and verified default branch |
+| clickbytes/TRUTH | [PR #75](https://github.com/clickbytes/TRUTH/pull/75) | Merged and verified default branch |
+| clickbytes/FRACTALS | [PR #4](https://github.com/clickbytes/FRACTALS/pull/4) | Merged and verified default branch |
+| clickbytes/NICEIL | [PR #4](https://github.com/clickbytes/NICEIL/pull/4) | Merged and verified default branch |
+| clickbytes/LINKZ | [PR #7](https://github.com/clickbytes/LINKZ/pull/7) | Merged and verified default branch |
+| clickbytes/PULSE | [PR #9](https://github.com/clickbytes/PULSE/pull/9) | Merged and verified default branch |
+| clickbytes/origins-of-organization | [Issue #16](https://github.com/clickbytes/origins-of-organization/issues/16) | Issue body verified; formal incorporation pending |
+| clickbytes/half-life-3 | [Issue #23](https://github.com/clickbytes/half-life-3/issues/23) | Issue body verified; formal incorporation pending |
+| clickbytes/recurrent-abiogenesis-supplement | [Issue #5](https://github.com/clickbytes/recurrent-abiogenesis-supplement/issues/5) | Issue body verified; formal incorporation pending |
+| clickbytes/FORMULA-OF-LIFE | [Issue #17](https://github.com/clickbytes/FORMULA-OF-LIFE/issues/17) | Issue body verified; formal incorporation pending |
+| clickbytes/fate-of-carbon | [Issue #11](https://github.com/clickbytes/fate-of-carbon/issues/11) | Issue body verified; formal incorporation pending |
+| clickbytes/recurrent-abiogenesis | [Issue #23](https://github.com/clickbytes/recurrent-abiogenesis/issues/23) | Issue body verified; formal incorporation pending |
+| clickbytes/lifeform-wannabies | [Issue #19](https://github.com/clickbytes/lifeform-wannabies/issues/19) | Issue body verified; formal incorporation pending |
+| clickbytes/time-will-tell | [Issue #5](https://github.com/clickbytes/time-will-tell/issues/5) | Issue body verified; formal incorporation pending |
+
+21 merged repository documentation updates, 8 verified issue receipts. GERG untouched. The prior 29-project scope was reassessed; no new biological or astrophysical data warrant changing their canonical claims. Issue-tracked formal incorporation is still deferred. The new data do not establish any anomaly against SR; collider schema gaps, nuclear fit sensitivity and calibration degeneracies remain open. No automatic synchronization deployment.
