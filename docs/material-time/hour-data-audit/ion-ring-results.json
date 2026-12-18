@@ -1,0 +1,351 @@
+{
+  "Ge": [
+    {
+      "detector": "SD410",
+      "lab_tau_ms": [
+        51.0,
+        47.7
+      ],
+      "log_ratio": -0.06689423483003024,
+      "nominal_se": 0.07384097432398255,
+      "SR_log_ratio": 0.0003582560135763549,
+      "k_estimate": -186.72187568394608,
+      "k_se": 206.1123094260213,
+      "SR_residual_sigma": -0.9107746946638525,
+      "k0_residual_sigma": -0.9059229708498563
+    },
+    {
+      "detector": "SD245",
+      "lab_tau_ms": [
+        48.1,
+        44.5
+      ],
+      "log_ratio": -0.07779298793952097,
+      "nominal_se": 0.1059471459083448,
+      "SR_log_ratio": 0.0003582560135763549,
+      "k_estimate": -217.14356491308692,
+      "k_se": 295.73026521092675,
+      "SR_residual_sigma": -0.7376436928344082,
+      "k0_residual_sigma": -0.7342622330460882
+    }
+  ],
+  "Ge_gamma_ratio": 1.0003583201949262,
+  "Ru_equal_loss_lab_tau_us": 219.26174496644296,
+  "Ru_nominal_se_us": 14.413316774998334,
+  "ru_loss_sensitivity": [
+    {
+      "differential_loss_fraction_ground": -0.1,
+      "lab_tau_us": 202.79329608938545,
+      "relative_to_equal_loss": -0.07510862818125408,
+      "rest_half_us": 107.96129141383695
+    },
+    {
+      "differential_loss_fraction_ground": -0.05,
+      "lab_tau_us": 210.7062237987746,
+      "relative_to_equal_loss": -0.03901967107384707,
+      "rest_half_us": 112.17390549351265
+    },
+    {
+      "differential_loss_fraction_ground": -0.01,
+      "lab_tau_us": 217.49550629119233,
+      "relative_to_equal_loss": -0.008055389121896073,
+      "rest_half_us": 115.78832332580477
+    },
+    {
+      "differential_loss_fraction_ground": 0,
+      "lab_tau_us": 219.26174496644296,
+      "relative_to_equal_loss": 0.0,
+      "rest_half_us": 116.72861776355124
+    },
+    {
+      "differential_loss_fraction_ground": 0.01,
+      "lab_tau_us": 221.05690506800187,
+      "relative_to_equal_loss": 0.008187292780296174,
+      "rest_half_us": 117.68430913302072
+    },
+    {
+      "differential_loss_fraction_ground": 0.05,
+      "lab_tau_us": 228.54144805876177,
+      "relative_to_equal_loss": 0.04232249038125202,
+      "rest_half_us": 121.66886356606597
+    },
+    {
+      "differential_loss_fraction_ground": 0.1,
+      "lab_tau_us": 238.64134404674948,
+      "relative_to_equal_loss": 0.0883856829802776,
+      "rest_half_us": 127.04575636792647
+    }
+  ],
+  "TOF_design": [
+    {
+      "pair": "Ge actual",
+      "beta": [
+        0.697442866213599,
+        0.6977065295557283
+      ],
+      "gamma": [
+        1.3954,
+        1.3958999999999997
+      ],
+      "log_gamma_ratio": 0.0003582560135761329,
+      "tof_ns": [
+        86.08810849501046,
+        86.05557579330585
+      ],
+      "gamma_frac_precision_if_speed_rel_1e5": [
+        9.4714116e-06,
+        9.485368099999993e-06
+      ],
+      "gamma_frac_uncertainty_illustrative_laser_calibration": [
+        0.0002929286637234378,
+        0.00029346606348552243
+      ],
+      "scenarios": [
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0,
+          "counts_per_speed_at_5SE": 403696650
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.001,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.001,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.003,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.003,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.01,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.01,
+          "counts_per_speed_at_5SE": null
+        }
+      ]
+    },
+    {
+      "pair": "prospective wide",
+      "beta": [
+        0.5,
+        0.7
+      ],
+      "gamma": [
+        1.1547005383792517,
+        1.4002800840280099
+      ],
+      "log_gamma_ratio": 0.19283124040599223,
+      "tof_ns": [
+        120.08307427133472,
+        85.77362447952481
+      ],
+      "gamma_frac_precision_if_speed_rel_1e5": [
+        3.3333333333333346e-06,
+        9.607843137254903e-06
+      ],
+      "gamma_frac_uncertainty_illustrative_laser_calibration": [
+        7.551144955978353e-05,
+        0.00029818718528010554
+      ],
+      "scenarios": [
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0,
+          "counts_per_speed_at_5SE": 1345
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0,
+          "counts_per_speed_at_5SE": 13456042
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.001,
+          "counts_per_speed_at_5SE": 1347
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.001,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.003,
+          "counts_per_speed_at_5SE": 1362
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.003,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.01,
+          "counts_per_speed_at_5SE": 1554
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.01,
+          "counts_per_speed_at_5SE": null
+        }
+      ]
+    },
+    {
+      "pair": "prospective narrow",
+      "beta": [
+        0.64,
+        0.65
+      ],
+      "gamma": [
+        1.3014480157383839,
+        1.315903389919538
+      ],
+      "log_gamma_ratio": 0.011045915445157213,
+      "tof_ns": [
+        93.81490177448026,
+        92.3715955933344
+      ],
+      "gamma_frac_precision_if_speed_rel_1e5": [
+        6.937669376693768e-06,
+        7.316017316017319e-06
+      ],
+      "gamma_frac_uncertainty_illustrative_laser_calibration": [
+        0.00019774876160995658,
+        0.00021161467944307198
+      ],
+      "scenarios": [
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0,
+          "counts_per_speed_at_5SE": 409804
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0,
+          "counts_per_speed_at_5SE": 5176068817
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.001,
+          "counts_per_speed_at_5SE": 694351
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.001,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.003,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.003,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.01,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.01,
+          "counts_per_speed_at_5SE": null
+        }
+      ]
+    },
+    {
+      "pair": "Xe scan",
+      "beta": [
+        0.178,
+        0.278
+      ],
+      "gamma": [
+        1.0162286767259683,
+        1.0410365422753098
+      ],
+      "log_gamma_ratio": 0.024118492718702585,
+      "tof_ns": [
+        337.31200638015383,
+        215.97675228657326
+      ],
+      "gamma_frac_precision_if_speed_rel_1e5": [
+        3.272072340021233e-07,
+        8.375708235253318e-07
+      ],
+      "gamma_frac_uncertainty_illustrative_laser_calibration": [
+        3.3336009270763526e-06,
+        1.1523964838523781e-05
+      ],
+      "scenarios": [
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0,
+          "counts_per_speed_at_5SE": 85955
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0,
+          "counts_per_speed_at_5SE": 859845903
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.001,
+          "counts_per_speed_at_5SE": 94038
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.001,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.003,
+          "counts_per_speed_at_5SE": 379646
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.003,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 1,
+          "log_lifetime_systematic_per_speed": 0.01,
+          "counts_per_speed_at_5SE": null
+        },
+        {
+          "fractional_k_offset": 0.01,
+          "log_lifetime_systematic_per_speed": 0.01,
+          "counts_per_speed_at_5SE": null
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Ge marginal errors and rounded means, two detectors observe shared ions, not independent evidence.",
+    "Ru nominal error independent survival estimates, loss equality is an assumption, reanalysis not independent new experiment.",
+    "Counting ideal uncensored decay times; practical loss/censoring reduces information and systematic effects may dominate.",
+    "2021 relative precision not absolute accuracy; illustrative calibration numbers not measured at proposed velocities."
+  ]
+}
