@@ -103,3 +103,8 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ### Distribution checkpoint MT-2026-12-18-R2
 
 [Updated maintenance register](material-time-maintenance.md) and [machine-readable register](material-time-register.json): 21 verified merged documentation updates and eight issue receipts (formal local incorporation pending). Source remains pinned to the R2 evidence snapshot; historical R1 retained.
+
+
+### MT-2026-12-18-R3 — geometry, acceptance and independently measured velocity
+
+[Extended empirical audit R13–R21](material-time/hour-data-audit/geometry-extended-readout.md): 5,250 educational LHCb events (175 files), acceptance-model sensitivity and synthetic false-rejection tests, independent ion-ring speed metrology, competing risks and covariant alternative parameterization. No new accepted departure from special relativity. Educational data are not calibrated precision samples.
