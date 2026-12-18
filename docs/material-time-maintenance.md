@@ -146,6 +146,7 @@ Source [`545dab93765a`](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIV
 Reproduction starts from the immutable R3 [evidence directory](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/tree/545dab93765a710af8dbdcfac20875a67e86f2d2/docs/material-time/hour-data-audit) in a disposable checkout. Read each protocol and source link before obtaining external inputs. For the record 400 scripts, place portal metadata in `lhcb-400-meta.json` and files in `lhcb400/`; the downloader checks metadata size/checksum. Generate the local arrays with both frozen splits before running downstream scripts:
 
 ```sh
+mkdir -p lhcb400
 python fetch_lhcb400.py
 python fetch_lhcb400.py --holdout
 python lhcb400_audit.py --save-local-rows > /tmp/lhcb400-reproduced.json
@@ -156,4 +157,4 @@ python joint_mass_time.py > /tmp/joint-mass-time-reproduced.json
 python selection_mc.py > /tmp/selection-mc-reproduced.json
 ```
 
-Compare results with pinned JSON; differences across library/platform versions require inspection, not automatic rejection. For the stationary Th and other collider input files, use the individual protocols. Do not upload source datasets or private credentials through this workflow. No automatic background deployment or ongoing schedule enabled.
+The downloader prints a per-file success flag; stop and resolve any false flag before analysis. Both audit results must account for all 175 files with the expected sizes/checksums; do not accept a partial run. Compare results with pinned JSON; differences across library/platform versions require inspection, not automatic rejection. For the stationary Th and other collider input files, use the individual protocols. Do not upload source datasets or private credentials through this workflow. No automatic background deployment or ongoing schedule enabled.
