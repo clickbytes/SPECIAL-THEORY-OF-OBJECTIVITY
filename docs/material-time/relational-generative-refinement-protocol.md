@@ -1,0 +1,4 @@
+# Separate follow-up: match pair fraction more closely
+2026-12-18 · Frozen after the coarse experiment completed, before this new computation. Keep all coarse outcomes.
+
+The coarse grid chose p=.04 and failed even the training-target tolerance. This separate experiment tests whether a closer pair-fraction match can hide differences in triples and height. Fix seed 20261221, grid p=.041,.042,.043,.044,.045,.046,.047,.048,.049, 100 independent training realizations each at n=256. Choose p by absolute mean pair fraction distance to .5 alone. In a separate draw sequence, keep exactly the held-out protocol, sizes, metrics, thresholds, and 100 realizations per model/size. No further tuning. If r now passes at n=256 but any other metric fails there, pair-fraction agreement is insufficient even at the calibrated size; if r misses, report that. Out-of-size failures bound only the fixed-p model and this size range. No interpretation as quantum matter or empirical physics.
