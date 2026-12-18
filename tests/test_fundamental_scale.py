@@ -195,3 +195,13 @@ def test_local_constraint_correction():
     ring=next(r for r in g["refined"] if r["model"]=="ring_range4")
     for a,b in zip(x["refined"],ring["rows"]):
         assert a["f_local"]<b["saddle_f"]
+
+def test_local_geometry_and_compactification():
+    x=read("local-geometry")
+    assert x["bipartite"]["curvature"]==0 and x["bipartite"]["max_completions"]==7
+    assert x["tree"]["curvature"]==-1.5 and x["tree"]["square_pairs"]==[28,0,0]
+    for r in x["tori"]:
+        assert r["curvature"]==0 and r["square_pairs"]==[4,24,0]
+        assert [r["ball2_nodes"],r["ball2_edges"]]==[41,64]
+        z=next(z for z in r["dimensions"] if z["t"]==100)
+        assert z["spectral_dimension"]==pytest.approx(r["extended"],rel=.002)
