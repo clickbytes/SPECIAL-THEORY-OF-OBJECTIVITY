@@ -1,6 +1,6 @@
 # Material Time — scoped maintenance and rollback register
 
-**Effective scope: 2026-12-18, owner-directed correction.** This supersedes the earlier lab-wide distribution contract. The research checkpoint remains **MT-2026-12-18-R3**, evidence at [`545dab93765a710af8dbdcfac20875a67e86f2d2`](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/tree/545dab93765a710af8dbdcfac20875a67e86f2d2/docs/material-time). The evidence and prior negative results are unchanged.
+**Effective scope: 2026-12-18, owner-directed correction.** This supersedes the earlier lab-wide distribution contract. The historical research checkpoint was **MT-2026-12-18-R3**, evidence at [`545dab93765a710af8dbdcfac20875a67e86f2d2`](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/tree/545dab93765a710af8dbdcfac20875a67e86f2d2/docs/material-time). The evidence and prior negative results are unchanged.
 
 ## Write allowlist (exact, exhaustive)
 
@@ -12,7 +12,7 @@
 
 Every other repository is a read-only reference, even if it is scientifically related or a submodule. No downstream commits, issues, PRs, changes to dependency pins or automated propagation there without a new explicit owner request. This includes the lab-wide HQ, LINKZ, PULSE and all biological/astrophysical projects. GERG remains untouched. Existing legitimate cross-references and projects' independent work are not removed.
 
-## Active receipts
+## Historical R3 receipts (superseded by R4)
 
 | Repository | R3 PR | Verified document |
 | --- | --- | --- |
@@ -21,7 +21,7 @@ Every other repository is a read-only reference, even if it is scientifically re
 | clickbytes/time-matters-paradox-studies | [#40](https://github.com/clickbytes/time-matters-paradox-studies/pull/40) | [`docs/material-time.md`](https://github.com/clickbytes/time-matters-paradox-studies/blob/main/docs/material-time.md) |
 | clickbytes/mass-confusion | [#13](https://github.com/clickbytes/mass-confusion/pull/13) | [`docs/material-time.md`](https://github.com/clickbytes/mass-confusion/blob/main/docs/material-time.md) |
 
-The source repository is the fifth member. R3 marker and immutable source revision were rechecked on all four receiving documents. No new science claim. [Current JSON register](material-time-register.json) contains **only** the four active recipients and corresponding source; [next work plan](material-time-next.md) allocates further work within this boundary.
+The source repository is the fifth member. At R3 closeout, marker and immutable source revision were rechecked on all four receiving documents. No new science claim. [Current JSON register](material-time-register.json) contains **only** the four permitted recipients and corresponding source; [next work plan](material-time-next.md) allocates further work within this boundary.
 
 ## Correction receipts: out-of-scope changes reverted
 
@@ -69,3 +69,17 @@ The owner identified the broad 17–18 December distribution as excessive. The a
 4. Verify the default-branch readback or local workflow receipt. A receipt is not replication or proof/build success. Prior analysis reproduced 18 derived results in the same environment; independent replication and full remote proof/document CI remain unconfirmed. No automatic synchronization service or recurring task is enabled.
 
 The research scope is not an assertion that only these five projects are physically relevant; it is a strict limit on repository writes.
+
+
+## Active R4 — 2026-12-18
+
+[Source PR #31](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/31) · [immutable evidence directory](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/tree/2e22201cda49f7c61fa33dc80ef1825b8472cb8b/docs/material-time). R22 matrix: 28 rows, 18 lineage groups, structural validator passed locally (Python standard library against the source documents). No full calibrated four-cell pair asserted; prospective R23/R27 protocol and local work packets, not completed empirical results. No full proof/document CI pass or local project suite asserted.
+
+| Repository | Verified work packet | PR | Tracking issue | Status |
+| --- | --- | --- | --- | --- |
+| clickbytes/time-matters-paradox-studies | [research-branch](https://github.com/clickbytes/time-matters-paradox-studies/blob/research/material-time-r4-workpack/docs/material-time.md) | — | [Issue #36](https://github.com/clickbytes/time-matters-paradox-studies/issues/36) | pending native branch/build process |
+| clickbytes/mass-confusion | [research-branch](https://github.com/clickbytes/mass-confusion/blob/research/material-time-r4-workpack/docs/material-time.md) | — | [Issue #14](https://github.com/clickbytes/mass-confusion/issues/14) | pending native branch/build process |
+| clickbytes/time-matters | [draft-pr](https://github.com/clickbytes/time-matters/blob/d1/material-time-r4-audit/directions/d1-duration/material-time-r4-audit.md) | [PR #55](https://github.com/clickbytes/time-matters/pull/55) | [Issue #50](https://github.com/clickbytes/time-matters/issues/50) | pending native branch/build process |
+| clickbytes/objectivity | [merged-document](https://github.com/clickbytes/objectivity/blob/main/docs/material-time.md) | [PR #13](https://github.com/clickbytes/objectivity/pull/13) | — | document merged; no proof promotion |
+
+The 3 pending branches are intentionally not merged to main: time-matters uses the D1 direction draft PR; the two compendia have no newly opened version iteration and require native records and author workflow. Retain issue receipts, do not advance release versions. No repository outside the exact five-entry write allowlist was modified.
