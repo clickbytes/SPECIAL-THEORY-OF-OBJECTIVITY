@@ -95,3 +95,42 @@ Source [`5f8afc7c515d`](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIV
 | clickbytes/time-will-tell | [Issue #5](https://github.com/clickbytes/time-will-tell/issues/5) | Issue body verified; formal incorporation pending |
 
 21 merged repository documentation updates, 8 verified issue receipts. GERG untouched. The prior 29-project scope was reassessed; no new biological or astrophysical data warrant changing their canonical claims. Issue-tracked formal incorporation is still deferred. The new data do not establish any anomaly against SR; collider schema gaps, nuclear fit sensitivity and calibration degeneracies remain open. No automatic synchronization deployment.
+
+
+## Checkpoint MT-2026-12-18-R3 — full geometry, selection and direct speed
+
+Source [`545dab93765a`](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/tree/545dab93765a710af8dbdcfac20875a67e86f2d2/docs/material-time/hour-data-audit), merged evidence [PR #26](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/pull/26). All 33 new evidence/code/result files read back exactly on main. R3 extends R2; historical receipts preserved above. No accepted physical claim promoted. Local scripts compiled and analysis outputs reproduced in the same environment; remote CI/build status is separate.
+
+| Repository | Receipt | Merge SHA | Disposition |
+| --- | --- | --- | --- |
+| clickbytes/objectivity | [PR #12](https://github.com/clickbytes/objectivity/pull/12) | `b20dbd27a78e` | Merged, exact default-branch readback |
+| clickbytes/time-matters | [PR #54](https://github.com/clickbytes/time-matters/pull/54) | `8042e316fd88` | Merged, exact default-branch readback |
+| clickbytes/time-matters-paradox-studies | [PR #40](https://github.com/clickbytes/time-matters-paradox-studies/pull/40) | `97ea8133e48d` | Merged, exact default-branch readback |
+| clickbytes/mass-confusion | [PR #13](https://github.com/clickbytes/mass-confusion/pull/13) | `81f9c6d0a154` | Merged, exact default-branch readback |
+| clickbytes/SIRA | [PR #7](https://github.com/clickbytes/SIRA/pull/7) | `a1a6f962ca11` | Merged, exact default-branch readback |
+| clickbytes/HARMONY | [PR #9](https://github.com/clickbytes/HARMONY/pull/9) | `75e4a47b66f5` | Merged, exact default-branch readback |
+| clickbytes/ASAP | [PR #6](https://github.com/clickbytes/ASAP/pull/6) | `71d4328cba2a` | Merged, exact default-branch readback |
+| clickbytes/DFID | [PR #6](https://github.com/clickbytes/DFID/pull/6) | `750d54bf2e2f` | Merged, exact default-branch readback |
+| clickbytes/SEED-G | [PR #9](https://github.com/clickbytes/SEED-G/pull/9) | `da451426351e` | Merged, exact default-branch readback |
+| clickbytes/AVED | [PR #29](https://github.com/clickbytes/AVED/pull/29) | `ac0351ed1605` | Merged, exact default-branch readback |
+| clickbytes/SEED | [PR #207](https://github.com/clickbytes/SEED/pull/207) | `13383562ca87` | Merged, exact default-branch readback |
+| clickbytes/dessert | [PR #12](https://github.com/clickbytes/dessert/pull/12) | `c525747fbfa7` | Merged, exact default-branch readback |
+| clickbytes/quasars | [PR #13](https://github.com/clickbytes/quasars/pull/13) | `f991fc98b8b2` | Merged, exact default-branch readback |
+| clickbytes/MATTER | [PR #74](https://github.com/clickbytes/MATTER/pull/74) | `dd6a3e217007` | Merged, exact default-branch readback |
+| clickbytes/BABE | [PR #30](https://github.com/clickbytes/BABE/pull/30) | `dbd03152fbac` | Merged, exact default-branch readback |
+| clickbytes/PRISM | [PR #7](https://github.com/clickbytes/PRISM/pull/7) | `58a77266b359` | Merged, exact default-branch readback |
+| clickbytes/TRUTH | [PR #76](https://github.com/clickbytes/TRUTH/pull/76) | `7be3d59ed8d4` | Merged, exact default-branch readback |
+| clickbytes/FRACTALS | [PR #5](https://github.com/clickbytes/FRACTALS/pull/5) | `103867e37247` | Merged, exact default-branch readback |
+| clickbytes/NICEIL | [PR #5](https://github.com/clickbytes/NICEIL/pull/5) | `1b651c221a71` | Merged, exact default-branch readback |
+| clickbytes/LINKZ | [PR #8](https://github.com/clickbytes/LINKZ/pull/8) | `0a298c007f19` | Merged, exact default-branch readback |
+| clickbytes/PULSE | [PR #10](https://github.com/clickbytes/PULSE/pull/10) | `1f19d3c76c65` | Merged, exact default-branch readback |
+| clickbytes/origins-of-organization | [Issue #16](https://github.com/clickbytes/origins-of-organization/issues/16) | — | Issue body verified; formal incorporation pending |
+| clickbytes/half-life-3 | [Issue #23](https://github.com/clickbytes/half-life-3/issues/23) | — | Issue body verified; formal incorporation pending |
+| clickbytes/recurrent-abiogenesis-supplement | [Issue #5](https://github.com/clickbytes/recurrent-abiogenesis-supplement/issues/5) | — | Issue body verified; formal incorporation pending |
+| clickbytes/FORMULA-OF-LIFE | [Issue #17](https://github.com/clickbytes/FORMULA-OF-LIFE/issues/17) | — | Issue body verified; formal incorporation pending |
+| clickbytes/fate-of-carbon | [Issue #11](https://github.com/clickbytes/fate-of-carbon/issues/11) | — | Issue body verified; formal incorporation pending |
+| clickbytes/recurrent-abiogenesis | [Issue #23](https://github.com/clickbytes/recurrent-abiogenesis/issues/23) | — | Issue body verified; formal incorporation pending |
+| clickbytes/lifeform-wannabies | [Issue #19](https://github.com/clickbytes/lifeform-wannabies/issues/19) | — | Issue body verified; formal incorporation pending |
+| clickbytes/time-will-tell | [Issue #5](https://github.com/clickbytes/time-will-tell/issues/5) | — | Issue body verified; formal incorporation pending |
+
+21 merged documentation updates and 8 verified issue receipts. No changes to GERG, no biological exemption or cosmological correction, no automatic synchronization deployment. Formal incorporation and independently calibrated measurements remain open.
