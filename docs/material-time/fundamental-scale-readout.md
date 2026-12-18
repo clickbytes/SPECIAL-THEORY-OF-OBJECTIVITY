@@ -125,6 +125,21 @@ Same ordering at all three beta. Max mass refinement change 1.24e-7 (tree), max 
 
 **Stronger exact counterexample.** The 4x4 rook graph and Shrikhande Cayley graph both have 16 vertices, degree 6, A²=4I+2 all-ones, adjacency eigenvalues 6(1),2(6),-2(9). But rook graph has 8 four-cliques while Shrikhande has zero. Cartesian product with cycles C_n (n>=5) adds degree 2, yielding connected, degree-8 cospectral nonisomorphic graphs. Their Laplacian spectra are sums of factor spectra; every spectral scalar invariant including heat trace, saddle gap and f is identical, while four-cliques differ by 8n. For n=5,8,16, max numerical spectral diff 2.66e-14, max gap diff 1.34e-15, 40/64/128 vs zero four-cliques. This is exact in principle. A root bracket initially failed because numerical Laplacian null eigenvalue rounded slightly negative; corrected by enforcing exact single zero after verifying nullity and positivity of next eigenvalue; no change to grid or criteria. Full off-diagonal correlations, additional relational labels, connection holonomies and a specified graph action could distinguish such geometries; spectrum alone cannot.
 
+### Local curvature and squares still do not select extended dimension
+
+A more stringent geometry control uses non-lazy Ollivier curvature (minimum transport cost between degree-8 uniform neighbor measures), inspired by established graphity and cycle-based combinatorial geometry work ([Konopka, Markopoulou, Severini 2008](https://arxiv.org/abs/0801.0861), [Trugenberger JHEP 09 (2017) 045](https://doi.org/10.1007/JHEP09(2017)045)). The 8-regular tree has kappa=-1.5; complete bipartite K8,8 and four-axis product of cycles each give kappa=0. But K8,8 has seven square completions for every incident edge pair, whereas a cubical product with side lengths >=6 has 24 pairs with exactly one completion and four opposite pairs with none. Curvature alone is ambiguous; demanding unique squares plus opposite pairs narrows local geometry but effectively uses degree 8 to encode four local axes.
+
+Compare products of four cycles, each side either 1024 (long) or 6 (compact). All four cases have identical radius-two induced balls (41 vertices and 64 edges), kappa=0 and the same square rule. Yet at t=100 exact product heat trace gives:
+
+| Long axes | Compact axes | spectral dimension |
+|---:|---:|---:|
+| 4 | 0 | 4.0050252 |
+| 3 | 1 | 3.0037689 |
+| 2 | 2 | 2.0025126 |
+| 1 | 3 | 1.0012563 |
+
+Local rules cannot choose the extended dimension at larger scales. Compactification and topology selection need independent dynamical/global constraints. This is not a refutation of full graphity or combinatorial gravity models; only these specific local diagnostics are tested. The graph curvature is not automatically a Lorentzian spacetime Ricci scalar.
+
 ## 8. What a compensator and quantum transmutation actually solve
 
 For positive chi, under g->Omega²g, chi->chi/Omega, invariant ĝ=(chi/chi_*)²g, volume (chi/chi_*)^d dV_g. Species mass m_i=y_i chi in natural units gives action -integral m_i ds_g=-y_i chi_* integral ds_ĝ. Ratios y_i/y_j are observable; common changes may be pure representation. If a proposed event density transforms as chi^d it leaves the Poisson intensity unchanged. This is a mathematical redundancy consistent with prior conformal-scale result, not a new scalar force, cone selector or physical clock on its own. Nontrivial dimensionless coupling variation or independently calibrated volume/clock data is needed. A single total volume or one-point calibration does not fix a general local varying conformal factor.
@@ -169,6 +184,7 @@ All scripts in this directory, execute with OPENBLAS_NUM_THREADS=1 python SCRIPT
 | graph_selection.py | [G1–G2](graph-selection-protocol.md), 904445c112150b298fc4a6a5b781ef955392e2fe | 7f3f6e3d8f55d93a1a9dfeb71566383e1084c9a81d531505c48e0a8a0c302589 |
 | cospectral.py | [K1–K2](cospectral-protocol.md), abf280c7f64640793a2be60858389259813459c8 | 85f624982161a8ad2a49f036da61dcf6a807a3b0835df6db99879341557b908b |
 | homogenization.py | [H1–H2](homogenization-protocol.md), 280e303bc76756a5049b28f6f4c5f767209003ce | ff50cba27cfcb67c97500231831eb27c100ff26819442299a5c1067fe629c966 |
+| local_geometry.py | [Q1–Q3](local-geometry-protocol.md), 95b9aa4c20ae8c5b9e62b971e10907e3af0dfe1e | 22f702198eaf0317c770951ddd2752b9be4ace9156153ab94a1f729c0993b8ed |
 | local_saddle.py | [L1](local-saddle-protocol.md), a034008e53728e79ec90d7f27c6730cb463c139c | c689aae1216635b1f5840cc47992567d29d117cbe4a500ae515b066ccdcf5da9 |
 | dispersion_screen.py | [D1–D2](dispersion-screen-protocol.md), 191c2b8e6a67c49fbbb0b75bec2b27f3e60bf63b | 4d39ff053cc7abf530cb398fabc89d360adf6df9503fc682f4f7d9cbd9f4a838 |
 
