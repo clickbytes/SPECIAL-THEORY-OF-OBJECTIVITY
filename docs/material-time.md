@@ -100,3 +100,8 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ### MT-2026-12-18-R3 — geometry, acceptance and independently measured velocity
 
 [Extended empirical audit R13–R21](material-time/hour-data-audit/geometry-extended-readout.md): 5,250 educational LHCb events (175 files), acceptance-model sensitivity and synthetic false-rejection tests, independent ion-ring speed metrology, competing risks and covariant alternative parameterization. No new accepted departure from special relativity. Educational data are not calibrated precision samples.
+
+
+## MT-2026-12-18-R4 — R22 inventory and next-work gates
+
+[Evidence matrix](material-time/evidence-matrix.csv) · [dictionary and eligibility](material-time/evidence-matrix.md) · [prospective two-speed acquisition protocol](material-time/two-speed-acquisition-r23-r27.md). 28 source-linked retrospective rows; no complete independently calibrated matched two-channel/two-speed pair established. R23–R29 remain planned, not completed experimental iterations. Five-repository scope unchanged.
