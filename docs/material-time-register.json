@@ -1,53 +1,74 @@
 {
   "schema_version": 1,
-  "checkpoint": "MT-2026-12-18-R3",
+  "checkpoint": "MT-2026-12-18-R4",
   "source": {
     "repo": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
     "branch": "main",
     "evidence_path": "docs/material-time",
-    "revision": "545dab93765a710af8dbdcfac20875a67e86f2d2"
+    "revision": "2e22201cda49f7c61fa33dc80ef1825b8472cb8b"
   },
   "receipts": [
     {
-      "repo": "clickbytes/objectivity",
-      "mode": "merged-document",
-      "path": "docs/material-time.md",
-      "branch": "main",
-      "pr": 12,
-      "merge_sha": "b20dbd27a78e61d406f5aeea22199226f0265223",
-      "readback_verified": true
-    },
-    {
-      "repo": "clickbytes/time-matters",
-      "mode": "merged-document",
-      "path": "docs/material-time.md",
-      "branch": "main",
-      "pr": 54,
-      "merge_sha": "8042e316fd88268da5f8646624f7337155e86ede",
-      "readback_verified": true
-    },
-    {
       "repo": "clickbytes/time-matters-paradox-studies",
-      "mode": "merged-document",
+      "branch": "research/material-time-r4-workpack",
       "path": "docs/material-time.md",
-      "branch": "main",
-      "pr": 40,
-      "merge_sha": "97ea8133e48d7b4c514d20a0c0700c259fab92c8",
-      "readback_verified": true
+      "pr": null,
+      "merge_sha": null,
+      "mode": "research-branch",
+      "verified": true,
+      "research_branch": "research/material-time-r4-workpack",
+      "readback_verified": true,
+      "formal_incorporation": "pending native branch/build process",
+      "issue": 36,
+      "url": "https://github.com/clickbytes/time-matters-paradox-studies/issues/36",
+      "issue_readback_verified": true
     },
     {
       "repo": "clickbytes/mass-confusion",
-      "mode": "merged-document",
+      "branch": "research/material-time-r4-workpack",
       "path": "docs/material-time.md",
+      "pr": null,
+      "merge_sha": null,
+      "mode": "research-branch",
+      "verified": true,
+      "research_branch": "research/material-time-r4-workpack",
+      "readback_verified": true,
+      "formal_incorporation": "pending native branch/build process",
+      "issue": 14,
+      "url": "https://github.com/clickbytes/mass-confusion/issues/14",
+      "issue_readback_verified": true
+    },
+    {
+      "repo": "clickbytes/time-matters",
+      "branch": "d1/material-time-r4-audit",
+      "path": "directions/d1-duration/material-time-r4-audit.md",
+      "pr": 55,
+      "merge_sha": null,
+      "mode": "draft-pr",
+      "verified": true,
+      "research_branch": "d1/material-time-r4-audit",
+      "readback_verified": true,
+      "formal_incorporation": "pending native branch/build process",
+      "issue": 50,
+      "url": "https://github.com/clickbytes/time-matters/issues/50",
+      "issue_readback_verified": true
+    },
+    {
+      "repo": "clickbytes/objectivity",
       "branch": "main",
+      "path": "docs/material-time.md",
       "pr": 13,
-      "merge_sha": "81f9c6d0a154d31adfbe349c9c9fe3fd56e9613f",
-      "readback_verified": true
+      "merge_sha": "1fe9ac3ce9c1a585c451015087a5ed84e2975c1d",
+      "mode": "merged-document",
+      "verified": true,
+      "research_branch": "research/material-time-r4-workpack",
+      "readback_verified": true,
+      "formal_incorporation": "document merged; no proof promotion"
     }
   ],
   "scope": {
     "excluded": "All repositories outside the five-repository allowlist are read-only references for this programme. No propagation, issues, submodule changes, or lab-wide synchronization outside it without a new explicit owner instruction. GERG untouched.",
-    "evidence_status": "R13–R21 retrospective full educational geometry audit, synthetic inference controls, independent ion-ring metrology literature and prospective design; no new accepted physical claim.",
+    "evidence_status": "R22 retrospective evidence normalization and R23/R27 prospective acquisition protocol; 28 rows, 18 lineage groups; no new accepted physical claim.",
     "scope_revision": "2026-12-18-owner-correction",
     "write_allowlist": [
       "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY",
@@ -57,5 +78,10 @@
       "clickbytes/mass-confusion"
     ],
     "historical_distribution": "Withdrawn; see material-time-maintenance.md for verified rollback receipts."
+  },
+  "previous_checkpoint": {
+    "checkpoint": "MT-2026-12-18-R3",
+    "revision": "545dab93765a710af8dbdcfac20875a67e86f2d2",
+    "register_url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/blob/2340e742cf1257908a92f13a0f5fd9c9263e4292/docs/material-time-register.json"
   }
 }
