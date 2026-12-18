@@ -1,0 +1,152 @@
+{
+  "results": [
+    {
+      "loss_mismatch_fraction": 0.001,
+      "pattern": "same_positive",
+      "k_expected_infinite_data": 0.9992000116243823,
+      "bias": -0.0007999883756176773
+    },
+    {
+      "loss_mismatch_fraction": 0.001,
+      "pattern": "same_negative",
+      "k_expected_infinite_data": 1.0008012743660613,
+      "bias": 0.0008012743660612553
+    },
+    {
+      "loss_mismatch_fraction": 0.001,
+      "pattern": "opposite_ascending",
+      "k_expected_infinite_data": 0.9916709722104619,
+      "bias": -0.008329027789538146
+    },
+    {
+      "loss_mismatch_fraction": 0.001,
+      "pattern": "opposite_descending",
+      "k_expected_infinite_data": 1.0083303137799817,
+      "bias": 0.008330313779981724
+    },
+    {
+      "loss_mismatch_fraction": 0.003,
+      "pattern": "same_positive",
+      "k_expected_infinite_data": 0.9976038804428611,
+      "bias": -0.0023961195571389204
+    },
+    {
+      "loss_mismatch_fraction": 0.003,
+      "pattern": "same_negative",
+      "k_expected_infinite_data": 1.002407693531388,
+      "bias": 0.002407693531387922
+    },
+    {
+      "loss_mismatch_fraction": 0.003,
+      "pattern": "opposite_ascending",
+      "k_expected_infinite_data": 0.9750167304612667,
+      "bias": -0.02498326953873331
+    },
+    {
+      "loss_mismatch_fraction": 0.003,
+      "pattern": "opposite_descending",
+      "k_expected_infinite_data": 1.0249948435129812,
+      "bias": 0.024994843512981202
+    },
+    {
+      "loss_mismatch_fraction": 0.01,
+      "pattern": "same_positive",
+      "k_expected_infinite_data": 0.9920574771176314,
+      "bias": -0.00794252288236863
+    },
+    {
+      "loss_mismatch_fraction": 0.01,
+      "pattern": "same_negative",
+      "k_expected_infinite_data": 1.0080711302144527,
+      "bias": 0.008071130214452715
+    },
+    {
+      "loss_mismatch_fraction": 0.01,
+      "pattern": "opposite_ascending",
+      "k_expected_infinite_data": 0.9167657736726337,
+      "bias": -0.08323422632736632
+    },
+    {
+      "loss_mismatch_fraction": 0.01,
+      "pattern": "opposite_descending",
+      "k_expected_infinite_data": 1.0833628336594503,
+      "bias": 0.0833628336594503
+    },
+    {
+      "loss_mismatch_fraction": 0.03,
+      "pattern": "same_positive",
+      "k_expected_infinite_data": 0.9765461150975547,
+      "bias": -0.023453884902445266
+    },
+    {
+      "loss_mismatch_fraction": 0.03,
+      "pattern": "same_negative",
+      "k_expected_infinite_data": 1.0246119540064396,
+      "bias": 0.024611954006439563
+    },
+    {
+      "loss_mismatch_fraction": 0.03,
+      "pattern": "opposite_ascending",
+      "k_expected_infinite_data": 0.7506392549909078,
+      "bias": -0.24936074500909222
+    },
+    {
+      "loss_mismatch_fraction": 0.03,
+      "pattern": "opposite_descending",
+      "k_expected_infinite_data": 1.250518814113087,
+      "bias": 0.25051881411308696
+    },
+    {
+      "loss_mismatch_fraction": 0.05,
+      "pattern": "same_positive",
+      "k_expected_infinite_data": 0.9615137102134464,
+      "bias": -0.03848628978655355
+    },
+    {
+      "loss_mismatch_fraction": 0.05,
+      "pattern": "same_negative",
+      "k_expected_infinite_data": 1.041706504355857,
+      "bias": 0.0417065043558571
+    },
+    {
+      "loss_mismatch_fraction": 0.05,
+      "pattern": "opposite_ascending",
+      "k_expected_infinite_data": 0.5848963637422924,
+      "bias": -0.41510363625770763
+    },
+    {
+      "loss_mismatch_fraction": 0.05,
+      "pattern": "opposite_descending",
+      "k_expected_infinite_data": 1.4183238508270122,
+      "bias": 0.4183238508270122
+    },
+    {
+      "loss_mismatch_fraction": 0.1,
+      "pattern": "same_positive",
+      "k_expected_infinite_data": 0.9258875948882809,
+      "bias": -0.07411240511171913
+    },
+    {
+      "loss_mismatch_fraction": 0.1,
+      "pattern": "same_negative",
+      "k_expected_infinite_data": 1.0870565671827643,
+      "bias": 0.08705656718276433
+    },
+    {
+      "loss_mismatch_fraction": 0.1,
+      "pattern": "opposite_ascending",
+      "k_expected_infinite_data": 0.1716570997133042,
+      "bias": -0.8283429002866958
+    },
+    {
+      "loss_mismatch_fraction": 0.1,
+      "pattern": "opposite_descending",
+      "k_expected_infinite_data": 1.841287062357741,
+      "bias": 0.8412870623577411
+    }
+  ],
+  "notes": [
+    "Assumes ground loss known precisely but upper state loss differs.",
+    "Opposite speed-dependent losses generate finite bias even with arbitrarily many ions."
+  ]
+}
