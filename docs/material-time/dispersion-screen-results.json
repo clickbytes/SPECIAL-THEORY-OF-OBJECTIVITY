@@ -1,0 +1,134 @@
+{
+  "lplanck_m": 1.616255e-35,
+  "quadratic_bound_over_Eplanck": 6e-08,
+  "rows": [
+    {
+      "F": 1.0,
+      "controls": [
+        {
+          "exact_delay_fraction": 1.2499973958357558e-05,
+          "leading_delay_fraction": 1.25e-05,
+          "q": 0.01,
+          "relative_error": -2.083331395397181e-06
+        },
+        {
+          "exact_delay_fraction": 0.0012497396050337173,
+          "leading_delay_fraction": 0.0012500000000000002,
+          "q": 0.1,
+          "relative_error": -0.00020831597302639615
+        }
+      ],
+      "direction": "axis",
+      "mode": "hamiltonian",
+      "upper_a_m": 9.331452593290787e-28,
+      "upper_a_over_lplanck": 57735026.918962575
+    },
+    {
+      "F": 1.0,
+      "controls": [
+        {
+          "exact_delay_fraction": 2.4999479180332074e-05,
+          "leading_delay_fraction": 2.5e-05,
+          "q": 0.01,
+          "relative_error": -2.0832786717051022e-05
+        },
+        {
+          "exact_delay_fraction": 0.002494805343844164,
+          "leading_delay_fraction": 0.0025000000000000005,
+          "q": 0.1,
+          "relative_error": -0.0020778624623345454
+        }
+      ],
+      "direction": "axis",
+      "mode": "euclidean_transfer",
+      "upper_a_m": 6.598333407036709e-28,
+      "upper_a_over_lplanck": 40824829.0463863
+    },
+    {
+      "F": 0.49999999999999983,
+      "controls": [
+        {
+          "exact_delay_fraction": 6.249993489526595e-06,
+          "leading_delay_fraction": 6.249999999999998e-06,
+          "q": 0.01,
+          "relative_error": -1.0416757444398073e-06
+        },
+        {
+          "exact_delay_fraction": 0.0006249348985459813,
+          "leading_delay_fraction": 0.0006249999999999999,
+          "q": 0.1,
+          "relative_error": -0.00010416232642984635
+        }
+      ],
+      "direction": "face",
+      "mode": "hamiltonian",
+      "upper_a_m": 1.3196666814073422e-27,
+      "upper_a_over_lplanck": 81649658.09277262
+    },
+    {
+      "F": 0.49999999999999983,
+      "controls": [
+        {
+          "exact_delay_fraction": 1.8749628915015748e-05,
+          "leading_delay_fraction": 1.875e-05,
+          "q": 0.01,
+          "relative_error": -1.979119916006855e-05
+        },
+        {
+          "exact_delay_fraction": 0.0018712978377157796,
+          "leading_delay_fraction": 0.001875,
+          "q": 0.1,
+          "relative_error": -0.0019744865515841648
+        }
+      ],
+      "direction": "face",
+      "mode": "euclidean_transfer",
+      "upper_a_m": 7.619099137511091e-28,
+      "upper_a_over_lplanck": 47140452.07910318
+    },
+    {
+      "F": 0.33333333333333354,
+      "controls": [
+        {
+          "exact_delay_fraction": 4.166663773008672e-06,
+          "leading_delay_fraction": 4.166666666666669e-06,
+          "q": 0.01,
+          "relative_error": -6.94477919394032e-07
+        },
+        {
+          "exact_delay_fraction": 0.0004166377322851744,
+          "leading_delay_fraction": 0.00041666666666666696,
+          "q": 0.1,
+          "relative_error": -6.944251558205217e-05
+        }
+      ],
+      "direction": "body",
+      "mode": "hamiltonian",
+      "upper_a_m": 1.616255e-27,
+      "upper_a_over_lplanck": 99999999.99999999
+    },
+    {
+      "F": 0.33333333333333354,
+      "controls": [
+        {
+          "exact_delay_fraction": 1.6666342599891415e-05,
+          "leading_delay_fraction": 1.666666666666667e-05,
+          "q": 0.01,
+          "relative_error": -1.944400651532341e-05
+        },
+        {
+          "exact_delay_fraction": 0.0016634332899069237,
+          "leading_delay_fraction": 0.001666666666666667,
+          "q": 0.1,
+          "relative_error": -0.001940026055845978
+        }
+      ],
+      "direction": "body",
+      "mode": "euclidean_transfer",
+      "upper_a_m": 8.081275e-28,
+      "upper_a_over_lplanck": 50000000.0
+    }
+  ],
+  "schema": 1,
+  "source": "10.1103/PhysRevLett.133.071501"
+}
