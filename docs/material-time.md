@@ -36,23 +36,15 @@ Use positive laboratory rates after instrument and transfer corrections. Convert
 
 Run R04–R09 in parallel with data acquisition where independent. A failed data gate blocks empirical inference. It need not block synthetic controls. Do not infer universal agreement from a non-significant difference.
 
-## Ownership
+## Ownership — restricted scope (owner decision, 2026-12-18)
 
-- [objectivity](https://github.com/clickbytes/objectivity/blob/main/docs/material-time.md) covers finite intervals and proper time.
-- [time-matters](https://github.com/clickbytes/time-matters/blob/main/docs/material-time.md) covers the two-speed ion audit.
-- [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies/blob/main/docs/material-time.md) covers the anomaly review.
-- [mass-confusion](https://github.com/clickbytes/mass-confusion/blob/main/docs/material-time.md) covers composition and binding controls.
-- [SIRA](https://github.com/clickbytes/SIRA/blob/main/docs/material-time.md) covers static identifiability.
-- [HARMONY](https://github.com/clickbytes/HARMONY/blob/main/docs/material-time.md) covers the R-TIME injection study.
-- [ASAP](https://github.com/clickbytes/ASAP/blob/main/docs/material-time.md) covers population clock controls.
-- [DFID](https://github.com/clickbytes/DFID/blob/main/docs/material-time.md) covers light-cone timing controls.
-- [SEED-G](https://github.com/clickbytes/SEED-G/blob/main/docs/material-time.md) covers clock dependency tracing.
-- [AVED](https://github.com/clickbytes/AVED/blob/main/docs/material-time.md) covers the UV model boundary.
-- [SEED](https://github.com/clickbytes/SEED/blob/master/docs/material-time.md) covers dimensionless clock sensitivities.
-- [dessert](https://github.com/clickbytes/dessert/blob/main/docs/material-time.md) covers threshold matching controls.
-- [quasars](https://github.com/clickbytes/quasars/blob/main/docs/material-time.md) covers source variability controls.
-- [MATTER](https://github.com/clickbytes/MATTER/blob/main/docs/material-time.md) covers frame and event invariance.
-- [BABE](https://github.com/clickbytes/BABE/blob/main/docs/material-time.md) covers nuclear clock transport.
+- [SPECIAL-THEORY-OF-OBJECTIVITY](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY) owns the source evidence, protocols, null hypotheses and adjudication.
+- [objectivity](https://github.com/clickbytes/objectivity/blob/main/docs/material-time.md) owns finite intervals and proper time.
+- [time-matters](https://github.com/clickbytes/time-matters/blob/main/docs/material-time.md) owns the two-speed ion and multi-clock audit.
+- [time-matters-paradox-studies](https://github.com/clickbytes/time-matters-paradox-studies/blob/main/docs/material-time.md) owns the anomaly review.
+- [mass-confusion](https://github.com/clickbytes/mass-confusion/blob/main/docs/material-time.md) owns composition and binding controls.
+
+These five repositories are the exhaustive write allowlist. Other projects may be cited as read-only sources but must not receive Material Time updates without explicit owner approval. Prior broad distribution was withdrawn; see [scope correction and register](material-time-maintenance.md) and [next work plan](material-time-next.md).
 
 ## Starting points
 
@@ -86,7 +78,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 
 ## Cross-repository checkpoint MT-2026-12-18
 
-[Cross-repository maintenance and verified receipts](material-time-maintenance.md) · [machine-readable register](material-time-register.json). Local updates and scope decisions are tracked separately from evidence; this is the distribution checkpoint for the previous exploratory results, not a new experiment or a change to the proof tree.
+[Cross-repository maintenance and verified receipts](material-time-maintenance.md) · [machine-readable register](material-time-register.json). Local updates and scope decisions are tracked separately from evidence. The active register now contains only the four permitted receiving repositories; earlier broad distribution is historical and withdrawn. This is not a new experiment or change to the proof tree.
 
 ## 2026-12-18 continuation: laboratory data acquired and reanalysed
 
@@ -102,7 +94,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 
 ### Distribution checkpoint MT-2026-12-18-R2
 
-[Updated maintenance register](material-time-maintenance.md) and [machine-readable register](material-time-register.json): 21 verified merged documentation updates and eight issue receipts (formal local incorporation pending). Source remains pinned to the R2 evidence snapshot; historical R1 retained.
+[Updated maintenance register](material-time-maintenance.md) and [machine-readable register](material-time-register.json): Historical R2 distribution record (superseded by the restricted scope; excess handoffs withdrawn). Historical evidence and prior R1 retained.
 
 
 ### MT-2026-12-18-R3 — geometry, acceptance and independently measured velocity
