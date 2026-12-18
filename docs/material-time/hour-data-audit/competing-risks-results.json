@@ -1,0 +1,505 @@
+{
+  "beta": [
+    0.5,
+    0.7
+  ],
+  "gamma": [
+    1.1547005383792517,
+    1.4002800840280099
+  ],
+  "real_k": 1,
+  "rest_tau_us": 169.73886328725038,
+  "loss_mean_us": 270,
+  "analytic": [
+    {
+      "horizon_us": 100,
+      "difference_k": 1,
+      "expected_decay_prob": [
+        0.3392156001098547,
+        0.2907267162397697
+      ],
+      "counts_per_speed_per_cohort_labelled": 4295,
+      "counts_per_speed_per_cohort_exit_only": 10598
+    },
+    {
+      "horizon_us": 100,
+      "difference_k": 0.1,
+      "expected_decay_prob": [
+        0.3392156001098547,
+        0.2907267162397697
+      ],
+      "counts_per_speed_per_cohort_labelled": 429463,
+      "counts_per_speed_per_cohort_exit_only": 1059713
+    },
+    {
+      "horizon_us": 100,
+      "difference_k": 0.01,
+      "expected_decay_prob": [
+        0.3392156001098547,
+        0.2907267162397697
+      ],
+      "counts_per_speed_per_cohort_labelled": 42946250,
+      "counts_per_speed_per_cohort_exit_only": 105971299
+    },
+    {
+      "horizon_us": 300,
+      "difference_k": 1,
+      "expected_decay_prob": [
+        0.5381272857977731,
+        0.482277160524484
+      ],
+      "counts_per_speed_per_cohort_labelled": 2644,
+      "counts_per_speed_per_cohort_exit_only": 6083
+    },
+    {
+      "horizon_us": 300,
+      "difference_k": 0.1,
+      "expected_decay_prob": [
+        0.5381272857977731,
+        0.482277160524484
+      ],
+      "counts_per_speed_per_cohort_labelled": 264348,
+      "counts_per_speed_per_cohort_exit_only": 608251
+    },
+    {
+      "horizon_us": 300,
+      "difference_k": 0.01,
+      "expected_decay_prob": [
+        0.5381272857977731,
+        0.482277160524484
+      ],
+      "counts_per_speed_per_cohort_labelled": 26434790,
+      "counts_per_speed_per_cohort_exit_only": 60825063
+    },
+    {
+      "horizon_us": 1000,
+      "difference_k": 1,
+      "expected_decay_prob": [
+        0.5793153500723521,
+        0.5316340183554926
+      ],
+      "counts_per_speed_per_cohort_labelled": 2426,
+      "counts_per_speed_per_cohort_exit_only": 5279
+    },
+    {
+      "horizon_us": 1000,
+      "difference_k": 0.1,
+      "expected_decay_prob": [
+        0.5793153500723521,
+        0.5316340183554926
+      ],
+      "counts_per_speed_per_cohort_labelled": 242523,
+      "counts_per_speed_per_cohort_exit_only": 527839
+    },
+    {
+      "horizon_us": 1000,
+      "difference_k": 0.01,
+      "expected_decay_prob": [
+        0.5793153500723521,
+        0.5316340183554926
+      ],
+      "counts_per_speed_per_cohort_labelled": 24252231,
+      "counts_per_speed_per_cohort_exit_only": 52783895
+    }
+  ],
+  "simulation_injections_per_cohort_per_speed": 1000,
+  "simulation_trials_per_condition": 1000,
+  "simulation": [
+    {
+      "mode": "labelled",
+      "loss_mismatch": -0.05,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.6031001865596374,
+        1.004036142969734,
+        1.3980178852222078
+      ],
+      "median_naive_se": 0.32229364032334273,
+      "nominal95_coverage": 0.951
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": -0.05,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.43023495428598424,
+        1.0433253926404884,
+        1.6783858903927438
+      ],
+      "median_naive_se": 0.5067281979341898,
+      "nominal95_coverage": 0.96
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": -0.05,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5627583623498201,
+        0.9906880098685431,
+        1.4404694199268422
+      ],
+      "median_naive_se": 0.3227145053462416,
+      "nominal95_coverage": 0.944
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": -0.05,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.3857328262971591,
+        1.0680964818369336,
+        1.7273447160805497
+      ],
+      "median_naive_se": 0.5077351204070155,
+      "nominal95_coverage": 0.943
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": -0.05,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5758103272580799,
+        0.9937847374063302,
+        1.4055564068314947
+      ],
+      "median_naive_se": 0.3242842584437676,
+      "nominal95_coverage": 0.948
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": -0.05,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.4022539396472249,
+        1.0860586026712113,
+        1.8041841310128752
+      ],
+      "median_naive_se": 0.5082814138386564,
+      "nominal95_coverage": 0.938
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": -0.01,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5506204859716776,
+        0.9911689685127874,
+        1.4257884364091187
+      ],
+      "median_naive_se": 0.3244533359067008,
+      "nominal95_coverage": 0.933
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": -0.01,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.3598602481902786,
+        1.0118668972856475,
+        1.6358771199267992
+      ],
+      "median_naive_se": 0.4972235147074341,
+      "nominal95_coverage": 0.952
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": -0.01,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5701743951583564,
+        0.9967341618867886,
+        1.410953037726148
+      ],
+      "median_naive_se": 0.32498152084926435,
+      "nominal95_coverage": 0.947
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": -0.01,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.35812752527894487,
+        1.0006935210694174,
+        1.6877061991645206
+      ],
+      "median_naive_se": 0.4975724635294429,
+      "nominal95_coverage": 0.948
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": -0.01,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5547155754767122,
+        0.9630604398064131,
+        1.3953990103140372
+      ],
+      "median_naive_se": 0.32603866244367147,
+      "nominal95_coverage": 0.943
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": -0.01,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.300457239849119,
+        1.0113043806458695,
+        1.6557777540579
+      ],
+      "median_naive_se": 0.49717947085195735,
+      "nominal95_coverage": 0.938
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5487900809601702,
+        0.9934182117600201,
+        1.4233139538712316
+      ],
+      "median_naive_se": 0.3254690065231773,
+      "nominal95_coverage": 0.938
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.35306196339516466,
+        0.994488792049891,
+        1.6246460604292403
+      ],
+      "median_naive_se": 0.4946812084967774,
+      "nominal95_coverage": 0.95
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.608354380241697,
+        0.9825386262996644,
+        1.432373478536918
+      ],
+      "median_naive_se": 0.32578420590718593,
+      "nominal95_coverage": 0.949
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.38041835335783963,
+        1.01424207067253,
+        1.6763417417564406
+      ],
+      "median_naive_se": 0.49549510756416437,
+      "nominal95_coverage": 0.954
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.554229528046021,
+        0.9841825019042971,
+        1.3810902527339355
+      ],
+      "median_naive_se": 0.3267572766198155,
+      "nominal95_coverage": 0.952
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.40570071765170984,
+        1.044589203926778,
+        1.6935470589035346
+      ],
+      "median_naive_se": 0.49427381928359815,
+      "nominal95_coverage": 0.947
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0.01,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.6227836775430131,
+        0.9980959576453563,
+        1.402314761901241
+      ],
+      "median_naive_se": 0.3255540952715724,
+      "nominal95_coverage": 0.953
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0.01,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.41467972248288365,
+        1.0152936986083776,
+        1.675986281327678
+      ],
+      "median_naive_se": 0.49327474515474895,
+      "nominal95_coverage": 0.95
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0.01,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5657909356129365,
+        1.0043575424856424,
+        1.438829399128403
+      ],
+      "median_naive_se": 0.32610821533293993,
+      "nominal95_coverage": 0.941
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0.01,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.35374029682916835,
+        1.0107044641647938,
+        1.6448815498380078
+      ],
+      "median_naive_se": 0.49248734161456187,
+      "nominal95_coverage": 0.951
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0.01,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5426567373608905,
+        0.9604936980144521,
+        1.3813058564873655
+      ],
+      "median_naive_se": 0.3275252219204543,
+      "nominal95_coverage": 0.95
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0.01,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.38412837663264693,
+        0.9789328135305401,
+        1.6868836843820798
+      ],
+      "median_naive_se": 0.4918070880628894,
+      "nominal95_coverage": 0.955
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0.05,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.5827333079397379,
+        0.9932929152175828,
+        1.4112209889477654
+      ],
+      "median_naive_se": 0.3281371758521025,
+      "nominal95_coverage": 0.955
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0.05,
+      "label_flip": 0,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.36670125507401463,
+        0.9685120581505348,
+        1.5906734506137954
+      ],
+      "median_naive_se": 0.4832988583432454,
+      "nominal95_coverage": 0.948
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0.05,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.6031864836613418,
+        1.0155904959894426,
+        1.3940851129486387
+      ],
+      "median_naive_se": 0.32851832252876667,
+      "nominal95_coverage": 0.958
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0.05,
+      "label_flip": 0.01,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.3864962558083558,
+        0.9940840438774947,
+        1.6246824108820725
+      ],
+      "median_naive_se": 0.4820578881479577,
+      "nominal95_coverage": 0.948
+    },
+    {
+      "mode": "labelled",
+      "loss_mismatch": 0.05,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.537693892633049,
+        0.9332692964784968,
+        1.3679313604148118
+      ],
+      "median_naive_se": 0.32908783608893455,
+      "nominal95_coverage": 0.958
+    },
+    {
+      "mode": "exit_only",
+      "loss_mismatch": 0.05,
+      "label_flip": 0.05,
+      "invalid": 0,
+      "k_q10_median_q90": [
+        0.36110243912866746,
+        0.9532494818725714,
+        1.577486951299516
+      ],
+      "median_naive_se": 0.4829558542489849,
+      "nominal95_coverage": 0.956
+    }
+  ],
+  "notes": [
+    "Synthetic independent exponential hazards; observed time is min(decay,loss,censor).",
+    "Cause labelled estimator ignores wrong event labels, exit-only estimator assumes identical ground/upper losses.",
+    "Count targets assume ideal independent observations and known trajectory, no systematics; not practical facility yield.",
+    "Proof of equal-loss assumption needs independent measurements; data alone cannot identify mismatch."
+  ]
+}
