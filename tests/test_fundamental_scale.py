@@ -173,3 +173,25 @@ def test_homogenized_tensor_controls():
             assert np.array(z["A"])==pytest.approx(np.array(z["A"]).T,abs=1e-12)
         assert r["biased_summary"]["mean_axis_ratio"]>1.8
     assert x["results"][-1]["iso_summary"]["mean_individual_anisotropy"]<x["results"][0]["iso_summary"]["mean_individual_anisotropy"]/5
+
+def test_dispersion_screen_conditional_coefficients():
+    x=read("dispersion-screen")
+    assert len(x["rows"])==6
+    for r in x["rows"]:
+        coef=r["F"]+(r["mode"]=="euclidean_transfer")
+        assert r["upper_a_over_lplanck"]==pytest.approx(math.sqrt(12/coef)/x["quadratic_bound_over_Eplanck"])
+        assert abs(r["controls"][0]["relative_error"])<3e-5
+        assert abs(r["controls"][1]["relative_error"])<.003
+
+def test_local_constraint_correction():
+    x=read("local-saddle")
+    for a,b in zip(x["coarse"],x["refined"]):
+        assert b["local_residual"]<1e-10
+        assert b["minimum_eigenvalue"]>0
+        assert b["f_local"]>=b["f_uniform"]-1e-12
+        assert b["f_local"]==pytest.approx(a["f_local"],abs=1e-8)
+        assert b["uniform_local_residual"]>b["local_residual"]
+    g=read("graph-selection")
+    ring=next(r for r in g["refined"] if r["model"]=="ring_range4")
+    for a,b in zip(x["refined"],ring["rows"]):
+        assert a["f_local"]<b["saddle_f"]
