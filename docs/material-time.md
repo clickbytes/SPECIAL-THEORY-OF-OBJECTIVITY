@@ -99,3 +99,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ### R11/R12: quantum-clock baseline and differential molecular/nuclear/electronic transport design
 
 [Bridge readout](material-time/hour-data-audit/bridge-clock-readout.md): free composite mass-energy dispersion generates the leading SR internal phase without absolute-speed sensing; a two-momentum superposition demonstrates coherence versus mean phase. Weak-field east/west transport arithmetic and nuisance-rank checks provide conditional feasibility targets, not a flight-ready clock or new empirical bound. Updated 2026 nuclear/molecular and multispecies clock literature included.
+
+### Distribution checkpoint MT-2026-12-18-R2
+
+[Updated maintenance register](material-time-maintenance.md) and [machine-readable register](material-time-register.json): 21 verified merged documentation updates and eight issue receipts (formal local incorporation pending). Source remains pinned to the R2 evidence snapshot; historical R1 retained.
