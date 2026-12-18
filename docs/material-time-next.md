@@ -40,3 +40,10 @@ Existing [composition/binding controls](https://github.com/clickbytes/mass-confu
 - Primary discriminator: same process, same state, independently measured beta at two settings. Secondary discriminator: two different processes per setting on a matched carrier or trajectory. Do not infer k from inferred p/E alone.
 - If no independent velocity/rest reference or selection control: BLOCK empirical inference; continue bounded synthetic checks. If compatible: report interval and predeclared equivalence margin, not proof of universal agreement. If discrepant: repeat with alternate detector, calibration and independent data before claim promotion.
 - Once the next checkpoint exists, update only affected files in the exact allowlist with their appropriate local governance. Separate scientific uncertainty from repository status. No blanket PRs.
+
+
+## R4 progress — 2026-12-18
+
+- R22 initial retrospective inventory is now [CSV](material-time/evidence-matrix.csv), [schema/eligibility](material-time/evidence-matrix.md) and [validator](material-time/validate_evidence_matrix.py). Local structural checks pass; new primary-source extraction, masses and covariance remain outstanding.
+- R23/R27 [candidate acquisition protocol](material-time/two-speed-acquisition-r23-r27.md) drafted, awaiting feasibility, independent calibration and freeze before real data. No empirical k estimate from incomplete pairs.
+- R24/R25/R26 scoped local work packets published (merged document or research branch/issue as local governance permits). See [active receipts](material-time-maintenance.md). No experimental stage represented as complete merely because a plan is written. R28/R29 remain conditional on calibrated data and independent replication.
