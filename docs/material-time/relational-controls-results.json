@@ -1,0 +1,207 @@
+{
+  "seed": 20261219,
+  "dimensions": [
+    {
+      "d": 2,
+      "n": 500000,
+      "r": 0.499552,
+      "se": 0.0007071064973481717,
+      "expected": 0.5,
+      "inferred": 2.0011951237272303,
+      "nearest": 2
+    },
+    {
+      "d": 3,
+      "n": 500000,
+      "r": 0.227512,
+      "se": 0.0005928748432106055,
+      "expected": 0.22857142857142862,
+      "inferred": 3.0057421564496067,
+      "nearest": 3
+    },
+    {
+      "d": 4,
+      "n": 500000,
+      "r": 0.100228,
+      "se": 0.0004246936496252328,
+      "expected": 0.1,
+      "inferred": 3.9972940619650004,
+      "nearest": 4
+    },
+    {
+      "d": 5,
+      "n": 500000,
+      "r": 0.043062,
+      "se": 0.0002870806999991466,
+      "expected": 0.04262404262404264,
+      "inferred": 4.988145663161152,
+      "nearest": 5
+    }
+  ],
+  "two_chains": [
+    {
+      "n": 100,
+      "r": 0.494949494949495
+    },
+    {
+      "n": 1000,
+      "r": 0.4994994994994995
+    },
+    {
+      "n": 10000,
+      "r": 0.49994999499949994
+    }
+  ],
+  "boosts": [
+    {
+      "eta": -2,
+      "order_differences": 0,
+      "lattice_count": 74,
+      "area": 1.0
+    },
+    {
+      "eta": -1,
+      "order_differences": 0,
+      "lattice_count": 108,
+      "area": 1.0
+    },
+    {
+      "eta": 0,
+      "order_differences": 0,
+      "lattice_count": 100,
+      "area": 1.0
+    },
+    {
+      "eta": 1,
+      "order_differences": 0,
+      "lattice_count": 108,
+      "area": 1.0
+    },
+    {
+      "eta": 2,
+      "order_differences": 0,
+      "lattice_count": 74,
+      "area": 1.0
+    }
+  ],
+  "quantum": [
+    {
+      "p": 0,
+      "tau": 0,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 0,
+      "tau": 3.141592653589793,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 0,
+      "tau": 6.283185307179586,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 0,
+      "tau": 12.566370614359172,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 0.25,
+      "tau": 0,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 0.25,
+      "tau": 3.141592653589793,
+      "fidelity": 0.25,
+      "trace_distance": 0.8660254037844386,
+      "path_length": 1.3603495231756633
+    },
+    {
+      "p": 0.25,
+      "tau": 6.283185307179586,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 2.7206990463513265
+    },
+    {
+      "p": 0.25,
+      "tau": 12.566370614359172,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 5.441398092702653
+    },
+    {
+      "p": 0.5,
+      "tau": 0,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 0.5,
+      "tau": 3.141592653589793,
+      "fidelity": 0.0,
+      "trace_distance": 1.0,
+      "path_length": 1.5707963267948966
+    },
+    {
+      "p": 0.5,
+      "tau": 6.283185307179586,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 3.141592653589793
+    },
+    {
+      "p": 0.5,
+      "tau": 12.566370614359172,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 6.283185307179586
+    },
+    {
+      "p": 1,
+      "tau": 0,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 1,
+      "tau": 3.141592653589793,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 1,
+      "tau": 6.283185307179586,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    },
+    {
+      "p": 1,
+      "tau": 12.566370614359172,
+      "fidelity": 1.0,
+      "trace_distance": 0.0,
+      "path_length": 0.0
+    }
+  ],
+  "clock_correlation": {
+    "same_diagonal": true,
+    "trace_distance": 0.4999999999999999,
+    "pure_coherence": 0.4999999999999999,
+    "mixed_coherence": 0.0
+  }
+}
