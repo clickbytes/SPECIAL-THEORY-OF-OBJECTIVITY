@@ -95,3 +95,7 @@ Priority next steps: acquire matched boost/channel data; establish event-level c
 ### R09/R10 geometry and prospective design — 2026-12-18
 
 [Follow-up readout](material-time/hour-data-audit/followup.md): ALICE educational V0 corpus (287 event directories, 346 records; repeated records and absent primary vertices) allows reconstruction proxies but not an unbiased transport exponent. Synthetic independent two-speed Xe-124 RDDS design establishes the calibration/counting gate. Molecular Sr2 clock and quantum proper-time literature are prospective bridges, not detected anomalies. No accepted claim promoted.
+
+### R11/R12: quantum-clock baseline and differential molecular/nuclear/electronic transport design
+
+[Bridge readout](material-time/hour-data-audit/bridge-clock-readout.md): free composite mass-energy dispersion generates the leading SR internal phase without absolute-speed sensing; a two-momentum superposition demonstrates coherence versus mean phase. Weak-field east/west transport arithmetic and nuisance-rank checks provide conditional feasibility targets, not a flight-ready clock or new empirical bound. Updated 2026 nuclear/molecular and multispecies clock literature included.
