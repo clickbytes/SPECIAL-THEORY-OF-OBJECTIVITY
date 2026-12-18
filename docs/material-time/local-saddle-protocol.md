@@ -1,0 +1,7 @@
+# Correction/addendum: uniform trace saddle versus sitewise constraints
+
+Frozen after G1-G2 results, before new calculation, 2026-12-18.
+
+G2 used a *uniform multiplier* saddle, equivalent to a global spherical constraint or exact in a symmetric translation/vertex-transitive phase. The connected K9-block chain is degree regular but not vertex transitive; local unit-vector constraints do not imply one multiplier there. Preserve G2 as uniform/global-constraint objective and assess the local correction before interpreting local O(N).
+
+L1. Use the same connected K9-chain, period nine, with two symmetry classes (connector vertices 0,1; seven interior vertices). Bloch inverse covariance Q(q)=8I-A(q)+diag(mu_A,mu_A,mu_B,...). Solve separately <(Q^-1)00>_q=beta and <(Q^-1)22>_q=beta, confirm class equalities; require positive-definite Q on grid and local residual <1e-10. beta={.05,.1,.14}, q grids {512,2048}, initial uniform solution from G2. If nonpositive individual multiplier, report without excluding if matrix positive; log positive search may fail and would need dated addendum. Compute local saddle f=1/2[<log det Q>/9-beta*(2mu_A+7mu_B)/9], compare uniform f and graph ranking; exact sitewise saddle maximizes concave f over positive-definite multiplier domain, so f_local>=f_uniform up to roundoff. Check finite-resolution convergence <1e-8. Report local residual of the uniform solution to quantify defect. Ring, torus, clique and tree bulk are vertex transitive and unaffected by this correction. No new graph ensemble or physical topology conclusion.
