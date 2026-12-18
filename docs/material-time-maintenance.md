@@ -134,3 +134,26 @@ Source [`545dab93765a`](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIV
 | clickbytes/time-will-tell | [Issue #5](https://github.com/clickbytes/time-will-tell/issues/5) | — | Issue body verified; formal incorporation pending |
 
 21 merged documentation updates and 8 verified issue receipts. No changes to GERG, no biological exemption or cosmological correction, no automatic synchronization deployment. Formal incorporation and independently calibrated measurements remain open.
+
+
+### R3 closeout audit — 2026-12-18
+
+- Re-read the live register and all 29 recipients with the connector after HQ [PR #60](https://github.com/clickbytes/clickbytes/pull/60): **29/29** contain the R3 checkpoint and the immutable evidence revision, and all eight issue receipts remain open. No evidence-subtree file changed between pinned evidence commit and current main before this maintenance-only closeout.
+- All 18 derived result JSON files parse as finite strict JSON and match the locally rerun files byte for byte: xe124, th229, lhcb401, alice1201, rdds-design, quantum-clock, transport, lhcb400, lhcb400-holdout, lhcb400-acceptance, lhcb400-tail, ion-ring, direct-speed, joint-mass-time, selection-mc, covariant-rate, competing-risks, competing-risks-bias. Python compilation passed for all analysis scripts; five mocked HQ audit unit tests passed. Same environment reproduction is not independent replication. Local Python 3.12.16 / NumPy 2.3.5 / SciPy 1.17.0; separate uproot dependency environment reported uproot 5.7.9 / NumPy 2.5.5 / SciPy 1.17.0. Raw ROOT/NPY, source-data ZIPs and local dependencies not committed.
+- Remote GitHub Actions for PR #26: [proofs](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/runs/50192924031), [document](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/runs/50192924053); PR #27: [proofs](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/runs/50193627842), [document](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/actions/runs/50193627817). These runs report failure, pages jobs were skipped; steps absent in connector output and attempts to fetch logs returned 404 BlobNotFound. Cause unverified; no full formal proof/document build pass claimed. Do not modify workflows or lower checks merely to obtain green status.
+- HQ handoff describes prioritized P0–P3 acquisitions. Exact repo slug `clickbytes/special-theory-of-relativity` was not accessible (404); no replacement repository created. GERG untouched.
+
+Reproduction starts from the immutable R3 [evidence directory](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/tree/545dab93765a710af8dbdcfac20875a67e86f2d2/docs/material-time/hour-data-audit) in a disposable checkout. Read each protocol and source link before obtaining external inputs. For the record 400 scripts, place portal metadata in `lhcb-400-meta.json` and files in `lhcb400/`; the downloader checks metadata size/checksum. Generate the local arrays with both frozen splits before running downstream scripts:
+
+```sh
+python fetch_lhcb400.py
+python fetch_lhcb400.py --holdout
+python lhcb400_audit.py --save-local-rows > /tmp/lhcb400-reproduced.json
+python lhcb400_audit.py --holdout --save-local-rows > /tmp/lhcb400-holdout-reproduced.json
+python lhcb400_acceptance.py > /tmp/lhcb400-acceptance-reproduced.json
+python long_tail.py > /tmp/lhcb400-tail-reproduced.json
+python joint_mass_time.py > /tmp/joint-mass-time-reproduced.json
+python selection_mc.py > /tmp/selection-mc-reproduced.json
+```
+
+Compare results with pinned JSON; differences across library/platform versions require inspection, not automatic rejection. For the stationary Th and other collider input files, use the individual protocols. Do not upload source datasets or private credentials through this workflow. No automatic background deployment or ongoing schedule enabled.
