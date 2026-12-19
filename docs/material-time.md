@@ -180,3 +180,5 @@ MG2-03 unperturbed full geometry now includes all 160 main cells, with costly sp
 [MG-REL-02 complete session review](material-time/mg-next/MG2-10/READOUT.md) · [Cross-project source manifest](material-time/mg-next/session-01-intake.json). The first 30-minute checkpoint is STO `2cbeb2c`. All 1,755 source artifacts, 11 protocols, 66 prior sources and maximum mutation depth D6 were structurally audited. Remaining diagnostics are explicitly resumable (six geometry cells, twelve random projectors and 230 expensive robustness cells).
 
 **Publication-stage follow-up.** The full Time Matters suite has since completed successfully (813 collected, optional skips, exit code 0) using NumPy 2.5.5 and SciPy 1.18.1 from its lock. Its build check passed. The earlier packet checkpoint retains its historical test status, and the follow-up is documented in Time Matters `reviews/middleground-mg2-08-2026-12-19.md`.
+
+[Permanent findings register](../FINDINGS.md) indexes the dated research findings, evidence status, immutable source checkpoints, limitations and outstanding questions.
