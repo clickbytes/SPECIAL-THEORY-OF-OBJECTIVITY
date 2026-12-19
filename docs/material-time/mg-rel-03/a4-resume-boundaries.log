@@ -1,0 +1,15 @@
+Sat Dec 19 15:13:00 UTC 2026
+Stopped scheduler PID 3147368 with SIGSTOP while two original child jobs 102 shuffle10 and random completed. Both result JSONs verified present; both child PIDs zombies at boundary. SIGKILL scheduler only; no active compute child interrupted. 3-worker continuation uses exact-prefix spectra and original modes; BLAS 1, RLIMIT_AS 3 GiB inherited original run.
+26dce26dff46d07fa3f84c0c5eaaa98c2eef538b25713df92b4d2843620e53bd  depth_prefix_resume.py
+Sat Dec 19 15:27:23 UTC 2026
+Checkpoint pause: SIGSTOP scheduler PID 3152598; retained in-flight optimized spectra for h105, children listed below. No new launches until checkpoint audit.
+    PID ELAPSED COMMAND
+3158222      55 /usr/bin/python /home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-rel-03/optimization/prefix_job.py 105 7 iid base
+3158274      41 /usr/bin/python /home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-rel-03/optimization/prefix_job.py 105 7 lineage base
+3158276      37 /usr/bin/python /home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-rel-03/optimization/prefix_job.py 105 7 lineage 10
+Sat Dec 19 15:29:43 UTC 2026
+All retained h105 spectra completed, result JSON present; no child remains running. Retired stopped scheduler PID 3152598, preserving original logs and archived results.
+    PID STAT ELAPSED COMMAND
+3158222 Z        195 [python] <defunct>
+3158274 Z        180 [python] <defunct>
+3158276 Z        177 [python] <defunct>
