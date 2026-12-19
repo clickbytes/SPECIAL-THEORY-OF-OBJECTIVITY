@@ -8,21 +8,21 @@
   "cheap_stage_revision": "0e597aaafa02b561f5b089a44cd11fc94134200a",
   "cheap_manifest_sha256": "51779f123f9ffb015e9769ad4f303a6e2d63a99c47dd8b0205a8ed93b799b4b9",
   "focused_counts": {
-    "PENDING": 231,
-    "COMPUTED": 93
+    "PENDING": 132,
+    "COMPUTED": 192
   },
   "full_counts": {
-    "COMPUTED": 93,
-    "PENDING": 1891
+    "COMPUTED": 192,
+    "PENDING": 1792
   },
   "audit_counts": {
-    "recorded_graph_checks": 93,
-    "spectra": 54,
-    "nested_stages": 94,
-    "exact_prefix_spectra": 53,
-    "mode_records": 39,
-    "verified_projector_ranks": 78,
-    "pending": 231
+    "recorded_graph_checks": 192,
+    "spectra": 114,
+    "nested_stages": 194,
+    "exact_prefix_spectra": 113,
+    "mode_records": 78,
+    "verified_projector_ranks": 156,
+    "pending": 132
   },
   "focused_gate": {
     "pair": [
@@ -32,10 +32,11 @@
     "counts": {
       "candidate": {
         "0": {
-          "UNAVAILABLE": 6
+          "PASS": 6
         },
         "1": {
-          "UNAVAILABLE": 6
+          "PASS": 4,
+          "UNAVAILABLE": 2
         }
       },
       "balanced": {
@@ -64,8 +65,8 @@
       }
     },
     "mixed_full_passes": {
-      "0": 0,
-      "1": 0
+      "0": 6,
+      "1": 4
     },
     "root_equivalence": {
       "records": [
@@ -145,10 +146,10 @@
         ]
       }
     },
-    "interior_geometry_criteria_met": false,
-    "common_composition_criteria_met": false,
+    "interior_geometry_criteria_met": true,
+    "common_composition_criteria_met": true,
     "ordering_criteria_met": false
   },
-  "artifact_count": 117,
-  "artifact_manifest_sha256": "fd73717b12c76929a25a8ccbae7b97ab94b0334556bc96d878b94da00f2ff2cc"
+  "artifact_count": 240,
+  "artifact_manifest_sha256": "a9a61d4b74ed753a0102d9270b63d71e645b387fde35c920e94ee7606aaa5626"
 }
