@@ -8,21 +8,21 @@
   "cheap_stage_revision": "0e597aaafa02b561f5b089a44cd11fc94134200a",
   "cheap_manifest_sha256": "51779f123f9ffb015e9769ad4f303a6e2d63a99c47dd8b0205a8ed93b799b4b9",
   "focused_counts": {
-    "PENDING": 132,
-    "COMPUTED": 192
+    "COMPUTED": 292,
+    "PENDING": 32
   },
   "full_counts": {
-    "COMPUTED": 192,
-    "PENDING": 1792
+    "COMPUTED": 292,
+    "PENDING": 1692
   },
   "audit_counts": {
-    "recorded_graph_checks": 192,
-    "spectra": 114,
-    "nested_stages": 194,
-    "exact_prefix_spectra": 113,
-    "mode_records": 78,
-    "verified_projector_ranks": 156,
-    "pending": 132
+    "recorded_graph_checks": 292,
+    "spectra": 174,
+    "nested_stages": 294,
+    "exact_prefix_spectra": 173,
+    "mode_records": 118,
+    "verified_projector_ranks": 236,
+    "pending": 32
   },
   "focused_gate": {
     "pair": [
@@ -35,8 +35,7 @@
           "PASS": 6
         },
         "1": {
-          "PASS": 4,
-          "UNAVAILABLE": 2
+          "PASS": 6
         }
       },
       "balanced": {
@@ -57,16 +56,17 @@
       },
       "shuffle": {
         "0": {
-          "UNAVAILABLE": 6
+          "PASS": 6
         },
         "1": {
-          "UNAVAILABLE": 6
+          "PASS": 2,
+          "UNAVAILABLE": 4
         }
       }
     },
     "mixed_full_passes": {
       "0": 6,
-      "1": 4
+      "1": 6
     },
     "root_equivalence": {
       "records": [
@@ -150,6 +150,6 @@
     "common_composition_criteria_met": true,
     "ordering_criteria_met": false
   },
-  "artifact_count": 240,
-  "artifact_manifest_sha256": "a9a61d4b74ed753a0102d9270b63d71e645b387fde35c920e94ee7606aaa5626"
+  "artifact_count": 364,
+  "artifact_manifest_sha256": "215cda2f57263682a55f9420d2c0cfa676018f3da21e763b8b814eb027fdd454"
 }
