@@ -82,9 +82,17 @@ The q=0 control is consistent with no paired effect. The mean benefit rises thro
 
 [Memory grid](memory-results.json), [independent memory snapshot audit](memory-audit.json). All 480 snapshots, 240 perturbation pairs, 120 exact block matches and 120 large trap-count records independently pass.
 
+## Exact local label dynamics
+
+The [conditional-drift derivation](DERIVATION.md) shows that the active D-tag fraction has conditional expected increment 6(1−q)(p−x)/(M+5). Starting with a Bernoulli(p) root label gives ensemble mean p at each stage, despite finite-history composition differences; correlation along a lineage attenuates as q^ell. At q=1 the root tag persists. This identifies the added local memory and why its effect must be judged at the same actual composition. It does not derive trap fractions or an endogenous p. The [exact rational enumeration](derive_control.py) verifies the formula in 2,952 cases, with [result](derivation-control.json).
+
 ## A4 — focused large-window spectral depth
 
-This stage is running under the separate addendum. Spectra and mode solves have independent checkpoints, and all absent or unavailable tasks remain in the denominator. The eligibility of the new cheap windows cannot on its own establish a full geometry gate.
+All 72 g6 spectral/projector/control tasks and all 12 g7 tasks for history 101 completed (**84/144**). Three g7 history-102 spectra were operationally interrupted and 57 other g7 tasks remain pending. The first large history meets the full two-size screen in both lineage and composition shuffle, so neither branch meets its required four-of-six denominator at this checkpoint.
+
+At g6 all six matched histories have computed rank-16 projectors. The mean PR benefit (lineage minus shuffle) after perturbation is +.066423, 95% interval [.032497,.108278]. The mean low-mode share in F64 traps decreases by .102789, interval [.089336,.114988]. At g7 history 101, both branches retain 13.25 octaves before/after perturbation, and T 11.25, with random controls 1.0. After perturbation the lineage rank-16 PR is .743866 and low-mode trap share .253270, compared with .643872 and .368517 for shuffle, respectively. All available complete projector diagnostics are measured with unchanged rank and solver criteria.
+
+This supports evidence of reduced low-mode trap occupation and greater mode participation at matched composition, while both branches can pass the measured one-history larger-window screen. The incomplete larger-window gate remains OPEN. [Focused spectrum/mode results and pending keys](depth-extension-results.json), [operational scheduling record](A4-EXECUTION-ORDER.md).
 
 ## Current decision
 
@@ -105,8 +113,14 @@ python audit_snapshots.py
 python memory.py --workers 3 --budget 300
 python audit_memory.py
 python depth_extension.py run --workers 3 --budget 720
+# First session: g6 completed after reordering, resume only pending g7 work
+python depth_resume.py --generation 7 --workers 3 --budget 1200
 python analyze_depth.py
 python plot.py
 ~~~
 
-Flow graph: [coordinator iteration](https://github.com/clickbytes/clickbytes/blob/docs/mg-rel-03-flow-2026-12-19/physics/MIDDLEGROUND_MG3_FLOW.md). Every numerical stage has its separate source protocol and code, and its individual records and failure logs are retained.
+Flow graph: [coordinator iteration](https://github.com/clickbytes/clickbytes/blob/main/physics/MIDDLEGROUND_MG3_FLOW.md) · [machine-readable checkpoint](FLOW.json). Every numerical stage has its separate source protocol and code, and its individual records and failure logs are retained.
+
+## Session checkpoint
+
+Primary cheap 624/624, primary full 40/40, A1 cheap 420/420, A2 independent bridge 216/216, A3 cheap 480/480, A4 84/144. The 1,524 graph snapshots were independently checked (1,044 original+extension and 480 memory grid). Native STO suite 212 passed, 2 skipped; final document link check passed. All workers have stopped. [Session inventory](SESSION.json) and [artifact hashes](artifact-manifest.json) retain the exact resume state.

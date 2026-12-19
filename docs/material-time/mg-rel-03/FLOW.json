@@ -1,0 +1,186 @@
+{
+  "campaign": "MG-REL-03",
+  "parent_campaign": "MG-REL-02",
+  "nodes": [
+    {
+      "id": "MG3-00",
+      "depends_on": [],
+      "title": "Freeze",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG3-01",
+      "depends_on": [
+        "MG3-00"
+      ],
+      "title": "Independent mixing cheap screen",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG3-02",
+      "depends_on": [
+        "MG3-00"
+      ],
+      "title": "Exploratory paired lineage order",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG3-CHEAP",
+      "depends_on": [
+        "MG3-01"
+      ],
+      "title": "Cheap qualification",
+      "stage": "closed_inconclusive"
+    },
+    {
+      "id": "MG3-03",
+      "depends_on": [
+        "MG3-CHEAP"
+      ],
+      "title": "Full candidate and control spectrum/modes",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG3-G1",
+      "depends_on": [
+        "MG3-03"
+      ],
+      "title": "Interior gate",
+      "stage": "closed_inconclusive"
+    },
+    {
+      "id": "MG3-04",
+      "depends_on": [
+        "MG3-G1"
+      ],
+      "title": "Independent confirmation",
+      "stage": "blocked"
+    },
+    {
+      "id": "MG3-05",
+      "depends_on": [
+        "MG3-04",
+        "MG3-02"
+      ],
+      "title": "Conditional matched-lineage full screen",
+      "stage": "blocked"
+    },
+    {
+      "id": "MG3-06",
+      "depends_on": [
+        "MG3-01",
+        "MG3-02",
+        "MG3-03",
+        "MG3-04",
+        "MG3-05",
+        "MG3-A1",
+        "MG3-A2",
+        "MG3-A3",
+        "MG3-A4"
+      ],
+      "title": "Scoped decision and findings",
+      "stage": "closed_inconclusive"
+    },
+    {
+      "id": "MG3-A1",
+      "depends_on": [
+        "MG3-CHEAP",
+        "MG3-02"
+      ],
+      "title": "Fresh independent g7 window and paired lineage extension",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG3-A2",
+      "depends_on": [
+        "MG3-02",
+        "MG3-A1"
+      ],
+      "title": "Multi-scale trap displacement and independent bridge audit",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG3-A3",
+      "depends_on": [
+        "MG3-A1",
+        "MG3-02"
+      ],
+      "title": "Independent memory-strength matched-composition scan",
+      "stage": "closed_positive"
+    },
+    {
+      "id": "MG3-A4",
+      "depends_on": [
+        "MG3-A1",
+        "MG3-A2"
+      ],
+      "title": "Focused g6/g7 lineage and shuffle spectral depth",
+      "stage": "in_progress"
+    }
+  ],
+  "gates": {
+    "MG3-03": "p with >=4/6 cheap-qualified histories; work may remain unverified",
+    "MG3-04": "two adjacent interior primary p pass the full G1 criterion",
+    "MG3-05": "confirmed interior region and matching proposed lineage-grid value",
+    "MG3-06": "review positive, negative, blocked and pending outcomes"
+  },
+  "source_protocol": "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-rel-03/PROTOCOL.md",
+  "adaptation": {
+    "reason": "Original broad grid completed; interior cheap windows often unavailable; pure D depth 5/6 passes. Exploratory p=.75 lineage matched F64 benefit exceeds +.10 after 10% in all six histories. Separate larger-size protocol frozen before extension.",
+    "addendum": "SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-rel-03/ADDENDUM-01.md",
+    "A1": {
+      "status": "complete",
+      "rows": 420,
+      "independent_grid_g6_g7_cheap_gate": "p .75, .90, .95, 1 each 6/6; T 4/6",
+      "lineage_vs_shuffle": "both branches 6/6 cheap, g7 paired F64 benefit .119527 after 10% across six histories"
+    },
+    "A2": {
+      "status": "complete",
+      "multi_scale_audit_rows": 216,
+      "g7_f1024_benefit": 0.22277294,
+      "g7_f_5_percent_benefit": 0.24174518,
+      "half_graph_cut": "uncertainty includes zero"
+    },
+    "A3": {
+      "status": "complete",
+      "rows": 480,
+      "q_grid": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        0.9
+      ],
+      "g6_after10_F64_benefit": [
+        0.00282198,
+        0.02724642,
+        0.06252121,
+        0.10493133,
+        0.09543839
+      ]
+    },
+    "A4": {
+      "status": "first_session_checkpoint",
+      "completed": 84,
+      "expected": 144,
+      "g6_complete": 72,
+      "g7_complete": 12,
+      "interrupted": 3,
+      "pending": 57,
+      "joint_gate": {
+        "lineage": {
+          "pass": 1,
+          "unavailable": 5
+        },
+        "shuffle": {
+          "pass": 1,
+          "unavailable": 5
+        }
+      },
+      "g6_after10_PR_benefit": 0.0664229,
+      "g6_after10_low_mode_trap_share_benefit": 0.10278914
+    }
+  },
+  "session_status": "checkpointed",
+  "next_direction": "Finish g7 modes/spectra under unchanged A4, then preregister endogenous local selector if joint gate established."
+}

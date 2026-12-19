@@ -186,3 +186,9 @@ MG2-03 unperturbed full geometry now includes all 160 main cells, with costly sp
 ### Selected next direction
 
 [Stability of mixed D/T relational growth](material-time/mg-mixed-geometry-direction.md) will investigate whether the G1 result extends to an interior region of mixed substitution, followed conditionally by a matched-composition local-correlation discriminator. The design is OPEN and must be frozen before new calculations. The current scientific gate results and pending diagnostics remain recorded.
+
+## MIDDLEGROUND — MG-REL-03 mixed composition and local memory
+
+[First-iteration evidence and resume commands](material-time/mg-rel-03/READOUT.md) · [Frozen initial protocol](material-time/mg-rel-03/PROTOCOL.md) · [Review and scope](material-time/mg-rel-03/REVIEW.md) · [Exact lineage drift derivation](material-time/mg-rel-03/DERIVATION.md).
+
+The new independent pure-D G1 screen passes 5/6 histories. At 223,950 vertices, fresh matched p=.75 local-memory histories reduce F64 after 10% perturbation by mean .119527 in all six pairs above the .10 screen. The benefit extends through a cutoff of 5% of the graph; half-graph effects remain unresolved. The q sensitivity control is consistent with zero effect at q=0. Full larger-window spectral/projector coverage remains a separate requirement. See the [complete findings register](../FINDINGS.md).

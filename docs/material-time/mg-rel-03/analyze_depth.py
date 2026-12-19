@@ -3,6 +3,7 @@ import json
 from collections import Counter
 import extend
 import run
+import numpy as np
 import depth_extension as depth
 
 HERE=run.HERE
@@ -38,6 +39,7 @@ def gate(rep,branch):
         a,b,c=(row["plateaux"][key] for key in ("base","10","random"))
         row["checks"]["plateau_minimum"]=None if a is None or b is None else a["octaves"]>=2 and b["octaves"]>=2
         row["checks"]["random_distinction"]=None if c is None else c["octaves"]<2
+        row["checks"]["T_spectrum_available"]=None if row["plateaux"]["T"] is None else True
         changes=[run.relative(a[x],b[x]) for x in ("octaves","median")] if a is not None and b is not None else [None,None]
         row["checks"]["spectral_change"]=False if any(x is not None and x>.20 for x in changes) else (None if any(x is None for x in changes) else True)
         row["spectral_relative_changes"]=changes
@@ -80,6 +82,28 @@ def main():
     out=dict(addendum_sha256=run.hash_file(HERE/"ADDENDUM-03.md"),code_sha256=run.hash_file(HERE/"depth_extension.py"),
              tasks=rows,task_counts=dict(Counter(r["state"] for r in rows)),
              gates=gates,gate_counts={k:dict(Counter(x["status"] for x in v)) for k,v in gates.items()})
+    descriptive=[]
+    for g in (6,7):
+        for tag in ("base","10"):
+            pairs=[]
+            for rep in depth.REPS:
+                x,y=(get(rep,g,b,tag,"modes") for b in ("lineage","shuffle"))
+                if not x or not y:continue
+                a,b=(d.get("modes",{}).get("16",{}) for d in (x,y))
+                if a.get("status")!="COMPUTED" or b.get("status")!="COMPUTED":continue
+                pairs.append(dict(history=rep,PR_lineage=a["PR"],PR_shuffle=b["PR"],
+                                  share_lineage=a["trap_share"]["64"],share_shuffle=b["trap_share"]["64"]))
+            row=dict(generation=g,tag=tag,pairs=pairs)
+            if pairs:
+                for field in ("PR_lineage","PR_shuffle","share_lineage","share_shuffle"):
+                    row[field]=float(np.mean([x[field] for x in pairs]))
+                for name,values in (("PR_benefit",[x["PR_lineage"]-x["PR_shuffle"] for x in pairs]),
+                                    ("trap_share_benefit",[x["share_shuffle"]-x["share_lineage"] for x in pairs])):
+                    arr=np.asarray(values)
+                    rng=run.seed(8,0,g*10+(tag=="10"))
+                    row[name]=dict(n=len(arr),mean=float(arr.mean()),ci95=(np.quantile(arr[rng.integers(0,len(arr),size=(10000,len(arr)))].mean(axis=1),[.025,.975]).tolist() if len(arr)>1 else None))
+            descriptive.append(row)
+    out["paired_rank16"]=descriptive
     run.atomic_json(HERE/"depth-extension-results.json",out)
     print(out["task_counts"],out["gate_counts"])
     for branch in gates:
