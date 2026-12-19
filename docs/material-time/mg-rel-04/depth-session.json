@@ -1,0 +1,154 @@
+{
+  "campaign": "MG-REL-04",
+  "scope": "joint-focus",
+  "pair": [
+    50,
+    25
+  ],
+  "cheap_stage_revision": "0e597aaafa02b561f5b089a44cd11fc94134200a",
+  "cheap_manifest_sha256": "51779f123f9ffb015e9769ad4f303a6e2d63a99c47dd8b0205a8ed93b799b4b9",
+  "focused_counts": {
+    "PENDING": 231,
+    "COMPUTED": 93
+  },
+  "full_counts": {
+    "COMPUTED": 93,
+    "PENDING": 1891
+  },
+  "audit_counts": {
+    "recorded_graph_checks": 93,
+    "spectra": 54,
+    "nested_stages": 94,
+    "exact_prefix_spectra": 53,
+    "mode_records": 39,
+    "verified_projector_ranks": 78,
+    "pending": 231
+  },
+  "focused_gate": {
+    "pair": [
+      50,
+      25
+    ],
+    "counts": {
+      "candidate": {
+        "0": {
+          "UNAVAILABLE": 6
+        },
+        "1": {
+          "UNAVAILABLE": 6
+        }
+      },
+      "balanced": {
+        "0": {
+          "UNAVAILABLE": 6
+        },
+        "1": {
+          "UNAVAILABLE": 6
+        }
+      },
+      "identity": {
+        "0": {
+          "UNAVAILABLE": 6
+        },
+        "1": {
+          "UNAVAILABLE": 6
+        }
+      },
+      "shuffle": {
+        "0": {
+          "UNAVAILABLE": 6
+        },
+        "1": {
+          "UNAVAILABLE": 6
+        }
+      }
+    },
+    "mixed_full_passes": {
+      "0": 0,
+      "1": 0
+    },
+    "root_equivalence": {
+      "records": [
+        {
+          "history": 121,
+          "active": 0.03174296982167357,
+          "cumulative": 0.03357922374837019
+        },
+        {
+          "history": 122,
+          "active": -0.06308227594878829,
+          "cumulative": -0.06672977655527174
+        },
+        {
+          "history": 123,
+          "active": -0.049179098079561,
+          "cumulative": -0.05283369353599948
+        },
+        {
+          "history": 124,
+          "active": 0.005762031321444927,
+          "cumulative": 0.004965438405344136
+        },
+        {
+          "history": 125,
+          "active": 0.06265360653863739,
+          "cumulative": 0.06721203136442389
+        },
+        {
+          "history": 126,
+          "active": 0.12294238683127573,
+          "cumulative": 0.13170914676621354
+        }
+      ],
+      "balanced_null_active_gap": 0.03233465489913,
+      "active": {
+        "n": 6,
+        "mean": 0.018473270080780386,
+        "min": -0.06308227594878829,
+        "max": 0.12294238683127573,
+        "ci95": [
+          -0.03065757292142965,
+          0.0718561712915331
+        ]
+      },
+      "cumulative": {
+        "n": 6,
+        "mean": 0.01965039503218009,
+        "min": -0.06672977655527174,
+        "max": 0.13170914676621354,
+        "ci95": [
+          -0.032841180393067465,
+          0.07714603390072682
+        ]
+      },
+      "equivalence_screen": true
+    },
+    "F64_benefit": {
+      "0": {
+        "n": 6,
+        "mean": 0.12739227506139764,
+        "min": 0.1056485822728288,
+        "max": 0.13735208751953565,
+        "ci95": [
+          0.1179846691969934,
+          0.13432611446007295
+        ]
+      },
+      "1": {
+        "n": 6,
+        "mean": 0.13102031703505246,
+        "min": 0.121728064300067,
+        "max": 0.1440723375753517,
+        "ci95": [
+          0.12547741311304605,
+          0.1371392423904145
+        ]
+      }
+    },
+    "interior_geometry_criteria_met": false,
+    "common_composition_criteria_met": false,
+    "ordering_criteria_met": false
+  },
+  "artifact_count": 117,
+  "artifact_manifest_sha256": "fd73717b12c76929a25a8ccbae7b97ab94b0334556bc96d878b94da00f2ff2cc"
+}
