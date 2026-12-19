@@ -192,3 +192,9 @@ MG2-03 unperturbed full geometry now includes all 160 main cells, with costly sp
 [First-iteration evidence and resume commands](material-time/mg-rel-03/READOUT.md) · [Frozen initial protocol](material-time/mg-rel-03/PROTOCOL.md) · [Review and scope](material-time/mg-rel-03/REVIEW.md) · [Exact lineage drift derivation](material-time/mg-rel-03/DERIVATION.md).
 
 The new independent pure-D G1 screen passes 5/6 histories. At 223,950 vertices, fresh matched p=.75 local-memory histories reduce F64 after 10% perturbation by mean .119527 in all six pairs above the .10 screen. The benefit extends through a cutoff of 5% of the graph; half-graph effects remain unresolved. The q sensitivity control is consistent with zero effect at q=0. Full larger-window spectral/projector coverage remains a separate requirement. See the [complete findings register](../FINDINGS.md).
+
+### Spectral continuation and endogenous memory
+
+[Continuation protocol](material-time/mg-rel-03/CONTINUATION.md) · [Validated exact-prefix numerical continuation](material-time/mg-rel-03/NUMERICAL-CONTINUATION.md) · [MG-REL-04 local-memory protocol](material-time/mg-rel-04/PROTOCOL.md) · [Successor flow](material-time/mg-rel-04/FLOW.md). The author requested completion of the 60 outstanding g7 diagnostics before the next experiment. The new local rule inherits or copies an adjacent tag with symmetric innovations and no supplied D/T proportion. Both initial tags, balanced-copy and identity controls, matched chronological shuffles and four fixed local-parameter pairs are specified before measurement.
+
+[30-minute spectral continuation checkpoint](material-time/mg-rel-03/CONTINUATION-READOUT.md) records 123/144 tasks complete, all 100 stored projector ranks verified, and four of six complete joint passing histories in each of lineage and matched shuffle. Twenty-one cells remain pending and the successor experiments await their completion review.
