@@ -1,0 +1,9 @@
+{
+  "entropy": 20261222,
+  "historical": {"entropy": 20261221, "family": 8, "histories": [121,122,123,124,125,126]},
+  "pilot": {"family": 50, "histories": [201,202,203,204,205,206,207,208]},
+  "confirm": {"family": 51, "first_history": 301, "minimum_n": 32, "allocation": "pilot power simulation before release"},
+  "blind": {"family": 52, "first_history": 401, "minimum_n": 32, "allocation": "sequestered until numerical predictions and analysis freeze"},
+  "streams": {"edge_choice": 0, "inherit_flip": 1, "neighbor": 2, "accept": 3, "block_shuffle": 4, "age_shuffle": 5, "initial_schedule": 6, "perturbation_base": 10, "volume_base": 100, "slq_base": 200, "projector_base": 300, "random_control_base": 400, "scaling_base": 500, "propagation_base": 600, "bootstrap": 800, "power": 801},
+  "pairing": "Same history and stream across roots, matched rule arms and size checkpoints; independent family/history words; diagnostic model words fixed per contrast. No history 121–126 in new families."
+}

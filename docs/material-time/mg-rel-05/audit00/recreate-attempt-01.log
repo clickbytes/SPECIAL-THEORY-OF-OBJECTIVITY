@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05/audit00/recreate.py", line 103, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05/audit00/recreate.py", line 76, in main
+    result=s.history(*task,g)
+  File "/home/ppotepa/git/labs/physics/STO-MGREL05-history/docs/material-time/mg-rel-04/successor.py", line 299, in history
+    run.atomic_json(audit_path, trap_audit.audit(path))
+                                ~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/ppotepa/git/labs/physics/STO-MGREL05-history/docs/material-time/mg-rel-03/trap_audit.py", line 125, in audit
+    return dict(path=str(path.relative_to(HERE)),p=row["p"],history=row["history"],family=row["family"],
+                         ~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 385, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: '/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05/audit00/recreated-data/q050-e025-r0-h121-candidate/g6-base.json' is not in the subpath of '/home/ppotepa/git/labs/physics/STO-MGREL05-history/docs/material-time/mg-rel-04'
