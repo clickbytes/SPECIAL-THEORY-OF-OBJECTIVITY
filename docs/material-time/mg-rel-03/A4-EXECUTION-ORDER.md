@@ -1,0 +1,5 @@
+# A4 operational continuation
+
+The first g7 spectral batch produced three complete results (T baseline, lineage baseline and lineage at 10% for history 101). Each required about 261–264 seconds using the frozen nested SLQ settings. The second fixed batch is in progress for lineage matched-random and shuffled baseline/10%.
+
+Given this measured cost, the coordinator will retain the completed second-batch cells and then prioritize g6 for all six predeclared histories, rather than consuming the remainder of the session on the g7 queue. This is a scheduling change only. It adds no new criterion, changes no probe count or rank, and selects no history from observed results. Any partially started subsequent g7 task will be interrupted only at the scheduling boundary and explicitly retained as unverified. Completed spectral checkpoints remain valid. The g7 projector and remaining spectral tasks are pending unless independently completed. Use `depth_resume.py --generation 6` and the corresponding g7 continuation after that. Future g7 conclusions still require the complete frozen diagnostic and history set.
