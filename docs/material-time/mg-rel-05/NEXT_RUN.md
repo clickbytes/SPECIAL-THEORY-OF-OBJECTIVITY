@@ -1,0 +1,30 @@
+# Exact resume instructions at the current checkpoint
+
+Repository checkout: `/home/ppotepa/git/labs/physics/STO-MGREL05-worktree`, branch `research/mg-rel-05-universality-2026-12-19`. Historical independent clone: `/home/ppotepa/git/labs/physics/STO-MGREL05-history`, detached at a274bdaf5e70f516a1e4d4f3ef10cc8326d8fc54. Original user checkout is left untouched.
+
+Historical MG4 remaining tasks, after validating original source and full-scope numerical transfer:
+
+```bash
+cd /home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-04
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+sha256sum -c SOURCE-MANIFEST.sha256
+python depth_historical.py plan --scope full
+python depth_historical.py run --scope full --workers 3 --budget 540
+```
+
+Repeat the admission command until all 1,984 original tasks have recorded outcomes. It skips archived observations and uses the separately verified full-scope transfer record. Retain the original focused validation artifact. Record 30-minute checkpoints. If independent audit still runs, allocate only two historical workers until the lane is available. The runtime budget is an admission window and active jobs drain normally.
+
+New MG5 pilot startup, currently **not released**:
+
+```bash
+cd /home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+python -m pytest -q test_mechanisms.py test_diagnostics.py
+python campaign.py plan
+python campaign.py validate
+python campaign.py status
+```
+
+Required before running: finish probe implementation and scheduler/recovery verification, add complete source manifest and commit the pilot release (including `PILOT-RELEASE.json`). The runner currently guards release explicitly. Then admit E1 growth first at one worker as memory/runtime benchmark, raise to three within measured capacity and continue all independent ready tasks. The exact initial command after release is `python campaign.py run --experiment E1 --kind growth --workers 1 --budget 540`; `python campaign.py resume --workers 3 --budget 540` resumes all ready tasks after probes and other planned jobs are implemented. The 10,640 task pilot ledger is an admissible first-stage subset, not the complete multistage campaign. E3 deterministic replay and alternative schedules/roots require explicit ledger integration. Confirmatory and blind seed families remain unopened until power analysis and independent protocol freezes. See [status map](STATUS.md).

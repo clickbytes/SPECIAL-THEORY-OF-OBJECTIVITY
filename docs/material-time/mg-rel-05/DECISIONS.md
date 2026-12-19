@@ -1,0 +1,23 @@
+# Current decision register — checkpoint, not final campaign verdict
+
+Universality is unresolved: the historical specific-rule result has now been independently reproduced, while the new class and fresh history tests await execution.
+
+| Hypothesis | Current sample / evidence | Threshold | Decision |
+| --- | --- | --- | --- |
+| H1 root forgetting | Historical six paired histories only, raw active gap CI [−.0306576,.0718562], cumulative [−.0328412,.0771460], independently reconstructed; new n=0 | Both simultaneous intervals wholly within ±.10, new independent histories | NOT_RUN (new test) |
+| H2 matched ordering | Historical g7 F64 .127392/.131020, rank16 trap .110016/.124231, PR CI includes zero; new n=0 | Both F64 means ≥.10 with positive simultaneous lower bound | NOT_RUN (new test) |
+| H3 topology | Exact drift and small-case controls, no new causal growth comparison or replay | Prespecified sign and effect margin in hypotheses.csv | INCONCLUSIVE |
+| H4 geometry universality | 3 symmetric motifs enumerated, exact calibration on known graphs; no new graph transfer | Relative exponent CI within 5%, curve NRMSE ≤10%, blind transfer | NOT_RUN |
+| H5 criticality | 125 parameter pairs enumerated, none executed in new campaign | Fixed grid, independent held-out finite-size model discrimination | NOT_RUN |
+| H6 characteristic scale | No new size/scale data | Size and model comparison as protocol | NOT_RUN |
+| H7 propagation | New probe runner incomplete | Relative exponent CI within 5%, curve NRMSE ≤10%, convergence and conservation | NOT_RUN |
+
+| Level | Current decision | Evidence |
+| --- | --- | --- |
+| U0 | SUPPORTED_IN_TESTED_RANGE | [Historical stage00 audit](audit00/README.md): 112 byte-identical cheap artifacts, 40/40 full diagnostic scientific payloads equal, 8 byte-identical random snapshots. Prior focused depth verified. |
+| U1 | NOT_RUN | New H1/H2 independent histories not released. |
+| U2 | NOT_RUN | No comparative training and blind grammar measurements. |
+| U3 | NOT_RUN | No universal geometry or propagation result. |
+| U4 | NOT_RUN | No new criticality result. |
+
+Relevant earlier counterevidence: MG4 stronger memory q=.75 retains root dependence while fast mixing q=.25 ε=.50 misses F64 +.10. Full historic q=.50 ε=.25 candidate and shuffle both pass G1. The specific role of degree-dependent topology copying remains a separate unresolved causal question. [Historical source and limitations](../mg-rel-04/DEPTH-FOCUS.md), [structural mechanism](../mg-rel-04/MECHANISM-REVIEW.md).

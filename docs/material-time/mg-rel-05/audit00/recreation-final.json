@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "historical_commit": "a274bdaf5e70f516a1e4d4f3ef10cc8326d8fc54",
+  "histories": 4,
+  "cheap_files": 112,
+  "cheap_sha256_identical": 112,
+  "depth_cells": 40,
+  "depth_exact_excluding_only_wall_seconds": 40,
+  "scientific_discrepancies": 0,
+  "mode_provenance_discrepancies": 0,
+  "spectra": 24,
+  "nested_stage_counts": {
+    "2": 16,
+    "1": 8
+  },
+  "mode_records": 16,
+  "verified_projector_ranks": 32,
+  "random_snapshots": 8,
+  "random_sha256_identical": 8,
+  "cheap_recorded_seconds": 104.33864043198992,
+  "depth_recorded_seconds": 1784.9448845940642,
+  "manifest_discrepancy": {
+    "cheap-stage": {
+      "expected_prior_source_commit": "0e597aaafa02b561f5b089a44cd11fc94134200a",
+      "path": "depth-results.json",
+      "classification": "superseded by complete depth checkpoint",
+      "affected_scientific_evidence": false
+    },
+    "deep-stage": null
+  }
+}
