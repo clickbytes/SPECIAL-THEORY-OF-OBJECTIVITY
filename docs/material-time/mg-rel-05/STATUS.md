@@ -40,3 +40,7 @@ At 23:19 UTC, 67 of the 1,660 historically pending MG4 cells have been completed
 ## Stage 00 complete
 
 The four h121 root/candidate/shuffle histories were fully recreated, and all 40/40 depth scientific payloads agree exactly, including 24 spectra and 16 complete projector records (32 complete ranks). All 112 cheap/sequence/snapshot/trap artifacts and eight random snapshots are byte-identical to the historical archive. The only depth JSON differences are the separately excluded runtime field. No divergent scientific fields. [Audit report](audit00/README.md). U0 is supported in the tested range. U1–U4 are not run in the new campaign. [Current H1–H7 and U0–U4 decision register](DECISIONS.md) keeps the historical evidence separate from new conclusions. All stopped research workers were confirmed at stable boundaries.
+
+## Execution allocation
+
+[Staged execution plan](EXECUTION-PLAN.md) and [measured-cost budget](execution-budget.json) define the resource and dependency sequence from release preparation to final blind validation. The historical remaining queue has estimated 21.46 CPU-hours (ideal 7.15 wall hours at three workers); E1 pilot depth has estimated 10.14 CPU-hours (ideal 3.38 wall hours). The minimum 32+32 independent E1 confirmation and holdout depth alone extrapolate to about 27 ideal wall hours, before the other experiments. These estimates are based on recorded MG4 timings and must be revised after actual MG5 benchmarks. The campaign is a multi-day allocation. No new scientific pilot run was started in producing this schedule.

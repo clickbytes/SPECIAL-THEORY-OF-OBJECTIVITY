@@ -1,0 +1,234 @@
+{
+  "source_revision": "1dd1627610532a5afd3600468b401a9cc69e34a6",
+  "historical_status_sha256": "e7eb0c50a97f042eab555f39dc53a3cd5badefc311675af5d3ba7a1e3e301b1e",
+  "pilot_ledger_sha256": "aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed",
+  "historical_remaining": {
+    "tasks": 1593,
+    "cpu_hours": 21.460189004726143,
+    "ideal_wall_hours_three_workers": 7.153396334908714,
+    "strata": [
+      {
+        "generation": 6,
+        "tag": "10",
+        "diagnostic": "modes",
+        "tasks": 159,
+        "timing_sample_n": 37,
+        "mean_seconds": 2.7004152197120206,
+        "median_seconds": 2.5916739440290257,
+        "cpu_hours": 0.11926833887061425
+      },
+      {
+        "generation": 6,
+        "tag": "10",
+        "diagnostic": "spectrum",
+        "tasks": 159,
+        "timing_sample_n": 37,
+        "mean_seconds": 15.170145906872946,
+        "median_seconds": 15.67583157302579,
+        "cpu_hours": 0.6700147775535551
+      },
+      {
+        "generation": 6,
+        "tag": "base",
+        "diagnostic": "modes",
+        "tasks": 159,
+        "timing_sample_n": 43,
+        "mean_seconds": 2.7469997072787304,
+        "median_seconds": 2.635446176980622,
+        "cpu_hours": 0.12132582040481059
+      },
+      {
+        "generation": 6,
+        "tag": "base",
+        "diagnostic": "spectrum",
+        "tasks": 159,
+        "timing_sample_n": 43,
+        "mean_seconds": 16.0283516874878,
+        "median_seconds": 15.565134162956383,
+        "cpu_hours": 0.7079188661973778
+      },
+      {
+        "generation": 6,
+        "tag": "random",
+        "diagnostic": "spectrum",
+        "tasks": 159,
+        "timing_sample_n": 37,
+        "mean_seconds": 7.005359275250797,
+        "median_seconds": 7.08078665897483,
+        "cpu_hours": 0.3094033679902435
+      },
+      {
+        "generation": 7,
+        "tag": "10",
+        "diagnostic": "modes",
+        "tasks": 160,
+        "timing_sample_n": 36,
+        "mean_seconds": 22.128571412773454,
+        "median_seconds": 22.165511983970646,
+        "cpu_hours": 0.9834920627899313
+      },
+      {
+        "generation": 7,
+        "tag": "10",
+        "diagnostic": "spectrum",
+        "tasks": 159,
+        "timing_sample_n": 37,
+        "mean_seconds": 154.27587761445997,
+        "median_seconds": 154.94178022397682,
+        "cpu_hours": 6.813851261305315
+      },
+      {
+        "generation": 7,
+        "tag": "base",
+        "diagnostic": "modes",
+        "tasks": 160,
+        "timing_sample_n": 42,
+        "mean_seconds": 23.37150688609801,
+        "median_seconds": 22.4125093719922,
+        "cpu_hours": 1.0387336393821338
+      },
+      {
+        "generation": 7,
+        "tag": "base",
+        "diagnostic": "spectrum",
+        "tasks": 159,
+        "timing_sample_n": 43,
+        "mean_seconds": 154.97761310772364,
+        "median_seconds": 155.21787984401453,
+        "cpu_hours": 6.8448445789244605
+      },
+      {
+        "generation": 7,
+        "tag": "random",
+        "diagnostic": "spectrum",
+        "tasks": 160,
+        "timing_sample_n": 36,
+        "mean_seconds": 86.65506655442329,
+        "median_seconds": 94.98028713747044,
+        "cpu_hours": 3.8513362913077014
+      }
+    ]
+  },
+  "pilot_depth": {
+    "tasks": 752,
+    "cpu_hours": 10.139252528305143,
+    "ideal_wall_hours_three_workers": 3.379750842768381,
+    "strata": [
+      {
+        "generation": 6,
+        "tag": "10",
+        "diagnostic": "modes",
+        "tasks": 72,
+        "timing_sample_n": 37,
+        "mean_seconds": 2.7004152197120206,
+        "median_seconds": 2.5916739440290257,
+        "cpu_hours": 0.05400830439424041
+      },
+      {
+        "generation": 6,
+        "tag": "10",
+        "diagnostic": "spectrum",
+        "tasks": 72,
+        "timing_sample_n": 37,
+        "mean_seconds": 15.170145906872946,
+        "median_seconds": 15.67583157302579,
+        "cpu_hours": 0.30340291813745895
+      },
+      {
+        "generation": 6,
+        "tag": "base",
+        "diagnostic": "modes",
+        "tasks": 80,
+        "timing_sample_n": 43,
+        "mean_seconds": 2.7469997072787304,
+        "median_seconds": 2.635446176980622,
+        "cpu_hours": 0.061044437939527345
+      },
+      {
+        "generation": 6,
+        "tag": "base",
+        "diagnostic": "spectrum",
+        "tasks": 80,
+        "timing_sample_n": 43,
+        "mean_seconds": 16.0283516874878,
+        "median_seconds": 15.565134162956383,
+        "cpu_hours": 0.3561855930552844
+      },
+      {
+        "generation": 6,
+        "tag": "random",
+        "diagnostic": "spectrum",
+        "tasks": 72,
+        "timing_sample_n": 37,
+        "mean_seconds": 7.005359275250797,
+        "median_seconds": 7.08078665897483,
+        "cpu_hours": 0.14010718550501594
+      },
+      {
+        "generation": 7,
+        "tag": "10",
+        "diagnostic": "modes",
+        "tasks": 72,
+        "timing_sample_n": 36,
+        "mean_seconds": 22.128571412773454,
+        "median_seconds": 22.165511983970646,
+        "cpu_hours": 0.4425714282554691
+      },
+      {
+        "generation": 7,
+        "tag": "10",
+        "diagnostic": "spectrum",
+        "tasks": 72,
+        "timing_sample_n": 37,
+        "mean_seconds": 154.27587761445997,
+        "median_seconds": 154.94178022397682,
+        "cpu_hours": 3.085517552289199
+      },
+      {
+        "generation": 7,
+        "tag": "base",
+        "diagnostic": "modes",
+        "tasks": 80,
+        "timing_sample_n": 42,
+        "mean_seconds": 23.37150688609801,
+        "median_seconds": 22.4125093719922,
+        "cpu_hours": 0.5193668196910669
+      },
+      {
+        "generation": 7,
+        "tag": "base",
+        "diagnostic": "spectrum",
+        "tasks": 80,
+        "timing_sample_n": 43,
+        "mean_seconds": 154.97761310772364,
+        "median_seconds": 155.21787984401453,
+        "cpu_hours": 3.4439469579494144
+      },
+      {
+        "generation": 7,
+        "tag": "random",
+        "diagnostic": "spectrum",
+        "tasks": 72,
+        "timing_sample_n": 36,
+        "mean_seconds": 86.65506655442329,
+        "median_seconds": 94.98028713747044,
+        "cpu_hours": 1.7331013310884655
+      }
+    ]
+  },
+  "pilot_kind_counts": {
+    "growth": 8608,
+    "depth": 752,
+    "probe": 1280
+  },
+  "pilot_growth_sizes": {
+    "6": 8320,
+    "7": 288
+  },
+  "minimum_E1_confirm_and_blind_depth_ideal_wall_hours": 27.038006742147047,
+  "caveats": [
+    "Historical MG4 measured timings are single-worker cell wall times, treated as approximate CPU service times.",
+    "New MG5 code has not been benchmarked scientifically. Parallel ideal wall estimates exclude checkpoints, failures, overhead and host contention.",
+    "Minimum E1 confirm/blind extrapolation assumes identical cost and 32+32 blocks, and excludes other experiments and larger sizes."
+  ]
+}
