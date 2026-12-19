@@ -21,241 +21,26 @@
     }
   },
   "coverage": {
-    "COMPUTED": 123,
-    "PENDING": 21
+    "COMPUTED": 144
   },
-  "new_computed": 39,
+  "new_computed": 60,
   "gate_counts": {
     "lineage": {
-      "PASS": 4,
-      "UNAVAILABLE": 2
+      "PASS": 6
     },
     "shuffle": {
-      "PASS": 4,
-      "UNAVAILABLE": 2
+      "PASS": 6
     }
   },
-  "pending_or_unverified": [
-    {
-      "task": [
-        105,
-        7,
-        "lineage",
-        "random",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        105,
-        7,
-        "shuffle",
-        "base",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        105,
-        7,
-        "shuffle",
-        "10",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        105,
-        7,
-        "shuffle",
-        "random",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        105,
-        7,
-        "iid",
-        "base",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        105,
-        7,
-        "lineage",
-        "base",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        105,
-        7,
-        "lineage",
-        "10",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        105,
-        7,
-        "shuffle",
-        "base",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        105,
-        7,
-        "shuffle",
-        "10",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "iid",
-        "base",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "lineage",
-        "base",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "lineage",
-        "10",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "lineage",
-        "random",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "shuffle",
-        "base",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "shuffle",
-        "10",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "shuffle",
-        "random",
-        "spectrum"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "iid",
-        "base",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "lineage",
-        "base",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "lineage",
-        "10",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "shuffle",
-        "base",
-        "modes"
-      ],
-      "state": "PENDING"
-    },
-    {
-      "task": [
-        106,
-        7,
-        "shuffle",
-        "10",
-        "modes"
-      ],
-      "state": "PENDING"
-    }
-  ],
+  "pending_or_unverified": [],
   "audit_counts": {
-    "recorded_graph_checks": 123,
-    "spectra": 73,
-    "nested_stages": 125,
-    "mode_records": 50,
-    "verified_projector_ranks": 100,
-    "exact_prefix_spectra": 17,
-    "absent": 21
+    "recorded_graph_checks": 144,
+    "spectra": 84,
+    "nested_stages": 143,
+    "mode_records": 60,
+    "verified_projector_ranks": 120,
+    "exact_prefix_spectra": 28
   },
-  "changed_or_added_artifacts": 121,
-  "continuation_manifest_sha256": "cef3197088806a58278ea83fe6448d9a9c2408acde2228bc4f3089a6e5eab586"
+  "changed_or_added_artifacts": 169,
+  "continuation_manifest_sha256": "7442a1488fe0c03d1b6bc656f15ae380b4c1b823c38ef8757c89105203deb934"
 }
