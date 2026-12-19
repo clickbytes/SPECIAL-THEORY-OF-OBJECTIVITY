@@ -182,3 +182,7 @@ MG2-03 unperturbed full geometry now includes all 160 main cells, with costly sp
 **Publication-stage follow-up.** The full Time Matters suite has since completed successfully (813 collected, optional skips, exit code 0) using NumPy 2.5.5 and SciPy 1.18.1 from its lock. Its build check passed. The earlier packet checkpoint retains its historical test status, and the follow-up is documented in Time Matters `reviews/middleground-mg2-08-2026-12-19.md`.
 
 [Permanent findings register](../FINDINGS.md) indexes the dated research findings, evidence status, immutable source checkpoints, limitations and outstanding questions.
+
+### Selected next direction
+
+[Stability of mixed D/T relational growth](material-time/mg-mixed-geometry-direction.md) will investigate whether the G1 result extends to an interior region of mixed substitution, followed conditionally by a matched-composition local-correlation discriminator. The design is OPEN and must be frozen before new calculations. The current scientific gate results and pending diagnostics remain recorded.
