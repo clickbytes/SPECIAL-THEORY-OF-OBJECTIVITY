@@ -1,0 +1,1574 @@
+{
+  "model_id": "MG2-SPIN-CRITICAL-CONDITIONAL",
+  "parent_model": "MG2-SPIN-LOCAL",
+  "status": "OPEN",
+  "beta": [
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0,
+    1.2,
+    1.6,
+    2.0
+  ],
+  "lambda": 1,
+  "histories": [
+    31,
+    32,
+    33,
+    34
+  ],
+  "sizes": [
+    174,
+    1038,
+    6222
+  ],
+  "assumptions": "Conditional fixed grammar graphs, dimensionless color-class Gibbs sampling",
+  "seeds": {
+    "growth": [
+      20261220,
+      1
+    ],
+    "chains": [
+      20261220,
+      5
+    ],
+    "chain_stream": "10000*g+100*beta_index+chain",
+    "correlation_stream": "900+generation"
+  },
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python run.py --budget 1200",
+  "elapsed_this_run_seconds": 412.212351966009,
+  "expected_cells": 216,
+  "computed_cells": 23,
+  "underdetermined_cells": 193,
+  "pending_cells": 0,
+  "missing_cells": [],
+  "realizations": [
+    {
+      "record": "D-31-3-0.json",
+      "sha256": "d59004ebc950abd4aba4982dcb44a79a1378c3ec10bc93184b812badfb0f51b8",
+      "status": "COMPUTED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-3-1.json",
+      "sha256": "ad9a52708ce2156b1bcd447a1063b3f36576a449c3814d42490f964dfc30536d",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-3-2.json",
+      "sha256": "811b92f98c3214381abd17a6aa6cf01f15330815582832888829cabacecc1a24",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-3-3.json",
+      "sha256": "138f9e80723af86f241c3a9da6a1a5302c811330d914c482ae719f9a39769c18",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-3-4.json",
+      "sha256": "341e9de797276daceb3be91b5ab531ea1e0d9ff073cd842e591be51ede8dd286",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-3-5.json",
+      "sha256": "0381cb0e913ca045b469a510a028dc066f0d7691b2b40f09a15f5a20b1fae9b0",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-3-6.json",
+      "sha256": "cc7fee310e97343f6b0a8458d3822793c56c5c2943de612c21edd71c63c2fb1a",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-3-7.json",
+      "sha256": "4be69423f50bb198a061895ffa546d0b83a2c1fc8cea7d6cd49536f7042e9d31",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-3-8.json",
+      "sha256": "ca96174c18bf524937038baa6c248daf25f3041fc1cfbbf772e877cd191d292d",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-3.npz",
+      "graph_sha256": "3cdbee956eb96139fb49cdd9f4bdf2cd7cc82ecb4c5588da1343fc458953df46"
+    },
+    {
+      "record": "D-31-4-0.json",
+      "sha256": "7918d646459469ea85b37bf706e216b276e682e9c6d5873b51df56e9089c87a8",
+      "status": "COMPUTED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-4-1.json",
+      "sha256": "27f7f29518bd20a5e82bbaa553f5025394869ea8598064aa60d97df24864375d",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-4-2.json",
+      "sha256": "c28d092f5bbbbbd20a0c22923bb1ac99db7098e69abf725d10310d1034e2e3a7",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-4-3.json",
+      "sha256": "701941767dd5175c389ecf2c472dbf1e9e7d82c26c6c6056d5a01e37bac6b6cd",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-4-4.json",
+      "sha256": "3ce46984c39855bb4c5c3839122ed3e8740f9cf4905894b2d02a8f39ba0172b1",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-4-5.json",
+      "sha256": "dc207a312476c3297f9f88cfe78d7737a3348f7b56e422401b47ea20f7bc158a",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-4-6.json",
+      "sha256": "3e6a0afdfe487dff4576de0701946aa5aa7835005075bb2cadd2504df0c79647",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-4-7.json",
+      "sha256": "1e64d573b99ae23bc87b41ca8cae51d411017a01643814f7ec64dc148c0b0a01",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-4-8.json",
+      "sha256": "682a6b5354196849149ac430993af7c418f0719605774cdb63c9480b104f821a",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-4.npz",
+      "graph_sha256": "20dd4ac6b8de174ee4cca93040203c0969f5653120987c3e4e65841f8e316669"
+    },
+    {
+      "record": "D-31-5-0.json",
+      "sha256": "f9d6f3bd2d1fd71c06f680ab058420a4e0d688660cc96196828f3588bf6a304a",
+      "status": "COMPUTED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-31-5-1.json",
+      "sha256": "67b3a98884cdefb5095d755855281aa37b58bb818634e16d9ce41008cb3fba09",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-31-5-2.json",
+      "sha256": "9eb9f0b04d927e38df6af3cdbdd831eea3b309b014702ad29c8cb04c3257d62b",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-31-5-3.json",
+      "sha256": "9543d0f72b03820f99b3c4bbc4e949d68590878588b4d3043b99a7b4e40e30d7",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-31-5-4.json",
+      "sha256": "71d0a53eabb8225c36e37fd2508704595bcee57f08bfbd616aa4f5a5d3fa70eb",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-31-5-5.json",
+      "sha256": "426056ee91d579f97b4b5b368dc1e596a39cc563efc00953eec2a2cfd0bc0569",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-31-5-6.json",
+      "sha256": "80fb929b5c9e28eb1da1daf3fa61178b2dfe6c9c0af4b8552d51d168b7564a81",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-31-5-7.json",
+      "sha256": "97364517a13374499d3a01e3f76b5d945fc31f51956ccbf099b6e36d34b0c467",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-31-5-8.json",
+      "sha256": "1caf76bca10d79e14a7845901eb2bbf39f81f9bc49a70a5ff2f444aa6f268a06",
+      "status": "UNDERDETERMINED",
+      "graph": "D-31-5.npz",
+      "graph_sha256": "e900af75cc9037c36b2c2c45e94621f73ce6b59863de478a88d01f9d553cbd6a"
+    },
+    {
+      "record": "D-32-3-0.json",
+      "sha256": "3d7d34a1af0c8070963dd2bc63e2ebe9c0feb92caecbaf935c0803f22ec5aeb2",
+      "status": "COMPUTED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-3-1.json",
+      "sha256": "0e8d6eb8c4b3f4e62d34a06f90da22e85b9da32276937e45c647698595a2fae0",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-3-2.json",
+      "sha256": "e4b054d8b3c7f8f1b1f7dabad4806d7f4b6b7a2546a8cc47731623f978dc7700",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-3-3.json",
+      "sha256": "b6fa1cfbb7f9e018b7c5a3edfd5f2a5c16b058f41310989f3a5f460be58d549b",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-3-4.json",
+      "sha256": "9e97837074866d07d815e57bced331af15e13e724857110008d8a96e65d6e523",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-3-5.json",
+      "sha256": "2e29a23648e871cc519f6f72458aca433bccaebbf9b765ea22582a83017de16d",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-3-6.json",
+      "sha256": "bb9cacace5f155f699f699993cbb14370b9ef373a2f2a6f4fd5de95770d78996",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-3-7.json",
+      "sha256": "d3844744a7972bfec9dee08510d689d9582beed343ec8d7786dcc6f1e37384c3",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-3-8.json",
+      "sha256": "397c14c97500cd977ac7d3bb6d418f7cd6efd87b84b8cd59aa711ecf4f947d9f",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-3.npz",
+      "graph_sha256": "d656737bc83de752c95c009864be63b67a56f6a55311af317f1a576b5931d08d"
+    },
+    {
+      "record": "D-32-4-0.json",
+      "sha256": "3443f8ad1bc40972c8990697b1a654311a6196d7ccc4f158ff838b00ed654d62",
+      "status": "COMPUTED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-4-1.json",
+      "sha256": "7f1d44955a7ce5c15f7d8e7dcac843a9111d913c9c411992bc38931b378c85e3",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-4-2.json",
+      "sha256": "585e5f964d16ca76d88a5728ed15621404d1bc446bb47097bfb1cf258fdb93d5",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-4-3.json",
+      "sha256": "7e0b3dc7cfcba56248efe466f13a36d8d42ccf9849f9f2acf8d0537f9eca21d0",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-4-4.json",
+      "sha256": "b4f9624d260c996bbe6c77842af3eaa0dcfa7bdbac90f2ce34eb450cb45fb9e9",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-4-5.json",
+      "sha256": "e7ecb7514e04a6b738bd2b7e602bf9da9ff6659fce2803e09fd7489aa645e479",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-4-6.json",
+      "sha256": "6d24eb51ccb91f596374b561e28df6d93efd5ffe954f8aa9a3fb9efa24ea1f44",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-4-7.json",
+      "sha256": "512cf30460d5ab9b987ab80cc69524c078a9700cbec8322963db1372ddf5ca3b",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-4-8.json",
+      "sha256": "13ee33658881e457f94c531b75cb005e08cf6b5165b272d279a96f611e2dd0a1",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-4.npz",
+      "graph_sha256": "db5f273fdf8c5cc52ee62b9e1599f10f07216b0545001332d2672510acf71be7"
+    },
+    {
+      "record": "D-32-5-0.json",
+      "sha256": "bc0853487196c1c9ec56b0e0aa9e601bcdae7c18641847331d423fe3eccdcd81",
+      "status": "COMPUTED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-32-5-1.json",
+      "sha256": "43cf4dd6b3569e388a750a5c4497a5d386f0e71d2bfeca836c0656a81a5671ea",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-32-5-2.json",
+      "sha256": "f895feeb6817c3c735f2bdff5c12d972dc4d412c61aec165458e7e3572a60605",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-32-5-3.json",
+      "sha256": "c33c51dbff5afa11ede7deff7652f5711067e9569709f40ac89fb1f38e254e78",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-32-5-4.json",
+      "sha256": "1d5c03f14c446b8cee0d3ea21f759aa44157a3e7732448c1942545a866ccae2c",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-32-5-5.json",
+      "sha256": "09fc6908885d32c401cd89c395746f0465420e5694a1d804650a725ca9869797",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-32-5-6.json",
+      "sha256": "39b00909319a6e3c8969b14d88d92b99c84d51237dca36cceab2fc85efb6ea31",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-32-5-7.json",
+      "sha256": "98b31cfd8aed49e908438b859a201fcb3ceb3d68fc56c2804124d9fa1d46b845",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-32-5-8.json",
+      "sha256": "de4f9b49698cdb1cea9656955c9f5aa490cf9565ada442056da39a363425703a",
+      "status": "UNDERDETERMINED",
+      "graph": "D-32-5.npz",
+      "graph_sha256": "76f70feed529cbfe95134a728d37927ea2dc083ea0736de7c8262ef51365f949"
+    },
+    {
+      "record": "D-33-3-0.json",
+      "sha256": "3f6c649514e8b37f2435996ab15e904bffd3f51540186c81ebb8d42eab2052b4",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-3-1.json",
+      "sha256": "602888049beb0797da9f10b42ef707b8b571746b503ecf5e9194b86da23eea84",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-3-2.json",
+      "sha256": "a96b34fa681e51c32f715159922a9eedbdd1d023efa7ac5d33afa6ab8cf5db1e",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-3-3.json",
+      "sha256": "86b897ccb80f3507127b69f1288754e15a53684752a92d5f51b84758cd29f524",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-3-4.json",
+      "sha256": "a23d82feeea2b82d83d7379ce8fa9023c7804f86e06208f08e0ad4b9e63b07b2",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-3-5.json",
+      "sha256": "e5cfb76080e9f872b8aee8390b74a44bb2a5ff8623534fca1338509d62dd1ef7",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-3-6.json",
+      "sha256": "50a1f009230441a279a738c1d35bdf038b4d7e120fba38ac2579f7e0e2dcb700",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-3-7.json",
+      "sha256": "81275d29047429a44495dd64edb025d2298a47ce528ef73d3dcf521f17b5d25c",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-3-8.json",
+      "sha256": "6f5fe2c6555696bff6b4614d4142488b576f6d41ec0d1c21801a68a57241fc68",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-3.npz",
+      "graph_sha256": "427ba41f8dfaac0021b228c378b21c73c350d2ee43a7ff67814363b9251f7f52"
+    },
+    {
+      "record": "D-33-4-0.json",
+      "sha256": "9fce989c870391e40109b42d58f6d48ccc532969fc54674b363927d27b66830c",
+      "status": "COMPUTED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-4-1.json",
+      "sha256": "94db6f7399b69e927d80c815566d0181dda79db7bbf6a7e5f31a19d1b3e3381a",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-4-2.json",
+      "sha256": "8e13a66a53b67f61f6179133c1ebe26047c493488529bd34015aa403e8374efb",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-4-3.json",
+      "sha256": "9d405db2b9642766b8176dc8a2de6c44119c62aea301938e4f803819f3cbfe1b",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-4-4.json",
+      "sha256": "125659195550461933fb712c9ea5fcc1143e66e3fa23ed4b0bef8c0837d97fcb",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-4-5.json",
+      "sha256": "c39d9b11f0c420aeeb29a27a98f3210d0ff1a96598f66bf28f84abfe9aa30475",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-4-6.json",
+      "sha256": "c65c036d842ce11fb4ec4a305676c7ae102e96ad0d238e72c984662740814a0c",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-4-7.json",
+      "sha256": "2bc3f33e91b0323367df21809547736331428d5d45cf82e76f0ada5b9e98f536",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-4-8.json",
+      "sha256": "a8af0dfc689481dcbc672681a15cb82b3150866d5987972aaed665fe2b60bd4a",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-4.npz",
+      "graph_sha256": "bcafae74a25dbeaf5938a67eb3e5e1caf51b8d09428e74de751680194ef5c26b"
+    },
+    {
+      "record": "D-33-5-0.json",
+      "sha256": "5f523a4db0ba56f6f3c357ff37deead0a19d20693cf99c1efc3fc2ec06e2bbe4",
+      "status": "COMPUTED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-33-5-1.json",
+      "sha256": "c7982cca925c677c290291efefab698a53fe3d2307c01fc113dbf674fb772791",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-33-5-2.json",
+      "sha256": "fe8327b10c7268efaa7fa4aeb77ccec34769a06c3b2697274501a05254f1b39d",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-33-5-3.json",
+      "sha256": "f52043511c525fd9e7f2e7a2f66e96d897d992eb75236c1b5897c3da53b4a1b3",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-33-5-4.json",
+      "sha256": "912ca389eb7e604a3507d5733b14fe91175fc3204af807aa73bb9a35522951b8",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-33-5-5.json",
+      "sha256": "f563614753d90b17e3b6a5370fbbe215f144432afa72ad6aae39fea790759b2d",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-33-5-6.json",
+      "sha256": "e1aac3452a4c3d0071a738f5a4b350c23764907236ab91440cb151f4abb6ca9e",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-33-5-7.json",
+      "sha256": "4e1d0d711819910506de95259af45c553a75ae96ddd812ca87a22fe5e9cf2cda",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-33-5-8.json",
+      "sha256": "f54a25aa9329a78246684cc941119d440e944b7fe7e575c8e07eca9a1531c9a2",
+      "status": "UNDERDETERMINED",
+      "graph": "D-33-5.npz",
+      "graph_sha256": "8c903f120b45f98b9735b692e9cb1b20887ce818088a777649b9e0ecd4cd76b0"
+    },
+    {
+      "record": "D-34-3-0.json",
+      "sha256": "a87052651fda3490ac02dfa8da2f15b1a12234b90b4178321b2869b8dbdba77d",
+      "status": "COMPUTED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-3-1.json",
+      "sha256": "25ceeb74590f444052d086d93a4f5e9d27cc968997b8b81027e818361c863d2c",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-3-2.json",
+      "sha256": "983c977be1d7d98df30fd961307ffd3c7923540af37a1f7fc1a52bd84ece2f96",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-3-3.json",
+      "sha256": "1fb922687543b32b21f920f3936c1f49f9280febaad11060d15a603bd2508cfe",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-3-4.json",
+      "sha256": "91f6a649c8f750dc9eae92ac7849d599b4cbc586c04fb57b8a3cd725ccc4137b",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-3-5.json",
+      "sha256": "070cf00d0d3c88a264d86a1b7f51df9fbd8a2d4da4b47db885bf4f3fc4b5c662",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-3-6.json",
+      "sha256": "c4a7f0372fb5a4947792b63eb2730c73dff4e4700032fb082b4293a907954134",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-3-7.json",
+      "sha256": "d05437881e20ee0bbfba9a521bcc716fda52c6658436bbc3698ee43133ba4ccf",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-3-8.json",
+      "sha256": "f1e37ccae1dfa8af531097267fdd4471d5bab49114037e01aea0723b5bce2283",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-3.npz",
+      "graph_sha256": "a37960323ed5b0797ba9b10d7507b729495e2f517bfad900010a68a7302e7f6d"
+    },
+    {
+      "record": "D-34-4-0.json",
+      "sha256": "3d3f417eaedb5d6854217cedfbf2ba4d61eafc810391f1e35f3882d08fb42bee",
+      "status": "COMPUTED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-4-1.json",
+      "sha256": "745e0a21a4d456dc2c6eb805185a185f4c2430ed4ac264481a52e4f26bea0701",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-4-2.json",
+      "sha256": "a73523aabcf8a3cf8cc48534d89ee9ae2103ce8550a4da06225e5525461a3481",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-4-3.json",
+      "sha256": "adf6b4f5c3898e94b3b18254d760b1b624fc4ab3fe9d53ce1fe07bdb4c888e8c",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-4-4.json",
+      "sha256": "917b88e37e4299f8619bf0126905a2f1fbea330d9be3acc577eca5687069d692",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-4-5.json",
+      "sha256": "07921124bc72f42558f1fd7d24a8d1c93acea0a3941678a98bb95ba485b09a99",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-4-6.json",
+      "sha256": "67eb053230c273202da024030607df67284f888ca19c637c7918d98b02272e4a",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-4-7.json",
+      "sha256": "14be89c55545a4d12ca90ebe9aa71b7733e4e0eef5e7cfc6f4a78007ad7858c1",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-4-8.json",
+      "sha256": "f39ebe84f23aa1d6db6e975d7e5dfe2ced5cf6ac9f0f37f4a5d390edcde489e1",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-4.npz",
+      "graph_sha256": "189683f3c56d9ffc1e45954773db38102fdf4fada37a88764c814d124a7f5c2a"
+    },
+    {
+      "record": "D-34-5-0.json",
+      "sha256": "10b024338f9956c8ea435b4cc42dc1d4351c15591598898998e19e36567c7353",
+      "status": "COMPUTED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "D-34-5-1.json",
+      "sha256": "357af9bca0b230c873858e19da6c829881476f410c6f4b668fa91491a711e9f9",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "D-34-5-2.json",
+      "sha256": "6f8c2dfbdf72cc15d15d0126f75d66c17751551a1570a9230caa73aaa0a01397",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "D-34-5-3.json",
+      "sha256": "605a545d44b7272bf3443c070e500437d9d1949abc9ab056c2de9d8337a2bcd2",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "D-34-5-4.json",
+      "sha256": "bfaa76de307218375f4c2761a0c9d65b4d0fff7137b6ffdf8970b8312023e89d",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "D-34-5-5.json",
+      "sha256": "778efd98ed4be201ae39ccfda464856d42eb75512ec0dde3a958ddf8ca523ee2",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "D-34-5-6.json",
+      "sha256": "b3fce1d9d2cfeecc1e4314e1b26d6bb8e0d72ac853d2e97f23f6d4135bd3d961",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "D-34-5-7.json",
+      "sha256": "671a84ba1493eaa7971ff170e488eb106883f1edd815c870c0de2f4683001a06",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "D-34-5-8.json",
+      "sha256": "517c42a803787d95bc8205fa8c982d766fbd2364c7e851718afcd957ce4db4e2",
+      "status": "UNDERDETERMINED",
+      "graph": "D-34-5.npz",
+      "graph_sha256": "d4ecbfc6077cf236c3a03e74ca7992b9b0ee919f71b17573519f41e956fbea38"
+    },
+    {
+      "record": "T-31-3-0.json",
+      "sha256": "95ade1de4f9eb57b1bf1375aaec9b7f8ba5c24416c66e1ad40bd885f113ac2f1",
+      "status": "COMPUTED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-3-1.json",
+      "sha256": "540483bfda18708fa51470230ec1f2a0a92e466a5d7c8be921a34a4438965c9d",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-3-2.json",
+      "sha256": "4c77af78e394e9567ff9c874a9900ec756fc015963933c3f9a56d7418795942c",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-3-3.json",
+      "sha256": "9a60153a85bbb473ec318ba6e68905d51203afebf877588c87297c0a8809c755",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-3-4.json",
+      "sha256": "c6bf216aedf1a192467f3e0231412c26c8f1f0470b6181dff4444e876db4d25d",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-3-5.json",
+      "sha256": "79c27c2eec5b2333fef7fe64c5a8e053e267426e11cbedb1fb67c2462d0204b1",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-3-6.json",
+      "sha256": "d9c2cb9edb417144759d5defa7214749161e331b99ad0e1cb2cd582d8fe42bab",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-3-7.json",
+      "sha256": "db48759acc46b256413890e40d6048f1b0a88f43bd5a509775d7c682faeb75d2",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-3-8.json",
+      "sha256": "cbb3210dbeff8c90ef918dc452b19baa427a422fc6cc7b4116a8fef72ba5fb0f",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-3.npz",
+      "graph_sha256": "e7ec95420509e6ef36e26cfd74c8bcf17aef9a2024f7d3d656589e0a5e4c1508"
+    },
+    {
+      "record": "T-31-4-0.json",
+      "sha256": "b5e07947b725e052e3955016405c12687803f3a3b9015028f92b81cc12c6a041",
+      "status": "COMPUTED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-4-1.json",
+      "sha256": "a13814dd8988a50476c300ad2256aa6f02478ef9bc970a6d4313e3de79274b7c",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-4-2.json",
+      "sha256": "171ec86a5277b9e60696333dd41b74f88d984eb9d7c212258a18e3223de9f1c8",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-4-3.json",
+      "sha256": "8397080659388aecb6355147693cc5355a777b921c0da5ce5eb00a8af005e281",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-4-4.json",
+      "sha256": "c5a6b56f0f87cc4cec1646dddd597e072f60065a1e1496dd3d31240596b87dcc",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-4-5.json",
+      "sha256": "ef6375ada39ea53e843dabbbe5962d8f534334119fa53c3429d0d3a8195cdfed",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-4-6.json",
+      "sha256": "8af37eeed10184306ca481e781bcf43e567492437463e4a51bea182318e9c693",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-4-7.json",
+      "sha256": "097cdce79d23ab9027b9f47f58d1474b6689977e204d35d5b71caf2682bc38c7",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-4-8.json",
+      "sha256": "aee386fbd06159d02f063bfa63cb5706d231fa4c4e46cab4a31cf4f8cc617800",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-4.npz",
+      "graph_sha256": "e7da04f5351cb09cf90d67d4ce75ca4391cd32bf901722da96060c8862ec1a26"
+    },
+    {
+      "record": "T-31-5-0.json",
+      "sha256": "a90e2a97c92c9cb8a10deb7f97a025d528a95f2fcc17378ddf41a38363708316",
+      "status": "COMPUTED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-31-5-1.json",
+      "sha256": "3702fe48291bf0649f1965549584b97b4df4f70c8aedc65ad5046e5306722b01",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-31-5-2.json",
+      "sha256": "bbcf8a1c3dc369bfeffe5895a563e470531085006fe2a95361ff2b9a46cef90a",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-31-5-3.json",
+      "sha256": "ee2f359b4f34f4e5a13a4250fe4ed54e6ad926a4f592eedcaa1c48883995fa12",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-31-5-4.json",
+      "sha256": "b9d825e154fc9dd9b0d5749caac0245b6fe492c7c1051ad03c5243c9620e4e0d",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-31-5-5.json",
+      "sha256": "a0f4387257c7a8a20cc1e1ef8a43a9e5184c4d18cb83ec7a6fd77fea2471f1fe",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-31-5-6.json",
+      "sha256": "141efe1c921b034b118b46b2fa659f6a5697e81f01fefc7ccbb217f4ad84a56f",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-31-5-7.json",
+      "sha256": "cb63ca8b175029d9abce15c644ee020f68392bd3c94ff9842c3015dfc94c0bf9",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-31-5-8.json",
+      "sha256": "1303d37f858352a68eee726375c21850d2de4de9902a192f49f2f8f58c8f8513",
+      "status": "UNDERDETERMINED",
+      "graph": "T-31-5.npz",
+      "graph_sha256": "171d4359d2524a379d576924416a415344190c41cee03edf2c3860ce2539b429"
+    },
+    {
+      "record": "T-32-3-0.json",
+      "sha256": "7b9fb7441af82d109e8e29597198d18d8e8772dec7b6af143186eeead533d3d8",
+      "status": "COMPUTED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-3-1.json",
+      "sha256": "861362aa1cc091f4b7d3222523fef0eb298f2193d8d96264b9e02c39c3a08690",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-3-2.json",
+      "sha256": "8bfc64bb0e543f7581b01613312793b74abb3cc6e2789732b01d13440629e2c3",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-3-3.json",
+      "sha256": "8cf4da2ded5312d35fa563177c26a975b994d38d77f99a8cf089661d5cb3dbb0",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-3-4.json",
+      "sha256": "dd668c964f671f8d0e43712b0ec6cc9c9ec7fa99389864d6bdb7641ae30f0476",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-3-5.json",
+      "sha256": "6c3df0c3f68482de85f20774c636d803e7b990f2450630c36556354735be54a2",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-3-6.json",
+      "sha256": "7c8f7440d2d33ad65554ed45b0e9db22afa81d7f740edb1ea10d740cf08ed33e",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-3-7.json",
+      "sha256": "69de6636e9ee7f07b4fe715b0cb7884a77090ec6446f58c6b087158b82280d6f",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-3-8.json",
+      "sha256": "f8d3b07c312f1b97648354a3f7d1432a8daf6a3a6da877a37a7a18867cf2cddb",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-3.npz",
+      "graph_sha256": "11d72a5914056ebe23bd1824b15da2a6ffbd9fae6f6707a73071b1aeb1735a64"
+    },
+    {
+      "record": "T-32-4-0.json",
+      "sha256": "0c1ca419f73f3aa519fd377776d6c726f43c14f74efcbd64a04260da2dbc9195",
+      "status": "COMPUTED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-4-1.json",
+      "sha256": "f0a5f63baa7b991b3f581cc3db92a12d9bdfb1dc2af02309529af04a50d49563",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-4-2.json",
+      "sha256": "41df223f4a877f3f2263a03be470a7d1bf57ab7ed6f09dd86309fac763d39792",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-4-3.json",
+      "sha256": "04f0220d750961906d4376148076732e56864eff5ed553e016493891b36b70b3",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-4-4.json",
+      "sha256": "269a0d1daf632b851004573156343880e7ba6ffd79c49e7a5fa898e96b03861f",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-4-5.json",
+      "sha256": "21d9c1120a6152610d050e09cf3e62fec0c706c28e25b06a4b43979b12831492",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-4-6.json",
+      "sha256": "c6668fcc1de3977c152d4c812b7a5d7bd78cb43e3e0ad6fd187b963d389fe47e",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-4-7.json",
+      "sha256": "0bf67c3baf903f832f9f91526a2d3e3b7ac84d5f63bec04c20c86f41e3e4f91d",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-4-8.json",
+      "sha256": "7f144af4f00a895502efac734fdfb6be4c9d11070d7b8d8d507eaebb1ba1c4b6",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-4.npz",
+      "graph_sha256": "846b3ce7c2269193e6498fe5e315521d40f97394d45f9fdf95a1ceefb01741fb"
+    },
+    {
+      "record": "T-32-5-0.json",
+      "sha256": "a1d5895d5717af6e1c483b88e35a58136f4ad11f069e337d8339776ad4b1f072",
+      "status": "COMPUTED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-32-5-1.json",
+      "sha256": "faa37d2355e3e8578f1adaedebfc91be5a47e8305bb0b04c9233d7b4889d6c79",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-32-5-2.json",
+      "sha256": "de27370b872ef17fdec9f5c9ff3d5b684b631b12af28cb8274c2473a61dfed0d",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-32-5-3.json",
+      "sha256": "9762ca604a7780f35035b6c0d5a046a5195f1113e7b1b12947b374136224f8ac",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-32-5-4.json",
+      "sha256": "de1a042f6dee33155a7782ad91aee5d1155ca981dcf309bf2127583bd1aa628e",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-32-5-5.json",
+      "sha256": "f10c049ce25d82941ca5290e412c1f7e8bf34c1072c648c8293f185197337404",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-32-5-6.json",
+      "sha256": "ded13c33a7bd7e79cf36e3f81141118cc242d3415f174e9c5c735a7c43e95c1e",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-32-5-7.json",
+      "sha256": "e51302084e957ff5e52bf71d64a247979d203b2ff4d520e1953c9705787c87ce",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-32-5-8.json",
+      "sha256": "4dce449aba54c7305ca8a2676c2b051d67f5455e1428a08a9b8488a38d618d9e",
+      "status": "UNDERDETERMINED",
+      "graph": "T-32-5.npz",
+      "graph_sha256": "f0f16d67f3cb88412fedb3e1148c76149bab1c58d6fc3ea78f6a0a59ea92a18a"
+    },
+    {
+      "record": "T-33-3-0.json",
+      "sha256": "49156f43cd44fb5f221d4ea21062d575e845ab21ac5304fd8b70ffb6003e909f",
+      "status": "COMPUTED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-3-1.json",
+      "sha256": "44f81670d80fef0792fe642a142f1ff299512e856a2b3bd23013c815b34b89b8",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-3-2.json",
+      "sha256": "2fb6464bf60a8ed7add8809c1b3dbe31036d8b32ab321226ce1fd95150691bdc",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-3-3.json",
+      "sha256": "cb14eea42d046cea54f49c516e3c63706912a2f3898bf1f71ae4b90c4aff7763",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-3-4.json",
+      "sha256": "3e6c0a60ceae9917173c6a95ee04c889c3eab216f86a7788c92ab3ee7644902e",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-3-5.json",
+      "sha256": "2fff914003b6b67eb71cc821493d7a628f610f964e2e514a786849d83a1d23e8",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-3-6.json",
+      "sha256": "c56c5a4c45e51cf1de3ec0c74bb4d1e252f76bc2359d97b49f2929f571b37a83",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-3-7.json",
+      "sha256": "ed86ee5883af1d6b5a13b13edf075ab92f92cab4e43b931a5bd2e613bcdcd9c5",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-3-8.json",
+      "sha256": "005e57db8fd0c4c94bfceb642677b70183dc119906bb228d37169a8bb63d458c",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-3.npz",
+      "graph_sha256": "02a9904d43bca558310e1e6104cc6db6809f69888f9058497aff92e73864c2cc"
+    },
+    {
+      "record": "T-33-4-0.json",
+      "sha256": "436a9d041f53ec70cec3ec1743decf1fd2e283adb209981c93d2848da04e20f8",
+      "status": "COMPUTED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-4-1.json",
+      "sha256": "ce62b90049312037e706c26f8094995d5e70b761f6f4dd92ce40c1719d589fbf",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-4-2.json",
+      "sha256": "0bb71d9cb8050cf7ad6d88046790886e4c109059bc26bf24114fd3b21f14e112",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-4-3.json",
+      "sha256": "9a4d37d507ec97c8dff68f8432ba6c8a8840c95875a523c5d4aa738ebd69a771",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-4-4.json",
+      "sha256": "a929c1d8abc3b1cf5b7c19d13c98a4f07564c0800346ab41d4d7a48d0501c45d",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-4-5.json",
+      "sha256": "d42989ccdde7ea6c71325e99e890f53328d0a6dc0ea19574baa9fa73841bc9b3",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-4-6.json",
+      "sha256": "938067444abdfe24e30e87c21f93673f7925987da9bc8f530af01bdbbad9ac58",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-4-7.json",
+      "sha256": "cbf51e9e45ee80419b31b90351291f4699e11f11b825481f2950bf6066ee2c3f",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-4-8.json",
+      "sha256": "d790072ebd5af38ecdb6ebefc0c0fec8145aa4298e82ecbce1213beda8cfc913",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-4.npz",
+      "graph_sha256": "a7560cdd04510d976fd60d10c37462e12936e4c6cf45ae20bcbb9f82891e0522"
+    },
+    {
+      "record": "T-33-5-0.json",
+      "sha256": "77ec37cdd67a2b23f0e1ea15ee288aac84352cfae8ad9627f1298cbfa006244b",
+      "status": "COMPUTED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-33-5-1.json",
+      "sha256": "65a87a3bf2816ab45f8b2a0fc5de3ee220442c84ec5cd8a6be6894a7317d243c",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-33-5-2.json",
+      "sha256": "336e87b4412357b87b2bde93b240842cb90ac79d12ef7075081295f240e5f51b",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-33-5-3.json",
+      "sha256": "564810c37e4c70a358948b2da4aeb27c93a043fd9ffb920efc49275df860be31",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-33-5-4.json",
+      "sha256": "5ca1edd9a0bcef83d486b8a604c568ecc5cead2465519f361aee4113870dc0d1",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-33-5-5.json",
+      "sha256": "1a28319804615144ceb22e5cba872e9af4118831abb27d7a2528e9f92b21ec9c",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-33-5-6.json",
+      "sha256": "a8c6e973f2981902e64337739b6eb17df708b94e2079a0bb42bcd9414f931787",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-33-5-7.json",
+      "sha256": "1851f29eb4a65f4cef0e860460837dbdc1bcaae5176d714bb17afa54782354a4",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-33-5-8.json",
+      "sha256": "4d74cd8452c3ec67cc0490d7dd9d91ffcbecfa28b6d5695cd920eb6ee5d53a61",
+      "status": "UNDERDETERMINED",
+      "graph": "T-33-5.npz",
+      "graph_sha256": "c7aef28be9dc9c987354b638fce9eebb4f2b0d02cf57c346b86b15e967cf9f8a"
+    },
+    {
+      "record": "T-34-3-0.json",
+      "sha256": "01a15329afa0f542c71e6446feea18f73d5343d12b743e9e5b5d65a74c2c212c",
+      "status": "COMPUTED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-3-1.json",
+      "sha256": "8e3f3d3a893162ebd888d8c01fb86d7318afbc0b477bbef30cd0b3204a1e4ff1",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-3-2.json",
+      "sha256": "bb6b166ae41b82a0b16aabb6be6080340ebe9c6fadf39f2c2742e82a8b0cbaa2",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-3-3.json",
+      "sha256": "7637e5f27e23abfd66b1fe93eaf63760b211138db61eea06ba2831c9edfe542c",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-3-4.json",
+      "sha256": "39ef6e865bcd4e96b26f5629c28cffad554db924232951c8db75a544482d22b1",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-3-5.json",
+      "sha256": "9760f102c3f2012bad151677f9158bc656d4ffe12466c3dec43f553c38d84036",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-3-6.json",
+      "sha256": "a87e3f697a806023b877d006c8abc67a75048064e93089fcd3f4a893b50ce450",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-3-7.json",
+      "sha256": "5d59fed2eca36c38a63fdfb6d684e27b4271cd41aa5b82b0b8fabd61978f0ea5",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-3-8.json",
+      "sha256": "fb57264bc381a8589bf921310f732bf384f39fcb830c599277acee84cb58fc89",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-3.npz",
+      "graph_sha256": "5186984df99b623536d336d822ccc1db61caff4030e90ab5d2daa5e16f790e73"
+    },
+    {
+      "record": "T-34-4-0.json",
+      "sha256": "e761635e5dde3b3e7416457572088ed43bf754f0a379c6ec9c0c9ca0ff220242",
+      "status": "COMPUTED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-4-1.json",
+      "sha256": "57a7fef5f383249c0b1ff192bf1c51c8ac8019770e92ffb3d26840eb4b9c8a6f",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-4-2.json",
+      "sha256": "46992ba07e81cfa4478754b9e9afef195b04060dfe83b43cd3a811c3a43d30b7",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-4-3.json",
+      "sha256": "665e7053fb8cdcd2d1fb49736587c76dedcaed2f9b34e138860e78491e5ce695",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-4-4.json",
+      "sha256": "8e53d694f32c2fd5794455f9831820b21b728c1a2cb735090ceb03cc98b26f6e",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-4-5.json",
+      "sha256": "5b378b653fcb8ae3ddc03cfb92e890364bf1522719edd84a21938e70d1a1feed",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-4-6.json",
+      "sha256": "22b15b6b14a6c236223a614ad0e2d8728bb0c4fd2f89df761f5ba9c139feec6f",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-4-7.json",
+      "sha256": "d3657ac78567526c411fbbdef63d4cb9e219ccbbd575a3b5f76c3b658757db0a",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-4-8.json",
+      "sha256": "dddc9dde8d18feecd19294e502b76bdfd5b92d5045114024a5a9963b970c1602",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-4.npz",
+      "graph_sha256": "269bcf98e954fac55a15151cfb163e24e9465106fe8458c9ce60b93ece47c987"
+    },
+    {
+      "record": "T-34-5-0.json",
+      "sha256": "763161b95c36ce353278c257ed38cdf3340207602b204f22237d42eb52d7588f",
+      "status": "COMPUTED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    },
+    {
+      "record": "T-34-5-1.json",
+      "sha256": "0285be5d410aec69ee5767ff69957d922724cd0b3495452ed984c858d7ac84ef",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    },
+    {
+      "record": "T-34-5-2.json",
+      "sha256": "d6c8d2ffdb78eb7fd58dded3e3bfbcd61738ab761460c55a5413fc37cda196a9",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    },
+    {
+      "record": "T-34-5-3.json",
+      "sha256": "12e27a4fcdd060cc358c812d78d10156e8d149d8128b3bdc7c5ed66e0a43f34f",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    },
+    {
+      "record": "T-34-5-4.json",
+      "sha256": "8129eb84b64ff86c6575b346780e30e6dc516b632289b8f242457d7afeff42dc",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    },
+    {
+      "record": "T-34-5-5.json",
+      "sha256": "7a4a933834436c064846856a9afc011dde1769e6142425b00ab941ae6192025d",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    },
+    {
+      "record": "T-34-5-6.json",
+      "sha256": "0b3575bab10ec148e8a3de6a76fc9b57cfdd51870a414c6f0a843ab046c93047",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    },
+    {
+      "record": "T-34-5-7.json",
+      "sha256": "80447c97d9416adc6839ed14d74e9c31666e91f1666c9d01e3c9c56573dd9a7c",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    },
+    {
+      "record": "T-34-5-8.json",
+      "sha256": "09acb46c1c681c031ffd1be50132c09c2325aa8cec81333a9f4046c96af668ca",
+      "status": "UNDERDETERMINED",
+      "graph": "T-34-5.npz",
+      "graph_sha256": "bdfa4e658537b158885b5630825c2930dd445716d35a00983e03b396e4201206"
+    }
+  ],
+  "hashes": {
+    "MG2-05/PROTOCOL.md": "9dde0df97424616c784f59a25e353c9fc795faa5428633aefddd8f9c83984aad",
+    "MG2-05/ADDENDUM-CONDITIONAL.md": "06ffeb400b5f7539e0b84456fc86981141cbe76e82bebe544bfd9c6cba32ac13",
+    "MG2-05/run.py": "72609a35165cea92a929508b6652bfba206fe31ccd982f8c9c320e97aab4a0cb",
+    "MG2-01/run.py": "8d3918e20c19b2e6c66289d2eae83c2647b4ad6b373419e45f234c037ee5eefa",
+    "MG2-02/run.py": "701e3b220457e253deee2f101872408125e2e470a49aa0c6687f748afc4f5e84"
+  },
+  "controls": {
+    "max_probability_error": 1.1102230246251565e-16,
+    "cases": 1125,
+    "passed": true
+  }
+}

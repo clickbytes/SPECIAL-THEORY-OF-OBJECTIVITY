@@ -1,0 +1,109 @@
+{
+  "campaign": "MG-REL-02",
+  "model_id": "coordination structural audit",
+  "source_artifacts_verified": 66,
+  "protocol_checkpoints": {
+    "MG2-00": "153072d18789a4c011eaea3f7669936b058597d7b4ce3fcfcd92dbf1ac386ffe",
+    "MG2-01": "0c53b5ddacba007b626ca7e4e50540895c7af5ec9c6862916baccdf90cdd3743",
+    "MG2-02": "fb5ce15f269388dd7b4a7c0764c365fbd53037589d06e70d7d9fe03d7d92ff3e",
+    "MG2-03": "8e5971a5c6489e2659e875b6b894625ce7bda5148c84a92f17e186eadc96ed5d",
+    "MG2-04": "2a979ad726286ddd574f51716d8e588d1c38e54fcb568f2dacf1d5101cd30f42",
+    "MG2-05": "9dde0df97424616c784f59a25e353c9fc795faa5428633aefddd8f9c83984aad",
+    "MG2-06": "01f5d42999bce1e969244f97b8dbd44bb6a335c855d64a87b78bdd8d3cc4ccb7",
+    "MG2-07": "d264c855ebf124bb4538e6960da0578d4a4dd445b239e80eec5cab152b7f880f",
+    "MG2-08": "73b269703e1eb430b585ec6f92c7febee13c81f27808d771c8fd453f4c7385d7",
+    "MG2-09": "91436dbd847503344470546dec7805bcfd5ab2b1d2890e922feb0766cd831779",
+    "MG2-10": "ca70102e93a15dab9a136108c173c2fae8eff0b531b7e76b512d7fc5078caee3"
+  },
+  "graph_stages": {
+    "MG2-00": "closed_positive",
+    "MG2-01": "in_progress",
+    "MG2-02": "closed_positive",
+    "MG2-04": "closed_positive",
+    "MG2-G1": "closed_positive",
+    "MG2-03": "in_progress",
+    "MG2-G2": "closed_negative",
+    "MG2-05": "closed_inconclusive",
+    "MG2-06": "closed_negative",
+    "MG2-07": "closed_inconclusive",
+    "MG2-G3": "blocked",
+    "MG2-08": "closed_inconclusive",
+    "MG2-09": "blocked",
+    "MG2-ALT": "closed_negative",
+    "MG2-10": "closed_inconclusive"
+  },
+  "mutation_depths": {
+    "STO-RELATIONAL-ORGANIZATION": 0,
+    "STO-LOCAL-SWITCH": 1,
+    "STO-LOCAL-SLIDE": 2,
+    "STO-JOINT-DYNAMICS": 3,
+    "STO-COHERENT-SELECTION": 4,
+    "STO-SIGNED-COHERENCE": 5,
+    "MG06-GRAMMAR": 0,
+    "MG06-HARMONIC": 1,
+    "MG2-GEOM-PERTURB": 2,
+    "MG2-SPIN-LOCAL": 1,
+    "MG2-GAUSSIAN-LOCAL": 1,
+    "MG2-GROWTH-C0": 2,
+    "MG2-GROWTH-C1": 2,
+    "MG2-GROWTH-C2": 3,
+    "MG2-GROWTH-C3": 3,
+    "MG2-GROWTH-C4": 2,
+    "MG2-GROWTH-METROPOLIS": 3,
+    "MG2-QUANTUM-LOCAL": 5,
+    "MG2-QUANTUM-SIGNED": 6,
+    "MG2-ISOLATED-FIELDS": 4,
+    "MG2-DYNAMIC-FIELDS": 5,
+    "MG2-SPIN-CRITICAL-CONDITIONAL": 2
+  },
+  "packet_deliverables": {
+    "MG2-00": {
+      "missing": []
+    },
+    "MG2-01": {
+      "missing": []
+    },
+    "MG2-02": {
+      "missing": []
+    },
+    "MG2-03": {
+      "missing": []
+    },
+    "MG2-04": {
+      "missing": []
+    },
+    "MG2-05": {
+      "missing": []
+    },
+    "MG2-06": {
+      "missing": []
+    },
+    "MG2-07": {
+      "missing": []
+    },
+    "MG2-08": {
+      "missing": []
+    },
+    "MG2-09": {
+      "missing": []
+    },
+    "MG2-10": {
+      "missing": []
+    }
+  },
+  "historical_checksum_resolutions": [
+    {
+      "check": "MG2-05/execution-inputs.sha256",
+      "original": "MG2-05/../MG2-01/run.py",
+      "preserved": "MG2-05/../MG2-01/reordered-run.py",
+      "sha256": "35bd3f0199cecc35a48acbc35943622cce13645df93e70e1af608307c9223563"
+    }
+  ],
+  "sto_native_test_log": "...............ss....................................................... [ 33%]\n........................................................................ [ 67%]\n......................................................................   [100%]\n212 passed, 2 skipped in 43.02s\n",
+  "evidence_files": 1755,
+  "command": "python run.py",
+  "code_sha256": "068723af9cdf011f1417695bfa4db91f730812ee4cd34eedeba7b091ee7f65d8",
+  "runtime_seconds": 0.43238546000793576,
+  "status": "STRUCTURAL_CHECK_ONLY",
+  "evidence_manifest_sha256": "3efe2e978c68f2b2fb48f12a4d68367f035d7d7c599d87dbddff0dc85dd62e1b"
+}

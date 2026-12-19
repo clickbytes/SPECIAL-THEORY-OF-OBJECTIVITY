@@ -1,0 +1,42 @@
+['D', 'async', 32, 6, 0]
+['D', 'async', 32, 6, 0.1]
+['D', 'async', 33, 6, 0]
+['D', 'async', 33, 6, 0.1]
+['D', 'async', 34, 6, 0]
+['D', 'async', 34, 6, 0.1]
+['D', 'async', 35, 6, 0]
+['D', 'async', 35, 6, 0.1]
+['D', 'async', 36, 6, 0]
+['D', 'async', 36, 6, 0.1]
+['T', 'async', 31, 6, 0]
+['T', 'async', 32, 6, 0]
+['T', 'async', 33, 6, 0]
+['T', 'async', 34, 6, 0]
+['T', 'async', 35, 6, 0]
+['T', 'async', 36, 6, 0]
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/run.py", line 412, in <module>
+    run(parser.parse_args().budget)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/run.py", line 394, in run
+    row.update(measure(control,n,model+2,rep,generation))
+               ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/run.py", line 304, in measure
+    modes=projectors(L,A,degree,masks,model,rep,generation),
+          ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/run.py", line 223, in projectors
+    vals, V = eigsh(L, k=40, ncv=100, **options,
+              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    tol=1e-10, v0=rng(model,rep,300+2*generation+j).normal(size=n))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1698, in eigsh
+    params.iterate()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 544, in iterate
+    self._arpack_solver(self.ido, self.bmat, self.which, self.k,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        self.tol, self.resid, self.v, self.iparam,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        self.ipntr, self.workd, self.workl, self.info)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
