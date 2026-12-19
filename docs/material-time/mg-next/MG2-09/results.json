@@ -1,0 +1,29 @@
+{
+  "campaign": "MG-REL-02",
+  "model_id": "MG2-09 candidate effective Lorentz screen",
+  "status": "BLOCKED",
+  "evidence_status": "OPEN",
+  "gate_stages": {
+    "MG2-G1": "closed_positive",
+    "MG2-G2": "closed_negative",
+    "MG2-G3": "blocked",
+    "MG2-08": "closed_inconclusive"
+  },
+  "reason": "MG2-08 has no independently calibrated common trajectory, spatial standard or two-process clock data.",
+  "cells": {
+    "A_effective_spatial_geometry": "NOT_RUN",
+    "B_dispersion": "NOT_RUN",
+    "C_stability": "NOT_RUN",
+    "D_full_criterion": "NOT_RUN"
+  },
+  "parameters": {
+    "as_frozen": "PROTOCOL.md"
+  },
+  "seeds": [],
+  "sizes": [],
+  "controls": [],
+  "uncertainty": "Not estimable without admissible input.",
+  "command": "python run.py",
+  "protocol_sha256": "91436dbd847503344470546dec7805bcfd5ab2b1d2890e922feb0766cd831779",
+  "code_sha256": "45b53638c983bea7d0d99c2b6d61a758a852641b06756ca59a484be0a0ce1d8e"
+}

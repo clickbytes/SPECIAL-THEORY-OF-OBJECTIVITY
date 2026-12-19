@@ -1,0 +1,29 @@
+geometry ['D', 'random', 31, 6, 0]
+geometry ['D', 'random', 32, 6, 0]
+geometry ['D', 'random', 33, 6, 0]
+geometry ['D', 'random', 34, 6, 0]
+geometry ['D', 'random', 35, 6, 0]
+geometry ['D', 'random', 36, 6, 0]
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/random_diagnostics.py", line 72, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/random_diagnostics.py", line 67, in main
+    done[tuple(key)]['modes']=core.projectors(L,A,degree,masks,3,rep,6)
+                              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/run.py", line 223, in projectors
+    vals, V = eigsh(L, k=40, ncv=100, **options,
+              ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    tol=1e-10, v0=rng(model,rep,300+2*generation+j).normal(size=n))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 1698, in eigsh
+    params.iterate()
+    ~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/scipy/sparse/linalg/_eigen/arpack/arpack.py", line 544, in iterate
+    self._arpack_solver(self.ido, self.bmat, self.which, self.k,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        self.tol, self.resid, self.v, self.iparam,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        self.ipntr, self.workd, self.workl, self.info)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

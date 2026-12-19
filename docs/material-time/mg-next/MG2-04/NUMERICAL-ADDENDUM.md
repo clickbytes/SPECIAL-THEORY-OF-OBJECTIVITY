@@ -1,0 +1,3 @@
+# Numerical continuation
+
+The initial sparse eigensolver used two smallest algebraic eigenvalues, a control beyond the required residual threshold. The first cell completed; the second remained in the computation for over one minute. The initial result and implementation are retained. The continuation uses one largest algebraic eigenpair with a fixed seed and larger Krylov subspace, a finite iteration budget and the identical residual threshold. The protocol asks for a residual control and does not specify eigenvalue location. Full spectra in the zero-hopping blocks remain independent controls. All cells are rerun from identical initial preparation streams; physics and acceptance thresholds are unchanged.

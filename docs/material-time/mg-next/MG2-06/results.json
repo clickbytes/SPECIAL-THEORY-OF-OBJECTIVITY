@@ -1,0 +1,1443 @@
+{
+  "model_id": "MG2-CONTINUOUS-RESERVOIR",
+  "status": "CONDITIONAL",
+  "assumptions": "six-vertex exact controls only",
+  "model_ids": [
+    "D",
+    "T"
+  ],
+  "seed_prefix": [
+    20261220,
+    6
+  ],
+  "linear": [
+    {
+      "eigenvalues_s": [
+        -1.6653345369377348e-16,
+        0.42264973081037416,
+        0.9999999999999999,
+        1.0,
+        1.5773502691896257,
+        2.0
+      ],
+      "eigenvalues_t": [
+        -6.661338147750939e-16,
+        1.6905989232414966,
+        3.9999999999999996,
+        4.0,
+        6.309401076758503,
+        8.0
+      ],
+      "ratio_error": 0.0
+    },
+    {
+      "eigenvalues_s": [
+        -2.7366353305170205e-16,
+        0.26259518318365777,
+        1.0000000000000007,
+        1.3333333333333326,
+        1.5,
+        1.9040714834830093
+      ],
+      "eigenvalues_t": [
+        -1.0946541322068082e-15,
+        1.050380732734631,
+        4.000000000000003,
+        5.33333333333333,
+        6.0,
+        7.616285933932037
+      ],
+      "ratio_error": 0.0
+    }
+  ],
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python run.py",
+  "checks": [
+    {
+      "model": 0,
+      "replicate": 0,
+      "lambda_": 0,
+      "density": 0.01,
+      "initial_energy": 0.05999999999999969,
+      "force_error": 2.9704017023846063e-12,
+      "shift_errors": {
+        "energy": 6.938893903907228e-18,
+        "force": 2.220446049250313e-16
+      },
+      "force_total_error": 8.673617379884035e-18,
+      "standard_accepted": true,
+      "delta": -0.0049070983509090366,
+      "standard_jump_error": 1.6821560979169043e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.6821560979169043e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.0049070983509090366,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005367677309242618,
+          "passes": false,
+          "momentum_drift": 2.5673907444456745e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.0001342247977241998,
+          "passes": false,
+          "momentum_drift": 6.245004513516506e-17
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.3557765898838766e-05,
+          "passes": true,
+          "momentum_drift": 2.5673907444456745e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 0,
+      "lambda_": 0,
+      "density": 0.1,
+      "initial_energy": 0.6,
+      "force_error": 5.254374713103971e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 1.6653345369377348e-16
+      },
+      "force_total_error": 2.0816681711721685e-17,
+      "standard_accepted": true,
+      "delta": -0.049070983509090615,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.049070983509090615,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005367677309242591,
+          "passes": false,
+          "momentum_drift": 5.551115123125783e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00013422479772484674,
+          "passes": false,
+          "momentum_drift": 7.355227538141662e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.355776589849165e-05,
+          "passes": true,
+          "momentum_drift": 2.789435349370706e-15
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 0,
+      "lambda_": 1,
+      "density": 0.01,
+      "initial_energy": 0.05999999999999999,
+      "force_error": 4.824612931386696e-12,
+      "shift_errors": {
+        "energy": 6.938893903907228e-18,
+        "force": 1.1102230246251565e-16
+      },
+      "force_total_error": 1.1102230246251565e-16,
+      "standard_accepted": true,
+      "delta": -0.004914849328405274,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.004914849328405274,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005368564892278596,
+          "passes": false,
+          "momentum_drift": 1.249000902703301e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00013424901361333102,
+          "passes": false,
+          "momentum_drift": 2.0122792321330962e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.356356853626009e-05,
+          "passes": true,
+          "momentum_drift": 6.591949208711867e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 0,
+      "lambda_": 1,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000002,
+      "force_error": 4.202906772610149e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 1.1102230246251565e-16
+      },
+      "force_total_error": 4.440892098500626e-16,
+      "standard_accepted": true,
+      "delta": -0.049842686330865776,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.049842686330865776,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005376455195417923,
+          "passes": false,
+          "momentum_drift": 1.1518563880486e-15
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.0001344644151892356,
+          "passes": false,
+          "momentum_drift": 9.298117831235686e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.3616198637694446e-05,
+          "passes": true,
+          "momentum_drift": 5.134781488891349e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 1,
+      "lambda_": 0,
+      "density": 0.01,
+      "initial_energy": 0.0599999999999985,
+      "force_error": 3.951963756243515e-12,
+      "shift_errors": {
+        "energy": 1.3877787807814457e-17,
+        "force": 2.220446049250313e-16
+      },
+      "force_total_error": 5.551115123125783e-17,
+      "standard_accepted": true,
+      "delta": 0.005575384729021065,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.09442461527097894,
+      "ample_jump_error": 1.6680650307961277e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.005575384729021065,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0003843840351556858,
+          "passes": false,
+          "momentum_drift": 1.6306400674181987e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 9.612403506371196e-05,
+          "passes": true,
+          "momentum_drift": 5.863365348801608e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.4032755294168307e-05,
+          "passes": true,
+          "momentum_drift": 3.0531133177191805e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 1,
+      "lambda_": 0,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000001,
+      "force_error": 4.57629489858391e-11,
+      "shift_errors": {
+        "energy": 1.1102230246251565e-16,
+        "force": 1.1102230246251565e-16
+      },
+      "force_total_error": 2.220446049250313e-16,
+      "standard_accepted": true,
+      "delta": 0.05575384729021203,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.044246152709787975,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.05575384729021203,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00038438403515639313,
+          "passes": false,
+          "momentum_drift": 3.3306690738754696e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 9.612403506424153e-05,
+          "passes": true,
+          "momentum_drift": 9.992007221626409e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.4032755293612592e-05,
+          "passes": true,
+          "momentum_drift": 7.563394355258879e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 1,
+      "lambda_": 1,
+      "density": 0.01,
+      "initial_energy": 0.0599999999999999,
+      "force_error": 5.288991467011783e-12,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 1.1102230246251565e-16
+      },
+      "force_total_error": 0.0,
+      "standard_accepted": true,
+      "delta": 0.005572717967432611,
+      "standard_jump_error": 1.6821560979169038e-16,
+      "minimum_store": 0.0944272820325674,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.005572717967432611,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00038444700577687106,
+          "passes": false,
+          "momentum_drift": 1.700029006457271e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 9.61389721584421e-05,
+          "passes": true,
+          "momentum_drift": 1.7694179454963432e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.4036591434600836e-05,
+          "passes": true,
+          "momentum_drift": 5.828670879282072e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 1,
+      "lambda_": 1,
+      "density": 0.1,
+      "initial_energy": 0.6,
+      "force_error": 5.154787707795094e-11,
+      "shift_errors": {
+        "energy": 1.1102230246251565e-16,
+        "force": 2.220446049250313e-16
+      },
+      "force_total_error": 2.220446049250313e-16,
+      "standard_accepted": true,
+      "delta": 0.05548758085878619,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.044512419141213816,
+      "ample_jump_error": 1.7685926034660336e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.05548758085878619,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0003850125030356126,
+          "passes": false,
+          "momentum_drift": 4.579669976578771e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 9.627308961368541e-05,
+          "passes": true,
+          "momentum_drift": 3.2612801348363973e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.4071038375687397e-05,
+          "passes": true,
+          "momentum_drift": 1.214306433183765e-15
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 2,
+      "lambda_": 0,
+      "density": 0.01,
+      "initial_energy": 0.059999999999998256,
+      "force_error": 2.9721225480727753e-12,
+      "shift_errors": {
+        "energy": 4.163336342344337e-17,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 0.0,
+      "standard_accepted": true,
+      "delta": -0.0015611354378729288,
+      "standard_jump_error": 1.682156097916908e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.682156097916908e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.0015611354378729288,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0006430646938601812,
+          "passes": false,
+          "momentum_drift": 3.0357660829594124e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00016083653231666056,
+          "passes": false,
+          "momentum_drift": 6.92154666914746e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 4.0209226230664384e-05,
+          "passes": true,
+          "momentum_drift": 1.6479873021779667e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 2,
+      "lambda_": 0,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000001,
+      "force_error": 8.220779612599927e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 2.220446049250313e-16
+      },
+      "force_total_error": 4.440892098500626e-16,
+      "standard_accepted": true,
+      "delta": -0.015611354378729722,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.015611354378729722,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0006430646938600699,
+          "passes": false,
+          "momentum_drift": 2.654126918244515e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00016083653231783546,
+          "passes": false,
+          "momentum_drift": 4.826868071905466e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 4.020922623156527e-05,
+          "passes": true,
+          "momentum_drift": 9.315465065995454e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 2,
+      "lambda_": 1,
+      "density": 0.01,
+      "initial_energy": 0.059999999999999984,
+      "force_error": 2.8589353107122406e-12,
+      "shift_errors": {
+        "energy": 6.938893903907228e-18,
+        "force": 2.220446049250313e-16
+      },
+      "force_total_error": 3.469446951953614e-18,
+      "standard_accepted": true,
+      "delta": -0.0015609788719634261,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.0015609788719634261,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0006430568368517161,
+          "passes": false,
+          "momentum_drift": 2.949029909160572e-17
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00016083477275980384,
+          "passes": false,
+          "momentum_drift": 5.2562121322097255e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 4.020878650104477e-05,
+          "passes": true,
+          "momentum_drift": 6.366435156834882e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 2,
+      "lambda_": 1,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000186,
+      "force_error": 5.93793902936568e-11,
+      "shift_errors": {
+        "energy": 2.220446049250313e-16,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 1.3877787807814457e-17,
+      "standard_accepted": true,
+      "delta": -0.015595704575865066,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.015595704575865066,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0006429875523085701,
+          "passes": false,
+          "momentum_drift": 9.645062526431047e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.0001608193357962164,
+          "passes": false,
+          "momentum_drift": 2.033095913844818e-15
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 4.020492868739165e-05,
+          "passes": true,
+          "momentum_drift": 2.4077961846558082e-15
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 3,
+      "lambda_": 0,
+      "density": 0.01,
+      "initial_energy": 0.059999999999999346,
+      "force_error": 2.95291568974676e-12,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 3.3306690738754696e-16
+      },
+      "force_total_error": 2.7755575615628914e-17,
+      "standard_accepted": true,
+      "delta": -0.016541405357837703,
+      "standard_jump_error": 1.682156097916905e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.682156097916905e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.016541405357837703,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005475837820970224,
+          "passes": false,
+          "momentum_drift": 5.551115123125783e-17
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00013694666830717388,
+          "passes": false,
+          "momentum_drift": 6.938893903907228e-17
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.423736842957141e-05,
+          "passes": true,
+          "momentum_drift": 1.5959455978986625e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 3,
+      "lambda_": 0,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000001,
+      "force_error": 9.317835392153029e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 2.220446049250313e-16,
+      "standard_accepted": true,
+      "delta": -0.16541405357837885,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 2.7755575615628914e-17,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.16541405357837885,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005475837820967387,
+          "passes": false,
+          "momentum_drift": 4.440892098500626e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00013694666830710298,
+          "passes": false,
+          "momentum_drift": 6.522560269672795e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.423736843033431e-05,
+          "passes": true,
+          "momentum_drift": 6.38378239159465e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 3,
+      "lambda_": 1,
+      "density": 0.01,
+      "initial_energy": 0.05999999999999999,
+      "force_error": 6.211559044899673e-12,
+      "shift_errors": {
+        "energy": 2.7755575615628914e-17,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 1.1102230246251565e-16,
+      "standard_accepted": true,
+      "delta": -0.016541594052291997,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.016541594052291997,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005478424308194795,
+          "passes": false,
+          "momentum_drift": 1.734723475976807e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00013700737949833935,
+          "passes": false,
+          "momentum_drift": 3.3306690738754696e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.425304622520683e-05,
+          "passes": true,
+          "momentum_drift": 5.689893001203927e-16
+        }
+      ]
+    },
+    {
+      "model": 0,
+      "replicate": 3,
+      "lambda_": 1,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000001,
+      "force_error": 5.926525936672533e-11,
+      "shift_errors": {
+        "energy": 1.1102230246251565e-16,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 4.440892098500626e-16,
+      "standard_accepted": true,
+      "delta": -0.1654328304044803,
+      "standard_jump_error": 1.850371707708594e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.850371707708594e-16,
+      "reverse_error": 2.7755575615628914e-17,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.1654328304044803,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005501457177015111,
+          "passes": false,
+          "momentum_drift": 2.498001805406602e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.0001375476273461166,
+          "passes": false,
+          "momentum_drift": 2.6367796834847468e-15
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.439260904736229e-05,
+          "passes": true,
+          "momentum_drift": 1.8318679906315083e-15
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 0,
+      "lambda_": 0,
+      "density": 0.01,
+      "initial_energy": 0.06,
+      "force_error": 6.80683981402197e-12,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 2.220446049250313e-16
+      },
+      "force_total_error": 1.1102230246251565e-16,
+      "standard_accepted": true,
+      "delta": -0.008604219407853081,
+      "standard_jump_error": 1.6821560979169036e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.6821560979169036e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.008604219407853081,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00046132659171256585,
+          "passes": false,
+          "momentum_drift": 3.7643499428696714e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00011539288051279814,
+          "passes": false,
+          "momentum_drift": 3.7296554733501353e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.8848526554293524e-05,
+          "passes": true,
+          "momentum_drift": 1.8214596497756474e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 0,
+      "lambda_": 0,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000003,
+      "force_error": 5.875966380131104e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 5.551115123125783e-17
+      },
+      "force_total_error": 0.0,
+      "standard_accepted": true,
+      "delta": -0.08604219407853086,
+      "standard_jump_error": 1.8503717077085936e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.8503717077085936e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.08604219407853086,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00046132659171249624,
+          "passes": false,
+          "momentum_drift": 4.510281037539698e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00011539288051309876,
+          "passes": false,
+          "momentum_drift": 8.396061623727746e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.8848526554455415e-05,
+          "passes": true,
+          "momentum_drift": 7.28583859910259e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 0,
+      "lambda_": 1,
+      "density": 0.01,
+      "initial_energy": 0.05999999999999999,
+      "force_error": 3.5186437097323164e-12,
+      "shift_errors": {
+        "energy": 1.3877787807814457e-17,
+        "force": 3.3306690738754696e-16
+      },
+      "force_total_error": 1.1102230246251565e-16,
+      "standard_accepted": true,
+      "delta": -0.008602077660992424,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.008602077660992424,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00046145254241960576,
+          "passes": false,
+          "momentum_drift": 7.806255641895632e-17
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00011542340166969628,
+          "passes": false,
+          "momentum_drift": 2.8275992658421956e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.885615745229035e-05,
+          "passes": true,
+          "momentum_drift": 6.331740687315346e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 0,
+      "lambda_": 1,
+      "density": 0.1,
+      "initial_energy": 0.6,
+      "force_error": 7.626255182913155e-11,
+      "shift_errors": {
+        "energy": 2.220446049250313e-16,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 5.551115123125783e-17,
+      "standard_accepted": true,
+      "delta": -0.08582868773696348,
+      "standard_jump_error": 1.850371707708594e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.850371707708594e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.08582868773696348,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.000462582318928965,
+          "passes": false,
+          "momentum_drift": 7.077671781985373e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00011569708806539551,
+          "passes": false,
+          "momentum_drift": 1.0477729794899915e-15
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.8924584576928147e-05,
+          "passes": true,
+          "momentum_drift": 3.191891195797325e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 1,
+      "lambda_": 0,
+      "density": 0.01,
+      "initial_energy": 0.060000000000000005,
+      "force_error": 4.88681317634132e-12,
+      "shift_errors": {
+        "energy": 2.0816681711721685e-17,
+        "force": 2.220446049250313e-16
+      },
+      "force_total_error": 1.1102230246251565e-16,
+      "standard_accepted": true,
+      "delta": 0.0011362114396021965,
+      "standard_jump_error": 1.6821560979169036e-16,
+      "minimum_store": 0.0988637885603978,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.0011362114396021965,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00047022386652310433,
+          "passes": false,
+          "momentum_drift": 5.0133508455729725e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00011755721850172095,
+          "passes": false,
+          "momentum_drift": 2.5153490401663703e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.938967505819456e-05,
+          "passes": true,
+          "momentum_drift": 6.956241138666996e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 1,
+      "lambda_": 0,
+      "density": 0.1,
+      "initial_energy": 0.5999999999999991,
+      "force_error": 7.045497518731736e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 9.71445146547012e-17
+      },
+      "force_total_error": 2.7755575615628914e-17,
+      "standard_accepted": true,
+      "delta": 0.011362114396022,
+      "standard_jump_error": 3.7007434154171906e-16,
+      "minimum_store": 0.088637885603978,
+      "ample_jump_error": 1.833015927163461e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.011362114396022,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0004702238665232901,
+          "passes": false,
+          "momentum_drift": 2.8102520310824275e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00011755721850211434,
+          "passes": false,
+          "momentum_drift": 4.961309141293668e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.938967505750072e-05,
+          "passes": true,
+          "momentum_drift": 2.2724877535296173e-15
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 1,
+      "lambda_": 1,
+      "density": 0.01,
+      "initial_energy": 0.059999999999999984,
+      "force_error": 4.143602128081625e-12,
+      "shift_errors": {
+        "energy": 6.938893903907228e-18,
+        "force": 1.1102230246251565e-16
+      },
+      "force_total_error": 6.938893903907228e-18,
+      "standard_accepted": true,
+      "delta": 0.0011444826516084014,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.0988555173483916,
+      "ample_jump_error": 1.6792441799899147e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.0011444826516084014,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00047039027772031094,
+          "passes": false,
+          "momentum_drift": 6.331740687315346e-17
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.0001175988235482123,
+          "passes": false,
+          "momentum_drift": 3.686287386450715e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.9399808470706452e-05,
+          "passes": true,
+          "momentum_drift": 8.803721640582296e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 1,
+      "lambda_": 1,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000001,
+      "force_error": 3.879672971773829e-11,
+      "shift_errors": {
+        "energy": 1.1102230246251565e-16,
+        "force": 6.661338147750939e-16
+      },
+      "force_total_error": 2.0816681711721685e-17,
+      "standard_accepted": true,
+      "delta": 0.012185941550799884,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.08781405844920012,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.012185941550799884,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00047186486123100086,
+          "passes": false,
+          "momentum_drift": 1.3877787807814457e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00011796749142885715,
+          "passes": false,
+          "momentum_drift": 1.3877787807814457e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 2.9491952503087518e-05,
+          "passes": true,
+          "momentum_drift": 2.3592239273284576e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 2,
+      "lambda_": 0,
+      "density": 0.01,
+      "initial_energy": 0.06000000000000405,
+      "force_error": 2.4447943669514416e-12,
+      "shift_errors": {
+        "energy": 6.938893903907228e-18,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 1.1102230246251565e-16,
+      "standard_accepted": true,
+      "delta": -0.0032559660776919665,
+      "standard_jump_error": 1.6821560979168932e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.6821560979168932e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.0032559660776919665,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00027382670768995776,
+          "passes": false,
+          "momentum_drift": 1.734723475976807e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 6.848446648249444e-05,
+          "passes": true,
+          "momentum_drift": 3.400058012914542e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 1.7121519323147715e-05,
+          "passes": true,
+          "momentum_drift": 2.1510571102112408e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 2,
+      "lambda_": 0,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000002,
+      "force_error": 3.79398734651204e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 2.220446049250313e-16,
+      "standard_accepted": true,
+      "delta": -0.03255966077691738,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.03255966077691738,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.00027382670768997614,
+          "passes": false,
+          "momentum_drift": 6.106226635438361e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 6.848446648314667e-05,
+          "passes": true,
+          "momentum_drift": 2.7755575615628914e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 1.7121519322871308e-05,
+          "passes": true,
+          "momentum_drift": 7.528699885739343e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 2,
+      "lambda_": 1,
+      "density": 0.01,
+      "initial_energy": 0.06000000000000001,
+      "force_error": 4.249323115601555e-12,
+      "shift_errors": {
+        "energy": 2.0816681711721685e-17,
+        "force": 2.7755575615628914e-16
+      },
+      "force_total_error": 3.469446951953614e-17,
+      "standard_accepted": true,
+      "delta": -0.0032672502598943692,
+      "standard_jump_error": 1.6821560979169036e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.6821560979169036e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.0032672502598943692,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0002741303944936897,
+          "passes": false,
+          "momentum_drift": 4.597017211338539e-17
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 6.855877673073162e-05,
+          "passes": true,
+          "momentum_drift": 2.7755575615628914e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 1.7140097785297195e-05,
+          "passes": true,
+          "momentum_drift": 3.0791341698588326e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 2,
+      "lambda_": 1,
+      "density": 0.1,
+      "initial_energy": 0.6,
+      "force_error": 4.846234524791271e-11,
+      "shift_errors": {
+        "energy": 1.1102230246251565e-16,
+        "force": 3.3306690738754696e-16
+      },
+      "force_total_error": 0.0,
+      "standard_accepted": true,
+      "delta": -0.033682092404278635,
+      "standard_jump_error": 1.850371707708594e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.850371707708594e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.033682092404278635,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0002768324356503908,
+          "passes": false,
+          "momentum_drift": 2.636779683484747e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 6.921894746122112e-05,
+          "passes": true,
+          "momentum_drift": 1.8041124150158794e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 1.730694046834606e-05,
+          "passes": true,
+          "momentum_drift": 4.0592529337857286e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 3,
+      "lambda_": 0,
+      "density": 0.01,
+      "initial_energy": 0.059999999999999803,
+      "force_error": 6.7318511876024445e-12,
+      "shift_errors": {
+        "energy": 2.0816681711721685e-17,
+        "force": 2.220446049250313e-16
+      },
+      "force_total_error": 0.0,
+      "standard_accepted": true,
+      "delta": -0.00020264078040974423,
+      "standard_jump_error": 1.682156097916904e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.682156097916904e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.00020264078040974423,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005186376704650903,
+          "passes": false,
+          "momentum_drift": 3.469446951953614e-17
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00012969216297842355,
+          "passes": false,
+          "momentum_drift": 2.42861286636753e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.24246319738376e-05,
+          "passes": true,
+          "momentum_drift": 3.400058012914542e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 3,
+      "lambda_": 0,
+      "density": 0.1,
+      "initial_energy": 0.6000000000000002,
+      "force_error": 6.211002545608579e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 4.440892098500626e-16
+      },
+      "force_total_error": 4.440892098500626e-16,
+      "standard_accepted": true,
+      "delta": -0.0020264078040974493,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.0020264078040974493,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005186376704661524,
+          "passes": false,
+          "momentum_drift": 8.396061623727746e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.000129692162978053,
+          "passes": false,
+          "momentum_drift": 1.2698175844150228e-15
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.2424631972912295e-05,
+          "passes": true,
+          "momentum_drift": 9.506284648352903e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 3,
+      "lambda_": 1,
+      "density": 0.01,
+      "initial_energy": 0.060000000000000005,
+      "force_error": 5.5500049001011575e-12,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 8.326672684688674e-17
+      },
+      "force_total_error": 1.1102230246251565e-16,
+      "standard_accepted": true,
+      "delta": -0.00020617109813919274,
+      "standard_jump_error": 1.6821560979169036e-16,
+      "minimum_store": 0.1,
+      "ample_jump_error": 1.6821560979169036e-16,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.00020617109813919274,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005189802003324057,
+          "passes": false,
+          "momentum_drift": 1.6306400674181987e-16
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.00012978198086870119,
+          "passes": false,
+          "momentum_drift": 2.5326962749261384e-16
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.2446570123167054e-05,
+          "passes": true,
+          "momentum_drift": 4.683753385137379e-16
+        }
+      ]
+    },
+    {
+      "model": 1,
+      "replicate": 3,
+      "lambda_": 1,
+      "density": 0.1,
+      "initial_energy": 0.5999999999999996,
+      "force_error": 4.058819946806125e-11,
+      "shift_errors": {
+        "energy": 0.0,
+        "force": 5.551115123125783e-17
+      },
+      "force_total_error": 2.220446049250313e-16,
+      "standard_accepted": true,
+      "delta": -0.002376196978697273,
+      "standard_jump_error": 0.0,
+      "minimum_store": 0.1,
+      "ample_jump_error": 0.0,
+      "reverse_error": 0.0,
+      "degree_preserved": true,
+      "connected": true,
+      "forced_rejection_delta": 0.002376196978697273,
+      "forced_rejection_pass": true,
+      "trajectory": [
+        {
+          "dt": 0.02,
+          "relative_energy_error": 0.0005220194544184693,
+          "passes": false,
+          "momentum_drift": 1.1934897514720433e-15
+        },
+        {
+          "dt": 0.01,
+          "relative_energy_error": 0.0001305797328961708,
+          "passes": false,
+          "momentum_drift": 1.7486012637846216e-15
+        },
+        {
+          "dt": 0.005,
+          "relative_energy_error": 3.2644992575270336e-05,
+          "passes": true,
+          "momentum_drift": 4.718447854656915e-16
+        }
+      ]
+    }
+  ],
+  "wall_seconds": 0.8786355589982122,
+  "hashes": {
+    "PROTOCOL.md": "01f5d42999bce1e969244f97b8dbd44bb6a335c855d64a87b78bdd8d3cc4ccb7",
+    "EXECUTION.md": "d5e1fcb5408ceb373a5d3d641cf31701742aca26c111b623a5c7faea7cf5dd64",
+    "run.py": "ae78294b5f10f7ccd3ba50c4c275151e4c4aa67114c7dd2a7dde9eb418065604"
+  },
+  "pending": [
+    "174,1038,6222-node field trajectories",
+    "Poisson topology schedules",
+    "geometry and criticality prerequisites"
+  ]
+}

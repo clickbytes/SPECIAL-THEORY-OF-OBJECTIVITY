@@ -1,0 +1,1814 @@
+[
+  {
+    "history": 31,
+    "baseline_scaling": {
+      "alpha": 0.48883165324271916,
+      "alpha_se": 0.059084665839759305,
+      "last_distance": 140.47191393168117,
+      "prediction_power": 178.66828513339,
+      "prediction_logarithmic": 96.98852088571448,
+      "power_relative_error": 0.2719146492179618,
+      "logarithmic_relative_error": 0.30955222171397867
+    },
+    "perturbed_scaling": {
+      "alpha": 0.4907205723286055,
+      "alpha_se": 0.06056152342064603,
+      "last_distance": 138.16405391828533,
+      "prediction_power": 178.6078909014833,
+      "prediction_logarithmic": 96.54943152022668,
+      "power_relative_error": 0.2927232940567721,
+      "logarithmic_relative_error": 0.3011971726211138
+    },
+    "alpha_relative_change": 0.0038641505175779586,
+    "detailed": [
+      {
+        "generation": 5,
+        "observables": {
+          "mean_distance": {
+            "baseline": 70.02244916412153,
+            "perturbed": 69.65613446391255,
+            "relative_change": 0.005231389426987776,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.77646475853297,
+            "perturbed": 1.7448565314546634,
+            "relative_change": 0.01779276899610956,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.244781410712928,
+            "perturbed": 2.2752203528221564,
+            "relative_change": 0.013559869109732777,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.406838459985317,
+            "perturbed": 1.4069078651030087,
+            "relative_change": 4.933410598714828e-05,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 8.75,
+            "perturbed": 8.75,
+            "relative_change": 0.0,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10018004115226338,
+          "changed": 779,
+          "attempts": 359,
+          "accepted": 352,
+          "rejected": 7,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.006107360977177756,
+          "D10": 0.00900032144005143,
+          "T": 0.906300225008036,
+          "random": 0.00048216007714561236
+        },
+        "plateau_octaves": {
+          "D": 8.75,
+          "D10": 8.75,
+          "T": 6.625,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.000000000000001,
+              "PR": 0.7264222235699195,
+              "trap_share": {
+                "16": 0.003240498536013672,
+                "64": 0.0036868357512470583
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0,
+              "PR": 0.7314028438285058,
+              "trap_share": {
+                "16": 0.002114505234275688,
+                "64": 0.0031520439492985835
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000024,
+              "PR": 0.7193919396959263,
+              "trap_share": {
+                "16": 0.007573152245715156,
+                "64": 0.007994494217200438
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000018,
+              "PR": 0.7315504413581656,
+              "trap_share": {
+                "16": 0.004664021373821144,
+                "64": 0.0056654822658661445
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999982,
+              "PR": 0.632331009119831,
+              "trap_share": {
+                "16": 0.7284286923643133,
+                "64": 0.9080704569942522
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000004,
+              "PR": 0.6553722426565664,
+              "trap_share": {
+                "16": 0.7324107348676683,
+                "64": 0.9126537888820858
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999967,
+              "PR": 0.11252614193884071,
+              "trap_share": {
+                "16": 0.00019574480583677635,
+                "64": 0.00019574480583677635
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999993,
+              "PR": 0.24681378799273496,
+              "trap_share": {
+                "16": 0.00021391580788573258,
+                "64": 0.00021391580788573258
+              }
+            }
+          }
+        }
+      },
+      {
+        "generation": 6,
+        "observables": {
+          "mean_distance": {
+            "baseline": 140.47191393168117,
+            "perturbed": 138.16405391828533,
+            "relative_change": 0.016429334155141303,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.901483804591426,
+            "perturbed": 1.9137037699457184,
+            "relative_change": 0.006426541906265776,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.4245017730802387,
+            "perturbed": 2.4358228632984216,
+            "relative_change": 0.004669450170704481,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.4112457631111452,
+            "perturbed": 1.4040929187037179,
+            "relative_change": 0.005068461209519342,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 12.0,
+            "perturbed": 12.125,
+            "relative_change": 0.010416666666666666,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10000857338820301,
+          "changed": 4666,
+          "attempts": 2141,
+          "accepted": 2096,
+          "rejected": 45,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.0019825322831270426,
+          "D10": 0.0033220811230777474,
+          "T": 0.9085088142313669,
+          "random": 0.00021432781439211274
+        },
+        "plateau_octaves": {
+          "D": 12.0,
+          "D10": 12.125,
+          "T": 9.5,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999986,
+              "PR": 0.7025698888861781,
+              "trap_share": {
+                "16": 1.955630951547499e-05,
+                "64": 0.0017785148091993106
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.999999999999998,
+              "PR": 0.7715980231639615,
+              "trap_share": {
+                "16": 1.412979209437102e-05,
+                "64": 0.0012839614043518373
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000029,
+              "PR": 0.701636968199661,
+              "trap_share": {
+                "16": 0.0006216457462903144,
+                "64": 0.00257186865868528
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0,
+              "PR": 0.771446158305772,
+              "trap_share": {
+                "16": 0.0009043239843417258,
+                "64": 0.002696679976812807
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000002,
+              "PR": 0.6172538143598165,
+              "trap_share": {
+                "16": 0.7293214020688716,
+                "64": 0.9008152892000764
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000027,
+              "PR": 0.6370716814127159,
+              "trap_share": {
+                "16": 0.7317685877521551,
+                "64": 0.8998177642291876
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "UNVERIFIED"
+            },
+            "16": {
+              "status": "UNVERIFIED"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "history": 32,
+    "baseline_scaling": {
+      "alpha": 0.46730118671078025,
+      "alpha_se": 0.022202387607245914,
+      "last_distance": 194.43505693235096,
+      "prediction_power": 198.54516312792643,
+      "prediction_logarithmic": 114.55938079195248,
+      "power_relative_error": 0.02113870955383046,
+      "logarithmic_relative_error": 0.4108090248775935
+    },
+    "perturbed_scaling": {
+      "alpha": 0.477982798574208,
+      "alpha_se": 0.030617355147699567,
+      "last_distance": 194.12245813797722,
+      "prediction_power": 200.10466160940018,
+      "prediction_logarithmic": 112.76771919790491,
+      "power_relative_error": 0.03081664805197848,
+      "logarithmic_relative_error": 0.4190897834306604
+    },
+    "alpha_relative_change": 0.022858088460277683,
+    "detailed": [
+      {
+        "generation": 5,
+        "observables": {
+          "mean_distance": {
+            "baseline": 84.00753496222472,
+            "perturbed": 82.34487522102556,
+            "relative_change": 0.019791792985555456,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": null,
+            "perturbed": null,
+            "relative_change": null,
+            "within_20_percent": null
+          },
+          "dw": {
+            "baseline": null,
+            "perturbed": null,
+            "relative_change": null,
+            "within_20_percent": null
+          },
+          "ds": {
+            "baseline": 1.3803167124838465,
+            "perturbed": 1.3776710384921174,
+            "relative_change": 0.0019167151768873945,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 8.75,
+            "perturbed": 8.75,
+            "relative_change": 0.0,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.1000514403292181,
+          "changed": 778,
+          "attempts": 354,
+          "accepted": 348,
+          "rejected": 6,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.0003214400514304082,
+          "D10": 0.00048216007714561236,
+          "T": 0.9117647058823529,
+          "random": 0.0006428801028608164
+        },
+        "plateau_octaves": {
+          "D": 8.75,
+          "D10": 8.75,
+          "T": 7.0,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000007,
+              "PR": 0.777618567202347,
+              "trap_share": {
+                "16": 9.03097658603662e-05,
+                "64": 9.03097658603662e-05
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000009,
+              "PR": 0.762349139785253,
+              "trap_share": {
+                "16": 9.132577132909471e-05,
+                "64": 9.132577132909471e-05
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999998,
+              "PR": 0.7807328469119015,
+              "trap_share": {
+                "16": 0.00022917911847719237,
+                "64": 0.00022917911847719237
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999993,
+              "PR": 0.7610898844016349,
+              "trap_share": {
+                "16": 0.00021757666992973048,
+                "64": 0.00021757666992973048
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000013,
+              "PR": 0.680898495853126,
+              "trap_share": {
+                "16": 0.7381437122543217,
+                "64": 0.9146935318757015
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000009,
+              "PR": 0.6333907692837794,
+              "trap_share": {
+                "16": 0.740924464534856,
+                "64": 0.9180943659569345
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000007,
+              "PR": 0.09356353280463606,
+              "trap_share": {
+                "16": 0.0005489156264118992,
+                "64": 0.0005489156264118992
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999991,
+              "PR": 0.2232347996397637,
+              "trap_share": {
+                "16": 0.0011677869066707416,
+                "64": 0.0011677869066707416
+              }
+            }
+          }
+        }
+      },
+      {
+        "generation": 6,
+        "observables": {
+          "mean_distance": {
+            "baseline": 194.43505693235096,
+            "perturbed": 194.12245813797722,
+            "relative_change": 0.0016077285614317107,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.8942003955394489,
+            "perturbed": 1.9115952921335015,
+            "relative_change": 0.00918323986998155,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.4266525432929456,
+            "perturbed": 2.419621477274286,
+            "relative_change": 0.002897434178655979,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.4156154771787754,
+            "perturbed": 1.4118821936446215,
+            "relative_change": 0.002637215821908148,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 12.375,
+            "perturbed": 12.375,
+            "relative_change": 0.0,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10000857338820301,
+          "changed": 4666,
+          "attempts": 2147,
+          "accepted": 2102,
+          "rejected": 45,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 5.3581953598028186e-05,
+          "D10": 0.002652306703102395,
+          "T": 0.9064191180410438,
+          "random": 5.3581953598028186e-05
+        },
+        "plateau_octaves": {
+          "D": 12.375,
+          "D10": 12.375,
+          "T": 10.375,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000007,
+              "PR": 0.7557571497635829,
+              "trap_share": {
+                "16": 1.3911748094638626e-05,
+                "64": 1.3911748094638626e-05
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999998,
+              "PR": 0.7306309982076648,
+              "trap_share": {
+                "16": 1.467729934578175e-05,
+                "64": 1.467729934578175e-05
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.000000000000006,
+              "PR": 0.7533127323285286,
+              "trap_share": {
+                "16": 0.0024028586147990315,
+                "64": 0.0024028586147990315
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.000000000000003,
+              "PR": 0.7352750310584631,
+              "trap_share": {
+                "16": 0.0020672365095037353,
+                "64": 0.0020672365095037353
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999979,
+              "PR": 0.6765349174354727,
+              "trap_share": {
+                "16": 0.7301617403202995,
+                "64": 0.8972392876587397
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999962,
+              "PR": 0.6408162359360253,
+              "trap_share": {
+                "16": 0.7289255224605524,
+                "64": 0.8966364665841345
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "UNVERIFIED"
+            },
+            "16": {
+              "status": "UNVERIFIED"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "history": 33,
+    "baseline_scaling": {
+      "alpha": 0.5203991871334681,
+      "alpha_se": 0.018700590975958022,
+      "last_distance": 177.8509720361688,
+      "prediction_power": 225.10033972036155,
+      "prediction_logarithmic": 119.06107142040686,
+      "power_relative_error": 0.2656683128759276,
+      "logarithmic_relative_error": 0.3305570947557491
+    },
+    "perturbed_scaling": {
+      "alpha": 0.5100358073156094,
+      "alpha_se": 0.021377218333732,
+      "last_distance": 176.34851557267248,
+      "prediction_power": 217.30835962861983,
+      "prediction_logarithmic": 116.75885972570414,
+      "power_relative_error": 0.23226645216113528,
+      "logarithmic_relative_error": 0.3379084629856819
+    },
+    "alpha_relative_change": 0.019914289019057996,
+    "detailed": [
+      {
+        "generation": 5,
+        "observables": {
+          "mean_distance": {
+            "baseline": 86.91378998553287,
+            "perturbed": 85.24204810319884,
+            "relative_change": 0.01923448376388028,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.733368637314904,
+            "perturbed": 1.726812068563252,
+            "relative_change": 0.003782558776307697,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.2451168410881324,
+            "perturbed": 2.2846132281936717,
+            "relative_change": 0.017592129898414022,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.349119546258765,
+            "perturbed": 1.3535194611430303,
+            "relative_change": 0.0032613232062841673,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 9.0,
+            "perturbed": 8.875,
+            "relative_change": 0.013888888888888888,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10018004115226338,
+          "changed": 779,
+          "attempts": 369,
+          "accepted": 357,
+          "rejected": 12,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.00932176149148184,
+          "D10": 0.01092896174863388,
+          "T": 0.9167470266795242,
+          "random": 0.0003214400514304082
+        },
+        "plateau_octaves": {
+          "D": 9.0,
+          "D10": 8.875,
+          "T": 7.25,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000013,
+              "PR": 0.7966723486524558,
+              "trap_share": {
+                "16": 0.00021377423864917157,
+                "64": 0.019486402482489455
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999998,
+              "PR": 0.7394968237841365,
+              "trap_share": {
+                "16": 0.00022065583927826496,
+                "64": 0.028208003636598276
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000002,
+              "PR": 0.7929703526738999,
+              "trap_share": {
+                "16": 0.0020679842513135187,
+                "64": 0.024679533523252986
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000004,
+              "PR": 0.7383674530149112,
+              "trap_share": {
+                "16": 0.00199456874612606,
+                "64": 0.032091548121003115
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000027,
+              "PR": 0.6203865356272557,
+              "trap_share": {
+                "16": 0.7431685022393568,
+                "64": 0.9214721495112138
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000018,
+              "PR": 0.6761012382637323,
+              "trap_share": {
+                "16": 0.7493526417822682,
+                "64": 0.9251692221629523
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999998,
+              "PR": 0.06546463661743755,
+              "trap_share": {
+                "16": 1.4727466836228311e-05,
+                "64": 1.4727466836228311e-05
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999996,
+              "PR": 0.16980334135037659,
+              "trap_share": {
+                "16": 4.221762045568714e-05,
+                "64": 4.221762045568714e-05
+              }
+            }
+          }
+        }
+      },
+      {
+        "generation": 6,
+        "observables": {
+          "mean_distance": {
+            "baseline": 177.8509720361688,
+            "perturbed": 176.34851557267248,
+            "relative_change": 0.008447839482096096,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.9104316387902498,
+            "perturbed": 1.9230952171521996,
+            "relative_change": 0.0066286477384601755,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.4128193546113907,
+            "perturbed": 2.4624335708460636,
+            "relative_change": 0.020562756237780495,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.4087785674560984,
+            "perturbed": 1.411612348492325,
+            "relative_change": 0.0020115162891381627,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 11.625,
+            "perturbed": 11.625,
+            "relative_change": 0.0,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10000857338820301,
+          "changed": 4666,
+          "attempts": 2116,
+          "accepted": 2091,
+          "rejected": 25,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 5.3581953598028186e-05,
+          "D10": 0.0019021593527300004,
+          "T": 0.9131436532175963,
+          "random": 8.037293039704228e-05
+        },
+        "plateau_octaves": {
+          "D": 11.625,
+          "D10": 11.625,
+          "T": 6.0,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.000000000000005,
+              "PR": 0.7906523654587392,
+              "trap_share": {
+                "16": 3.571780742140431e-05,
+                "64": 3.571780742140431e-05
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000022,
+              "PR": 0.7489366000046241,
+              "trap_share": {
+                "16": 2.9414042687945416e-05,
+                "64": 2.9414042687945416e-05
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000093,
+              "PR": 0.788421050524128,
+              "trap_share": {
+                "16": 0.000764890022610646,
+                "64": 0.001278488312570294
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000053,
+              "PR": 0.7481410728269783,
+              "trap_share": {
+                "16": 0.0006953492252181121,
+                "64": 0.0009676322966930311
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000024,
+              "PR": 0.6480134886128431,
+              "trap_share": {
+                "16": 0.7291221639164774,
+                "64": 0.9034947954262345
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000009,
+              "PR": 0.6725931232012027,
+              "trap_share": {
+                "16": 0.7295943720958009,
+                "64": 0.9080716036318051
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "UNVERIFIED"
+            },
+            "16": {
+              "status": "UNVERIFIED"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "history": 34,
+    "baseline_scaling": {
+      "alpha": 0.47979538059307264,
+      "alpha_se": 0.07234702930590388,
+      "last_distance": 172.0547630609511,
+      "prediction_power": 193.5904474983901,
+      "prediction_logarithmic": 105.80896758839056,
+      "power_relative_error": 0.1251676155562742,
+      "logarithmic_relative_error": 0.3850273848512563
+    },
+    "perturbed_scaling": {
+      "alpha": 0.47419859603469133,
+      "alpha_se": 0.07318483344559293,
+      "last_distance": 169.55606329537846,
+      "prediction_power": 186.44055758199448,
+      "prediction_logarithmic": 102.8252175448824,
+      "power_relative_error": 0.09958059864365953,
+      "logarithmic_relative_error": 0.3935621319200262
+    },
+    "alpha_relative_change": 0.011664940482468068,
+    "detailed": [
+      {
+        "generation": 5,
+        "observables": {
+          "mean_distance": {
+            "baseline": 76.06161589776562,
+            "perturbed": 73.92674509725124,
+            "relative_change": 0.028067649829893918,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.739709513853405,
+            "perturbed": null,
+            "relative_change": null,
+            "within_20_percent": null
+          },
+          "dw": {
+            "baseline": 2.3158870288002946,
+            "perturbed": null,
+            "relative_change": null,
+            "within_20_percent": null
+          },
+          "ds": {
+            "baseline": 1.371908855605806,
+            "perturbed": 1.3687480962826233,
+            "relative_change": 0.0023039134926985377,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 8.25,
+            "perturbed": 8.125,
+            "relative_change": 0.015151515151515152,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.1000514403292181,
+          "changed": 778,
+          "attempts": 338,
+          "accepted": 335,
+          "rejected": 3,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.0022500803600128574,
+          "D10": 0.0022500803600128574,
+          "T": 0.9050144648023144,
+          "random": 0.0017679202828672453
+        },
+        "plateau_octaves": {
+          "D": 8.25,
+          "D10": 8.125,
+          "T": 6.375,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999992,
+              "PR": 0.742302205061025,
+              "trap_share": {
+                "16": 0.0011213885531625731,
+                "64": 0.0011213885531625731
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0,
+              "PR": 0.7140824276879216,
+              "trap_share": {
+                "16": 0.000690806131365961,
+                "64": 0.000690806131365961
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999996,
+              "PR": 0.7534439803422184,
+              "trap_share": {
+                "16": 0.0013122382564386514,
+                "64": 0.0013122382564386514
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000004,
+              "PR": 0.720302745334773,
+              "trap_share": {
+                "16": 0.0007693387612942435,
+                "64": 0.0007693387612942435
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999977,
+              "PR": 0.6251879301598894,
+              "trap_share": {
+                "16": 0.7387526289029085,
+                "64": 0.8983298430196128
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999987,
+              "PR": 0.6878663321985179,
+              "trap_share": {
+                "16": 0.7412682649740133,
+                "64": 0.9081385377408049
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000007,
+              "PR": 0.07973648848623614,
+              "trap_share": {
+                "16": 0.06564359642468855,
+                "64": 0.06564359642468855
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999993,
+              "PR": 0.16255925731131063,
+              "trap_share": {
+                "16": 0.03960608930481883,
+                "64": 0.03960608930481883
+              }
+            }
+          }
+        }
+      },
+      {
+        "generation": 6,
+        "observables": {
+          "mean_distance": {
+            "baseline": 172.0547630609511,
+            "perturbed": 169.55606329537846,
+            "relative_change": 0.014522700337493498,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.9156593093617236,
+            "perturbed": 1.916727828366506,
+            "relative_change": 0.000557781333852286,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.421466167415483,
+            "perturbed": 2.4131486302661447,
+            "relative_change": 0.0034349177623306847,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.4270711546770136,
+            "perturbed": 1.428476316792957,
+            "relative_change": 0.000984647549870395,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 12.125,
+            "perturbed": 12.125,
+            "relative_change": 0.0,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10000857338820301,
+          "changed": 4666,
+          "attempts": 2130,
+          "accepted": 2088,
+          "rejected": 42,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.0016610405615388737,
+          "D10": 0.0030005894014895782,
+          "T": 0.9096876172105235,
+          "random": 5.3581953598028186e-05
+        },
+        "plateau_octaves": {
+          "D": 12.125,
+          "D10": 12.125,
+          "T": 10.375,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000002,
+              "PR": 0.6967016473157724,
+              "trap_share": {
+                "16": 1.0117036080253993e-05,
+                "64": 0.0008981247195273934
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999976,
+              "PR": 0.6863757319501187,
+              "trap_share": {
+                "16": 1.4980830707046573e-05,
+                "64": 0.0009209414908392404
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999998,
+              "PR": 0.6958956811102243,
+              "trap_share": {
+                "16": 0.0013012825033823366,
+                "64": 0.0021839111671493935
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999978,
+              "PR": 0.6874520224696101,
+              "trap_share": {
+                "16": 0.000854630082174738,
+                "64": 0.0017766003738442027
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.000000000000002,
+              "PR": 0.6778708778551483,
+              "trap_share": {
+                "16": 0.7330121958282573,
+                "64": 0.898381834824784
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000009,
+              "PR": 0.6174616823079967,
+              "trap_share": {
+                "16": 0.7354906518606747,
+                "64": 0.8986624851670929
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "UNVERIFIED"
+            },
+            "16": {
+              "status": "UNVERIFIED"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "history": 35,
+    "baseline_scaling": {
+      "alpha": 0.48066506810552806,
+      "alpha_se": 0.04229312734459065,
+      "last_distance": 193.31540271265908,
+      "prediction_power": 204.50075845297536,
+      "prediction_logarithmic": 113.82496382431114,
+      "power_relative_error": 0.05786065457464873,
+      "logarithmic_relative_error": 0.4111955786911675
+    },
+    "perturbed_scaling": {
+      "alpha": 0.4734917911351658,
+      "alpha_se": 0.03258264007575058,
+      "last_distance": 190.96811788345613,
+      "prediction_power": 198.90842768926439,
+      "prediction_logarithmic": 112.79138318627506,
+      "power_relative_error": 0.041579243141800504,
+      "logarithmic_relative_error": 0.40937060889342125
+    },
+    "alpha_relative_change": 0.014923649431473514,
+    "detailed": [
+      {
+        "generation": 5,
+        "observables": {
+          "mean_distance": {
+            "baseline": 82.74821170229866,
+            "perturbed": 82.34681924127955,
+            "relative_change": 0.004850769010733361,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.6626815718861399,
+            "perturbed": 1.685075163706341,
+            "relative_change": 0.013468358703704142,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.2003092446888424,
+            "perturbed": 2.1930261621170137,
+            "relative_change": 0.0033100268016455917,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.342335378614909,
+            "perturbed": 1.3412258365541687,
+            "relative_change": 0.0008265758903599809,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 8.875,
+            "perturbed": 8.875,
+            "relative_change": 0.0,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10018004115226338,
+          "changed": 779,
+          "attempts": 376,
+          "accepted": 370,
+          "rejected": 6,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.0016072002571520412,
+          "D10": 0.0032144005143040825,
+          "T": 0.9114432658309225,
+          "random": 0.00048216007714561236
+        },
+        "plateau_octaves": {
+          "D": 8.875,
+          "D10": 8.875,
+          "T": 7.25,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000013,
+              "PR": 0.7530275572240475,
+              "trap_share": {
+                "16": 0.0007607608119918205,
+                "64": 0.0007607608119918205
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000004,
+              "PR": 0.7994536248947705,
+              "trap_share": {
+                "16": 0.0010415290202434955,
+                "64": 0.0010415290202434955
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999998,
+              "PR": 0.7537229429199744,
+              "trap_share": {
+                "16": 0.0021720686357956606,
+                "64": 0.0021720686357956606
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000004,
+              "PR": 0.7981291919016171,
+              "trap_share": {
+                "16": 0.00257048425022835,
+                "64": 0.00257048425022835
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999998,
+              "PR": 0.6300485137957853,
+              "trap_share": {
+                "16": 0.7506631098961773,
+                "64": 0.9057843832980377
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999993,
+              "PR": 0.6695050405145994,
+              "trap_share": {
+                "16": 0.7533665177219047,
+                "64": 0.9155075738658205
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999979,
+              "PR": 0.1369548733474813,
+              "trap_share": {
+                "16": 0.00032339652488678745,
+                "64": 0.00032339652488678745
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0,
+              "PR": 0.27150034218931907,
+              "trap_share": {
+                "16": 0.000247160308870782,
+                "64": 0.000247160308870782
+              }
+            }
+          }
+        }
+      },
+      {
+        "generation": 6,
+        "observables": {
+          "mean_distance": {
+            "baseline": 193.31540271265908,
+            "perturbed": 190.96811788345613,
+            "relative_change": 0.0121422545553285,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.7920310745384609,
+            "perturbed": 1.8055771969122476,
+            "relative_change": 0.007559088994746105,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.4590061442997864,
+            "perturbed": 2.4655887007461397,
+            "relative_change": 0.0026769174455347766,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.4259619006359985,
+            "perturbed": 1.4265938193001446,
+            "relative_change": 0.0004431525581884703,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 11.375,
+            "perturbed": 11.375,
+            "relative_change": 0.0,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10003000685871057,
+          "changed": 4667,
+          "attempts": 2115,
+          "accepted": 2079,
+          "rejected": 36,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.0012323849327546483,
+          "D10": 0.004045437496651128,
+          "T": 0.9098751540481166,
+          "random": 5.3581953598028186e-05
+        },
+        "plateau_octaves": {
+          "D": 11.375,
+          "D10": 11.375,
+          "T": 10.25,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000056,
+              "PR": 0.7510979430080431,
+              "trap_share": {
+                "16": 7.000736847023354e-05,
+                "64": 0.0006138991896853812
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000013,
+              "PR": 0.7773178560758184,
+              "trap_share": {
+                "16": 0.00010310725070650776,
+                "64": 0.0009389932372687904
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000029,
+              "PR": 0.7530486550980786,
+              "trap_share": {
+                "16": 0.002084482213388814,
+                "64": 0.003662125010599116
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000004,
+              "PR": 0.7765721335799113,
+              "trap_share": {
+                "16": 0.0023141826510957118,
+                "64": 0.003904465413085431
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000029,
+              "PR": 0.6631539794768423,
+              "trap_share": {
+                "16": 0.7326372262740195,
+                "64": 0.8998667070775407
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.000000000000004,
+              "PR": 0.6139149099742264,
+              "trap_share": {
+                "16": 0.7341620739221636,
+                "64": 0.8989446635798287
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "UNVERIFIED"
+            },
+            "16": {
+              "status": "UNVERIFIED"
+            }
+          }
+        }
+      }
+    ]
+  },
+  {
+    "history": 36,
+    "baseline_scaling": {
+      "alpha": 0.4742897232688249,
+      "alpha_se": 0.019036023752289334,
+      "last_distance": 190.6153441058272,
+      "prediction_power": 191.86711849917276,
+      "prediction_logarithmic": 109.66146137791786,
+      "power_relative_error": 0.006567017987022972,
+      "logarithmic_relative_error": 0.4246976186920439
+    },
+    "perturbed_scaling": {
+      "alpha": 0.4758645004237242,
+      "alpha_se": 0.016881803700894413,
+      "last_distance": 187.26844022103148,
+      "prediction_power": 188.7161841853385,
+      "prediction_logarithmic": 107.7374943861508,
+      "power_relative_error": 0.007730848628836107,
+      "logarithmic_relative_error": 0.42468952985890696
+    },
+    "alpha_relative_change": 0.0033202852131095236,
+    "detailed": [
+      {
+        "generation": 5,
+        "observables": {
+          "mean_distance": {
+            "baseline": 80.43402387076033,
+            "perturbed": 79.06563956759364,
+            "relative_change": 0.017012505868976333,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.707648218616195,
+            "perturbed": 1.7398901889914935,
+            "relative_change": 0.01888092056888979,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.2423905496804246,
+            "perturbed": 2.198113270656922,
+            "relative_change": 0.0197455697580481,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.4272733238956703,
+            "perturbed": 1.4211197369561592,
+            "relative_change": 0.004311428537538391,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 8.25,
+            "perturbed": 8.125,
+            "relative_change": 0.015151515151515152,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.1000514403292181,
+          "changed": 778,
+          "attempts": 360,
+          "accepted": 352,
+          "rejected": 8,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.007393121182899389,
+          "D10": 0.007393121182899389,
+          "T": 0.9172291867566699,
+          "random": 0.0003214400514304082
+        },
+        "plateau_octaves": {
+          "D": 8.25,
+          "D10": 8.125,
+          "T": 7.0,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000018,
+              "PR": 0.7542727798138256,
+              "trap_share": {
+                "16": 0.0029258009105376584,
+                "64": 0.006477956384227396
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000004,
+              "PR": 0.7643293958165631,
+              "trap_share": {
+                "16": 0.0018763629836190468,
+                "64": 0.009850454269778774
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000013,
+              "PR": 0.73100390136552,
+              "trap_share": {
+                "16": 0.0030424586775720597,
+                "64": 0.0055281812742545774
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000004,
+              "PR": 0.7624938516334511,
+              "trap_share": {
+                "16": 0.0019189884841995766,
+                "64": 0.0098119459506541
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999986,
+              "PR": 0.5781940288926478,
+              "trap_share": {
+                "16": 0.7275177056506992,
+                "64": 0.9082140279802667
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999978,
+              "PR": 0.6830750658584999,
+              "trap_share": {
+                "16": 0.7472195332208644,
+                "64": 0.9205357503828544
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000007,
+              "PR": 0.1545970704488202,
+              "trap_share": {
+                "16": 0.0003576069355315396,
+                "64": 0.0003576069355315396
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 0.9999999999999996,
+              "PR": 0.3008985349473031,
+              "trap_share": {
+                "16": 0.00030297079776291417,
+                "64": 0.00030297079776291417
+              }
+            }
+          }
+        }
+      },
+      {
+        "generation": 6,
+        "observables": {
+          "mean_distance": {
+            "baseline": 190.6153441058272,
+            "perturbed": 187.26844022103148,
+            "relative_change": 0.017558417977818007,
+            "within_20_percent": true
+          },
+          "dh": {
+            "baseline": 1.8068824330963957,
+            "perturbed": 1.8286363754121409,
+            "relative_change": 0.012039489629918035,
+            "within_20_percent": true
+          },
+          "dw": {
+            "baseline": 2.44556290776472,
+            "perturbed": 2.494211329362827,
+            "relative_change": 0.01989252512934639,
+            "within_20_percent": true
+          },
+          "ds": {
+            "baseline": 1.4251583890993902,
+            "perturbed": 1.4217957244844714,
+            "relative_change": 0.002359502382779877,
+            "within_20_percent": true
+          },
+          "plateau_octaves": {
+            "baseline": 12.0,
+            "perturbed": 12.0,
+            "relative_change": 0.0,
+            "within_20_percent": true
+          }
+        },
+        "perturbation": {
+          "target": 0.1,
+          "achieved": 0.10003000685871057,
+          "changed": 4667,
+          "attempts": 2133,
+          "accepted": 2091,
+          "rejected": 42,
+          "reached": true
+        },
+        "trap_F64": {
+          "D": 0.0009108932111664791,
+          "D10": 0.0019289503295290146,
+          "T": 0.9072496383218133,
+          "random": 0.00010716390719605637
+        },
+        "plateau_octaves": {
+          "D": 12.0,
+          "D10": 12.0,
+          "T": 10.0,
+          "random": 1.0
+        },
+        "modes": {
+          "D": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.0000000000000036,
+              "PR": 0.7102262809214671,
+              "trap_share": {
+                "16": 0.0003365131384003453,
+                "64": 0.0011141676582390348
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000022,
+              "PR": 0.7544928373635149,
+              "trap_share": {
+                "16": 0.00043213095398965233,
+                "64": 0.000873714817692245
+              }
+            }
+          },
+          "D10": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 1.000000000000006,
+              "PR": 0.7060452164486022,
+              "trap_share": {
+                "16": 0.001195223736160933,
+                "64": 0.0018967854416312982
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0,
+              "PR": 0.7509835207559625,
+              "trap_share": {
+                "16": 0.001315970784875368,
+                "64": 0.0017478603569460035
+              }
+            }
+          },
+          "T": {
+            "8": {
+              "status": "COMPUTED",
+              "rank": 8,
+              "overlap": 0.9999999999999973,
+              "PR": 0.5975681775318104,
+              "trap_share": {
+                "16": 0.732944809937439,
+                "64": 0.8975854286909661
+              }
+            },
+            "16": {
+              "status": "COMPUTED",
+              "rank": 16,
+              "overlap": 1.0000000000000009,
+              "PR": 0.6513155756954886,
+              "trap_share": {
+                "16": 0.7293451989319266,
+                "64": 0.8967670472111091
+              }
+            }
+          },
+          "random": {
+            "8": {
+              "status": "UNVERIFIED"
+            },
+            "16": {
+              "status": "UNVERIFIED"
+            }
+          }
+        }
+      }
+    ]
+  }
+]

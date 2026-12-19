@@ -1,0 +1,54 @@
+{
+  "raw_identical": true,
+  "raw_count": 20,
+  "binomial_differing": 277,
+  "multinomial_differing": 7,
+  "thresholds_identical": true,
+  "system": {
+    "binomial_count": 327,
+    "binomial_max_frequency_error": 0.0,
+    "multinomial_count": 7,
+    "multinomial_total": 300000,
+    "radial_tail_max_error": 5.551115123125783e-17,
+    "candidate_count": 70,
+    "summary": {
+      "eligible": 100,
+      "wins": 67,
+      "ties": 0,
+      "win_interval": [
+        0.5688272492224288,
+        0.7608014653773981
+      ],
+      "median_gain": 0.02558389419231212
+    }
+  },
+  "locked": {
+    "binomial_count": 327,
+    "binomial_max_frequency_error": 0.0,
+    "multinomial_count": 7,
+    "multinomial_total": 300000,
+    "radial_tail_max_error": 5.551115123125783e-17,
+    "candidate_count": 68,
+    "summary": {
+      "eligible": 100,
+      "wins": 67,
+      "ties": 0,
+      "win_interval": [
+        0.5688272492224368,
+        0.7608014653773982
+      ],
+      "median_gain": 0.02558389419238026
+    }
+  },
+  "shared_rest_max_fixed_input_diff_system": 0.0,
+  "shared_rest_max_fixed_input_diff_locked": 1.687538997430238e-14,
+  "shared_caps_match_system": true,
+  "shared_caps_match_locked": true,
+  "file_hashes": {
+    "shared-probabilities.json": "e80ca3f5323d8923fe4d0e966c822d5746d3588d0aa00aacb5c296e3ff0c1a39",
+    "rng-2.2.4.json": "957666d8f0f851dc9d76da43c3a6281c485ec65397faf8781e6fedda9822a994",
+    "rng-2.5.5.json": "61027ce20a239a2cc2d93223427b819902e959c14c69e7f649b25d4b88195b79",
+    "results.json": "a0f390bc3eb83d3ea182ef19c6baedc34f3a0f3905743d286207cafb28f9e39f",
+    "locked-results.json": "fb1549567c7c828cd7b207729e7d64f33290ed53d7019ed91d7faa299ab8616a"
+  }
+}

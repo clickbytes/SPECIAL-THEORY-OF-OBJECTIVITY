@@ -1,0 +1,227 @@
+{
+  "campaign": "MG-REL-02",
+  "status": "registered_source_reconstruction",
+  "note": "Historical ancestry reconstructed from frozen source protocols; physical model depth is separate from task-wave and evidence grade. Diagnostics and parameter sensitivity do not add a mutation.",
+  "models": [
+    {
+      "id": "STO-RELATIONAL-ORGANIZATION",
+      "parents": [],
+      "depth": 0,
+      "source": "relational-organization-protocol.md",
+      "change": "Historical root for stochastic graph organization; supplied metric-free graph ensemble and action."
+    },
+    {
+      "id": "STO-LOCAL-SWITCH",
+      "parents": [
+        "STO-RELATIONAL-ORGANIZATION"
+      ],
+      "depth": 1,
+      "source": "relational-local-rewrite-protocol.md",
+      "change": "Bounded-support connected switch replaces global veto."
+    },
+    {
+      "id": "STO-LOCAL-SLIDE",
+      "parents": [
+        "STO-LOCAL-SWITCH"
+      ],
+      "depth": 2,
+      "source": "relational-degree-protocol.md",
+      "change": "Local valency-relaxing slide; exact MH verification does not add depth."
+    },
+    {
+      "id": "STO-JOINT-DYNAMICS",
+      "parents": [
+        "STO-LOCAL-SLIDE"
+      ],
+      "depth": 3,
+      "source": "joint-dynamics-protocol.md",
+      "change": "Joint matter dynamics and RK lift; canonical fields are a separate analytic control."
+    },
+    {
+      "id": "STO-COHERENT-SELECTION",
+      "parents": [
+        "STO-JOINT-DYNAMICS",
+        "STO-LOCAL-SWITCH"
+      ],
+      "depth": 4,
+      "source": "coherent-selection-protocol.md",
+      "change": "Coherent hopping in graph/matter space; size and equal-diagonal preparations preserve the Hamiltonian family."
+    },
+    {
+      "id": "STO-SIGNED-COHERENCE",
+      "parents": [
+        "STO-COHERENT-SELECTION"
+      ],
+      "depth": 5,
+      "source": "signed-coherent-protocol.md",
+      "change": "Signed hopping alternative."
+    },
+    {
+      "id": "MG06-GRAMMAR",
+      "parents": [],
+      "depth": 0,
+      "source": "relational-growth-grammar-protocol.md",
+      "change": "Historical independent restricted-access growth model introduced 2026-12-19, explicitly outside the fixed-size ensemble; root of the growth family, not a reset in this campaign."
+    },
+    {
+      "id": "MG06-HARMONIC",
+      "parents": [
+        "MG06-GRAMMAR"
+      ],
+      "depth": 1,
+      "source": "grammar-transport-protocol.md",
+      "change": "Imposed harmonic wave dynamics on grammar graphs."
+    },
+    {
+      "id": "MG2-GEOM-PERTURB",
+      "parents": [
+        "MG06-GRAMMAR",
+        "STO-LOCAL-SWITCH"
+      ],
+      "depth": 2,
+      "source": "MG2-01/PROTOCOL.md",
+      "change": "Crossover of growth graph and local perturbation."
+    },
+    {
+      "id": "MG2-SPIN-LOCAL",
+      "parents": [
+        "MG06-GRAMMAR"
+      ],
+      "depth": 1,
+      "source": "MG2-02/PROTOCOL.md",
+      "change": "Local Gibbs selection by two spin sectors."
+    },
+    {
+      "id": "MG2-GAUSSIAN-LOCAL",
+      "parents": [
+        "MG06-GRAMMAR"
+      ],
+      "depth": 1,
+      "source": "MG2-02/PROTOCOL.md",
+      "change": "Alternative Gaussian integration with independently fixed terminal fields."
+    },
+    {
+      "id": "MG2-GROWTH-C0",
+      "parents": [
+        "MG2-SPIN-LOCAL"
+      ],
+      "depth": 2,
+      "source": "MG2-03/PROTOCOL.md",
+      "change": "Uncoupled choice control with evolving matter."
+    },
+    {
+      "id": "MG2-GROWTH-C1",
+      "parents": [
+        "MG2-SPIN-LOCAL"
+      ],
+      "depth": 2,
+      "source": "MG2-03/PROTOCOL.md",
+      "change": "Conditional gadget heat-bath growth and local matter relaxation."
+    },
+    {
+      "id": "MG2-GROWTH-C2",
+      "parents": [
+        "MG2-GROWTH-C1"
+      ],
+      "depth": 3,
+      "source": "MG2-03/PROTOCOL.md",
+      "change": "Matched-composition order shuffle."
+    },
+    {
+      "id": "MG2-GROWTH-C3",
+      "parents": [
+        "MG2-GROWTH-C1"
+      ],
+      "depth": 3,
+      "source": "MG2-03/PROTOCOL.md",
+      "change": "No old-state updates."
+    },
+    {
+      "id": "MG2-GROWTH-C4",
+      "parents": [
+        "MG2-SPIN-LOCAL"
+      ],
+      "depth": 2,
+      "source": "MG2-03/PROTOCOL.md",
+      "change": "Energy-weighted edge choice replacing the selection coupling."
+    },
+    {
+      "id": "MG2-GROWTH-METROPOLIS",
+      "parents": [
+        "MG2-GROWTH-C1",
+        "MG2-GEOM-PERTURB"
+      ],
+      "depth": 3,
+      "source": "MG2-03/PROTOCOL.md",
+      "change": "Matter-dependent switching acceptance."
+    },
+    {
+      "id": "MG2-QUANTUM-LOCAL",
+      "parents": [
+        "MG06-GRAMMAR",
+        "STO-COHERENT-SELECTION",
+        "MG2-SPIN-LOCAL"
+      ],
+      "depth": 5,
+      "source": "MG2-04/PROTOCOL.md",
+      "change": "Local full-labelled graph/spin Hamiltonian with uniform D/T transition."
+    },
+    {
+      "id": "MG2-QUANTUM-SIGNED",
+      "parents": [
+        "MG2-QUANTUM-LOCAL",
+        "STO-SIGNED-COHERENCE"
+      ],
+      "depth": 6,
+      "source": "MG2-04/PROTOCOL.md",
+      "change": "Nontrivial link-sign alternative; at maximum D6."
+    },
+    {
+      "id": "MG2-ISOLATED-FIELDS",
+      "parents": [
+        "MG06-HARMONIC",
+        "MG2-GAUSSIAN-LOCAL",
+        "STO-JOINT-DYNAMICS"
+      ],
+      "depth": 4,
+      "source": "MG2-06/PROTOCOL.md",
+      "change": "Two continuous canonical fields with separate couplings and quartic interaction."
+    },
+    {
+      "id": "MG2-DYNAMIC-FIELDS",
+      "parents": [
+        "MG2-ISOLATED-FIELDS",
+        "MG2-GEOM-PERTURB"
+      ],
+      "depth": 5,
+      "source": "MG2-06/PROTOCOL.md",
+      "change": "Local relation energy reservoir and reversible topology changes."
+    },
+    {
+      "id": "MG2-SPIN-CRITICAL-CONDITIONAL",
+      "parents": [
+        "MG2-SPIN-LOCAL",
+        "MG06-GRAMMAR"
+      ],
+      "depth": 2,
+      "source": "MG2-05/PROTOCOL.md",
+      "change": "Gibbs equilibrium of the proposed two-sector edge energy on independently generated fixed graphs."
+    }
+  ],
+  "aliases": {
+    "MG2-SPIN-GROWTH": [
+      "MG2-GROWTH-C0",
+      "MG2-GROWTH-C1",
+      "MG2-GROWTH-C2",
+      "MG2-GROWTH-C3",
+      "MG2-GROWTH-C4"
+    ],
+    "MG2-CONTINUOUS-RESERVOIR": [
+      "MG2-ISOLATED-FIELDS",
+      "MG2-DYNAMIC-FIELDS"
+    ],
+    "MG2-HARMONIC-TWO-SECTOR-CONTROL": [
+      "MG2-ISOLATED-FIELDS"
+    ]
+  }
+}

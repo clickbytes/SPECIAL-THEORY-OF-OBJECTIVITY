@@ -1,0 +1,37 @@
+['P', 'path', 0, 6, 0]
+['T', 'sync', 0, 6, 0]
+['T', 'sync', 0, 6, 0.02]
+['T', 'sync', 0, 6, 0.1]
+['T', 'sync', 0, 6, 0.25]
+['T', 'async', 31, 6, 0.02]
+['T', 'async', 31, 6, 0.1]
+['T', 'async', 31, 6, 0.25]
+['T', 'async', 32, 6, 0.02]
+['T', 'async', 32, 6, 0.1]
+['T', 'async', 32, 6, 0.25]
+['T', 'async', 33, 6, 0.02]
+['T', 'async', 33, 6, 0.1]
+['T', 'async', 33, 6, 0.25]
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/parallel.py", line 80, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/parallel.py", line 73, in main
+    measure(key,perturb.edges if info['reached'] else None,n,model,rep,perturbation=info)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/parallel.py", line 42, in measure
+    row.update(core.measure(edges,n,model,rep,6))
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/run.py", line 305, in measure
+    spectrum=spectrum(L,degree,model,rep,generation))
+             ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/mg-next/MG2-01/run.py", line 280, in spectrum
+    pairs=[gs.quadrature(L,zero,z,n)[0] for z in probes]
+           ~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/SPECIAL-THEORY-OF-OBJECTIVITY/docs/material-time/grammar_spectral.py", line 63, in quadrature
+    alpha=float(np.dot(q,v));v-=alpha*q
+                ~~~~~~^^^^^
+  File "/usr/lib/python3/dist-packages/numpy/_core/multiarray.py", line 761, in dot
+    @array_function_from_c_func_and_dispatcher(_multiarray_umath.dot)
+    
+KeyboardInterrupt

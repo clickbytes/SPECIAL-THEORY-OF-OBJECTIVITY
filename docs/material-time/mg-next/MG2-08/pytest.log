@@ -1,0 +1,29 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________________ test_transfer_and_discovery_control ______________________
+
+    def test_transfer_and_discovery_control():
+        rows = study["experiment"]([20261201, *range(1, 101)])
+        control, held_out = rows[0], rows[1:]
+        assert (control["size"], control["first"], control["last"]) == (63, 259, 271)
+        np.testing.assert_allclose([control["min265"], control["min538"]],
+                                   [.09560438462, .28782303951], atol=1e-8)
+        saved = json.loads((folder / "results.json").read_text(encoding="utf-8"))
+        assert len(held_out) == len(saved) == 100
+        for seed, (row, record) in enumerate(zip(held_out, saved), start=1):
+            assert row["seed"] == seed
+            assert row.keys() == record.keys()
+            for field in row:
+>               np.testing.assert_allclose(row[field], record[field], atol=1e-8, rtol=0)
+E               AssertionError: 
+E               Not equal to tolerance rtol=0, atol=1e-08
+E               
+E               Mismatched elements: 1 / 1 (100%)
+E               Max absolute difference among violations: 2
+E               Max relative difference among violations: 0.02941176
+E                ACTUAL: array(70)
+E                DESIRED: array(68)
+
+tests/test_calibration_transfer.py:23: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_calibration_transfer.py::test_transfer_and_discovery_control

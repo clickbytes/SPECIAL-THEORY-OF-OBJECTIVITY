@@ -1,0 +1,26 @@
+{
+  "geometry_source_versions": {
+    "growth_and_full_geometry": "../MG2-01/initial-run.py",
+    "growth_and_full_geometry_sha256": "83e294d80b14b386e74409a9cdb4cd48b608f3170cd8eba81483147317009dd0",
+    "basic_robustness_loaded": "../MG2-01/reordered-run.py",
+    "basic_robustness_loaded_sha256": "35bd3f0199cecc35a48acbc35943622cce13645df93e70e1af608307c9223563",
+    "note": "Reordering changed only the standalone MG2-01 execution schedule, not shared geometric helper functions. All resumed MG2-03 diagnostics pin initial-run.py; subsequent MG2-01 random-graph solver changes are not imported."
+  },
+  "MG2-03_basic_runner": {
+    "path": "basic-runner.py",
+    "sha256": "606836e0148d2b1df47f0886ceb7740cdd6b9e5f375de7afae1716e77ff96678"
+  },
+  "MG2-03_growth_runner": {
+    "sha256": "111b5593a9723aef3beb91a27c8a7e87f7330dabfa440d649e53782af022f672",
+    "note": "Earlier implementation hash recorded by completed growth run. Subsequent code adds checkpoint metadata and diagnostics; growth equations unchanged. Original first interrupted run checkpoint logs and completed records retained."
+  },
+  "MG2-03_current_runner": {
+    "path": "run.py",
+    "sha256": "334971c5c03deff526721c10e356f110bffee0ce3fc9dcdb14fd3341ac2335d3",
+    "note": "Checkpoint summary now records actual pending grids and derives gate from available computed intervals. Physics unchanged."
+  },
+  "MG2-03_expensive_diagnostics_runner": {
+    "path": "diagnostics-runner.py",
+    "sha256": "d71f22d65ee979a71f0f1b9139993d28109700465d328c265110c7c933fe6f26"
+  }
+}
