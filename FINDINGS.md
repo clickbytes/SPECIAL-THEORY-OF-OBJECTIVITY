@@ -23,3 +23,7 @@ Source checkpoint [2cbeb2c](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJE
 | MG2-F09 | OPEN / BLOCKED. Physical independent time/length calibration and shared nonlinear propagation are unavailable. | [Lorentz gate](docs/material-time/mg-next/MG2-09/READOUT.md). No Lorentz-specific experiments executed. |
 
 The full STO suite passed 212 tests with two skips, and the final link check passed. See the [complete review](docs/material-time/mg-next/MG2-10/READOUT.md) for all control outcomes and model boundaries.
+
+## 2026-12-19 — selected next research question
+
+**MG3-Q01 — OPEN.** Does a reproducible finite interior region of mixed D/T asynchronous substitution satisfy the existing perturbation-stable geometry criteria, and can local lineage ordering change stability at matched composition? The pure D positive G1 result and negative G2 improvement result make this the highest-priority structural discriminator. The proposed next [research direction and decision rules](docs/material-time/mg-mixed-geometry-direction.md) preserve source references, scope, model ancestry, controls and pending earlier work. No new calculations have yet been performed.
