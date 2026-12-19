@@ -1,0 +1,24 @@
+# MG05 follow-up — signed local coherent graph switches
+
+Protocol frozen locally 2026-12-19 before implementation/calculation. Parent: [coherent-selection protocol](coherent-selection-protocol.md) and [graph-only size screen](coherent-size-protocol.md). Test whether local interfering link amplitudes change graph-ground-state selection beyond stoquastic hopping. A signed Hamiltonian may have its full ground state outside the permutation-invariant orbit sector. The invariant spectrum is a sector-specific result unless the full spectral comparison establishes more. This is a finite discrimination screen, not proof of geometry or physical time.
+
+## Fixed rules and controls
+
+Use the already verified complete connected cubic graph catalogues at n=8,10,12,14, exact labelled multiplicities, same F and path switch a-b-c-d to a-c-b-d (central b-c unchanged). n=6 and n=8 full labelled controls. Each oriented path contributes amplitude 1/2 times its prescribed sign; preserve sums of paths including cancellations. Test four Hermitian Hamiltonians H=D_unsigned−A_signed−b diag(F), with b ∈ {0,.25,1,4}.
+
+- U: all path signs +1 (parent H_L).
+- C: (−1)^|N(b)∩N(c)|; common neighbors of central edge unchanged by valid switch.
+- E: −1 when closing edge a-d is present and +1 otherwise; closing edge unchanged.
+- G: (−1)^(T_old+T_new), T total triangle count. This pure gauge gives H_G=G H_U G, G=diag((−1)^T), and must yield identical energies and graph probability projectors in both full and invariant sectors.
+
+Require weighted integer symmetry of each full signed adjacency in the small controls and exact labelled orbit flux m_i C_ij=m_j C_ji for each signed quotient raw rate. Check all signed path rules under deterministic vertex relabeling on all catalogue representatives; retain signed sums even when zero. For full n=6,8, count unordered support edges losing magnitude through cancellations (including zeros), count negative edges, and check signed-cycle balance by propagation of ±1 vertex signs along nonzero edges; record a conflicting edge and explicit negative product cycle when unbalanced. Gauge must exhibit no cancellations and no negative cycle and satisfy its exact matrix identity. A sign mechanism with no magnitude cancellation or negative cycle is a gauge-equivalent control on that connected signed support and has no independent ground-state observable there.
+
+## Numerics and frozen comparisons
+
+In the normalized permutation-invariant quotient (labelled orbit sums), use complete dense symmetric eigensolve for n=8,10,12,14. Define ground eigenspace as eigenvalues within 1e−8 absolute energy of lowest computed value; use normalized projector P/r rather than arbitrary eigenvector and report rank and gap to the remaining spectrum. Require max eigen residual and gauge energy/probability differences ≤1e−8, Hermiticity ≤1e−11, and normalized nonnegative diagonal projector. If near degeneracy falls within tolerance, the result is numerical at that tolerance. No Perron–Frobenius assumption in signed sectors. Require U ground distributions match parent H_L catalogue probabilities within 1e−8. Report graph probabilities, top class and margin, TV vs U, mean distance, diameter, conductance, F and unsigned move degree, labelled and class Shannon measurement entropy, and energy/rank/gap. Report local signed path cancellation counts on quotient and full small graphs; quotient cancellation alone may arise by aggregating distinct targets and should not be misidentified as full-space edge cancellation.
+
+Use all four b values in full n=6 dense control, with independent full graph basis; compare exact dense minimum energy and complete projector rank to invariant-sector result. For n=8 perform sparse minimum energy control at b=0 and b=4 for each sign, including gauge relation. Use deterministic nonconstant initial vector (seed 20261219), request smallest algebraic eigenvalues and verify residual ≤1e−8. Report energy difference (full minus invariant) and whether invariant sector can be ruled out; equality to numerical tolerance is not a proof of full degeneracy or unique full ground state. Full n=8 sparse failure/time limit remains an explicitly blocked comparison. Record exact catalogue size and all output diagnostics. First assess if sign mechanisms are genuinely different from mere gauge according to the full adjacency controls, then interpret energy/probability shifts only in the sector calculated. No newly selected sign rule or coupling after results.
+
+## Resources
+
+One BLAS thread, max wall budget 480 seconds for initial execution. Build all signs from each graph's single oriented-path traversal; retain only finished validated sizes/comparisons if budget reached. No GPU. Existing protocols and results unchanged. New files are standalone in `docs/material-time/`.
