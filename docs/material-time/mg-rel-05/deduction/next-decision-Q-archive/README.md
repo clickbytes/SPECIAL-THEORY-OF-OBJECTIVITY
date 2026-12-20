@@ -74,3 +74,15 @@ checkpoint at 536448c47d5002805d2beae76f130d721e247824.
 and [pilot summary](../../window-evidence/pilot-1797803049290626296.json)
 retain the source hashes. The integration preserved all preceding
 research findings, including the native append-only window entries.
+
+## Third closed-window use
+
+The [third receipt](receipt-8457.json) verifies the 22:58 and 23:11 CET
+closed windows: 1,851/1,984 historical and 8,457/17,680 MG5 checked tasks.
+7,358 selected paths (7,357 changed), 213,033,224 source bytes, 6,565
+verified unique indexed blobs and 5.252 seconds for the disposable
+index update phase. The native source commit
+e8d998d47e5dca4cfc35598301498e87afdd8a5c was integrated at
+50142ca3e9750a1be3d9471ca1e9891436939391.
+[History receipt](../../window-evidence/history-1797803834861109653.json)
+and [pilot receipt](../../window-evidence/pilot-1797804450815119753.json).
