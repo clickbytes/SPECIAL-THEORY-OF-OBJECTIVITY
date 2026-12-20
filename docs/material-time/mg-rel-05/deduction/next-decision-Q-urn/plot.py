@@ -39,6 +39,8 @@ def plot(directory):
     axes[2].set_title("Analytic fluctuation crossover")
     fig.suptitle("Topology-independent identity control (dotted line: f = 5/24)",fontsize=13)
     fig.savefig(directory/"composition-null.svg",metadata={"Date":None})
+    svg=directory/"composition-null.svg"
+    svg.write_text("\n".join(line.rstrip() for line in svg.read_text().splitlines())+"\n")
     fig.savefig(directory/"composition-null.png",dpi=150)
     plt.close(fig)
 if __name__=="__main__":
