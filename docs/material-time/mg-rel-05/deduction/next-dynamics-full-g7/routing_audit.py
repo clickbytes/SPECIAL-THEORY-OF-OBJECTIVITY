@@ -4,8 +4,8 @@ from collections import Counter
 import json
 from pathlib import Path
 
-from native import canonical,digest,sha
 from executor import PREFIX,SCHEMA
+from native import digest,sha
 
 
 def routing(manifests):
