@@ -3,6 +3,8 @@ import argparse
 from collections import Counter
 import hashlib
 import json
+import os
+import resource
 from pathlib import Path
 import sys
 import time
@@ -66,6 +68,8 @@ def main():
     site=args.repo.resolve()/'docs/material-time/mg-rel-05'
     if not (site/'PILOT-RELEASE.json').is_file():
         raise ValueError('native pilot worktree required')
+    os.environ.update(OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1',OMP_NUM_THREADS='1')
+    resource.setrlimit(resource.RLIMIT_AS,(3*1024**3,)*2)
     sys.path.insert(0,str(site))
     import continue_pilot as native
     import campaign
