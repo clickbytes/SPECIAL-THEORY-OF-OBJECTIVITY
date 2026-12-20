@@ -1,0 +1,175 @@
+# Composition fluctuations can cross scaling regimes without geometric criticality
+
+**Evidence status: exact identities, analytic asymptotic orders, and deterministic finite-size calculations.** The topology-free identity rule has a composition fluctuation crossover at the effective flip probability (f=(1-q)\varepsilon=5/24). For positive f the fixed-root variance decays with power (24f/5) below this threshold, as (\log M/M) at the threshold, and as (1/M) above it. Symmetric stochastic copying can change the amplitude of the second moment through neighbor discordance while retaining these orders. The result gives E4 a quantitative null independent of any geometric phase transition.
+
+The [prospective design](PROTOCOL.md) was frozen at 8511c74dc9 before finite computations. It extends the [identity mean recurrence](../../E2-IDENTITY-ROOT-MEMORY.md). No E4 outcomes or held-out data were read.
+
+![Analytic composition null across sizes](composition-null.png)
+
+## First through fourth moments
+
+Let (S=2C-M=M m), where C is the count of D edges, (m=2C/M-1).
+An update replaces one uniformly drawn spin A with six edges carrying the
+birth spin Y. In identity, Y=A with probability (1-f) and Y=−A with
+probability f. Write (S'=S+KA), with K=5 on a same-tag birth and K=−7
+on a flip. The conditional law of A has mean m, and K is independent of
+A. With (a=M/(M+5)), (b=1/(M+5)) and (u_k=E[m^k]),
+
+[
+\begin{aligned}
+u'_1&=(a+b\mu)u_1,\\
+u'_2&=(a^2+2ab\mu)u_2+b^2\nu,\\
+u'_3&=(a^3+3a^2b\mu)u_3+(3ab^2\nu+b^3\rho)u_1,\\
+u'_4&=(a^4+4a^3b\mu)u_4+(6a^2b^2\nu+4ab^3\rho)u_2+b^4\tau,
+\end{aligned}
+]
+
+where (mu=5-12f), (
+u=25+24f), (ho=125-468f), (	au=625+1776f).
+Each update adds five edges. The single-edge D root starts with all
+moments one. The T root is its sign-reflected law by symmetric innovation,
+with identical even moments. The native root D-share gap in expectation
+is (u_1) for the D-root convention. The fixed-root variance is
+(u_2-u_1^2). The raw Binder ratio is (1-u_4/(3u_2^2)).
+A mixture of opposite root distributions has variance (u_2), which
+must be distinguished from variance within each fixed root and from
+the variance of paired root averages.
+
+## Exact second-moment expression
+
+Put (D_M=E[S^2]/M=M u_2), (c=2\mu-5=5-24f).
+The scalar recurrence is
+
+[
+ D_{M+5}=D_M+\frac{cD_M+\nu}{M+5}.
+]
+
+For (c\ne0), (D_M+\nu/c=(D_1+\nu/c)\prod_{j=0}^{t-1}(1+c/(6+5j)))
+where (M=1+5t). If c=0, (D_M=D_1+\nu\sum_{j=0}^{t-1}(6+5j)^{-1}).
+This gives, for fixed f>0,
+
+[
+E[m^2] =
+\begin{cases}
+\Theta(M^{-24f/5}), & f<5/24,\\
+(\nu/5)\log M/M\,(1+o(1)), & f=5/24,\\
+\nu/(24f-5)\,M^{-1}(1+o(1)), & f>5/24.
+\end{cases}
+]
+
+Here (\Theta) denotes bounded positive multiplicative factors.
+For f below 5/24, the first birth already introduces nonzero variance,
+and the conditional mean of all later steps from that event follows the
+same first-moment product. The law of total variance provides a lower
+bound of order (M^{-24f/5}); the raw second moment supplies the upper
+bound. At and above 5/24, the squared mean decays faster than the stated
+leading second moment (by a logarithmic factor at equality).
+Thus the same orders apply to fixed-root variance. The f=0 absorbing
+single-edge roots have exactly zero fixed-root variance.
+
+The fourth recurrence also shows the identity Binder limit tends to zero
+at and above 5/24. For (f>5/24), (E[S^4]\sim3(\nu/(24f-5))^2 M^2).
+At equality the leading term is (3(\nu/5)^2 M^2\log^2 M).
+Below the threshold, the leading fourth-moment coefficient depends on
+the initial state and early fluctuations. These are moment results,
+without a separate convergence-in-distribution claim.
+
+## Balanced versus candidate at fixed composition
+
+For copy probability (r=(1-q)(1-\varepsilon)), let B be the spin
+selected by the copy kernel (including rejection as self), set
+(\delta_m=E[B\mid G]-m) and
+(\omega=\Pr(A\ne B\mid G)). The conditional birth law gives
+
+[
+\begin{aligned}
+E[6Y-A\mid G]&=(5-12f)m+6r\delta_m,\\
+E[(6Y-A)^2\mid G]&=25+24f+24r\omega,\\
+E[(m')^2\mid G]&=\frac{(M^2+2M\mu)m^2+12Mr m\delta_m+\nu+24r\omega}{(M+5)^2}.
+\end{aligned}
+]
+
+Uniform parent choice and a symmetric row-stochastic copy matrix imply
+column stochasticity and (\delta_m=0) at each state. This includes
+balanced and identity. The balanced discordance term is bounded between
+zero and (24r). From M≥16 the scalar second-moment update coefficient
+is positive for all f, so comparison with the scalar recurrence using
+constant forcings (\nu) and (\nu+24r) proves the same second-moment
+orders for balanced. The first mean has the same exact product, and
+the single-root fixed-variance order argument also applies for f>0.
+The amplitude need not match identity. Candidate has the additional
+term (12Mr E[m\delta_m]), which may change the scaling under evolving
+topology. Its magnitude and correlations require separate measurement.
+This comparison assumes symmetric innovation, uniform parent sampling,
+single-size increments and exactly six identically tagged children.
+It applies to the composition process, not to graph dimensions or
+transport.
+
+## Finite-size null map
+
+The [computed moments](moments.csv) cover 52 distinct exact rational f
+values, g1–g9, 468 rows. [E4 projection](phase-grid.csv) maps all 125
+registered q/ε pairs across g3–g9 without using E4 observations.
+[Summary](summary.json) retains finite-size values and control checks.
+
+| f | Variance at g9 | Binder at g9 | g8→g9 second-moment exponent | Asymptotic exponent |
+|---:|---:|---:|---:|---:|
+| .025 | .0431885 | .60905 | .119995 | .12 |
+| .125 | .000385355 | .28144 | .598396 | .60 |
+| .20 | .0000116335 | .032489 | .906875 | .96 |
+| 5/24 | .00000866577 | .020688 | .928862 | 1 (log correction) |
+| .25 | .00000291586 | .001028 | .987540 | 1 |
+| .30 | .00000145042 | .000015 | .999203 | 1 |
+| .50 | .000000524496 | .00000038 | 1.000000 | 1 |
+
+The fixed-root variance maximum over the sampled f set moves from f=.07
+at g3 (variance .21633) to .03 at g5 (.10462) and .02 at g9 (.04782).
+The moment-order crossover remains at 5/24; at that value the g9
+normalized coefficient (M u_2/\log M=5.57073) is still below the
+limit 6. The E4 heatmap's apparent variance maximum can therefore drift
+toward zero in this topology-independent model. A finite-size Binder
+shape and an apparent change in fitted exponent also occur. The next
+readout should compare identity observations to these exact curves and
+measure excess candidate/other-kernel structure and geometry separately.
+
+## Verification and novelty context
+
+The [C++ recurrence](moments.cpp) is an efficient long-double evaluation
+of the analytic moments, using no graph construction. The independent
+[Python verification](calculate.py) enumerates rational count states
+and transitions for 70 combinations of f and short event counts,
+compares gamma-product closed formulas and checks 174 conditional
+graph/tag/kernel cases with exact rational parent/neighbor probability
+weights. All native off-diagonal probabilities match the independently
+specified small-fixture values. The maximum absolute second-moment
+difference from the separately implemented scalar recurrence is
+1.11e−16; gamma-form evaluations agree within 1.44e−9. At f=0 long-double
+recurrence roundoff gives raw g9 variance 3.00e−14. The phase projection
+and plot use the exact zero boundary; the original floating value is
+retained in moments.csv with the remaining numerical residuals.
+
+The expected two-color increment matrix for identity has dominant
+eigenvalue 5 and second eigenvalue (5-12f). The threshold
+((5-12f)/5=1/2) is the established balanced generalized Pólya urn
+small/large boundary. Janson's [mean and variance paper](https://arxiv.org/abs/1602.06203)
+(arXiv:1602.06203v2, published 2020, DOI
+[10.1017/apr.2020.38](https://doi.org/10.1017/apr.2020.38))
+gives broader mean/covariance theory with technical assumptions.
+The present moment recurrence is derived directly for this tenable
+replacement process, and the bounded-forcing argument is specific to
+the symmetric local-copy kernel. No novelty is claimed for the general
+urn threshold, nor are general urn distribution theorems imposed on
+the graph-dependent candidate kernel.
+
+## Replay
+
+From this directory, one thread and 3 GiB VM cap:
+
+```bash
+bash replay.sh
+```
+
+Source revision and data hashes are in [SHA256SUMS](SHA256SUMS).
+The scientific curves are deterministic numerical evaluations of exact
+recurrences, without history-sampling confidence intervals. The
+discretized variance maxima are reported on the fixed sampled set only.
