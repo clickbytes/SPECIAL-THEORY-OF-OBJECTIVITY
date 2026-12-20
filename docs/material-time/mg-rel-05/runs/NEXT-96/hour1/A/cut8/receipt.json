@@ -1,0 +1,101 @@
+{
+  "code_revision": {
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/cut8/cancel.py": "799bb7e0eeaf1c503165b41ec6f57f4cd24179c42181e78373bb3e448770e48e"
+  },
+  "counts": {
+    "far": {
+      "Z_range_median": [
+        0.0,
+        0.030491034229416458,
+        0.7075307862330281
+      ],
+      "mode_counts": [
+        64,
+        0,
+        0
+      ],
+      "paired": 32,
+      "root_counts": [
+        32,
+        32
+      ],
+      "roots": 64
+    },
+    "middle": {
+      "Z_range_median": [
+        0.0,
+        0.10619081871684369,
+        4.6745245641838356
+      ],
+      "mode_counts": [
+        64,
+        0,
+        0
+      ],
+      "paired": 32,
+      "root_counts": [
+        32,
+        32
+      ],
+      "roots": 64
+    },
+    "short": {
+      "Z_range_median": [
+        0.0,
+        0.23122916595125004,
+        3.8168286755771565
+      ],
+      "mode_counts": [
+        60,
+        0,
+        0
+      ],
+      "paired": 28,
+      "root_counts": [
+        30,
+        30
+      ],
+      "roots": 60
+    }
+  },
+  "id": "cut8",
+  "input_sha256": {
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A3/revision/recheck.py": "214812fe5577aea6db5020273605e8053f2e1cd512b610f877f31eb70394d7cb",
+    "runs/NEXT-96/hour1/A/A3/search.py": "3b86dc83c0d78037ee43d8694869d5eff663464a06e04ffdd435961fa88ea98c",
+    "runs/NEXT-96/hour1/A/cut8/FREEZE.sha256": "d35bce6c2b357cf79127cf15b74d2686e1012437124b0bc28bf5e70bca3383a7",
+    "runs/NEXT-96/hour1/A/cut8/PROTOCOL.md": "ab4b47cb6addaeae236e2d6aa41e5621b7d3092547dd3e48075a5e63a36762cd",
+    "runs/NEXT-96/hour1/A/cut8/cancel.py": "799bb7e0eeaf1c503165b41ec6f57f4cd24179c42181e78373bb3e448770e48e",
+    "runs/NEXT-96/hour1/Q/cheeger/sweep.py": "139850520028ef4bcee0810e02885399985b474b89eaf755d7dcaaa012e1ed5c",
+    "runs/NEXT-96/hour1/Q/cut-matching-r2/PROTOCOL.md": "9c0dfe4dd034adf1fd48f019ee55fa613030b8f977f41470ec9d93c6b4c51d7e",
+    "runs/NEXT-96/hour1/Q/cut-matching-r2/compare.py": "6ddc3db76dc69b6d270ead62ff1b65251993e6bdd6e636dac94a81ad029cdd41",
+    "runs/NEXT-96/hour1/Q/cut-matching/search.py": "3ab33d577ca2cbe00d43d727f48f952a76bd53077d5ee9bfa75f827762926ea3"
+  },
+  "invocation": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python runs/NEXT-96/hour1/A/cut8/cancel.py",
+  "limitations": "Archive only. A capped search miss does not establish impossibility.",
+  "missing_ids": [],
+  "next_safe_action": "Return to Q for review. No fresh intervention or response.",
+  "output_sha256": "24516711a75928bfaed339e7775a432d73fb16288ddb793b8b797472f56553a6",
+  "outputs": {
+    "runs/NEXT-96/hour1/A/cut8/eligibility.csv": "24516711a75928bfaed339e7775a432d73fb16288ddb793b8b797472f56553a6",
+    "runs/NEXT-96/hour1/A/cut8/summary.json": "66de4721cb9125880538a9e3cc3dde0bc3828e01539e54fa0ec0a7556b83c5ce",
+    "runs/NEXT-96/hour1/A/cut8/witnesses.json": "67a64e76ba1417ed29b8d732bc6f1e0d3d2352a6332db5f29fd37e84e372ffca"
+  },
+  "owner": "A",
+  "protocol": "flow-next/A.md",
+  "resources": {
+    "blas_threads": 1,
+    "max_rss_KiB": 103492,
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scipy": "1.15.3",
+    "seconds": 11.661077014985494
+  },
+  "revision": "hour1",
+  "seeds": "Reuse 0x4e394351 h1..32 root 0..1 band 0..2",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "tests": "Full prefix BFS, Dijkstra distance equality, oriented endpoint, degree and exact deletion checks.",
+  "uncertainty": "Archive only. A capped search miss does not establish impossibility."
+}
