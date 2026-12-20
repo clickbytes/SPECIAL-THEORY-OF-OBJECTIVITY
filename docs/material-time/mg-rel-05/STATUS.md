@@ -1,5 +1,6 @@
 # MG-REL-05 campaign handoff and documentation map
 
+[NEXT-96 hour review](runs/NEXT-96/hour1/FINAL.md) contains the independent distance replication, g9 conditional validation, negative controlled-cut result, clock comparison and computational optimizations. See [final queue snapshot](runs/NEXT-96/hour1/QUEUE.md).
 [NEXT-96 dispatch guide](flow-next/README.md) assigns three agent graphs with [coordinator checkpoints](flow-next/Q.md). Its pinned queue counts are historical snapshots.
 [Analytical deductions and counterexamples](deduction/README.md) extend the 20 December review with finite composition bounds, bridge dynamics and conditional terminal scaling.
 

@@ -427,3 +427,7 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-WINDOW-history-1797796443758418432](material-time/mg-rel-05/window-evidence/history-1797796443758418432.json) history drained audit at 2026-12-20T19:54:44Z, 343 pending. Next stage history.
 
 [MG5-WINDOW-pilot-1797796523114811547](material-time/mg-rel-05/window-evidence/pilot-1797796523114811547.json) pilot drained audit at 2026-12-20T19:58:34Z, 10,789 pending. Next stage mixed.
+
+### 2026-12-20 · NEXT-96 final hour review
+
+[Integrated evaluation](material-time/mg-rel-05/runs/NEXT-96/hour1/FINAL.md) records independent distance ordering at g6, conditional memory predictions verified through g9, a new exact genealogy reduction, and a controlled fixed-cut counterexample. The distinct short-return and low-mode tests fail to establish a shared nontrivial clock. The [final raw queue checkpoint](material-time/mg-rel-05/runs/NEXT-96/hour1/QUEUE.md) preserves the remaining H1–H7 work. No blind grammar or physical claim promotion.
