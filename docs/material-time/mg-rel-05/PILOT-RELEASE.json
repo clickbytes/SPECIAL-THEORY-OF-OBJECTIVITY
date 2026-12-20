@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "release_id": "MG5-PILOT-20261220-01",
+  "stage": "pilot",
+  "ledger_files": [
+    {
+      "path": "tasks.jsonl",
+      "sha256": "aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed"
+    },
+    {
+      "path": "tasks-addendum.jsonl",
+      "sha256": "3f93ab3e5e3e0b4e9bbfa3883fbd05b6fe93b0b9f3d5077cd2755bb45f3324cd"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "PROTOCOL.md",
+      "sha256": "0d7cedba76dc0d1a3113264c11e76c0e295e5c3a3d4806827694800e146ef1ce"
+    },
+    {
+      "path": "models.json",
+      "sha256": "2c4e3946cfc7fc096132c8747f8b354443f90bbd2ce09070217c27b84633a822"
+    },
+    {
+      "path": "seeds.json",
+      "sha256": "2b434e83cf577458c6133c80a78572b49868133e3ac2996629dd0cd81e4f89d2"
+    },
+    {
+      "path": "hypotheses.csv",
+      "sha256": "04011e315bbde869e6deee279ac1f581e463cf6155d6f2fb688cf76d564680b3"
+    },
+    {
+      "path": "ADDENDUM-01.md",
+      "sha256": "5ffcf8da8d9488cd738335de674d19259360aefea5eccea320083b4c4ff23712"
+    },
+    {
+      "path": "SNAPSHOT-SCHEMA-V1.md",
+      "sha256": "1e826edd6d5c06904530e51196c5e77393df2152bfc9e47615190d941a1a280a"
+    },
+    {
+      "path": "PILOT-READINESS.md",
+      "sha256": "9116381f246093c5f0047b0056298f296e2c7b998886b104ee44bd04f3ca16c3"
+    },
+    {
+      "path": "phase_analysis.py",
+      "sha256": "51d6d3d9e9a55ab84473f76d8852be13a151f62499e8fb49cff5a515b09ea315"
+    },
+    {
+      "path": "mg5_stats.py",
+      "sha256": "84f0f8d06f36c328fcc331ebba03da8f8d64228b55606faa7eee677def3b384d"
+    },
+    {
+      "path": "calibration.py",
+      "sha256": "4403fedec5c1c14c5b76debf307e943d95526e9b065601a5514cb4905fbb3385"
+    },
+    {
+      "path": "calibration.json",
+      "sha256": "0f8d7f97c906dd985731d4ab0395955a98bbe4828fd2a16c661d4faa2f6d27d8"
+    },
+    {
+      "path": "tests/test_scaling.py",
+      "sha256": "fac9863f4bf2ef59289b7046b0644800416d06d602804d0773f3a9d77c0ef1b6"
+    },
+    {
+      "path": "tests/test_phase_analysis.py",
+      "sha256": "fe71214245c64551a25b58f4e4a5c40d57f8fec9a3f8f9fda1631a147690b472"
+    },
+    {
+      "path": "tests/test_statistics.py",
+      "sha256": "be9c167517281c5a3951f2951a350b6819aae77062ee19d271f1863189ea9c5d"
+    },
+    {
+      "path": "test_campaign_recovery.py",
+      "sha256": "921f18fa9049f58d536db79a160fa18cf5defcf16c08c4c1570b13c5e8566e46"
+    },
+    {
+      "path": "test_mechanisms.py",
+      "sha256": "32b1450ba958807a37e218cee9ba3bb5345fd966c38db97760a2a338fd383478"
+    },
+    {
+      "path": "test_diagnostics.py",
+      "sha256": "8496fa9d903bfc3f420e2e0363476d5222ebaf999930f4b898e5c716ff34c156"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "docs/material-time/grammar_spectral.py",
+      "sha256": "d8b65d6cd9e2cf1a05e5f5d17d08b41585583fcb6c479ed68564402915d650f9"
+    },
+    {
+      "path": "docs/material-time/grammar_transport.py",
+      "sha256": "19d4c041e4d04fd26ef5a6ba4f0fb0d42f06c23e696c2dc52e0b977fd1e3cc36"
+    },
+    {
+      "path": "docs/material-time/mg-next/MG2-00/model-genealogy.json",
+      "sha256": "8b1f15ae5d0bbbe82e7fcad4f811e08fc0ae44f15b12de409b6e7ca65d4931ed"
+    },
+    {
+      "path": "docs/material-time/mg-next/MG2-01/analyze.py",
+      "sha256": "e5f150c56c30581cb2ad0b8e1e7b0c1b85551dac8d4541ad4d81197b82dad422"
+    },
+    {
+      "path": "docs/material-time/mg-next/MG2-01/run.py",
+      "sha256": "8d3918e20c19b2e6c66289d2eae83c2647b4ad6b373419e45f234c037ee5eefa"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/ADDENDUM-01.md",
+      "sha256": "14fa163c4c35e23045cab51b86a9dc2f4a4615c14aa96241321bba8751d272f9"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/ADDENDUM-03.md",
+      "sha256": "bf09d453fa27310341736e48ddd16eb6ff16291436df872d030e21e41a09ae60"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/PROTOCOL.md",
+      "sha256": "7868d9bfbfec31e74dbad9b180bd3fe5e1ac0de4f5e14957ed65b933d6fab994"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/READOUT.md",
+      "sha256": "ae351e8f2fffc5fcaeff26d3c216f8ace91da99b4645584dc4d14a569d6b9f81"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/a4_review.py",
+      "sha256": "fb245546aa3d828ce73c138b3f6ad9427f302f721699f962ed1222bc998fe441"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/analyze_depth.py",
+      "sha256": "85591cb5b95ac1dcbc78fd2a22f9ffeedc6c723bbd3ac745c8bd5bcd6244b7e3"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/endogenous-draft.md",
+      "sha256": "3d87bd8160cdc9d8894610421f5260248ced68bab667e677551dd31adbd0e25b"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/extend.py",
+      "sha256": "18a1df601de62355cac7a563c6f546206c507113f4076852a31e4b3889485cde"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/run.py",
+      "sha256": "b381be15e7055e86ed8c034306ba7e75b4016158d306e7686bf9a72b9e496686"
+    },
+    {
+      "path": "docs/material-time/mg-rel-03/trap_audit.py",
+      "sha256": "e81cafc0b8b7b371dc07adcd52ac9c6879d8c352df7adb2e03a58badcf578fff"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/FLOW.md",
+      "sha256": "a05689c6670d4af8dc92592fd6bfb54035d94d44fc2d1bcee39dd4b62c263ade"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/PROTOCOL.md",
+      "sha256": "18d62dcbd2a49ea1cfa77c99713a5840f63c57a3c6c032a0fe140b5133eeaee0"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/SOURCE-MANIFEST.sha256",
+      "sha256": "bbfae5b3b58b7c5eb9a07c538371c58ca8aa4a3bc97f59d243611a9ddf0d51f5"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/depth.py",
+      "sha256": "2db7e1d7d549be5dd4c331154e2cd8b142d6fc26fd89e40486a829b64bae7ae6"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/depth_audit.py",
+      "sha256": "6f235bd5f95bcaeb9c63fdeccbe18905c165b53e35d61dbdcebef8990382419b"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/depth_comparison.py",
+      "sha256": "c78b4dcf742843eaaa238a9d467d95606fdf53b779d43909435a22eb131edc7c"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/depth_historical_audit.py",
+      "sha256": "a6691e72f339adc007ba0ae2217aa1d1cb047788a53df740d5b7c043dbc33e31"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/depth_prefix.py",
+      "sha256": "8ab5992bfe8fbef64ab2f08b035c6b4b5f00b6828803390562be2608ec4fd411"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/successor.py",
+      "sha256": "1d64a67a30945f0aa218e09bdbb25f8a796aebde4ff536f45876473056643b5b"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/summarize.py",
+      "sha256": "e448ccaff767c65141e0768dbae7ea3a1dfa8530a63ce71b8d182524747596a4"
+    },
+    {
+      "path": "docs/material-time/mg-rel-04/test_successor.py",
+      "sha256": "a3d9d71ed1983fb5cd8fd8ed9ab9c3d12e65ba6e254474ca8af8eb60434ba616"
+    },
+    {
+      "path": "docs/material-time/relational_growth_grammar.py",
+      "sha256": "bc6b0bc5070db2e608357ef6bd8a0902a950c9904dea02e69c7d081cf3d900a1"
+    }
+  ],
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+  "counts": {
+    "growth": 9248,
+    "depth": 752,
+    "probe": 7680,
+    "total": 17680
+  },
+  "confirm": "NOT_RELEASED",
+  "blind": "NOT_RELEASED"
+}

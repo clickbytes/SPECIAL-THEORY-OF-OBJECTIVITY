@@ -82,3 +82,7 @@ All 204 prior replay histories were analyzed from archived payloads with [archiv
 Historical first three-agent window drained to 601/1,984 (39 newly computed, 1,383 pending); independent audit passed for all 277 added historical cells since the focused baseline. q=.75 ε=.10 candidate and balanced both pass G1 6/6 for both roots. Other branches remain partially unavailable. See [historical continuation](../mg-rel-04/HISTORICAL-CONTINUATION.md) and [audit](../mg-rel-04/depth-historical-audit.json). New scientific pilot remains unreleased.
 
 Second historical window drained at 634/1,984 (+33, 1,350 pending); independent audit passes on 310 additional cells (186 spectra, 248 verified projector ranks). New pilot gate remains closed pending the final bounded probe resource control.
+
+## Frozen pilot release C-02
+
+[Readiness review](PILOT-READINESS.md) and [release manifest](PILOT-RELEASE.json) record 58 final passing MG5 tests and six synthetic schedule/start integrations; measured g6/g7 native growth/cheap, g6 native depth and bounded g6 probe controls. The 17,680-task union includes the frozen original 10,640 and 7,040 E5 additions. No scientific task has been admitted at freeze. Full event-level propagation stays cost-gated; 10% rewired tags/ancestry unavailable. Confirm and blind remain closed pending pilot data and preregistered power/predictions.

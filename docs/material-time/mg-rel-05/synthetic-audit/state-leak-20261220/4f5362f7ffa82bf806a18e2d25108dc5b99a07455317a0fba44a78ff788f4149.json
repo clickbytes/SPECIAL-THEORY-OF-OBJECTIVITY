@@ -1,0 +1,99 @@
+{
+  "status": "COMPUTED",
+  "output": {
+    "task": {
+      "family": 50,
+      "history": 208,
+      "root": 0,
+      "q": 50,
+      "a": 25,
+      "b": 25,
+      "kernel": "candidate",
+      "match_kernel": null,
+      "grammar": "TD",
+      "schedule": "synchronous_generation"
+    },
+    "gmax": 3,
+    "metrics": "cheap",
+    "seconds": 0.022274874965660274
+  },
+  "output_manifest": [
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/g3-10.json",
+      "size": 5996,
+      "sha256": "eb503eaeec590291d2e3e0981a5b146fce56601beb87552817d08125c7174278"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/g3-10.meta-v1.json",
+      "size": 763,
+      "sha256": "f04815aa16c2469112849bc9f4fb9d9b664940d5cb8febb7ba0f0446ef63f5ed"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/g3-10.npz",
+      "size": 900,
+      "sha256": "a00afa2828c15745a7c44d75cbbffe120909522dd587a0a236f5303df2ff1116"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/g3-base.json",
+      "size": 5846,
+      "sha256": "70679baf78e3e4fd10e9ab9485c68a3403458dc42a03f554316a19995219169b"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/g3-base.meta-v1.json",
+      "size": 1809,
+      "sha256": "1ba119e4d27533b780c1c2ba62fe0dbae8704f44be61c4644e20f0903b276679"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/g3-base.meta-v1.npz",
+      "size": 3102,
+      "sha256": "c374386b342b0be19c60c709a83d0b87a0276fd9bf1ed64282d4519fd7d3bc8e"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/g3-base.npz",
+      "size": 879,
+      "sha256": "e4d255457aebadda76e1e46b4bf5497c8acce236e369674d5806e3a6fedca231"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/g3-growth.json",
+      "size": 2519,
+      "sha256": "ba996edb765715bbf30cd6ac4ad8b8cfd4d34759cd1b1c374b2f7f33f16bed4e"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/sequence-g3.json",
+      "size": 204,
+      "sha256": "ce2d206a579772f6e18e09d0e02be026d5ee382e5efce36da054d316e4035a43"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate/sequence-g3.npy",
+      "size": 171,
+      "sha256": "f9c7890c1f3b9b5aa562fa5d9f5c40761be4441bd81bc952abe0ad64652eee40"
+    }
+  ],
+  "id": "grow:f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate",
+  "task": {
+    "id": "grow:f50-h208-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-single_edge-candidate",
+    "kind": "growth",
+    "experiments": [
+      "D03"
+    ],
+    "task": {
+      "family": 50,
+      "history": 208,
+      "root": 0,
+      "q": 50,
+      "a": 25,
+      "b": 25,
+      "kernel": "candidate",
+      "match_kernel": null,
+      "grammar": "TD",
+      "schedule": "synchronous_generation"
+    },
+    "gmax": 3,
+    "metrics": "cheap",
+    "dependencies": []
+  },
+  "code_sha256": "x",
+  "seconds": 0.023386398039292544,
+  "maxrss_kib": 58304,
+  "log": "logs/4f5362f7ffa82bf806a18e2d25108dc5b99a07455317a0fba44a78ff788f4149.log"
+}
