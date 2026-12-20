@@ -1,0 +1,6739 @@
+{
+  "archive_commit": "4840b5f60063bc17fd8957a5b13fd23f6beafed9",
+  "heldout_g6": {
+    "balanced": {
+      "alpha": 0.95,
+      "alpha_frequencies": [
+        0,
+        0,
+        12,
+        85,
+        299,
+        615,
+        956,
+        1133,
+        1153,
+        1095,
+        957,
+        842,
+        636,
+        524,
+        391,
+        313,
+        240,
+        168,
+        147,
+        116,
+        318
+      ],
+      "carry_g5_rmse": 0.04021842150447375,
+      "carry_minus_null_mse_ci95": [
+        -0.009518343002679648,
+        0.0007027439002671981
+      ],
+      "exact_null_rmse": 0.05146991478073822,
+      "fit_minus_null_mse_ci95": [
+        -0.001747188376054907,
+        0.000786156001672473
+      ],
+      "fitted_alpha_rmse": 0.05253838033747025
+    },
+    "candidate": {
+      "alpha": 0.95,
+      "alpha_frequencies": [
+        0,
+        0,
+        12,
+        81,
+        294,
+        605,
+        955,
+        1109,
+        1172,
+        1091,
+        979,
+        830,
+        645,
+        527,
+        397,
+        306,
+        248,
+        166,
+        149,
+        118,
+        316
+      ],
+      "carry_g5_rmse": 0.0402479154303701,
+      "carry_minus_null_mse_ci95": [
+        -0.009422790059363667,
+        0.0007337844393337489
+      ],
+      "exact_null_rmse": 0.051138601171230195,
+      "fit_minus_null_mse_ci95": [
+        -0.0017282644976331085,
+        0.0007870267892307792
+      ],
+      "fitted_alpha_rmse": 0.05222677420336227
+    },
+    "identity": {
+      "alpha": 0.95,
+      "alpha_frequencies": [
+        0,
+        1,
+        27,
+        139,
+        388,
+        778,
+        1006,
+        1245,
+        1161,
+        1059,
+        951,
+        727,
+        646,
+        395,
+        333,
+        278,
+        231,
+        161,
+        112,
+        86,
+        276
+      ],
+      "carry_g5_rmse": 0.04034323501302633,
+      "carry_minus_null_mse_ci95": [
+        -0.009621968234241303,
+        0.0007565197931422825
+      ],
+      "exact_null_rmse": 0.04889909320779453,
+      "fit_minus_null_mse_ci95": [
+        -0.0017564482258604795,
+        0.0007795203254119293
+      ],
+      "fitted_alpha_rmse": 0.049674061870362614
+    },
+    "shuffle": {
+      "alpha": 0.95,
+      "alpha_frequencies": [
+        0,
+        0,
+        22,
+        125,
+        361,
+        726,
+        950,
+        1202,
+        1133,
+        1080,
+        907,
+        807,
+        619,
+        451,
+        375,
+        271,
+        262,
+        164,
+        127,
+        104,
+        314
+      ],
+      "carry_g5_rmse": 0.0397686912550629,
+      "carry_minus_null_mse_ci95": [
+        -0.009542283433508558,
+        0.0006143641294157557
+      ],
+      "exact_null_rmse": 0.05153647167959225,
+      "fit_minus_null_mse_ci95": [
+        -0.0016893045389265058,
+        0.000956954457887297
+      ],
+      "fitted_alpha_rmse": 0.05255567542468889
+    }
+  },
+  "identity": {
+    "cells": [
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 0,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 5,
+        "max_adjusted_p": 0.9995119570522206,
+        "power": 1,
+        "q": 0,
+        "statistic": 2.5067955594863047,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 0,
+        "statistic": 1.829250938345804,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 0,
+        "statistic": 1.0299729720370865,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 5,
+        "max_adjusted_p": 0.9995119570522206,
+        "power": 2,
+        "q": 0,
+        "statistic": 2.601533040760238,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 0,
+        "statistic": 1.2526867090055984,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 0,
+        "statistic": 1.5580207319548087,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 0,
+        "statistic": 1.4473195825455707,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 0,
+        "statistic": 1.5861706708659906,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 0,
+        "statistic": 1.8662490155492601,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 0,
+        "statistic": 1.158595819542296,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 10,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 10,
+        "statistic": 2.0446988049168557,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 10,
+        "statistic": 1.4964723490988387,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 10,
+        "statistic": 1.9458365362519208,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 6,
+        "max_adjusted_p": 0.8365056124938994,
+        "power": 4,
+        "q": 10,
+        "statistic": 3.978945377887707,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 10,
+        "statistic": 1.6894923626894318,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 10,
+        "statistic": 1.4070573170928604,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 10,
+        "statistic": 1.8035305248622258,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 10,
+        "statistic": 1.4405967751692685,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 6,
+        "max_adjusted_p": 0.9995119570522206,
+        "power": 4,
+        "q": 10,
+        "statistic": 2.503994547821915,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 10,
+        "statistic": 1.3898118442369118,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 20,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 20,
+        "statistic": 2.242344998507615,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 20,
+        "statistic": 1.9336855889216897,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 20,
+        "statistic": 1.718833595055499,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 20,
+        "statistic": 1.0647075152273524,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 6,
+        "max_adjusted_p": 0.9726695949243533,
+        "power": 4,
+        "q": 20,
+        "statistic": 3.1709306553614294,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 6,
+        "max_adjusted_p": 0.9995119570522206,
+        "power": 1,
+        "q": 20,
+        "statistic": 2.3359376366841107,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 20,
+        "statistic": 1.173469168304507,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 20,
+        "statistic": 2.2239314835481405,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 20,
+        "statistic": 1.6098616464678122,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 20,
+        "statistic": 1.6254287642441188,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 25,
+        "statistic": 1.7686629447666726,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 30,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 6,
+        "max_adjusted_p": 0.9995119570522206,
+        "power": 1,
+        "q": 30,
+        "statistic": 2.3022643842535264,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 30,
+        "statistic": 1.6432895284166373,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 30,
+        "statistic": 2.0841016760067297,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 30,
+        "statistic": 1.6788915796117398,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 30,
+        "statistic": 1.4034444897709504,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 30,
+        "statistic": 1.2499844237266373,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 30,
+        "statistic": 2.1358398642151424,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 5,
+        "max_adjusted_p": 0.9995119570522206,
+        "power": 2,
+        "q": 30,
+        "statistic": 2.4590402184561877,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 30,
+        "statistic": 1.8457834165434694,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 30,
+        "statistic": 1.35322331629288,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 40,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 6,
+        "max_adjusted_p": 0.9995119570522206,
+        "power": 1,
+        "q": 40,
+        "statistic": 2.3664067701239584,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 40,
+        "statistic": 1.8922398850854747,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 40,
+        "statistic": 1.2549167374841732,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 40,
+        "statistic": 1.9873939242472347,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 3,
+        "max_adjusted_p": 0.995119570522206,
+        "power": 1,
+        "q": 40,
+        "statistic": 2.762643469297831,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 40,
+        "statistic": 2.229665212583955,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 40,
+        "statistic": 1.7663458230140383,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 40,
+        "statistic": 2.009022153794629,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 40,
+        "statistic": 2.0920355291272585,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 40,
+        "statistic": 1.3603591120028975,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 50,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 50,
+        "statistic": 1.77272524958985,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 50,
+        "statistic": 1.9569552431158712,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 25,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 50,
+        "statistic": 2.1021434699055574,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 50,
+        "statistic": 0.7515650613855662,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 50,
+        "statistic": 1.0547071525525744,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 50,
+        "statistic": 1.0049959292267212,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 50,
+        "statistic": 1.0806785685881959,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 50,
+        "statistic": 1.195983165888363,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 50,
+        "statistic": 1.3619736981318822,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 50,
+        "statistic": 0.6727407336496464,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 50,
+        "statistic": 1.5666937190689318,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 60,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 60,
+        "statistic": 1.7582805202270255,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 60,
+        "statistic": 1.4455382166970094,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 60,
+        "statistic": 1.3262905225412576,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 60,
+        "statistic": 1.950690251408927,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 60,
+        "statistic": 1.4948580178589963,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 60,
+        "statistic": 1.3745975715036007,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 60,
+        "statistic": 1.4598240368709432,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 60,
+        "statistic": 0.7641474902388685,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 6,
+        "max_adjusted_p": 0.9487554904831625,
+        "power": 4,
+        "q": 60,
+        "statistic": 3.3229101045774523,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 60,
+        "statistic": 0.9035853253557549,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 70,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 70,
+        "statistic": 1.0280354425558655,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 70,
+        "statistic": 1.8151152936257158,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 70,
+        "statistic": 1.9849565583790214,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 70,
+        "statistic": 2.00504334485986,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 70,
+        "statistic": 1.0341623027975568,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 70,
+        "statistic": 1.142566709720825,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 70,
+        "statistic": 1.2298611929918108,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 70,
+        "statistic": 0.9039503687789859,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 70,
+        "statistic": 0.7824546044882705,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 70,
+        "statistic": 1.2835994871649299,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 10,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 75,
+        "statistic": 1.509313677138761,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 25,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 75,
+        "statistic": 1.9688416863833376,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 80,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 80,
+        "statistic": 1.6880618007785786,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 80,
+        "statistic": 1.803652882059146,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 80,
+        "statistic": 0.5852279775755755,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 80,
+        "statistic": 1.1670586611533385,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 80,
+        "statistic": 1.2755400321361305,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 80,
+        "statistic": 1.6432945657348998,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 80,
+        "statistic": 0.908018512777994,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 4,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 80,
+        "statistic": 1.8630077188338228,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 80,
+        "statistic": 2.1113005254716155,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 5,
+        "max_adjusted_p": 0.9995119570522206,
+        "power": 1,
+        "q": 80,
+        "statistic": 2.3969385517904107,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 90,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 90,
+        "statistic": 0.7481556015173899,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 20,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 2,
+        "q": 90,
+        "statistic": 1.1704286023316093,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 30,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 90,
+        "statistic": 0.9064551414278565,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 40,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 4,
+        "q": 90,
+        "statistic": 1.7365199901631905,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 50,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 90,
+        "statistic": 1.3535592615892305,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 60,
+        "g": 5,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 90,
+        "statistic": 1.4564266564962463,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 70,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 90,
+        "statistic": 1.2655877436767649,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 80,
+        "g": 3,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 90,
+        "statistic": 1.3546067772216566,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 90,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 90,
+        "statistic": 1.5227322618782477,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 100,
+        "g": 6,
+        "max_adjusted_p": 1.0,
+        "power": 1,
+        "q": 90,
+        "statistic": 1.0973320632445747,
+        "status": "COMPUTED"
+      },
+      {
+        "epsilon": 0,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 10,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 20,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 30,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 40,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 50,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 60,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 70,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 80,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 90,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      },
+      {
+        "epsilon": 100,
+        "max_adjusted_p": 1.0,
+        "q": 100,
+        "statistic": 0.0,
+        "status": "EXACT_DETERMINISTIC"
+      }
+    ],
+    "global_rank_p": 0.8365056124938994,
+    "observed_statistic": 3.978945377887707
+  },
+  "identity_trajectory_rows": 8000,
+  "level_rows": 32000,
+  "receipt": "pilot-1797806814149798629.json",
+  "receipt_sha256": "f1a09bedf883f5f1a236264628e32cdb3305d1b2acf191c32ba49f59516848d0",
+  "refinement": {
+    "combined_points_bp": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        1000
+      ],
+      [
+        0,
+        1500
+      ],
+      [
+        0,
+        5000
+      ],
+      [
+        500,
+        0
+      ],
+      [
+        500,
+        500
+      ],
+      [
+        500,
+        1000
+      ],
+      [
+        1000,
+        0
+      ],
+      [
+        1000,
+        500
+      ],
+      [
+        1000,
+        1000
+      ],
+      [
+        1000,
+        1500
+      ],
+      [
+        1500,
+        0
+      ],
+      [
+        1500,
+        500
+      ],
+      [
+        1500,
+        1000
+      ],
+      [
+        2000,
+        2000
+      ],
+      [
+        5000,
+        0
+      ],
+      [
+        5000,
+        5000
+      ],
+      [
+        5000,
+        10000
+      ],
+      [
+        8000,
+        8000
+      ],
+      [
+        10000,
+        5000
+      ]
+    ],
+    "e4_densified_points_bp": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        0,
+        1000
+      ],
+      [
+        0,
+        1500
+      ],
+      [
+        500,
+        0
+      ],
+      [
+        500,
+        500
+      ],
+      [
+        500,
+        1000
+      ],
+      [
+        1000,
+        0
+      ],
+      [
+        1000,
+        500
+      ],
+      [
+        1000,
+        1000
+      ],
+      [
+        1000,
+        1500
+      ],
+      [
+        1500,
+        0
+      ],
+      [
+        1500,
+        500
+      ],
+      [
+        1500,
+        1000
+      ]
+    ],
+    "ranking": {
+      "candidates": [
+        {
+          "by_history": [
+            10.000846796074802,
+            13.302528361225717,
+            10.934851496954098,
+            11.368545076590221,
+            9.183859059396367,
+            12.074294996272416,
+            9.413277229114009,
+            11.198631643969307
+          ],
+          "edge_pct": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "exact_score": "4426696628184681/400000000000000",
+          "score": 11.066741570461703
+        },
+        {
+          "by_history": [
+            8.480252590125176,
+            13.751064989562543,
+            11.00899800589137,
+            12.064611105543438,
+            8.408839236278554,
+            12.309969665282576,
+            9.502158568570236,
+            9.767022413353239
+          ],
+          "edge_pct": [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "exact_score": "831040816769784297/80000000000000000",
+          "score": 10.388010209622303
+        },
+        {
+          "by_history": [
+            8.664310735144403,
+            14.488926492725975,
+            10.917903723482722,
+            11.984247649835979,
+            8.312869623144671,
+            12.61575810526274,
+            9.065263818631482,
+            9.69458916946649
+          ],
+          "edge_pct": [
+            [
+              20,
+              0
+            ],
+            [
+              20,
+              10
+            ]
+          ],
+          "exact_score": "824499715717968457/80000000000000000",
+          "score": 10.306246446474606
+        },
+        {
+          "by_history": [
+            8.07440798280703,
+            14.853790380231215,
+            10.577003496498099,
+            11.895698785850572,
+            7.921748648985062,
+            12.68358024167666,
+            8.972643180957723,
+            9.227606595288007
+          ],
+          "edge_pct": [
+            [
+              30,
+              0
+            ],
+            [
+              30,
+              10
+            ]
+          ],
+          "exact_score": "99023050458930531/10000000000000000",
+          "score": 9.902305045893053
+        },
+        {
+          "by_history": [
+            8.098720966519217,
+            15.444055858139242,
+            9.31730444626579,
+            12.236637325034526,
+            7.579669942883402,
+            13.6018449680592,
+            7.5881625033709215,
+            8.868890472092291
+          ],
+          "edge_pct": [
+            [
+              40,
+              0
+            ],
+            [
+              40,
+              10
+            ]
+          ],
+          "exact_score": "181861949183580827/20000000000000000",
+          "score": 9.093097459179042
+        },
+        {
+          "by_history": [
+            8.765610498556926,
+            9.680698137575083,
+            9.207395084109335,
+            10.464413245084076,
+            8.430982584983072,
+            8.751010243083462,
+            7.738053195083072,
+            10.184572465623209
+          ],
+          "edge_pct": [
+            [
+              90,
+              100
+            ],
+            [
+              100,
+              100
+            ]
+          ],
+          "exact_score": "179730055826662603/20000000000000000",
+          "score": 8.98650279133313
+        },
+        {
+          "by_history": [
+            8.449735097326217,
+            8.974384973437243,
+            8.484296904440445,
+            8.534557617578763,
+            8.44461931620607,
+            8.149949303864583,
+            7.601882990849834,
+            9.814898881151478
+          ],
+          "edge_pct": [
+            [
+              90,
+              90
+            ],
+            [
+              100,
+              90
+            ]
+          ],
+          "exact_score": "677361280070666443/80000000000000000",
+          "score": 8.46701600088333
+        },
+        {
+          "by_history": [
+            7.9652049156922144,
+            8.885234966237856,
+            8.254851550977056,
+            8.126250314490788,
+            8.173069406931564,
+            7.846825939023736,
+            7.5905881961712485,
+            9.837563820130894
+          ],
+          "edge_pct": [
+            [
+              90,
+              80
+            ],
+            [
+              100,
+              80
+            ]
+          ],
+          "exact_score": "65197278885689407/8000000000000000",
+          "score": 8.149659860711177
+        },
+        {
+          "by_history": [
+            7.052821490894705,
+            16.443850322836784,
+            8.980409360061689,
+            5.355818969841739,
+            6.242999375814341,
+            15.058412150347433,
+            6.307595363198547,
+            8.48716008672559
+          ],
+          "edge_pct": [
+            [
+              50,
+              0
+            ],
+            [
+              50,
+              10
+            ]
+          ],
+          "exact_score": "621599263104811787/80000000000000000",
+          "score": 7.769990788810147
+        },
+        {
+          "by_history": [
+            7.775759565536352,
+            8.656900528741426,
+            7.54021933375802,
+            7.343460315672677,
+            7.90082443442925,
+            6.428106248383445,
+            7.381893239776597,
+            9.684970395695009
+          ],
+          "edge_pct": [
+            [
+              90,
+              70
+            ],
+            [
+              100,
+              70
+            ]
+          ],
+          "exact_score": "612639155971774867/80000000000000000",
+          "score": 7.657989449647186
+        },
+        {
+          "by_history": [
+            6.771643987774054,
+            7.094778276001746,
+            6.447088013761081,
+            6.161178747302435,
+            6.910974879545343,
+            6.195244356309848,
+            6.9850657806681165,
+            9.80760812474408
+          ],
+          "edge_pct": [
+            [
+              90,
+              60
+            ],
+            [
+              100,
+              60
+            ]
+          ],
+          "exact_score": "34206547168298491/5000000000000000",
+          "score": 6.841309433659698
+        },
+        {
+          "by_history": [
+            5.43386129886845,
+            16.89135486462398,
+            7.555312652077382,
+            4.303986684774279,
+            5.712803636582936,
+            13.959273567074133,
+            5.618081788387005,
+            6.720066844038368
+          ],
+          "edge_pct": [
+            [
+              60,
+              0
+            ],
+            [
+              60,
+              10
+            ]
+          ],
+          "exact_score": "24865740961242607/4000000000000000",
+          "score": 6.216435240310652
+        },
+        {
+          "by_history": [
+            4.806253313040546,
+            6.596128532963596,
+            5.421672334667148,
+            5.58751361461213,
+            6.5069666737888765,
+            5.543587713382413,
+            6.69537931723361,
+            9.507297709106881
+          ],
+          "edge_pct": [
+            [
+              90,
+              50
+            ],
+            [
+              100,
+              50
+            ]
+          ],
+          "exact_score": "24188960576802013/4000000000000000",
+          "score": 6.0472401442005035
+        },
+        {
+          "by_history": [
+            4.3024330079497535,
+            6.144753632161873,
+            5.010537680847362,
+            4.711180246715128,
+            4.086826730625439,
+            4.153015154927918,
+            5.427378061640856,
+            9.78532871949715
+          ],
+          "edge_pct": [
+            [
+              90,
+              40
+            ],
+            [
+              100,
+              40
+            ]
+          ],
+          "exact_score": "48608589637812453/10000000000000000",
+          "score": 4.860858963781245
+        },
+        {
+          "by_history": [
+            3.2684848368583865,
+            5.2179587910676455,
+            4.212691711213556,
+            4.337917133028115,
+            3.5032352929664965,
+            3.6519948101026896,
+            4.359056164636836,
+            8.766809511910298
+          ],
+          "edge_pct": [
+            [
+              90,
+              30
+            ],
+            [
+              100,
+              30
+            ]
+          ],
+          "exact_score": "342024353769666809/80000000000000000",
+          "score": 4.275304422120835
+        },
+        {
+          "by_history": [
+            3.889556527197031,
+            3.3365350893440486,
+            7.196931622812153,
+            3.598572961531906,
+            3.3419476866487665,
+            14.640683284844973,
+            4.80453629256761,
+            4.176295707556313
+          ],
+          "edge_pct": [
+            [
+              70,
+              0
+            ],
+            [
+              70,
+              10
+            ]
+          ],
+          "exact_score": "322634089390133741/80000000000000000",
+          "score": 4.032926117376672
+        },
+        {
+          "by_history": [
+            7.544221856078872,
+            3.7873973922126236,
+            3.710249094894963,
+            2.5457971351956474,
+            2.4583074381453676,
+            7.826235233541245,
+            1.9853130183861059,
+            0.24688146966258062
+          ],
+          "edge_pct": [
+            [
+              80,
+              40
+            ],
+            [
+              90,
+              40
+            ]
+          ],
+          "exact_score": "25024184920362443/8000000000000000",
+          "score": 3.1280231150453055
+        },
+        {
+          "by_history": [
+            5.187323019689273,
+            3.5505841066885053,
+            1.0138156960505245,
+            1.1464217976899789,
+            3.4775894099237754,
+            1.1309349179920476,
+            3.38457238569128,
+            2.582061836881982
+          ],
+          "edge_pct": [
+            [
+              70,
+              20
+            ],
+            [
+              70,
+              30
+            ]
+          ],
+          "exact_score": "238665368902930479/80000000000000000",
+          "score": 2.983317111286631
+        },
+        {
+          "by_history": [
+            2.1064331088844837,
+            2.993345432822012,
+            3.568657507735757,
+            3.2095282880742233,
+            2.5162800318029848,
+            2.2735057883945022,
+            2.9132788277525417,
+            4.388726344559746
+          ],
+          "edge_pct": [
+            [
+              90,
+              20
+            ],
+            [
+              100,
+              20
+            ]
+          ],
+          "exact_score": "236264970422982143/80000000000000000",
+          "score": 2.953312130287277
+        },
+        {
+          "by_history": [
+            8.490988929373032,
+            3.690716695012182,
+            3.4062540930659004,
+            2.4383342067963527,
+            2.081935282591885,
+            8.560745383958798,
+            1.8163085702570776,
+            0.32498064682679134
+          ],
+          "edge_pct": [
+            [
+              80,
+              30
+            ],
+            [
+              90,
+              30
+            ]
+          ],
+          "exact_score": "58445882998622533/20000000000000000",
+          "score": 2.9222941499311266
+        },
+        {
+          "by_history": [
+            6.64692603033356,
+            3.4409806564186214,
+            3.479881699094774,
+            2.3805992039000605,
+            2.0375457072806853,
+            5.861849117077449,
+            1.856245351545024,
+            0.3445779224931538
+          ],
+          "edge_pct": [
+            [
+              80,
+              50
+            ],
+            [
+              90,
+              50
+            ]
+          ],
+          "exact_score": "454810926587397/156250000000000",
+          "score": 2.910789930159341
+        },
+        {
+          "by_history": [
+            2.5663091835278946,
+            3.183388894291185,
+            1.0649043592447272,
+            3.568655578344425,
+            3.2742974383305894,
+            4.997373202606596,
+            2.5021018995905058,
+            1.097698292643022
+          ],
+          "edge_pct": [
+            [
+              50,
+              10
+            ],
+            [
+              50,
+              20
+            ]
+          ],
+          "exact_score": "57496980778190793/20000000000000000",
+          "score": 2.87484903890954
+        },
+        {
+          "by_history": [
+            4.352761559865486,
+            3.0605384843010395,
+            2.82518543793545,
+            2.375792435473989,
+            1.9996610748495793,
+            5.101835514041669,
+            2.8868872349595125,
+            0.35163622169831027
+          ],
+          "edge_pct": [
+            [
+              80,
+              60
+            ],
+            [
+              90,
+              60
+            ]
+          ],
+          "exact_score": "228482906915798487/80000000000000000",
+          "score": 2.856036336447481
+        },
+        {
+          "by_history": [
+            2.0813290058188247,
+            2.616533272684295,
+            5.002979324752724,
+            2.715275386710661,
+            2.646420336865112,
+            2.501892147189847,
+            3.06504068452379,
+            3.044451012643798
+          ],
+          "edge_pct": [
+            [
+              80,
+              0
+            ],
+            [
+              80,
+              10
+            ]
+          ],
+          "exact_score": "53616957235757729/20000000000000000",
+          "score": 2.6808478617878864
+        },
+        {
+          "by_history": [
+            1.7042262655649514,
+            2.6940730986289414,
+            1.2570859652987396,
+            3.8898035926479384,
+            2.3440131551964907,
+            2.688091503147996,
+            2.5175561174494376,
+            2.6318642162183967
+          ],
+          "edge_pct": [
+            [
+              70,
+              10
+            ],
+            [
+              70,
+              20
+            ]
+          ],
+          "exact_score": "205976813346713383/80000000000000000",
+          "score": 2.5747101668339174
+        },
+        {
+          "by_history": [
+            3.3877307303969983,
+            0.894198945934928,
+            2.830179357320849,
+            2.5914927706257997,
+            1.7521827341966867,
+            4.774064071558148,
+            2.358282588963131,
+            0.4712494920188257
+          ],
+          "edge_pct": [
+            [
+              80,
+              70
+            ],
+            [
+              90,
+              70
+            ]
+          ],
+          "exact_score": "197991014383557233/80000000000000000",
+          "score": 2.4748876797944654
+        },
+        {
+          "by_history": [
+            3.396196865113937,
+            3.1741968605385233,
+            1.4171004145104347,
+            3.8568388047564017,
+            2.1089581308850565,
+            2.285879595176213,
+            2.549455123349847,
+            1.815963588196006
+          ],
+          "edge_pct": [
+            [
+              60,
+              10
+            ],
+            [
+              60,
+              20
+            ]
+          ],
+          "exact_score": "241766735926303/100000000000000",
+          "score": 2.41766735926303
+        },
+        {
+          "by_history": [
+            3.2308640142386866,
+            0.9484526033442643,
+            2.1593644786156183,
+            2.288890375898352,
+            1.550331604488447,
+            2.8094699598179447,
+            2.259366071741606,
+            0.3024054589977886
+          ],
+          "edge_pct": [
+            [
+              80,
+              80
+            ],
+            [
+              90,
+              80
+            ]
+          ],
+          "exact_score": "88374611007144481/40000000000000000",
+          "score": 2.209365275178612
+        },
+        {
+          "by_history": [
+            1.7500241931891827,
+            1.3080923537339455,
+            2.118010800567308,
+            2.1167230007591877,
+            1.7413300802141687,
+            2.316324529079676,
+            2.2799826517400135,
+            0.6157898092967558
+          ],
+          "edge_pct": [
+            [
+              80,
+              90
+            ],
+            [
+              90,
+              90
+            ]
+          ],
+          "exact_score": "154669887757934809/80000000000000000",
+          "score": 1.9333735969741852
+        },
+        {
+          "by_history": [
+            1.8194437622667943,
+            2.7029610120726972,
+            1.0611658879091985,
+            0.9341741083290396,
+            1.955708575582197,
+            3.111252294321922,
+            2.0019917795801594,
+            1.0194781150794832
+          ],
+          "edge_pct": [
+            [
+              40,
+              10
+            ],
+            [
+              40,
+              20
+            ]
+          ],
+          "exact_score": "4718940422311239/2500000000000000",
+          "score": 1.8875761689244956
+        },
+        {
+          "by_history": [
+            1.0698737822508777,
+            2.048386853822036,
+            2.762439978013759,
+            1.704248281298201,
+            1.5443416023738343,
+            1.4113743600208943,
+            2.3354877261494718,
+            2.317202436589727
+          ],
+          "edge_pct": [
+            [
+              90,
+              0
+            ],
+            [
+              90,
+              10
+            ]
+          ],
+          "exact_score": "15010540540480947/8000000000000000",
+          "score": 1.8763175675601185
+        },
+        {
+          "by_history": [
+            1.0698737822508777,
+            2.048386853822036,
+            2.762439978013759,
+            1.704248281298201,
+            1.5443416023738343,
+            1.4113743600208943,
+            2.3354877261494718,
+            2.317202436589727
+          ],
+          "edge_pct": [
+            [
+              90,
+              10
+            ],
+            [
+              100,
+              10
+            ]
+          ],
+          "exact_score": "15010540540480947/8000000000000000",
+          "score": 1.8763175675601185
+        },
+        {
+          "by_history": [
+            2.9854113277652203,
+            3.892720074368663,
+            0.9406302307177169,
+            1.0262461787026504,
+            2.7891228399912777,
+            1.0444079527636487,
+            2.233393777029394,
+            1.4276541851033784
+          ],
+          "edge_pct": [
+            [
+              60,
+              20
+            ],
+            [
+              60,
+              30
+            ]
+          ],
+          "exact_score": "18305239810663863/10000000000000000",
+          "score": 1.8305239810663863
+        },
+        {
+          "by_history": [
+            2.1143679374630233,
+            2.355844906373805,
+            0.4443225275842331,
+            1.0340943224848633,
+            1.9998063993610744,
+            2.0304811031002776,
+            1.533908212018719,
+            0.9035877086967488
+          ],
+          "edge_pct": [
+            [
+              30,
+              10
+            ],
+            [
+              30,
+              20
+            ]
+          ],
+          "exact_score": "141348584455191741/80000000000000000",
+          "score": 1.7668573056898969
+        },
+        {
+          "by_history": [
+            1.9695561961686034,
+            1.4721819530688232,
+            2.305353768784829,
+            1.8497584622552625,
+            1.664719841904572,
+            0.155845413528097,
+            2.9416296485376647,
+            1.1552089004365718
+          ],
+          "edge_pct": [
+            [
+              70,
+              20
+            ],
+            [
+              80,
+              20
+            ]
+          ],
+          "exact_score": "70289566083196689/40000000000000000",
+          "score": 1.7572391520799173
+        },
+        {
+          "by_history": [
+            1.5428975907745544,
+            1.941892962219872,
+            1.1160804652104284,
+            2.9233427052139214,
+            1.3748206630755728,
+            9.500474967911465,
+            1.3154220769555927,
+            2.6085000106943395
+          ],
+          "edge_pct": [
+            [
+              80,
+              10
+            ],
+            [
+              80,
+              20
+            ]
+          ],
+          "exact_score": "69695811059888523/40000000000000000",
+          "score": 1.742395276497213
+        },
+        {
+          "by_history": [
+            8.135247169638038,
+            4.3502492511756605,
+            1.4998860143163035,
+            1.1376332478998852,
+            1.5639295756176972,
+            0.43220236685601,
+            1.7949019734145315,
+            3.16825026972891
+          ],
+          "edge_pct": [
+            [
+              80,
+              20
+            ],
+            [
+              80,
+              30
+            ]
+          ],
+          "exact_score": "16794157745161143/10000000000000000",
+          "score": 1.6794157745161142
+        },
+        {
+          "by_history": [
+            1.9096905250788903,
+            2.386266411953934,
+            0.4333362977053035,
+            0.9730607494770238,
+            1.934807375908715,
+            1.9862353363502392,
+            1.3408061140316587,
+            0.7017909809334231
+          ],
+          "edge_pct": [
+            [
+              20,
+              10
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "exact_score": "3250496639110549/2000000000000000",
+          "score": 1.6252483195552745
+        },
+        {
+          "by_history": [
+            1.8666091115450596,
+            2.1880857080833116,
+            0.43427584237776784,
+            1.1461082026914886,
+            1.930213081703218,
+            1.8622413485541363,
+            1.327892008769801,
+            0.754101121108667
+          ],
+          "edge_pct": [
+            [
+              10,
+              10
+            ],
+            [
+              10,
+              20
+            ]
+          ],
+          "exact_score": "12760533429295749/8000000000000000",
+          "score": 1.5950666786619687
+        },
+        {
+          "by_history": [
+            0.9783679537801628,
+            0.764811723654272,
+            1.7661033615730064,
+            1.7990710435515445,
+            3.57837967621065,
+            1.3539778274899226,
+            4.531300060814414,
+            0.6942682841250346
+          ],
+          "edge_pct": [
+            [
+              70,
+              30
+            ],
+            [
+              80,
+              30
+            ]
+          ],
+          "exact_score": "124803247562517159/80000000000000000",
+          "score": 1.5600405945314646
+        },
+        {
+          "by_history": [
+            1.5177934877088952,
+            1.565080802082155,
+            2.5504022822273957,
+            2.429089803850359,
+            1.5049609681377003,
+            9.728861326706811,
+            1.467183933726841,
+            1.2642246787783917
+          ],
+          "edge_pct": [
+            [
+              80,
+              20
+            ],
+            [
+              90,
+              20
+            ]
+          ],
+          "exact_score": "15414371448955251/10000000000000000",
+          "score": 1.541437144895525
+        },
+        {
+          "by_history": [
+            1.48391306581606,
+            0.4977706296585143,
+            1.5187547035804434,
+            0.781630813614402,
+            1.7538954135391247,
+            1.9274795131715692,
+            2.3511278890981453,
+            0.4014937954082248
+          ],
+          "edge_pct": [
+            [
+              80,
+              100
+            ],
+            [
+              90,
+              100
+            ]
+          ],
+          "exact_score": "60053355387930069/40000000000000000",
+          "score": 1.5013338846982518
+        },
+        {
+          "by_history": [
+            1.4672642446410882,
+            0.5558864117157937,
+            1.4469848257781666,
+            2.825023334610039,
+            2.8712393544455046,
+            1.484894264669273,
+            2.3706211843530105,
+            0.9646776474942493
+          ],
+          "edge_pct": [
+            [
+              70,
+              40
+            ],
+            [
+              80,
+              40
+            ]
+          ],
+          "exact_score": "7380396273275903/5000000000000000",
+          "score": 1.4760792546551806
+        },
+        {
+          "by_history": [
+            1.8082275213782064,
+            0.7200018166597536,
+            2.193952298059428,
+            0.8832975748212453,
+            0.6955273497836544,
+            12.138791137655126,
+            1.7394956080438195,
+            1.1318446949125145
+          ],
+          "edge_pct": [
+            [
+              70,
+              10
+            ],
+            [
+              80,
+              10
+            ]
+          ],
+          "exact_score": "14356701514781671/10000000000000000",
+          "score": 1.4356701514781671
+        },
+        {
+          "by_history": [
+            3.2362753712204055,
+            8.08158276901393,
+            0.5305853729204745,
+            0.7091525735654859,
+            2.135800925622735,
+            0.31630331266569306,
+            0.9236741539729246,
+            1.6907650055930308
+          ],
+          "edge_pct": [
+            [
+              60,
+              20
+            ],
+            [
+              70,
+              20
+            ]
+          ],
+          "exact_score": "104577566382638213/80000000000000000",
+          "score": 1.3072195797829778
+        },
+        {
+          "by_history": [
+            1.1620517279739029,
+            2.224613358245633,
+            0.6440342034777987,
+            1.1283888449538912,
+            0.9869552611635122,
+            1.3784890217081873,
+            1.4457773368842948,
+            4.378083167350552
+          ],
+          "edge_pct": [
+            [
+              90,
+              20
+            ],
+            [
+              90,
+              30
+            ]
+          ],
+          "exact_score": "25405407496820901/20000000000000000",
+          "score": 1.270270374841045
+        },
+        {
+          "by_history": [
+            1.0458994756245126,
+            1.2138543693216632,
+            0.40641767099754406,
+            6.880818355192787,
+            1.3366705670690613,
+            1.5878429686034006,
+            1.2805671401723748,
+            0.3988766105180713
+          ],
+          "edge_pct": [
+            [
+              40,
+              10
+            ],
+            [
+              50,
+              10
+            ]
+          ],
+          "exact_score": "1247210754747019/1000000000000000",
+          "score": 1.247210754747019
+        },
+        {
+          "by_history": [
+            1.6189601920262544,
+            0.47670670649812347,
+            1.4250967079843064,
+            1.0518322850674595,
+            0.5301957392314051,
+            1.3121268488254634,
+            0.689513574811542,
+            1.7670932426872217
+          ],
+          "edge_pct": [
+            [
+              50,
+              10
+            ],
+            [
+              60,
+              10
+            ]
+          ],
+          "exact_score": "94558365355716913/80000000000000000",
+          "score": 1.1819795669464614
+        },
+        {
+          "by_history": [
+            1.5443047716714196,
+            13.554819775279933,
+            0.35878289391721385,
+            0.705413723242373,
+            2.3708559499341693,
+            0.6814097177708408,
+            0.8135454958193954,
+            2.5437711364820554
+          ],
+          "edge_pct": [
+            [
+              60,
+              10
+            ],
+            [
+              70,
+              10
+            ]
+          ],
+          "exact_score": "471570053498163/400000000000000",
+          "score": 1.1789251337454074
+        },
+        {
+          "by_history": [
+            1.0877580684940544,
+            0.8312383588795762,
+            1.187680074227544,
+            2.4339141779723485,
+            1.9944092371870226,
+            0.7179511492998291,
+            2.089171154706536,
+            0.8453331827305579
+          ],
+          "edge_pct": [
+            [
+              70,
+              50
+            ],
+            [
+              80,
+              50
+            ]
+          ],
+          "exact_score": "1422148839200999/1250000000000000",
+          "score": 1.1377190713607992
+        },
+        {
+          "by_history": [
+            2.097248138082238,
+            3.3093404218619655,
+            1.0118422387973478,
+            0.8461373254755286,
+            0.08929447037546452,
+            0.33615330414329575,
+            1.878359724926128,
+            1.0600422241780725
+          ],
+          "edge_pct": [
+            [
+              50,
+              20
+            ],
+            [
+              50,
+              30
+            ]
+          ],
+          "exact_score": "5179711157438551/5000000000000000",
+          "score": 1.0359422314877103
+        },
+        {
+          "by_history": [
+            1.0114552235679468,
+            0.5681464188622591,
+            2.2405393467389656,
+            1.01102710541246,
+            1.1020787344912777,
+            1.0905177871689526,
+            0.7295529583743182,
+            0.7272485760540711
+          ],
+          "edge_pct": [
+            [
+              80,
+              10
+            ],
+            [
+              90,
+              10
+            ]
+          ],
+          "exact_score": "202248232898040693/200000000000000000",
+          "score": 1.0112411644902035
+        },
+        {
+          "by_history": [
+            1.0041155777622979,
+            1.5621222527396808,
+            1.0931313199969392,
+            1.182281568370242,
+            0.9898495548839071,
+            0.2721106730841524,
+            0.4060703461041408,
+            0.12263772904907087
+          ],
+          "edge_pct": [
+            [
+              90,
+              60
+            ],
+            [
+              90,
+              70
+            ]
+          ],
+          "exact_score": "39879302652924099/40000000000000000",
+          "score": 0.9969825663231024
+        },
+        {
+          "by_history": [
+            1.0365593266336057,
+            0.9449585789999762,
+            0.8062175297219981,
+            1.5052800067760224,
+            0.9719384294291503,
+            0.8621314283736077,
+            0.5777911016030698,
+            2.0715239079700187
+          ],
+          "edge_pct": [
+            [
+              90,
+              10
+            ],
+            [
+              90,
+              20
+            ]
+          ],
+          "exact_score": "76675880337165057/80000000000000000",
+          "score": 0.9584485042145632
+        },
+        {
+          "by_history": [
+            1.637646553809401,
+            2.4534332443828806,
+            0.6664820514788065,
+            0.8400657376702522,
+            0.8109985958992386,
+            0.395765777073935,
+            1.1436311743003313,
+            1.0723384074120375
+          ],
+          "edge_pct": [
+            [
+              40,
+              20
+            ],
+            [
+              40,
+              30
+            ]
+          ],
+          "exact_score": "38248082901645791/40000000000000000",
+          "score": 0.9562020725411448
+        },
+        {
+          "by_history": [
+            0.8638804560706257,
+            2.6627005753885964,
+            0.5492645339395377,
+            0.6842557078010693,
+            1.7488165320282278,
+            1.5881737903102222,
+            1.0224368022356245,
+            0.7245623465169194
+          ],
+          "edge_pct": [
+            [
+              0,
+              10
+            ],
+            [
+              0,
+              20
+            ]
+          ],
+          "exact_score": "75452690332250007/80000000000000000",
+          "score": 0.9431586291531251
+        },
+        {
+          "by_history": [
+            0.516300297302668,
+            0.5636419447140079,
+            1.6813966737072905,
+            2.0590963883117244,
+            1.7794717006801817,
+            0.8138659470477996,
+            0.472495809913279,
+            1.0333710074553897
+          ],
+          "edge_pct": [
+            [
+              70,
+              60
+            ],
+            [
+              80,
+              60
+            ]
+          ],
+          "exact_score": "36944739090063787/40000000000000000",
+          "score": 0.9236184772515946
+        },
+        {
+          "by_history": [
+            0.11557953320416198,
+            1.0564284397574566,
+            1.1018409714628692,
+            0.4863521472141021,
+            0.9599635932124243,
+            0.2334898055923235,
+            1.2373263451330478,
+            0.8203912174437265
+          ],
+          "edge_pct": [
+            [
+              80,
+              30
+            ],
+            [
+              80,
+              40
+            ]
+          ],
+          "exact_score": "71214192426246029/80000000000000000",
+          "score": 0.8901774053280753
+        },
+        {
+          "by_history": [
+            0.7834464053124188,
+            0.6080655944542891,
+            0.9889109404536903,
+            0.8442898988205151,
+            1.706385392280539,
+            1.537876108655823,
+            0.6532786064237928,
+            0.8852690337762562
+          ],
+          "edge_pct": [
+            [
+              50,
+              20
+            ],
+            [
+              60,
+              20
+            ]
+          ],
+          "exact_score": "34591178651935427/40000000000000000",
+          "score": 0.8647794662983856
+        },
+        {
+          "by_history": [
+            1.033948171091367,
+            0.9267948410942277,
+            0.7978459696338064,
+            0.3732631136870139,
+            0.5835914376589418,
+            0.5010203448252293,
+            1.0683218970040196,
+            1.0613847704652741
+          ],
+          "edge_pct": [
+            [
+              90,
+              30
+            ],
+            [
+              90,
+              40
+            ]
+          ],
+          "exact_score": "68985632429121367/80000000000000000",
+          "score": 0.8623204053640171
+        },
+        {
+          "by_history": [
+            0.4017151930637175,
+            0.8475031278189784,
+            0.8479584641736279,
+            1.5674938504785654,
+            0.38289346380649286,
+            0.36440624277167405,
+            0.9873829658779978,
+            1.090800580812941
+          ],
+          "edge_pct": [
+            [
+              70,
+              30
+            ],
+            [
+              70,
+              40
+            ]
+          ],
+          "exact_score": "16954615919926063/20000000000000000",
+          "score": 0.8477307959963032
+        },
+        {
+          "by_history": [
+            0.8664308013324494,
+            2.1930555789838793,
+            0.7692017435523597,
+            0.668235179132408,
+            0.6895774514460391,
+            0.2024609896366335,
+            0.849644821105733,
+            1.512179579090602
+          ],
+          "edge_pct": [
+            [
+              30,
+              20
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "exact_score": "6475386258632371/8000000000000000",
+          "score": 0.8094232823290464
+        },
+        {
+          "by_history": [
+            0.6847003635965528,
+            1.8022021011512623,
+            0.7544929598164015,
+            0.583694556735019,
+            0.5403194622775322,
+            0.2249382953088894,
+            0.7680885536599001,
+            0.8653457254279894
+          ],
+          "edge_pct": [
+            [
+              20,
+              20
+            ],
+            [
+              20,
+              30
+            ]
+          ],
+          "exact_score": "28783866468259087/40000000000000000",
+          "score": 0.7195966617064772
+        },
+        {
+          "by_history": [
+            0.6194070735124558,
+            1.2082790829834515,
+            0.69900600790411,
+            0.6340087760294187,
+            1.1971884592520288,
+            0.34952054074113786,
+            0.7389130903468906,
+            1.2335727487476043
+          ],
+          "edge_pct": [
+            [
+              70,
+              80
+            ],
+            [
+              80,
+              80
+            ]
+          ],
+          "exact_score": "57516763930040023/80000000000000000",
+          "score": 0.7189595491255003
+        },
+        {
+          "by_history": [
+            0.9800253009354347,
+            0.719823416868261,
+            0.4473361679399543,
+            0.44136304799950815,
+            0.8155383503461543,
+            0.6566480472134183,
+            0.6848204337536307,
+            0.9116937707561161
+          ],
+          "edge_pct": [
+            [
+              70,
+              90
+            ],
+            [
+              80,
+              90
+            ]
+          ],
+          "exact_score": "28092877012437833/40000000000000000",
+          "score": 0.7023219253109458
+        },
+        {
+          "by_history": [
+            0.5038203050907928,
+            0.4513749008017229,
+            0.4423461417906384,
+            0.8763333678970013,
+            2.4201399431634383,
+            1.3905725584544948,
+            1.268001255592754,
+            0.2780310103902684
+          ],
+          "edge_pct": [
+            [
+              90,
+              40
+            ],
+            [
+              90,
+              50
+            ]
+          ],
+          "exact_score": "55206146919511767/80000000000000000",
+          "score": 0.6900768364938971
+        },
+        {
+          "by_history": [
+            0.5056777576900574,
+            1.2578596167699607,
+            0.5714507426943867,
+            1.1918297126375583,
+            1.2523933410420776,
+            0.7576161964905368,
+            0.5446202133730412,
+            0.4444454573748936
+          ],
+          "edge_pct": [
+            [
+              70,
+              70
+            ],
+            [
+              80,
+              70
+            ]
+          ],
+          "exact_score": "53162677567396939/80000000000000000",
+          "score": 0.6645334695924617
+        },
+        {
+          "by_history": [
+            0.850927728528685,
+            0.7383631793634955,
+            0.3828356165199116,
+            0.472627973219607,
+            0.9964358078273304,
+            0.389787833655155,
+            0.5794607830815095,
+            0.6891872665023044
+          ],
+          "edge_pct": [
+            [
+              70,
+              100
+            ],
+            [
+              80,
+              100
+            ]
+          ],
+          "exact_score": "12686480495838139/20000000000000000",
+          "score": 0.634324024791907
+        },
+        {
+          "by_history": [
+            1.5205942059496267,
+            0.5151122056823768,
+            0.08017447871704933,
+            0.7382618174116659,
+            0.7750198231178118,
+            0.2521511197415554,
+            0.088881339456229,
+            1.4786273948983377
+          ],
+          "edge_pct": [
+            [
+              0,
+              10
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "exact_score": "25067480461880853/40000000000000000",
+          "score": 0.6266870115470213
+        },
+        {
+          "by_history": [
+            1.0955810612821002,
+            0.8393448688333625,
+            0.44561187779610145,
+            0.5889769545781575,
+            1.4693029566654294,
+            0.2297763474372944,
+            0.3456526623726137,
+            0.5764098641289535
+          ],
+          "edge_pct": [
+            [
+              60,
+              30
+            ],
+            [
+              70,
+              30
+            ]
+          ],
+          "exact_score": "9323094549656887/16000000000000000",
+          "score": 0.5826934093535554
+        },
+        {
+          "by_history": [
+            1.9653906747335077,
+            0.5018646602540312,
+            1.0254156790939322,
+            0.5736651326903052,
+            0.44647190398290354,
+            0.651656642927435,
+            0.2896864634345063,
+            0.3439797078195924
+          ],
+          "edge_pct": [
+            [
+              90,
+              50
+            ],
+            [
+              90,
+              60
+            ]
+          ],
+          "exact_score": "8604238343554691/16000000000000000",
+          "score": 0.5377648964721682
+        },
+        {
+          "by_history": [
+            0.1743053819103366,
+            0.9428552323659687,
+            0.9755565205268497,
+            1.3135903266051587,
+            0.6368147656428989,
+            0.11714606115310583,
+            0.23626199640405557,
+            0.40514537522692473
+          ],
+          "edge_pct": [
+            [
+              80,
+              60
+            ],
+            [
+              80,
+              70
+            ]
+          ],
+          "exact_score": "41678405634792941/80000000000000000",
+          "score": 0.5209800704349118
+        },
+        {
+          "by_history": [
+            0.024312983712188624,
+            0.6584485138615184,
+            1.2848825684233809,
+            0.34093853918395406,
+            0.3742278782604784,
+            0.9970301981716427,
+            1.3844806775868006,
+            0.371307882291252
+          ],
+          "edge_pct": [
+            [
+              30,
+              10
+            ],
+            [
+              40,
+              10
+            ]
+          ],
+          "exact_score": "4130705568487987/8000000000000000",
+          "score": 0.5163381960609984
+        },
+        {
+          "by_history": [
+            0.3158754012307092,
+            0.7063131641378418,
+            0.7230981796688901,
+            1.9298556275053145,
+            0.01363673122299825,
+            0.6010609392188799,
+            0.17890181222766574,
+            0.3696735844717298
+          ],
+          "edge_pct": [
+            [
+              90,
+              90
+            ],
+            [
+              90,
+              100
+            ]
+          ],
+          "exact_score": "9707345236906097/20000000000000000",
+          "score": 0.4853672618453049
+        },
+        {
+          "by_history": [
+            0.393475520654519,
+            0.1758202986411129,
+            0.35035414115735675,
+            0.7111354366014142,
+            1.976070062483613,
+            0.5738135580093005,
+            1.1164291682405,
+            0.06279879381068873
+          ],
+          "edge_pct": [
+            [
+              80,
+              40
+            ],
+            [
+              80,
+              50
+            ]
+          ],
+          "exact_score": "38691563146552779/80000000000000000",
+          "score": 0.48364453933190976
+        },
+        {
+          "by_history": [
+            0.28028037060410244,
+            0.7334264871031755,
+            0.40267919966201543,
+            2.3779886685193223,
+            0.09618181172712703,
+            0.5155527615212783,
+            0.7128098037445184,
+            0.3206564329545323
+          ],
+          "edge_pct": [
+            [
+              40,
+              20
+            ],
+            [
+              50,
+              20
+            ]
+          ],
+          "exact_score": "36729278447331749/80000000000000000",
+          "score": 0.4591159805916469
+        },
+        {
+          "by_history": [
+            0.15977224169253823,
+            0.1455707156101432,
+            1.0601229485333212,
+            0.6641810455933932,
+            1.0941770500995665,
+            0.3992373722439751,
+            0.29824455432052643,
+            0.5176570728509504
+          ],
+          "edge_pct": [
+            [
+              50,
+              30
+            ],
+            [
+              60,
+              30
+            ]
+          ],
+          "exact_score": "18337888901898511/40000000000000000",
+          "score": 0.4584472225474628
+        },
+        {
+          "by_history": [
+            0.9491914913180697,
+            1.1963963062960563,
+            0.33199746411828235,
+            0.514718988837976,
+            0.36499229538915084,
+            0.281763349017632,
+            0.43451711965467676,
+            0.4284369184952332
+          ],
+          "edge_pct": [
+            [
+              10,
+              20
+            ],
+            [
+              10,
+              30
+            ]
+          ],
+          "exact_score": "17259080762998199/40000000000000000",
+          "score": 0.43147701907495495
+        },
+        {
+          "by_history": [
+            0.3088959314428828,
+            0.9231514956421121,
+            0.1891352004990405,
+            0.2342135340627987,
+            0.5267797863292817,
+            0.0499130092573305,
+            0.4851579573390625,
+            0.5921784694149573
+          ],
+          "edge_pct": [
+            [
+              0,
+              20
+            ],
+            [
+              10,
+              20
+            ]
+          ],
+          "exact_score": "7940538887819453/20000000000000000",
+          "score": 0.39702694439097264
+        },
+        {
+          "by_history": [
+            0.2344511937309555,
+            1.4141899621376244,
+            0.18865312829305725,
+            0.464017788767591,
+            0.38464521332342844,
+            0.34171033017067626,
+            0.5628790771622028,
+            0.403789288746973
+          ],
+          "edge_pct": [
+            [
+              60,
+              60
+            ],
+            [
+              70,
+              60
+            ]
+          ],
+          "exact_score": "15768690041408029/40000000000000000",
+          "score": 0.3942172510352007
+        },
+        {
+          "by_history": [
+            0.4803773735096554,
+            0.12291869666197724,
+            0.5667122609401447,
+            0.26902819480193374,
+            0.29690455758615625,
+            0.2331805172709195,
+            0.5630687432209458,
+            0.6952586475870823
+          ],
+          "edge_pct": [
+            [
+              30,
+              30
+            ],
+            [
+              40,
+              30
+            ]
+          ],
+          "exact_score": "7772819310958117/20000000000000000",
+          "score": 0.38864096554790584
+        },
+        {
+          "by_history": [
+            0.10244937056639705,
+            0.9388105046097014,
+            0.28632181166979526,
+            0.3694829537173192,
+            0.401726562691217,
+            0.309629341323439,
+            0.4116280267464364,
+            0.39951668609288066
+          ],
+          "edge_pct": [
+            [
+              60,
+              40
+            ],
+            [
+              60,
+              50
+            ]
+          ],
+          "exact_score": "15379992796203997/40000000000000000",
+          "score": 0.3844998199050999
+        },
+        {
+          "by_history": [
+            0.4888128446857615,
+            0.5642170411449863,
+            0.19399664649735945,
+            0.21439809936211085,
+            0.4087586772997086,
+            0.297865635644038,
+            0.40577104927356833,
+            0.3605593120804819
+          ],
+          "edge_pct": [
+            [
+              60,
+              70
+            ],
+            [
+              70,
+              70
+            ]
+          ],
+          "exact_score": "3065321445416201/8000000000000000",
+          "score": 0.38316518067702515
+        },
+        {
+          "by_history": [
+            1.1564663123311927,
+            0.197827005095135,
+            0.3045531816324592,
+            0.8531431176736876,
+            0.8553255004455244,
+            0.1795818537658085,
+            0.16669475998261726,
+            0.45690512207093614
+          ],
+          "edge_pct": [
+            [
+              50,
+              30
+            ],
+            [
+              50,
+              40
+            ]
+          ],
+          "exact_score": "15229166074067907/40000000000000000",
+          "score": 0.3807291518516977
+        },
+        {
+          "by_history": [
+            0.5936534890892363,
+            0.36486388750524074,
+            0.39555381965461184,
+            0.2029463349171983,
+            0.4113481616428633,
+            0.06782213641392063,
+            0.17058238015889007,
+            0.5189570691685698
+          ],
+          "edge_pct": [
+            [
+              20,
+              10
+            ],
+            [
+              30,
+              10
+            ]
+          ],
+          "exact_score": "30416708286394103/80000000000000000",
+          "score": 0.3802088535799263
+        },
+        {
+          "by_history": [
+            0.3287737957345675,
+            0.24144606419603248,
+            0.41760362733288214,
+            0.6099825136507204,
+            0.40858727155179736,
+            0.1083569601083452,
+            1.3239451287168618,
+            0.0659728492744061
+          ],
+          "edge_pct": [
+            [
+              80,
+              50
+            ],
+            [
+              80,
+              60
+            ]
+          ],
+          "exact_score": "14747221345727297/40000000000000000",
+          "score": 0.36868053364318243
+        },
+        {
+          "by_history": [
+            1.4712982229313574,
+            0.33236349721693487,
+            0.5263898081060476,
+            1.5935496602727754,
+            0.19922147268125176,
+            0.2938914684851016,
+            0.24302396177247254,
+            0.39957150147879655
+          ],
+          "edge_pct": [
+            [
+              60,
+              30
+            ],
+            [
+              60,
+              40
+            ]
+          ],
+          "exact_score": "3659674993478657/10000000000000000",
+          "score": 0.3659674993478657
+        },
+        {
+          "by_history": [
+            0.3085204236546456,
+            0.2778436871638588,
+            0.6680392080984155,
+            0.4408587533397779,
+            0.4183257020393557,
+            0.198004509097796,
+            0.8570550964155441,
+            0.25541747590851765
+          ],
+          "edge_pct": [
+            [
+              30,
+              20
+            ],
+            [
+              40,
+              20
+            ]
+          ],
+          "exact_score": "29073845027760053/80000000000000000",
+          "score": 0.36342306284700066
+        },
+        {
+          "by_history": [
+            0.3933811182928569,
+            0.22951064268797,
+            0.07489445815966045,
+            0.9681345310553731,
+            0.6807117260026163,
+            0.5751652344519175,
+            0.20999140401035676,
+            0.3329526161884972
+          ],
+          "edge_pct": [
+            [
+              40,
+              30
+            ],
+            [
+              50,
+              30
+            ]
+          ],
+          "exact_score": "29053349379254163/80000000000000000",
+          "score": 0.36316686724067704
+        },
+        {
+          "by_history": [
+            0.5260928541078066,
+            0.2586141672669819,
+            0.2927344883000603,
+            0.3907659317008705,
+            0.40171009395805074,
+            0.331406760289554,
+            0.7161133351480633,
+            0.27809440467693236
+          ],
+          "edge_pct": [
+            [
+              0,
+              20
+            ],
+            [
+              0,
+              30
+            ]
+          ],
+          "exact_score": "1444345383980849/4000000000000000",
+          "score": 0.3610863459952123
+        },
+        {
+          "by_history": [
+            0.3889760767051034,
+            0.39528539308536975,
+            0.38456758977568223,
+            0.3738229128009948,
+            0.3463491381905039,
+            0.023576369663882,
+            0.09579303937347484,
+            0.317160341405244
+          ],
+          "edge_pct": [
+            [
+              20,
+              20
+            ],
+            [
+              30,
+              20
+            ]
+          ],
+          "exact_score": "14403441019829973/40000000000000000",
+          "score": 0.3600860254957493
+        },
+        {
+          "by_history": [
+            0.460762526600793,
+            0.48010822341866555,
+            0.9113202268126287,
+            0.23516472399009625,
+            0.19364973504495656,
+            0.20427175785631574,
+            0.43257911496724827,
+            0.24972397989772774
+          ],
+          "edge_pct": [
+            [
+              70,
+              50
+            ],
+            [
+              70,
+              60
+            ]
+          ],
+          "exact_score": "42643943429061/125000000000000",
+          "score": 0.341151547432488
+        },
+        {
+          "by_history": [
+            0.3315428512853815,
+            0.3387650453936151,
+            0.5417264020004805,
+            0.270980532110695,
+            0.2795417582576301,
+            0.310714038240317,
+            0.4272040374332785,
+            0.4621567874664102
+          ],
+          "edge_pct": [
+            [
+              30,
+              30
+            ],
+            [
+              30,
+              40
+            ]
+          ],
+          "exact_score": "13406157933579933/40000000000000000",
+          "score": 0.3351539483394983
+        },
+        {
+          "by_history": [
+            0.28047882228409443,
+            2.150149395527207,
+            0.3193156437915822,
+            0.6845826707252242,
+            0.6127652816613672,
+            0.2873634073624245,
+            0.20709717919679516,
+            0.34124314184069227
+          ],
+          "edge_pct": [
+            [
+              60,
+              50
+            ],
+            [
+              70,
+              50
+            ]
+          ],
+          "exact_score": "1321117571264549/4000000000000000",
+          "score": 0.3302793928161373
+        },
+        {
+          "by_history": [
+            0.6373210241473796,
+            0.322489216907466,
+            0.32390983463682926,
+            0.146051444132875,
+            0.38169830923578635,
+            0.1389381917281372,
+            0.397278971133879,
+            0.17094238390962505
+          ],
+          "edge_pct": [
+            [
+              40,
+              30
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "exact_score": "2585596206177181/8000000000000000",
+          "score": 0.3231995257721476
+        },
+        {
+          "by_history": [
+            1.0798974870284264,
+            0.4591042836566874,
+            0.1913065926309602,
+            0.2168504246535199,
+            0.5393045335294043,
+            0.28097743213007725,
+            0.15849874005233416,
+            0.3501953798133633
+          ],
+          "edge_pct": [
+            [
+              80,
+              80
+            ],
+            [
+              80,
+              90
+            ]
+          ],
+          "exact_score": "12623456238868811/40000000000000000",
+          "score": 0.3155864059717203
+        },
+        {
+          "by_history": [
+            0.2736097412432635,
+            0.23865768027846715,
+            0.4181903001118585,
+            0.2452765606074738,
+            0.5187138625003282,
+            0.284927757524682,
+            0.32822536624808774,
+            0.5749906934430901
+          ],
+          "edge_pct": [
+            [
+              50,
+              40
+            ],
+            [
+              60,
+              40
+            ]
+          ],
+          "exact_score": "2452612495091079/8000000000000000",
+          "score": 0.3065765618863849
+        },
+        {
+          "by_history": [
+            0.23400839841997137,
+            0.3242052382313189,
+            0.1240432217285211,
+            0.6150327643723675,
+            1.2856309655401883,
+            0.15926157315072195,
+            0.6228128626566645,
+            0.28855869974679765
+          ],
+          "edge_pct": [
+            [
+              60,
+              40
+            ],
+            [
+              70,
+              40
+            ]
+          ],
+          "exact_score": "12255278759562331/40000000000000000",
+          "score": 0.3063819689890583
+        },
+        {
+          "by_history": [
+            0.6028789771094801,
+            0.16356108392323065,
+            0.1833865101147521,
+            0.26681552747684784,
+            0.4136489263543611,
+            0.330326645677094,
+            0.4190877771625771,
+            0.16993751555916226
+          ],
+          "edge_pct": [
+            [
+              50,
+              70
+            ],
+            [
+              60,
+              70
+            ]
+          ],
+          "exact_score": "11942843463078837/40000000000000000",
+          "score": 0.2985710865769709
+        },
+        {
+          "by_history": [
+            0.4708102109563402,
+            0.5416736538195653,
+            0.22789904967003,
+            0.203106164317109,
+            0.5019957555044445,
+            0.35330163095308315,
+            0.1455706467033081,
+            0.16798228416340236
+          ],
+          "edge_pct": [
+            [
+              50,
+              50
+            ],
+            [
+              60,
+              50
+            ]
+          ],
+          "exact_score": "11624013612462263/40000000000000000",
+          "score": 0.29060034031155657
+        },
+        {
+          "by_history": [
+            0.4601738555236474,
+            0.414587747505075,
+            0.5028799335363268,
+            0.0917603358596239,
+            0.19829715641895276,
+            0.2586186806645675,
+            0.0964885849491171,
+            0.3122701268040085
+          ],
+          "edge_pct": [
+            [
+              60,
+              50
+            ],
+            [
+              60,
+              60
+            ]
+          ],
+          "exact_score": "17840275233393/62500000000000",
+          "score": 0.285444403734288
+        },
+        {
+          "by_history": [
+            0.4845301816340026,
+            0.09946453326700617,
+            0.23266027067927045,
+            0.4083073030879749,
+            0.3483060578036825,
+            0.3347367174636819,
+            0.1378821600539265,
+            0.036811029514396174
+          ],
+          "edge_pct": [
+            [
+              90,
+              80
+            ],
+            [
+              90,
+              90
+            ]
+          ],
+          "exact_score": "11347939762859047/40000000000000000",
+          "score": 0.2836984940714762
+        },
+        {
+          "by_history": [
+            0.2057878460032613,
+            0.29035554878614883,
+            0.7222676456067542,
+            0.7827899988181104,
+            0.2722449725023148,
+            1.418719690640291,
+            0.20869495639465147,
+            0.1843407319427164
+          ],
+          "edge_pct": [
+            [
+              90,
+              70
+            ],
+            [
+              90,
+              80
+            ]
+          ],
+          "exact_score": "22504020851538543/80000000000000000",
+          "score": 0.2813002606442318
+        },
+        {
+          "by_history": [
+            0.4268426899992921,
+            0.4238420385816531,
+            0.39828146219859345,
+            0.26427021241385773,
+            0.1772773336318931,
+            0.2952425592196355,
+            0.22090593632920374,
+            0.1956966125290478
+          ],
+          "edge_pct": [
+            [
+              0,
+              30
+            ],
+            [
+              0,
+              40
+            ]
+          ],
+          "exact_score": "2238051086533973/8000000000000000",
+          "score": 0.2797563858167466
+        },
+        {
+          "by_history": [
+            0.418044493252532,
+            0.32242234282571874,
+            0.23618044516680775,
+            0.10938956345922435,
+            0.13384986998107484,
+            0.06934928410761475,
+            0.31588742547312515,
+            0.4078492449134075
+          ],
+          "edge_pct": [
+            [
+              60,
+              60
+            ],
+            [
+              60,
+              70
+            ]
+          ],
+          "exact_score": "5520678706399329/20000000000000000",
+          "score": 0.27603393531996645
+        },
+        {
+          "by_history": [
+            0.3299114130994431,
+            0.148411537627872,
+            0.0942511111640305,
+            0.2610428575145605,
+            0.20708453479287836,
+            0.6434036025925738,
+            0.2896839827885055,
+            0.2990474911959115
+          ],
+          "edge_pct": [
+            [
+              40,
+              40
+            ],
+            [
+              50,
+              40
+            ]
+          ],
+          "exact_score": "275363420151533/1000000000000000",
+          "score": 0.275363420151533
+        },
+        {
+          "by_history": [
+            0.3712220243769226,
+            0.2710222207448595,
+            0.287082784283686,
+            0.29138229505619173,
+            0.1712764786910311,
+            0.210016865085271,
+            0.25778666510551324,
+            0.27274971505646384
+          ],
+          "edge_pct": [
+            [
+              20,
+              30
+            ],
+            [
+              20,
+              40
+            ]
+          ],
+          "exact_score": "10875438716026467/40000000000000000",
+          "score": 0.27188596790066166
+        },
+        {
+          "by_history": [
+            0.2802521532558535,
+            0.18831710412032016,
+            0.44164790884849775,
+            0.32399145478091024,
+            0.2599977131200156,
+            0.1271773801357369,
+            0.21959705103008476,
+            0.3549073668901884
+          ],
+          "edge_pct": [
+            [
+              50,
+              50
+            ],
+            [
+              50,
+              60
+            ]
+          ],
+          "exact_score": "10804997327517383/40000000000000000",
+          "score": 0.27012493318793457
+        },
+        {
+          "by_history": [
+            0.14771420047456538,
+            1.0307332883289022,
+            0.0910493896067341,
+            0.2999330473644626,
+            1.074592246570038,
+            0.22996715045878705,
+            0.8273437102063057,
+            0.14964431532957725
+          ],
+          "edge_pct": [
+            [
+              70,
+              40
+            ],
+            [
+              70,
+              50
+            ]
+          ],
+          "exact_score": "10598003956464993/40000000000000000",
+          "score": 0.2649500989116248
+        },
+        {
+          "by_history": [
+            0.2996498402794737,
+            0.6181124863812542,
+            0.20148323612508476,
+            0.648814615040123,
+            0.41844466968710026,
+            0.17267056728956334,
+            0.22897330720165676,
+            0.21927439478301455
+          ],
+          "edge_pct": [
+            [
+              50,
+              40
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          "exact_score": "1057246294962261/4000000000000000",
+          "score": 0.26431157374056524
+        },
+        {
+          "by_history": [
+            0.157546103081535,
+            0.39658153062032236,
+            0.3132727901358033,
+            0.392912448465957,
+            0.20128371638917714,
+            0.28425874107987315,
+            0.17814852272569376,
+            0.24368147077611524
+          ],
+          "edge_pct": [
+            [
+              20,
+              40
+            ],
+            [
+              20,
+              50
+            ]
+          ],
+          "exact_score": "1319850529639971/5000000000000000",
+          "score": 0.2639701059279942
+        },
+        {
+          "by_history": [
+            0.1124961246796935,
+            0.2950286724089758,
+            0.1790080321112463,
+            0.29222905667758015,
+            0.09184099130803575,
+            0.2307956173159226,
+            0.2999187147431292,
+            0.8046239902943899
+          ],
+          "edge_pct": [
+            [
+              70,
+              70
+            ],
+            [
+              70,
+              80
+            ]
+          ],
+          "exact_score": "2092098695974011/8000000000000000",
+          "score": 0.26151233699675136
+        },
+        {
+          "by_history": [
+            0.15024507955597116,
+            0.631881346457163,
+            0.1466954818506004,
+            0.2343045255362095,
+            0.36419149462559874,
+            0.3489197420613263,
+            0.27200052551107223,
+            0.24566443717229125
+          ],
+          "edge_pct": [
+            [
+              40,
+              40
+            ],
+            [
+              40,
+              50
+            ]
+          ],
+          "exact_score": "1035329925366727/4000000000000000",
+          "score": 0.25883248134168174
+        },
+        {
+          "by_history": [
+            0.2688680208678553,
+            0.12842569632835724,
+            0.3178017951167215,
+            0.20364260401458925,
+            0.2435489284822046,
+            0.32238375499905364,
+            0.1213111691472026,
+            0.551654877534366
+          ],
+          "edge_pct": [
+            [
+              60,
+              70
+            ],
+            [
+              60,
+              80
+            ]
+          ],
+          "exact_score": "10248338987001197/40000000000000000",
+          "score": 0.25620847467502994
+        },
+        {
+          "by_history": [
+            0.20724563896920686,
+            0.128317374786361,
+            0.403295020031492,
+            0.39473496530072577,
+            0.197091149021997,
+            0.1249288468039039,
+            0.29630124380692974,
+            0.32967351225736863
+          ],
+          "edge_pct": [
+            [
+              20,
+              30
+            ],
+            [
+              30,
+              30
+            ]
+          ],
+          "exact_score": "2517734413880683/10000000000000000",
+          "score": 0.2517734413880683
+        },
+        {
+          "by_history": [
+            0.3054359815276773,
+            0.2358857995474861,
+            0.30323926613450725,
+            0.25161275065274,
+            0.1960855571497839,
+            0.21555053169615174,
+            0.21342079374498035,
+            0.26558312876272683
+          ],
+          "edge_pct": [
+            [
+              40,
+              50
+            ],
+            [
+              40,
+              60
+            ]
+          ],
+          "exact_score": "4874985502002261/20000000000000000",
+          "score": 0.24374927510011304
+        },
+        {
+          "by_history": [
+            0.1361133216423244,
+            0.4065773281303712,
+            0.4033207567337411,
+            0.27600635535992574,
+            0.23719844026902134,
+            0.0846866359772172,
+            0.24591984035003314,
+            0.10460691242481755
+          ],
+          "edge_pct": [
+            [
+              30,
+              50
+            ],
+            [
+              40,
+              50
+            ]
+          ],
+          "exact_score": "966236561238109/4000000000000000",
+          "score": 0.24155914030952724
+        },
+        {
+          "by_history": [
+            0.270807265878284,
+            0.17344511454961695,
+            0.20843569443424456,
+            0.28351988755948304,
+            0.275468468618947,
+            0.19092708824638924,
+            0.2813893571797285,
+            0.20170997406016064
+          ],
+          "edge_pct": [
+            [
+              60,
+              90
+            ],
+            [
+              70,
+              90
+            ]
+          ],
+          "exact_score": "9584859206250571/40000000000000000",
+          "score": 0.23962148015626428
+        },
+        {
+          "by_history": [
+            0.1708222103922965,
+            0.24534436493147044,
+            0.24810305000387,
+            0.1524290127315575,
+            0.229629024627633,
+            0.319542622900575,
+            0.18977579287509916,
+            0.4165834616654189
+          ],
+          "edge_pct": [
+            [
+              40,
+              80
+            ],
+            [
+              50,
+              80
+            ]
+          ],
+          "exact_score": "9499467791182069/40000000000000000",
+          "score": 0.23748669477955173
+        },
+        {
+          "by_history": [
+            0.13170476580607035,
+            0.2685045717754521,
+            0.33326021629248637,
+            0.2821143948800344,
+            0.1271374830792391,
+            0.197774325821055,
+            0.1128570242192635,
+            0.4343182889871009
+          ],
+          "edge_pct": [
+            [
+              40,
+              70
+            ],
+            [
+              50,
+              70
+            ]
+          ],
+          "exact_score": "4662788975965071/20000000000000000",
+          "score": 0.23313944879825355
+        },
+        {
+          "by_history": [
+            0.2357126711287428,
+            0.5396807992928073,
+            0.2609255091773979,
+            0.0926839975070053,
+            0.1690691516455284,
+            0.18179445218406,
+            0.4392515014523348,
+            0.218645757742538
+          ],
+          "edge_pct": [
+            [
+              10,
+              20
+            ],
+            [
+              20,
+              20
+            ]
+          ],
+          "exact_score": "567948036089101/2500000000000000",
+          "score": 0.2271792144356404
+        },
+        {
+          "by_history": [
+            0.1451007020999935,
+            0.23240204232136494,
+            0.2257315852276117,
+            0.25272394224703276,
+            0.2310763782083298,
+            0.18476767868203525,
+            0.1316242481713225,
+            0.228330234179597
+          ],
+          "edge_pct": [
+            [
+              50,
+              90
+            ],
+            [
+              60,
+              90
+            ]
+          ],
+          "exact_score": "4540618194072087/20000000000000000",
+          "score": 0.22703090970360434
+        },
+        {
+          "by_history": [
+            0.2671633002646679,
+            0.2478066817137145,
+            0.20372050318967,
+            0.256969430062211,
+            0.20618454264274544,
+            0.1832908674300879,
+            0.5211359721453223,
+            0.18144326850798975
+          ],
+          "edge_pct": [
+            [
+              60,
+              100
+            ],
+            [
+              70,
+              100
+            ]
+          ],
+          "exact_score": "9079824487129199/40000000000000000",
+          "score": 0.22699561217822997
+        },
+        {
+          "by_history": [
+            0.5313570950003639,
+            0.15530831921570076,
+            0.3966343821614868,
+            0.2191397852841025,
+            0.23009734992036626,
+            0.162890964969089,
+            0.349266481246646,
+            0.1694271226446823
+          ],
+          "edge_pct": [
+            [
+              10,
+              30
+            ],
+            [
+              10,
+              40
+            ]
+          ],
+          "exact_score": "14375588326543/64000000000000",
+          "score": 0.22461856760223436
+        },
+        {
+          "by_history": [
+            0.272093790909986,
+            0.3098703085195956,
+            0.2574540862744418,
+            0.09095612420782,
+            0.1636535913469765,
+            0.18747165172876776,
+            0.2608152926974855,
+            0.1530323265107858
+          ],
+          "edge_pct": [
+            [
+              20,
+              50
+            ],
+            [
+              20,
+              60
+            ]
+          ],
+          "exact_score": "8898514760064191/40000000000000000",
+          "score": 0.22246286900160478
+        },
+        {
+          "by_history": [
+            0.2546916113262108,
+            0.084486978427641,
+            0.2878766254570726,
+            0.13074220625127264,
+            0.174706144052988,
+            0.30181992318156053,
+            0.27793478199752053,
+            0.1804799509780246
+          ],
+          "edge_pct": [
+            [
+              0,
+              50
+            ],
+            [
+              0,
+              60
+            ]
+          ],
+          "exact_score": "2175857811521177/10000000000000000",
+          "score": 0.2175857811521177
+        },
+        {
+          "by_history": [
+            0.23222977523803925,
+            0.5095898742455802,
+            0.14792832845913914,
+            0.17634068304642725,
+            0.2220346991659965,
+            0.3154321580253095,
+            0.2098176554301119,
+            0.1123886300196964
+          ],
+          "edge_pct": [
+            [
+              30,
+              80
+            ],
+            [
+              40,
+              80
+            ]
+          ],
+          "exact_score": "1079630886490271/5000000000000000",
+          "score": 0.2159261772980542
+        },
+        {
+          "by_history": [
+            0.2209621643052024,
+            0.1999562606984753,
+            0.21455816993593735,
+            0.24005156215650025,
+            0.1424759030047565,
+            0.26086948792190034,
+            0.1634931073321505,
+            0.19844423805469724
+          ],
+          "edge_pct": [
+            [
+              50,
+              100
+            ],
+            [
+              60,
+              100
+            ]
+          ],
+          "exact_score": "8290288612688253/40000000000000000",
+          "score": 0.2072572153172063
+        },
+        {
+          "by_history": [
+            0.29088850868854627,
+            0.3154030104348105,
+            0.166667024982201,
+            0.20085511588585836,
+            0.2726297827130506,
+            0.18370875292082176,
+            0.15208103322323654,
+            0.21061952424958225
+          ],
+          "edge_pct": [
+            [
+              50,
+              60
+            ],
+            [
+              60,
+              60
+            ]
+          ],
+          "exact_score": "2057373200677203/10000000000000000",
+          "score": 0.2057373200677203
+        },
+        {
+          "by_history": [
+            0.2983113939488551,
+            0.19541647179814225,
+            0.2585773710179845,
+            0.2125899151486769,
+            0.15930105676622086,
+            0.194638410289586,
+            0.27126391146276874,
+            0.1538495960075058
+          ],
+          "edge_pct": [
+            [
+              40,
+              90
+            ],
+            [
+              50,
+              90
+            ]
+          ],
+          "exact_score": "8160127738936383/40000000000000000",
+          "score": 0.2040031934734096
+        },
+        {
+          "by_history": [
+            0.1745992006476574,
+            0.5267116719245324,
+            0.21225516575235395,
+            0.22206084930924574,
+            0.194748006608,
+            0.0898843473221927,
+            0.14460560650251025,
+            0.37176111698748465
+          ],
+          "edge_pct": [
+            [
+              30,
+              40
+            ],
+            [
+              40,
+              40
+            ]
+          ],
+          "exact_score": "8140063447207079/40000000000000000",
+          "score": 0.20350158618017697
+        },
+        {
+          "by_history": [
+            0.1828518619949387,
+            0.3770648070421235,
+            0.20633441500523925,
+            0.05718536754023025,
+            0.2789800297523172,
+            0.1077671865218675,
+            0.30466009058437166,
+            0.19530821916297786
+          ],
+          "edge_pct": [
+            [
+              30,
+              50
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "exact_score": "4016426341682171/20000000000000000",
+          "score": 0.20082131708410855
+        },
+        {
+          "by_history": [
+            0.18405814501922746,
+            0.7929169604854042,
+            0.21754769289999357,
+            0.16354943866839844,
+            0.17366344585102547,
+            0.30578843998016286,
+            0.4521656067141926,
+            0.16633561756729404
+          ],
+          "edge_pct": [
+            [
+              10,
+              10
+            ],
+            [
+              20,
+              10
+            ]
+          ],
+          "exact_score": "16064233516768841/80000000000000000",
+          "score": 0.2008029189596105
+        },
+        {
+          "by_history": [
+            0.13197305456164204,
+            0.2056898949396811,
+            0.2912910968622818,
+            0.19528403286448226,
+            0.25267129742636785,
+            0.2065496110457327,
+            0.15494872890596414,
+            0.07792263785721625
+          ],
+          "edge_pct": [
+            [
+              20,
+              90
+            ],
+            [
+              30,
+              90
+            ]
+          ],
+          "exact_score": "8019478556083267/40000000000000000",
+          "score": 0.20048696390208168
+        },
+        {
+          "by_history": [
+            0.19893988490684525,
+            0.2017121446254097,
+            0.13946050552478526,
+            0.12581164669911996,
+            0.30969500953560225,
+            0.19140850583745544,
+            0.22716350367764174,
+            0.254623807002212
+          ],
+          "edge_pct": [
+            [
+              60,
+              80
+            ],
+            [
+              70,
+              80
+            ]
+          ],
+          "exact_score": "8013040590645099/40000000000000000",
+          "score": 0.20032601476612746
+        },
+        {
+          "by_history": [
+            0.163682842297726,
+            0.7784480758896869,
+            0.23083692696250555,
+            0.4400277713832245,
+            0.1097364060047947,
+            0.060896310595843,
+            0.1159138347060682,
+            0.2808974657499974
+          ],
+          "edge_pct": [
+            [
+              70,
+              60
+            ],
+            [
+              70,
+              70
+            ]
+          ],
+          "exact_score": "7890395385204631/40000000000000000",
+          "score": 0.19725988463011576
+        },
+        {
+          "by_history": [
+            0.495750729199673,
+            0.1807328735097663,
+            0.42488849220602976,
+            0.21272238853575476,
+            0.11863048661013376,
+            0.1659317890705619,
+            0.411010483706124,
+            0.092402237465517
+          ],
+          "edge_pct": [
+            [
+              50,
+              80
+            ],
+            [
+              60,
+              80
+            ]
+          ],
+          "exact_score": "7869105240910421/40000000000000000",
+          "score": 0.19672763102276053
+        },
+        {
+          "by_history": [
+            0.1259579703596985,
+            0.2350405883298506,
+            0.21012535889435086,
+            0.30398945482897977,
+            0.0919198896321999,
+            0.212295476249853,
+            0.1820733525919666,
+            0.14566404991589024
+          ],
+          "edge_pct": [
+            [
+              40,
+              60
+            ],
+            [
+              50,
+              60
+            ]
+          ],
+          "exact_score": "7843974229726349/40000000000000000",
+          "score": 0.19609935574315873
+        },
+        {
+          "by_history": [
+            0.05427904957741975,
+            0.2493112279660757,
+            0.16725996828301126,
+            0.15797439350410375,
+            0.20821074807683804,
+            0.2655574954207282,
+            0.165289646290751,
+            0.22253186196847635
+          ],
+          "edge_pct": [
+            [
+              10,
+              90
+            ],
+            [
+              20,
+              90
+            ]
+          ],
+          "exact_score": "3754707163598493/20000000000000000",
+          "score": 0.18773535817992465
+        },
+        {
+          "by_history": [
+            0.16306467909591646,
+            0.1438962451067885,
+            0.219744270479497,
+            0.1945061436230075,
+            0.05581904839552955,
+            0.24589210534961725,
+            0.1790202975275796,
+            0.19133212261270874
+          ],
+          "edge_pct": [
+            [
+              30,
+              90
+            ],
+            [
+              30,
+              100
+            ]
+          ],
+          "exact_score": "7407048402805767/40000000000000000",
+          "score": 0.18517621007014418
+        },
+        {
+          "by_history": [
+            0.1605356949524251,
+            0.24804947494095425,
+            0.09127709223747425,
+            0.10246291075914585,
+            0.0528057525739724,
+            0.325948202127005,
+            0.2097907473116959,
+            0.2112510209236421
+          ],
+          "edge_pct": [
+            [
+              40,
+              80
+            ],
+            [
+              40,
+              90
+            ]
+          ],
+          "exact_score": "370326442264121/2000000000000000",
+          "score": 0.1851632211320605
+        },
+        {
+          "by_history": [
+            0.26602633751471033,
+            0.17212100084033294,
+            0.13733366166061226,
+            0.22005032017973525,
+            0.234733884014695,
+            0.141056560051809,
+            0.1963137765817755,
+            0.1499649732784814
+          ],
+          "edge_pct": [
+            [
+              30,
+              100
+            ],
+            [
+              40,
+              100
+            ]
+          ],
+          "exact_score": "7368695548442169/40000000000000000",
+          "score": 0.18421738871105423
+        },
+        {
+          "by_history": [
+            0.21687729831851985,
+            0.2266571762663254,
+            0.11680886556420195,
+            0.150232607419138,
+            0.15044608078879726,
+            0.34885145538949575,
+            0.114961197735269,
+            0.2199962283155709
+          ],
+          "edge_pct": [
+            [
+              40,
+              100
+            ],
+            [
+              50,
+              100
+            ]
+          ],
+          "exact_score": "3673233791073171/20000000000000000",
+          "score": 0.18366168955365855
+        },
+        {
+          "by_history": [
+            0.15800336882751906,
+            0.3158319210188772,
+            0.1473524740529935,
+            0.2832407804310775,
+            0.1876344096690956,
+            0.3106483011213175,
+            0.1779618541142014,
+            0.1349214401462018
+          ],
+          "edge_pct": [
+            [
+              30,
+              70
+            ],
+            [
+              40,
+              70
+            ]
+          ],
+          "exact_score": "365596263783297/2000000000000000",
+          "score": 0.1827981318916485
+        },
+        {
+          "by_history": [
+            0.13632782861448264,
+            0.1705804163141389,
+            0.27519073962720686,
+            0.17534997505021385,
+            0.14112415765530614,
+            0.404153047920127,
+            0.1872323038431935,
+            0.3615945338910275
+          ],
+          "edge_pct": [
+            [
+              50,
+              60
+            ],
+            [
+              50,
+              70
+            ]
+          ],
+          "exact_score": "7251645577868147/40000000000000000",
+          "score": 0.18129113944670366
+        },
+        {
+          "by_history": [
+            0.11175920055063815,
+            0.40629432776588104,
+            0.33776107283198753,
+            0.1716519520258495,
+            0.1605856868600061,
+            0.3600114683020848,
+            0.13540323672485016,
+            0.19027292122416534
+          ],
+          "edge_pct": [
+            [
+              30,
+              40
+            ],
+            [
+              30,
+              50
+            ]
+          ],
+          "exact_score": "7238497465000297/40000000000000000",
+          "score": 0.1809624366250074
+        },
+        {
+          "by_history": [
+            0.200654700361116,
+            0.2377348110596682,
+            0.2062285396558258,
+            0.24106931608479526,
+            0.1234278837068745,
+            0.09722571579867186,
+            0.158631936961161,
+            0.078711896726187
+          ],
+          "edge_pct": [
+            [
+              60,
+              80
+            ],
+            [
+              60,
+              90
+            ]
+          ],
+          "exact_score": "359286637322277/2000000000000000",
+          "score": 0.1796433186611385
+        },
+        {
+          "by_history": [
+            0.26945641631766776,
+            0.15769445949369684,
+            0.37878168970139364,
+            0.11026047692569325,
+            0.1785524545826796,
+            0.1758595755361125,
+            0.166188329211051,
+            0.1889210036076313
+          ],
+          "edge_pct": [
+            [
+              0,
+              30
+            ],
+            [
+              10,
+              30
+            ]
+          ],
+          "exact_score": "3544120301187921/20000000000000000",
+          "score": 0.17720601505939604
+        },
+        {
+          "by_history": [
+            0.1886242563298918,
+            0.24298241095197526,
+            0.23971615814526184,
+            0.1384961888457365,
+            0.2967157528628315,
+            0.1598083833266202,
+            0.15691539883605826,
+            0.1624633291614375
+          ],
+          "edge_pct": [
+            [
+              10,
+              40
+            ],
+            [
+              10,
+              50
+            ]
+          ],
+          "exact_score": "3510875854913293/20000000000000000",
+          "score": 0.17554379274566465
+        },
+        {
+          "by_history": [
+            0.22212920488790824,
+            0.2577347782600155,
+            0.08090923228085466,
+            0.06535689109126144,
+            0.19938347264641346,
+            0.1655589341954065,
+            0.1446873989136765,
+            0.17817753250252716
+          ],
+          "edge_pct": [
+            [
+              70,
+              90
+            ],
+            [
+              70,
+              100
+            ]
+          ],
+          "exact_score": "6874729333958673/40000000000000000",
+          "score": 0.17186823334896684
+        },
+        {
+          "by_history": [
+            0.1080615220604413,
+            0.26806174201105265,
+            0.11662385071670815,
+            0.37636815895715,
+            0.15283135973137685,
+            0.35583247558107217,
+            0.188249609877071,
+            0.1411096872203058
+          ],
+          "edge_pct": [
+            [
+              40,
+              50
+            ],
+            [
+              50,
+              50
+            ]
+          ],
+          "exact_score": "6821619392168957/40000000000000000",
+          "score": 0.17054048480422393
+        },
+        {
+          "by_history": [
+            0.213769944669467,
+            0.07840498569053155,
+            0.141016180647477,
+            0.0430805866518314,
+            0.1625309267649354,
+            0.178189556744942,
+            0.1905557148681545,
+            0.1941714631335216
+          ],
+          "edge_pct": [
+            [
+              40,
+              90
+            ],
+            [
+              40,
+              100
+            ]
+          ],
+          "exact_score": "1703602417549387/10000000000000000",
+          "score": 0.1703602417549387
+        },
+        {
+          "by_history": [
+            0.11344821039582625,
+            0.1980559135954612,
+            0.29564476840578696,
+            0.0621422839561295,
+            0.1366636805201388,
+            0.23402452261897025,
+            0.4163028730400983,
+            0.1300341540853815
+          ],
+          "edge_pct": [
+            [
+              50,
+              90
+            ],
+            [
+              50,
+              100
+            ]
+          ],
+          "exact_score": "836798985289/5000000000000",
+          "score": 0.1673597970578
+        },
+        {
+          "by_history": [
+            0.16078958217983236,
+            0.0607093663570165,
+            0.1733691792192872,
+            0.1545728421301451,
+            0.1716253884416013,
+            0.1608022954905822,
+            0.18661641456688335,
+            0.1907696705856462
+          ],
+          "edge_pct": [
+            [
+              0,
+              60
+            ],
+            [
+              10,
+              60
+            ]
+          ],
+          "exact_score": "664855367864367/4000000000000000",
+          "score": 0.16621384196609176
+        },
+        {
+          "by_history": [
+            0.1540773675450805,
+            0.0763009155347754,
+            0.18099020607884034,
+            0.1534749151012685,
+            0.17634175110234535,
+            0.389631897491329,
+            0.2324707079807786,
+            0.11484067968377415
+          ],
+          "edge_pct": [
+            [
+              40,
+              60
+            ],
+            [
+              40,
+              70
+            ]
+          ],
+          "exact_score": "6608382372948517/40000000000000000",
+          "score": 0.16520955932371292
+        },
+        {
+          "by_history": [
+            0.1668684052026094,
+            0.21457157231501975,
+            0.1521867707589824,
+            0.337893339498566,
+            0.24223298023266954,
+            0.16310409380458124,
+            0.15938164330780075,
+            0.07734592211565355
+          ],
+          "edge_pct": [
+            [
+              0,
+              40
+            ],
+            [
+              0,
+              50
+            ]
+          ],
+          "exact_score": "6599449980143813/40000000000000000",
+          "score": 0.16498624950359533
+        },
+        {
+          "by_history": [
+            0.14011990946634476,
+            0.11415774405863255,
+            0.25719971669920055,
+            0.18791720331308426,
+            0.2736774766604286,
+            0.02341536884780365,
+            0.1277015199634675,
+            0.19293940895356676
+          ],
+          "edge_pct": [
+            [
+              20,
+              100
+            ],
+            [
+              30,
+              100
+            ]
+          ],
+          "exact_score": "328037112779429/2000000000000000",
+          "score": 0.1640185563897145
+        },
+        {
+          "by_history": [
+            0.1050356851952179,
+            0.213017619863162,
+            0.31815018806604234,
+            0.09577967144780815,
+            0.14551751953481076,
+            0.17689052512299105,
+            0.19134390568120996,
+            0.14460584767642784
+          ],
+          "edge_pct": [
+            [
+              0,
+              60
+            ],
+            [
+              0,
+              70
+            ]
+          ],
+          "exact_score": "1612040223289009/10000000000000000",
+          "score": 0.1612040223289009
+        },
+        {
+          "by_history": [
+            0.026724033810434,
+            0.264486510963684,
+            0.11540292499033655,
+            0.5536392909740426,
+            0.01848601516523725,
+            0.17778951812404076,
+            0.25004704958579765,
+            0.14305372125565205
+          ],
+          "edge_pct": [
+            [
+              80,
+              90
+            ],
+            [
+              80,
+              100
+            ]
+          ],
+          "exact_score": "50131756153077/312500000000000",
+          "score": 0.1604216196898464
+        },
+        {
+          "by_history": [
+            0.164942011316596,
+            0.25390307597899,
+            0.1630933787919981,
+            0.1553909040554485,
+            0.12573243829420644,
+            0.084017068277741,
+            0.10470021227714675,
+            0.2151904934919968
+          ],
+          "edge_pct": [
+            [
+              0,
+              40
+            ],
+            [
+              10,
+              40
+            ]
+          ],
+          "exact_score": "1592421414237233/10000000000000000",
+          "score": 0.1592421414237233
+        },
+        {
+          "by_history": [
+            0.138272000463495,
+            0.3017000941983983,
+            0.0757917629432951,
+            0.081578972247416,
+            0.12161897597169205,
+            0.20881344169456695,
+            0.17383609192193586,
+            0.19808371750270914
+          ],
+          "edge_pct": [
+            [
+              30,
+              60
+            ],
+            [
+              40,
+              60
+            ]
+          ],
+          "exact_score": "6242161847708617/40000000000000000",
+          "score": 0.15605404619271543
+        },
+        {
+          "by_history": [
+            0.159518423371963,
+            0.23651560800412924,
+            0.5028675992131609,
+            0.12230239394466424,
+            0.138203575977997,
+            0.1520282850423214,
+            0.1056800674471115,
+            0.42602707426657366
+          ],
+          "edge_pct": [
+            [
+              10,
+              30
+            ],
+            [
+              20,
+              30
+            ]
+          ],
+          "exact_score": "778866771035711/5000000000000000",
+          "score": 0.1557733542071422
+        },
+        {
+          "by_history": [
+            0.1104745704568517,
+            0.2206019538339655,
+            0.10049407026380165,
+            0.168022284580151,
+            0.17415688768450824,
+            0.06420497555846975,
+            0.14141859655412964,
+            0.20751451343286334
+          ],
+          "edge_pct": [
+            [
+              30,
+              70
+            ],
+            [
+              30,
+              80
+            ]
+          ],
+          "exact_score": "6188817622685613/40000000000000000",
+          "score": 0.15472044056714032
+        },
+        {
+          "by_history": [
+            0.14732611718924415,
+            0.11176026860655405,
+            0.0761940410362801,
+            0.311011509039806,
+            0.0563684081242585,
+            0.15792271337910516,
+            0.38443401387927023,
+            0.15791082695035624
+          ],
+          "edge_pct": [
+            [
+              60,
+              90
+            ],
+            [
+              60,
+              100
+            ]
+          ],
+          "exact_score": "763092360349001/5000000000000000",
+          "score": 0.1526184720698002
+        },
+        {
+          "by_history": [
+            0.19765060360181044,
+            0.085089465324869,
+            0.18749942118259924,
+            0.14405755600361475,
+            0.1454895433604798,
+            0.1541705984905764,
+            0.28036068151834864,
+            0.09663521869044366
+          ],
+          "edge_pct": [
+            [
+              10,
+              50
+            ],
+            [
+              10,
+              60
+            ]
+          ],
+          "exact_score": "1498300709255281/10000000000000000",
+          "score": 0.1498300709255281
+        },
+        {
+          "by_history": [
+            0.1758991280584435,
+            0.0859868045619195,
+            0.19517584913615005,
+            0.1842985265073005,
+            0.1212042601952894,
+            0.08104301489776775,
+            0.07311331987830995,
+            0.2605354965007457
+          ],
+          "edge_pct": [
+            [
+              20,
+              80
+            ],
+            [
+              30,
+              80
+            ]
+          ],
+          "exact_score": "2971033882537329/20000000000000000",
+          "score": 0.14855169412686645
+        },
+        {
+          "by_history": [
+            0.1580156342438505,
+            0.08028056078696155,
+            0.08558497436335105,
+            0.1369992912518759,
+            0.209509779698789,
+            0.1079682566615276,
+            0.17778879460229066,
+            0.18346564961283246
+          ],
+          "edge_pct": [
+            [
+              20,
+              60
+            ],
+            [
+              20,
+              70
+            ]
+          ],
+          "exact_score": "184384328434829/1250000000000000",
+          "score": 0.1475074627478632
+        },
+        {
+          "by_history": [
+            0.0832273615143535,
+            0.1559789894245116,
+            0.08821018689958884,
+            0.2805095891851775,
+            0.1386461301150646,
+            0.1729397518339702,
+            0.2176412339262412,
+            0.0986320353601207
+          ],
+          "edge_pct": [
+            [
+              20,
+              80
+            ],
+            [
+              20,
+              90
+            ]
+          ],
+          "exact_score": "1473125597697881/10000000000000000",
+          "score": 0.1473125597697881
+        },
+        {
+          "by_history": [
+            0.1513971673558448,
+            0.133837432297657,
+            0.14120436520930396,
+            0.11381038471181285,
+            0.15410382776907824,
+            0.06649561096547014,
+            0.21315295288382405,
+            0.3517199779542241
+          ],
+          "edge_pct": [
+            [
+              20,
+              70
+            ],
+            [
+              30,
+              70
+            ]
+          ],
+          "exact_score": "234081226052119/1600000000000000",
+          "score": 0.14630076628257438
+        },
+        {
+          "by_history": [
+            0.23534870523508925,
+            0.1439896138659497,
+            0.15427798979032326,
+            0.14890597861043575,
+            0.08792859912518095,
+            0.1057725748708577,
+            0.10820891377693476,
+            0.14791626976330766
+          ],
+          "edge_pct": [
+            [
+              20,
+              60
+            ],
+            [
+              30,
+              60
+            ]
+          ],
+          "exact_score": "5838117672585147/40000000000000000",
+          "score": 0.14595294181462867
+        },
+        {
+          "by_history": [
+            0.0379628416869375,
+            0.06156622282948405,
+            0.151787214485914,
+            0.10859865082625325,
+            0.13975659818760736,
+            0.16315911591099674,
+            0.19229599139733916,
+            0.26005418226992955
+          ],
+          "edge_pct": [
+            [
+              40,
+              70
+            ],
+            [
+              40,
+              80
+            ]
+          ],
+          "exact_score": "5830876253470427/40000000000000000",
+          "score": 0.14577190633676068
+        },
+        {
+          "by_history": [
+            0.2170252757430965,
+            0.09736001521683454,
+            0.22370899740226874,
+            0.13938291643045525,
+            0.0908219281499078,
+            0.1494829355259159,
+            0.0844467712903919,
+            0.1992353229547522
+          ],
+          "edge_pct": [
+            [
+              10,
+              60
+            ],
+            [
+              20,
+              60
+            ]
+          ],
+          "exact_score": "5777317039127423/40000000000000000",
+          "score": 0.14443292597818558
+        },
+        {
+          "by_history": [
+            0.3167316030882609,
+            0.225371168035874,
+            0.15591352793284624,
+            0.13206783591088914,
+            0.12882573494925964,
+            0.07335401144713374,
+            0.0895364367207056,
+            0.18409718074030704
+          ],
+          "edge_pct": [
+            [
+              30,
+              90
+            ],
+            [
+              40,
+              90
+            ]
+          ],
+          "exact_score": "1439906819218677/10000000000000000",
+          "score": 0.1439906819218677
+        },
+        {
+          "by_history": [
+            0.1259994867267786,
+            0.1427860526615785,
+            0.1436020473818831,
+            0.2675536919289035,
+            0.2800655190977769,
+            0.083039314766194,
+            0.1388992249138882,
+            0.2971196502663997
+          ],
+          "edge_pct": [
+            [
+              10,
+              80
+            ],
+            [
+              20,
+              80
+            ]
+          ],
+          "exact_score": "357985125054327/2500000000000000",
+          "score": 0.1431940500217308
+        },
+        {
+          "by_history": [
+            0.22455327837765296,
+            0.1173055115654341,
+            0.1241631196185133,
+            0.115135221942846,
+            0.16510346002709225,
+            0.02563944025380605,
+            0.1520537116638209,
+            0.1901921624154997
+          ],
+          "edge_pct": [
+            [
+              20,
+              50
+            ],
+            [
+              30,
+              50
+            ]
+          ],
+          "exact_score": "1381084156411671/10000000000000000",
+          "score": 0.1381084156411671
+        },
+        {
+          "by_history": [
+            0.2259477459637685,
+            0.11707887699060805,
+            0.08080277122335976,
+            0.15204137734065426,
+            0.12313372043538455,
+            0.037615103352532,
+            0.3374933008776635,
+            0.214639893440267
+          ],
+          "edge_pct": [
+            [
+              50,
+              80
+            ],
+            [
+              50,
+              90
+            ]
+          ],
+          "exact_score": "687937744440097/5000000000000000",
+          "score": 0.1375875488880194
+        },
+        {
+          "by_history": [
+            0.16522421925250325,
+            0.08681802769238955,
+            0.1372533507463665,
+            0.08336107522443215,
+            0.15765442462352974,
+            0.14871879319769366,
+            0.10440608345907425,
+            0.13162572966823835
+          ],
+          "edge_pct": [
+            [
+              70,
+              80
+            ],
+            [
+              70,
+              90
+            ]
+          ],
+          "exact_score": "5377581608292097/40000000000000000",
+          "score": 0.13443954020730242
+        },
+        {
+          "by_history": [
+            0.16173977295804814,
+            0.0868697767242203,
+            0.10962956595971515,
+            0.14954946507349615,
+            0.20273144895745526,
+            0.11855131265863875,
+            0.1132338756907495,
+            0.46426020300724874
+          ],
+          "edge_pct": [
+            [
+              50,
+              70
+            ],
+            [
+              50,
+              80
+            ]
+          ],
+          "exact_score": "2681007777321349/20000000000000000",
+          "score": 0.13405038886606746
+        },
+        {
+          "by_history": [
+            0.1389001207027213,
+            0.0605745501376054,
+            0.14865140231469756,
+            0.4151367282462225,
+            0.088825869455398,
+            0.0718139781756071,
+            0.1268838714791645,
+            0.1367836128635498
+          ],
+          "edge_pct": [
+            [
+              20,
+              40
+            ],
+            [
+              30,
+              40
+            ]
+          ],
+          "exact_score": "2636674843427143/20000000000000000",
+          "score": 0.13183374217135715
+        },
+        {
+          "by_history": [
+            0.12831747814661126,
+            0.09786920226173075,
+            0.2517329586234862,
+            0.1155227884269146,
+            0.16573089119798326,
+            0.07705162103049765,
+            0.13429294091939165,
+            0.25922264905871173
+          ],
+          "edge_pct": [
+            [
+              10,
+              70
+            ],
+            [
+              20,
+              70
+            ]
+          ],
+          "exact_score": "2626104190660029/20000000000000000",
+          "score": 0.13130520953300145
+        },
+        {
+          "by_history": [
+            0.00688544641374655,
+            0.3045654125953746,
+            0.0806149656491177,
+            0.1930201677622285,
+            0.1479948924601365,
+            0.19092870755697305,
+            0.06490138246952876,
+            0.11460019483544975
+          ],
+          "edge_pct": [
+            [
+              10,
+              50
+            ],
+            [
+              20,
+              50
+            ]
+          ],
+          "exact_score": "210076069836469/1600000000000000",
+          "score": 0.1312975436477931
+        },
+        {
+          "by_history": [
+            0.0856660777061814,
+            0.132830531195612,
+            0.23932945299660824,
+            0.0635366137285785,
+            0.0306764608634545,
+            0.1719337465207565,
+            0.1281162357398685,
+            0.24111221058854346
+          ],
+          "edge_pct": [
+            [
+              0,
+              80
+            ],
+            [
+              10,
+              80
+            ]
+          ],
+          "exact_score": "521893533870961/4000000000000000",
+          "score": 0.13047338346774026
+        },
+        {
+          "by_history": [
+            0.02767553381848175,
+            0.1105136406313505,
+            0.15417159763965915,
+            0.177374698987389,
+            0.11729193691926534,
+            0.1404819459686634,
+            0.07113107700388226,
+            0.2614047562032135
+          ],
+          "edge_pct": [
+            [
+              10,
+              40
+            ],
+            [
+              20,
+              40
+            ]
+          ],
+          "exact_score": "206219106310343/1600000000000000",
+          "score": 0.12888694144396437
+        },
+        {
+          "by_history": [
+            0.04520998006883615,
+            0.09678340283552175,
+            0.28424616558278926,
+            0.15691650134539276,
+            0.13770786021901624,
+            0.1100315684253665,
+            0.1157246165417415,
+            0.1486543308551135
+          ],
+          "edge_pct": [
+            [
+              10,
+              70
+            ],
+            [
+              10,
+              80
+            ]
+          ],
+          "exact_score": "1013729907043031/8000000000000000",
+          "score": 0.12671623838037888
+        },
+        {
+          "by_history": [
+            0.22577217135244124,
+            0.09364983013638775,
+            0.1136089355845685,
+            0.11313916324833526,
+            0.19782752189638605,
+            0.11569812186432415,
+            0.1307556775371884,
+            0.1787238947840066
+          ],
+          "edge_pct": [
+            [
+              10,
+              60
+            ],
+            [
+              10,
+              70
+            ]
+          ],
+          "exact_score": "4929075988030251/40000000000000000",
+          "score": 0.12322689970075627
+        },
+        {
+          "by_history": [
+            0.04892112984494945,
+            0.3446092061954851,
+            0.051452766901523,
+            0.44710074774388,
+            0.05230993345474048,
+            0.6830442223108645,
+            0.10562583776927985,
+            0.13252344789287387
+          ],
+          "edge_pct": [
+            [
+              80,
+              70
+            ],
+            [
+              80,
+              80
+            ]
+          ],
+          "exact_score": "9525971426486149/80000000000000000",
+          "score": 0.11907464283107687
+        },
+        {
+          "by_history": [
+            0.158123955785848,
+            0.1097501184646276,
+            0.07419880922376974,
+            0.08655049691198065,
+            0.1194905817037685,
+            0.1185914164356356,
+            0.1836961085169069,
+            0.1656524407682359
+          ],
+          "edge_pct": [
+            [
+              0,
+              100
+            ],
+            [
+              10,
+              100
+            ]
+          ],
+          "exact_score": "2380819981394041/20000000000000000",
+          "score": 0.11904099906970204
+        },
+        {
+          "by_history": [
+            0.17380873590910456,
+            0.10286415524963224,
+            0.12180674709251675,
+            0.208531785013328,
+            0.1051829735514623,
+            0.10866497365333395,
+            0.07713144959691215,
+            0.210286084083095
+          ],
+          "edge_pct": [
+            [
+              30,
+              60
+            ],
+            [
+              30,
+              70
+            ]
+          ],
+          "exact_score": "2304717207458507/20000000000000000",
+          "score": 0.11523586037292535
+        },
+        {
+          "by_history": [
+            0.2915057761015222,
+            0.0613118532542445,
+            0.07556399140571865,
+            0.15331343193736,
+            0.1295487054445665,
+            0.10017286106023145,
+            0.10716645674888925,
+            0.10692493829806525
+          ],
+          "edge_pct": [
+            [
+              0,
+              50
+            ],
+            [
+              10,
+              50
+            ]
+          ],
+          "exact_score": "428182790093909/4000000000000000",
+          "score": 0.10704569752347726
+        },
+        {
+          "by_history": [
+            0.14093549074564726,
+            0.16744756713675485,
+            0.119571237152184,
+            0.06610849237581776,
+            0.17902212355866126,
+            0.08948461878204075,
+            0.0392224586002236,
+            0.07040727962657585
+          ],
+          "edge_pct": [
+            [
+              10,
+              90
+            ],
+            [
+              10,
+              100
+            ]
+          ],
+          "exact_score": "836223423736899/8000000000000000",
+          "score": 0.10452792796711237
+        },
+        {
+          "by_history": [
+            0.034667889184142,
+            0.100306195782726,
+            0.08845046502741155,
+            0.23851042637563866,
+            0.1412573201107194,
+            0.10404387468967015,
+            0.04938993748551595,
+            0.30494457244577894
+          ],
+          "edge_pct": [
+            [
+              20,
+              70
+            ],
+            [
+              20,
+              80
+            ]
+          ],
+          "exact_score": "4087001409447923/40000000000000000",
+          "score": 0.10217503523619807
+        },
+        {
+          "by_history": [
+            0.08419164373998575,
+            0.10080373757279056,
+            0.2803888299597648,
+            0.1442723730565255,
+            0.0768252276295903,
+            0.0661872184328976,
+            0.20064140134228375,
+            0.10230225447723625
+          ],
+          "edge_pct": [
+            [
+              20,
+              90
+            ],
+            [
+              20,
+              100
+            ]
+          ],
+          "exact_score": "507764980125067/5000000000000000",
+          "score": 0.1015529960250134
+        },
+        {
+          "by_history": [
+            0.040053096022609,
+            0.14321158681081275,
+            0.08127119987634265,
+            0.0480501130182308,
+            0.119315386080026,
+            0.1246867426449945,
+            0.1507540254269525,
+            0.06020100619411825
+          ],
+          "edge_pct": [
+            [
+              0,
+              70
+            ],
+            [
+              10,
+              70
+            ]
+          ],
+          "exact_score": "4011731719127373/40000000000000000",
+          "score": 0.10029329297818433
+        },
+        {
+          "by_history": [
+            0.07348824195846215,
+            0.1573060316742111,
+            0.04412535205879335,
+            0.0613124045089101,
+            0.152578299385969,
+            0.0705953608281519,
+            0.15607445984209126,
+            0.1242461523526767
+          ],
+          "edge_pct": [
+            [
+              0,
+              90
+            ],
+            [
+              0,
+              100
+            ]
+          ],
+          "exact_score": "3954687886222777/40000000000000000",
+          "score": 0.09886719715556942
+        },
+        {
+          "by_history": [
+            0.11102289658308125,
+            0.0694701466932768,
+            0.05959738233413905,
+            0.079810512823396,
+            0.4411518141019316,
+            0.11738713170951436,
+            0.04073627282166765,
+            0.21035567998475976
+          ],
+          "edge_pct": [
+            [
+              10,
+              100
+            ],
+            [
+              20,
+              100
+            ]
+          ],
+          "exact_score": "763333637625909/8000000000000000",
+          "score": 0.09541670470323863
+        },
+        {
+          "by_history": [
+            0.10425841611524715,
+            0.05752139171296675,
+            0.08005371949163935,
+            0.12948289941873456,
+            0.05559182811262,
+            0.17911528559732476,
+            0.08630890955432476,
+            0.22996508325378576
+          ],
+          "edge_pct": [
+            [
+              0,
+              80
+            ],
+            [
+              0,
+              90
+            ]
+          ],
+          "exact_score": "1905673256695719/20000000000000000",
+          "score": 0.09528366283478595
+        },
+        {
+          "by_history": [
+            0.07796287944788174,
+            0.058538835560512,
+            0.13837780690607565,
+            0.07619397212944605,
+            0.10993999124387176,
+            0.1572785723011285,
+            0.1676753042209125,
+            0.0436430386788927
+          ],
+          "edge_pct": [
+            [
+              0,
+              70
+            ],
+            [
+              0,
+              80
+            ]
+          ],
+          "exact_score": "375805741383507/4000000000000000",
+          "score": 0.09395143534587674
+        },
+        {
+          "by_history": [
+            0.1286919178789311,
+            0.11989165392717135,
+            0.1132077944543356,
+            0.0296181897171617,
+            0.07563262261171674,
+            0.06546421348417425,
+            0.06684410727503926,
+            0.11181356804213505
+          ],
+          "edge_pct": [
+            [
+              0,
+              90
+            ],
+            [
+              10,
+              90
+            ]
+          ],
+          "exact_score": "937230953269259/10000000000000000",
+          "score": 0.0937230953269259
+        },
+        {
+          "by_history": [
+            0.03208305605223585,
+            0.1429053992969076,
+            0.206175378033912,
+            0.08391040049974575,
+            0.06679135909412574,
+            0.149267946205923,
+            0.075135907703652,
+            0.06476784102653416
+          ],
+          "edge_pct": [
+            [
+              10,
+              80
+            ],
+            [
+              10,
+              90
+            ]
+          ],
+          "exact_score": "636185232813591/8000000000000000",
+          "score": 0.07952315410169887
+        },
+        {
+          "by_history": [
+            0.05299362705505095,
+            0.05170799781218,
+            0.09926229171118135,
+            0.05819006362360775,
+            0.23823190495531654,
+            0.06415126268188925,
+            0.0895095286022896,
+            0.2829595716442527
+          ],
+          "edge_pct": [
+            [
+              30,
+              80
+            ],
+            [
+              30,
+              90
+            ]
+          ],
+          "exact_score": "3073215825683577/40000000000000000",
+          "score": 0.07683039564208942
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              0,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              10,
+              0
+            ],
+            [
+              20,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              20,
+              0
+            ],
+            [
+              30,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              30,
+              0
+            ],
+            [
+              40,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              40,
+              0
+            ],
+            [
+              50,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              50,
+              0
+            ],
+            [
+              60,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              60,
+              0
+            ],
+            [
+              70,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              70,
+              0
+            ],
+            [
+              80,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              80,
+              0
+            ],
+            [
+              90,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              90,
+              0
+            ],
+            [
+              100,
+              0
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              0
+            ],
+            [
+              100,
+              10
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              10
+            ],
+            [
+              100,
+              20
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              20
+            ],
+            [
+              100,
+              30
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              30
+            ],
+            [
+              100,
+              40
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              40
+            ],
+            [
+              100,
+              50
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              50
+            ],
+            [
+              100,
+              60
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              60
+            ],
+            [
+              100,
+              70
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              70
+            ],
+            [
+              100,
+              80
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              80
+            ],
+            [
+              100,
+              90
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        },
+        {
+          "by_history": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "edge_pct": [
+            [
+              100,
+              90
+            ],
+            [
+              100,
+              100
+            ]
+          ],
+          "exact_score": "0",
+          "score": 0.0
+        }
+      ],
+      "histories": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208
+      ],
+      "selected": [
+        {
+          "by_history": [
+            10.000846796074802,
+            13.302528361225717,
+            10.934851496954098,
+            11.368545076590221,
+            9.183859059396367,
+            12.074294996272416,
+            9.413277229114009,
+            11.198631643969307
+          ],
+          "edge_pct": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "exact_score": "4426696628184681/400000000000000",
+          "score": 11.066741570461703
+        },
+        {
+          "by_history": [
+            8.480252590125176,
+            13.751064989562543,
+            11.00899800589137,
+            12.064611105543438,
+            8.408839236278554,
+            12.309969665282576,
+            9.502158568570236,
+            9.767022413353239
+          ],
+          "edge_pct": [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "exact_score": "831040816769784297/80000000000000000",
+          "score": 10.388010209622303
+        }
+      ],
+      "status": "PROPOSAL_ONLY"
+    },
+    "status": "DESIGN_ONLY"
+  },
+  "tasks": 8000
+}
