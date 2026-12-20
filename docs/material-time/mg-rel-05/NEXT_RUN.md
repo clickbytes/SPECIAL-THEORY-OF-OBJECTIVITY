@@ -135,3 +135,7 @@ For the published 1,201 historical tasks the remainder was 783.
 Supervisors continue independently. Reproduce the separate exploratory
 trials with [the replay script](replay_recovery.sh) on a disposable copy.
 The [next test](RECOVERY-REPORT.md) separates local rewiring from shortcuts.
+
+## 20 December 2026 · Audited snapshot at 4,513 pilot tasks
+
+[Shortcut report and replay](SHORTCUTS-REPORT.md) covers REC04–05 and the Engine 09 sandbox. MG4 has 603 outstanding and MG5 has 13,167 outstanding at this cutoff. Check `systemctl --user status mgrel839-{history,pilot}.service --no-pager` before using the [drained restart commands](WINDOWS-839.md). Both supervisors were active at capture. Avoid duplicate writers. Finish E1 and evaluate power before confirmation. Next check common-slot feasibility across 2–4, 5–9 and ≥10 hops without reading gaps. Reserve new histories for a preregistered g6 challenge.

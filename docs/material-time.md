@@ -339,3 +339,31 @@ explanation for the gap shift. The latest published historical count is
 [Engine 08 large-graph cross-check](material-time/mg-rel-05/engine08/g7/REVIEW.md)
 matched four g7 gaps by generalized block iteration. The production worker
 and its interpretation restrictions remain unchanged.
+
+[MG5-WINDOW-pilot-1797780772673064518](material-time/mg-rel-05/window-evidence/pilot-1797780772673064518.json) pilot drained audit at 2026-12-20T15:34:21Z, 14,871 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797781513079387829](material-time/mg-rel-05/window-evidence/history-1797781513079387829.json) history drained audit at 2026-12-20T15:45:41Z, 753 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797781866280833303](material-time/mg-rel-05/window-evidence/pilot-1797781866280833303.json) pilot drained audit at 2026-12-20T15:52:42Z, 14,534 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797782635771417729](material-time/mg-rel-05/window-evidence/history-1797782635771417729.json) history drained audit at 2026-12-20T16:04:22Z, 723 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797783137414031288](material-time/mg-rel-05/window-evidence/pilot-1797783137414031288.json) pilot drained audit at 2026-12-20T16:14:08Z, 14,191 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797783625969492254](material-time/mg-rel-05/window-evidence/history-1797783625969492254.json) history drained audit at 2026-12-20T16:20:56Z, 693 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797784197649417116](material-time/mg-rel-05/window-evidence/pilot-1797784197649417116.json) pilot drained audit at 2026-12-20T16:31:55Z, 13,849 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797784636175104837](material-time/mg-rel-05/window-evidence/history-1797784636175104837.json) history drained audit at 2026-12-20T16:37:46Z, 663 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797785276849847040](material-time/mg-rel-05/window-evidence/pilot-1797785276849847040.json) pilot drained audit at 2026-12-20T16:50:01Z, 13,506 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797785677982522565](material-time/mg-rel-05/window-evidence/history-1797785677982522565.json) history drained audit at 2026-12-20T16:55:08Z, 633 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797786383510126315](material-time/mg-rel-05/window-evidence/pilot-1797786383510126315.json) pilot drained audit at 2026-12-20T17:08:32Z, 13,167 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797786698920148965](material-time/mg-rel-05/window-evidence/history-1797786698920148965.json) history drained audit at 2026-12-20T17:12:11Z, 603 pending. Next stage history.
+
+### 2026-12-20 · Matched shortcut challenge
+
+[REC04 and REC05](material-time/mg-rel-05/SHORTCUTS-REPORT.md) found larger g5 normalized gaps with long links even when both branches replaced the same original edges. Passive growth replay preserved the contrast. The role of intermediate distances, cycles and bottlenecks remains open. The checkpoint covers 4,513 MG5 pilot tasks and 1,381 MG4 depth tasks. Universal geometry and physical calibration remain unresolved.
