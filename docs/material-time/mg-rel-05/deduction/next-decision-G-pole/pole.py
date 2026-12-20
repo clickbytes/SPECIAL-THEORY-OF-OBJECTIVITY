@@ -173,18 +173,42 @@ def summary(rows):
                          harmonic_beyond_estimate=sum(r["harmonic"]>=r["pole_estimate"] for r in sample),
                          median_pole_bound_ratio=float(np.median([r["pole_bound"]/r["pole_estimate"] for r in sample])),
                          width_min=float(widths.min()),width_median=float(np.median(widths)),width_max=float(widths.max()),
-                         widths_below_01=sum(widths<.01),widths_below_05=sum(widths<.05),widths_below_10=sum(widths<.10),
+                         widths_below_01=int(np.sum(widths<.01)),widths_below_05=int(np.sum(widths<.05)),widths_below_10=int(np.sum(widths<.10)),
                          archive_bracket_misses=sum(not(r["lower"]<=r["gap5"]<=r["upper"]) for r in sample),
                          maximum_pole_residual=max(r["pole_residual"] for r in sample))
     return dict(cohorts=out,worst_quadratic=sorted(rows,key=lambda r:r["quadratic"]/r["gap5"],reverse=True)[:10],
                 withheld=[r for r in rows if not r["admitted"]])
 
 
+def read_csv():
+    integer={"history","root","pole_p","pole_q","lower_count","upper_count"}
+    text={"cohort","arm","upper_method","torsion_sha256"}
+    rows=[]
+    with (HERE/"brackets.csv").open() as f:
+        for record in csv.DictReader(f):
+            row={}
+            for key,value in record.items():
+                if key in text:
+                    row[key]=value
+                elif key in integer:
+                    row[key]=int(value) if value else None
+                elif key=="admitted":
+                    row[key]=value=="True"
+                else:
+                    row[key]=float(value)
+            rows.append(row)
+    assert len(rows)==832
+    return rows
+
+
 def main():
-    rows=run_cases()
-    with (HERE/"brackets.csv").open("w") as f:
-        writer=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n")
-        writer.writeheader();writer.writerows(rows)
+    if len(sys.argv)>1 and sys.argv[1]=="--summary-only":
+        rows=read_csv()
+    else:
+        rows=run_cases()
+        with (HERE/"brackets.csv").open("w") as f:
+            writer=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n")
+            writer.writeheader();writer.writerows(rows)
     (HERE/"summary.json").write_text(json.dumps(summary(rows),indent=2,sort_keys=True,allow_nan=False)+"\n")
 
 
