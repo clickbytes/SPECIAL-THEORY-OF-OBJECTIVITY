@@ -378,3 +378,11 @@ cmp null-counts.csv "$scratch/null-counts.csv"
 cmp moments8.csv "$scratch/moments8.csv"
 cmp null-test.json "$scratch/null-test.json"
 ```
+
+The independent reviewer also identified a generic gamma-product helper
+edge case at early nonpositive integer shifted arguments, outside the
+frozen 52-point curve set. The implementation now evaluates the short
+exact rational product before its first zero and returns zero after
+that event, avoiding undefined gamma ratios. Six additional analytic
+boundary tests check this extension. All recorded finite tables retain
+their original bytes.
