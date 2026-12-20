@@ -29,3 +29,5 @@ Relevant earlier counterevidence: MG4 stronger memory q=.75 retains root depende
 Archive scope clarification: low normalized interface mass and increasingly balanced opposing contributions coexist in the archived graphs; the data do not identify their separate causal effects. [Review](E1-READOUT-ARCHIVE-SELF-REVIEW.md). H3 remains INCONCLUSIVE. E1 author self-check reproduced all exploratory estimates; independent review and complete full G1 remain pending.
 
 Independent E1 growth/cheap reproduction (separate reviewer): all 83 contrasts and bootstrap intervals exact, source evidence verified. [Review](E1-GROWTH-READOUT-INDEPENDENT-VERIFY.md). Current H1/H2 confirmation and U1 remain NOT_RUN pending complete G1, power and independent samples.
+
+H3 further archive evidence: candidate has lower gross interface mass than matched shuffle in all 40 explored strata; it has higher imbalance ratio (weaker relative compensation) in 39/40. Six historical paired blocks and marginal uncertainty support descriptive contrast only. [Independent archive contrast](ARCHIVE-COMPENSATION-EXPLORATORY.md). H3 remains INCONCLUSIVE pending independent prospective frozen interventions.
