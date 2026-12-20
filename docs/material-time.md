@@ -459,3 +459,19 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [G-prefix — passive inherited cut invariant and later untouched volume](material-time/mg-rel-05/deduction/next-decision-G-prefix/README.md). Later untouched degree masses partly improve the competing-cut forecasts, but do not recover the observed reversals.
 - [D01-R1 — corrected propagation and matched timing prototype](material-time/mg-rel-05/deduction/next-decision-N-correction/README.md). Exact controls, legacy parity, measured subroutine acceleration and a versioned E7 supplement design.
 - [Coordinated NEXT-96 decision readout](material-time/mg-rel-05/deduction/next-decision-Q/READOUT.md). Summary of completed branches, native verification and independent next decisions.
+
+[MG5-WINDOW-history-1797799473824219115](material-time/mg-rel-05/window-evidence/history-1797799473824219115.json) history drained audit at 2026-12-20T20:45:13Z, 251 pending. Next stage history.
+
+[MG5-WINDOW-history-1797800498520460167](material-time/mg-rel-05/window-evidence/history-1797800498520460167.json) history drained audit at 2026-12-20T21:02:13Z, 223 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797800387504463003](material-time/mg-rel-05/window-evidence/pilot-1797800387504463003.json) pilot drained audit at 2026-12-20T21:03:13Z, 9,889 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797801666319111061](material-time/mg-rel-05/window-evidence/history-1797801666319111061.json) history drained audit at 2026-12-20T21:21:40Z, 193 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797801687347921628](material-time/mg-rel-05/window-evidence/pilot-1797801687347921628.json) pilot drained audit at 2026-12-20T21:25:09Z, 9,581 pending. Next stage mixed.
+
+### NEXT-96 second coordinated hour (20 December 2026)
+
+- [Full E1 gate power feasibility](material-time/mg-rel-05/deduction/next-decision-Q-power/README.md). Result-blind synthetic margins expose the missing H2 sample-mean condition and namespace-sensitive power requirements.
+- [Exact-path verified archival staging](material-time/mg-rel-05/deduction/next-decision-Q-archive/README.md). Native drained windows, checked indexed blobs and staging recovery.
+- [Active-source pilot](material-time/mg-rel-05/deduction/next-decision-M-active-pilot/README.md). Explicit fresh g4/g5 trajectories, martingale residuals, source decomposition and unresolved precision.

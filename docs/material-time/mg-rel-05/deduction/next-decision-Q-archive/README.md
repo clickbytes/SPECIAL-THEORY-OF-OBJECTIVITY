@@ -1,0 +1,62 @@
+# Verified exact-path archival staging on a large index
+
+**20 December 2026 · operational improvement.** The active history and pilot
+supervisors write append-only compact summaries after a drained audit.
+Publication must capture the exact evidence recorded by those windows.
+In this checkpoint the previous pathspec-based staging operation for 25,416
+paths consumed multiple CPU cores for more than 180 seconds without
+finishing. It was terminated by the coordinator. The real index stayed
+unstaged and Git released its lock. An isolated 23-path comparison of the
+same source worktree produced identical staged entries using direct exact
+path updates with times .565 s and .295 s, respectively.
+
+The [replacement helper](stage_window.py) captures the exact audited path
+set and expected bytes, stages it first in a disposable copy of the index,
+streams the unique staged blobs through SHA256 verification and only then
+transfers the verified mode/object/path entries into the real index.
+It rejects an already staged index, mismatched source report or artifact
+hash, inconsistent task counts or compact summaries, missing or unmerged
+selected entries and unexpected staged paths. No frozen worker or
+supervisor is changed. Coordinate exclusive Git-index access; the
+existing evidence index lock protects the archive metadata.
+This helper stages only the supervisor-owned appended indexes and verified
+new task artifacts. Before committing, inspect the staged diff and
+retain any unrelated user changes. It does not publish by itself.
+
+The [actual receipt](receipt.json) covers the 22:21 and 22:25 CET closed
+windows, 1,791/1,984 historical and 8,099/17,680 MG5 pilot tasks.
+It selected 25,416 paths (25,415 changed), 726,522,429 source bytes and
+verified 21,683 distinct indexed blobs. The disposable direct-update
+step took 21.782 seconds. That is a measurement of one phase, not a
+full wall-clock speed ratio relative to the unsuccessful old attempt.
+The actual native evidence is preserved at commit
+a7bb447248d007daaecf45b04d805084fae9e571 and integrated at
+3e1553c0d8336eee79cbdd48745584fdc5e95349.
+[History receipt](../../window-evidence/history-1797801666319111061.json)
+and [pilot receipt](../../window-evidence/pilot-1797801687347921628.json)
+are the authoritative compact summaries.
+
+The [tests](test_stage_window.py) independently compare staged objects
+against ordinary Git add, check mutated source bytes leave the real
+index unchanged and protect pre-existing staged changes. Three tests
+passed. Unchanged tracked task states retain the previous audited
+evidence. The source selection assumes supervisor output immutability
+after recording; it reconciles the complete checked-state counts and
+verified compact summary hashes. This is a publication operation,
+not an independent numerical re-simulation of the tasks.
+
+Reproduce the isolated controls from this directory:
+
+```bash
+python -m pytest -q test_stage_window.py
+sha256sum -c SHA256SUMS
+```
+
+Coordinator-only operational command from the physics workspace (requires
+the existing production worktree and a new receipt path; stages changes):
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+nice -n 10 python STO-NEXT96-analysis/docs/material-time/mg-rel-05/deduction/next-decision-Q-archive/stage_window.py --repo STO-MGREL05-worktree --receipt /tmp/mg-window-new-receipt.json
+```
