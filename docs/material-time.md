@@ -479,3 +479,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-WINDOW-history-1797807493741654744](material-time/mg-rel-05/window-evidence/history-1797807493741654744.json) history drained audit at 2026-12-20T22:58:51Z, 0 pending. Next stage done.
 
 [MG5-WINDOW-pilot-1797808039884267402](material-time/mg-rel-05/window-evidence/pilot-1797808039884267402.json) pilot drained audit at 2026-12-20T23:11:00Z, 8,348 pending. Next stage growth.
+
+[MG5-WINDOW-pilot-1797808529513432316](material-time/mg-rel-05/window-evidence/pilot-1797808529513432316.json) pilot drained audit at 2026-12-20T23:17:30Z, 8,348 pending. Next stage growth.
