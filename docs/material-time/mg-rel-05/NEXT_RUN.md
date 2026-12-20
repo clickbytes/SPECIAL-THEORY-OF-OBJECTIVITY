@@ -32,3 +32,7 @@ Required before running: finish probe implementation and scheduler/recovery veri
 The [staged execution plan](EXECUTION-PLAN.md) defines priority order, agent roles, resource reserve, checkpoints and the measured-cost budget. The immediate first wave is historical continuation alongside implementation/recovery and benchmark validation for the new pilot. All later scientific releases remain conditional on the frozen protocol and independent power/holdout requirements.
 
 For Luna High dispatch, use [AGENT-FLOW.md](AGENT-FLOW.md) and [AGENT-BRIEFS.md](AGENT-BRIEFS.md) with the machine-readable [AGENT-FLOW.json](AGENT-FLOW.json). Run `python validate_agent_flow.py` first. The five logical assignments are rotated within three child-agent slots. The coordinator retains one MG5 scheduler and owns release, resource accounting and integration. No agent can independently bypass release gates.
+
+## Latest checkpoint (2026-12-20)
+
+Historical coverage is 562/1,984 with 1,422 pending. Repeat the historical command above. E3 archive queue is complete (204/204); audit using `python replay.py --queue-status`. New pilot remains unopened. Follow the ordered prerelease fixes in [ITERATION-REVIEW.md](ITERATION-REVIEW.md), including real runner/probe integration and independent power/analysis controls before release.

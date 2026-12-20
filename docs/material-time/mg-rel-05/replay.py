@@ -11,6 +11,8 @@ import mechanisms as m
 HERE = m.HERE
 ARCHIVE = HERE.parent / "mg-rel-04"
 OUTPUT = HERE / "historical-replay"
+QUEUE = OUTPUT / "tasks.jsonl"
+STATE = OUTPUT / "state"
 SOURCE_REVISION = "0e597aaafa02b561f5b089a44cd11fc94134200a"
 SOURCE_MANIFEST_HASH = "51779f123f9ffb015e9769ad4f303a6e2d63a99c47dd8b0205a8ed93b799b4b9"
 
@@ -19,6 +21,48 @@ def archive_jobs():
     directories = sorted(path.parent.name for path in (ARCHIVE/"data").glob("*/g7-base.json"))
     assert len(directories) == len(set(directories)) == 204
     return directories
+
+
+def build_queue():
+    """Stable manifest for every archived base-branch history."""
+    jobs = []
+    for name in archive_jobs():
+        jobs.append(dict(id="replay:"+name, name=name, status="PENDING",
+                         source_revision=SOURCE_REVISION,
+                         source_manifest_sha256=SOURCE_MANIFEST_HASH))
+    return jobs
+
+
+def queue_hash():
+    return hashlib.sha256(QUEUE.read_bytes()).hexdigest()
+
+
+def state_path(job):
+    return STATE/(hashlib.sha256(job["id"].encode()).hexdigest()+".json")
+
+
+def atomic_json(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(path.suffix+".tmp")
+    temp.write_text(json.dumps(value, sort_keys=True, indent=2)+"\n")
+    temp.replace(path)
+
+
+def load_queue():
+    jobs = [json.loads(line) for line in QUEUE.read_text().splitlines() if line.strip()]
+    assert len(jobs)==204 and len({j["id"] for j in jobs})==204
+    assert [j["name"] for j in jobs] == archive_jobs()
+    return jobs
+
+
+def task_status(job):
+    path=state_path(job)
+    if not path.exists(): return dict(status="PENDING")
+    try: result=json.loads(path.read_text())
+    except (OSError,ValueError): return dict(status="CORRUPT")
+    if result.get("id") != job["id"] or result.get("queue_sha256") != queue_hash():
+        return dict(status="STALE")
+    return result
 
 
 def verified_manifest():
@@ -42,8 +86,11 @@ def replay_complete(name):
     path = result_path(name)
     if not path.exists():
         return False
-    data = json.loads(path.read_text())
-    return data["status"] == "COMPUTED" and data["source_revision"] == SOURCE_REVISION and len(data["checkpoints"]) == 5
+    try: data = json.loads(path.read_text())
+    except (OSError,ValueError): return False
+    return (data.get("status") == "COMPUTED" and data.get("source_revision") == SOURCE_REVISION
+            and data.get("source_manifest_sha256") == SOURCE_MANIFEST_HASH
+            and data.get("archive") == name and len(data.get("checkpoints",[])) == 5)
 
 
 def replay_archive_task(name):
@@ -117,11 +164,36 @@ def main():
     parser.add_argument("--archive",help="Single immutable MG4 branch folder basename")
     parser.add_argument("--list",action="store_true",help="List archived task names; no replay")
     parser.add_argument("--status",action="store_true",help="Count completed archived replays; no replay")
+    parser.add_argument("--plan",action="store_true",help="Create or validate deterministic 204-task queue")
+    parser.add_argument("--queue-status",action="store_true",help="Summarize queue task states")
+    parser.add_argument("--resume",action="store_true",help="Resume pending/corrupt/failed replay tasks")
     args = parser.parse_args()
     if args.list:
         print(json.dumps(archive_jobs()))
     elif args.status:
         print(json.dumps(dict(expected=204,completed=sum(replay_complete(n) for n in archive_jobs()))))
+    elif args.plan:
+        OUTPUT.mkdir(parents=True,exist_ok=True)
+        content="".join(json.dumps(j,sort_keys=True)+"\n" for j in build_queue())
+        if QUEUE.exists(): assert QUEUE.read_text()==content, "Frozen replay queue differs"
+        else: QUEUE.write_text(content)
+        print(json.dumps(dict(expected=204,plan_sha256=queue_hash())))
+    elif args.queue_status:
+        jobs=load_queue(); counts={}
+        for j in jobs:
+            s=task_status(j)["status"];counts[s]=counts.get(s,0)+1
+        print(json.dumps(dict(expected=204,counts=counts,plan_sha256=queue_hash())))
+    elif args.resume:
+        jobs=load_queue(); qhash=queue_hash()
+        for job in jobs:
+            if task_status(job)["status"] in ("COMPUTED",): continue
+            try:
+                result=replay_archive_task(job["name"])
+                record=dict(id=job["id"],queue_sha256=qhash,**result)
+            except Exception as exc:
+                record=dict(id=job["id"],queue_sha256=qhash,name=job["name"],status="FAILED",error=repr(exc))
+            atomic_json(state_path(job),record)
+            print(json.dumps({k:record.get(k) for k in ("id","status","error")}),flush=True)
     elif args.archive:
         print(json.dumps(replay_archive_task(args.archive)),flush=True)
     else:
