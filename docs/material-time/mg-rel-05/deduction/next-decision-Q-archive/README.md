@@ -74,3 +74,25 @@ checkpoint at 536448c47d5002805d2beae76f130d721e247824.
 and [pilot summary](../../window-evidence/pilot-1797803049290626296.json)
 retain the source hashes. The integration preserved all preceding
 research findings, including the native append-only window entries.
+
+## Third closed-window use
+
+The [third receipt](receipt-8457.json) verifies the 22:58 and 23:11 CET
+closed windows: 1,851/1,984 historical and 8,457/17,680 MG5 checked tasks.
+7,358 selected paths (7,357 changed), 213,033,224 source bytes, 6,565
+verified unique indexed blobs and 5.252 seconds for the disposable
+index update phase. The native source commit
+e8d998d47e5dca4cfc35598301498e87afdd8a5c was integrated at
+50142ca3e9750a1be3d9471ca1e9891436939391.
+[History receipt](../../window-evidence/history-1797803834861109653.json)
+and [pilot receipt](../../window-evidence/pilot-1797804450815119753.json).
+
+## Fourth closed-window use
+
+The [fourth receipt](receipt-1881.json) captures the 23:16 CET native
+historical audit while MG5 remains 8,457/17,680 from the previous
+23:11 window. Historical coverage is 1,881/1,984. This selected 46 paths
+(42 changed), 10,049,850 source bytes and 46 unique staged blobs;
+disposable index update .553 seconds. Native commit
+cef5a2aada00918d70816d839566524202bcf63b, integration 4a0358ad6cf99dbdd67a5a71e03923984bd077ce.
+[History receipt](../../window-evidence/history-1797804940734722300.json).

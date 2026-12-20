@@ -63,8 +63,12 @@ def rational_moments(f,steps):
 def product_gamma(alpha,shift,t):
     """Product (1+shift/(j+alpha)), including exact early zeros and signs."""
     shifted=alpha+shift
-    if shifted.denominator==1 and shifted<=0 and t>int(-shifted):
-        return 0.
+    if shifted.denominator==1 and shifted<=0:
+        if t>int(-shifted):
+            return 0.
+        # Before the first exact zero the finite rational product is well
+        # defined, whereas the separate gamma factors have poles.
+        return float(math.prod((alpha+j+shift)/(alpha+j) for j in range(t)))
     a,s=float(alpha),float(shifted)
     lg=gammaln(t+s)-gammaln(t+a)+gammaln(a)-gammaln(s)
     sign=gammasgn(t+s)*gammasgn(s)
