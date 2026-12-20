@@ -12,7 +12,7 @@ python docs/material-time/mg-rel-05/e2_identity_partial_readout.py \
   drained-e2-e3-readout.json e2-identity-partial-readout.json
 ```
 
-The output contains all fixed E2 identity/uniform-edge cells for eight gate pairs, roots 0/1, generations 3–7, and histories 201–208: 80 condition/root/generation groups with eight history slots each. It emits `NOT_A_CONFIRMATORY_VERDICT` unconditionally.
+The output contains all fixed E2 identity/uniform-edge cells for eight gate pairs, roots 0/1, generations 3–7, and histories 201–208: 80 condition/root/generation groups with eight history slots each. It emits `NOT_A_CONFIRMATORY_VERDICT` unconditionally. Each group with at least two computed histories also gets a 10,000-draw marginal percentile interval from resampling complete history residuals; incomplete groups use available computed histories only and report their exact count. These intervals are descriptive and not familywise-adjusted.
 
 ## Estimand and validation
 
@@ -32,6 +32,10 @@ pytest -q docs/material-time/mg-rel-05/tests/test_e2_identity_partial_readout.py
 
 Result: **5 passed**. Synthetic controls cover all 80 groups, finite event-count predictions across asymmetries and roots, explicit 8-history missing denominators, exclusion of a computed-looking row whose task state is pending, exact generation-size checks, release-hash mismatch rejection, and bundle input hashing.
 
+## Drained checkpoint readout
+
+The supplied frozen bundle [`partial-checkpoint-466.json`](e2-e3-readout/partial-checkpoint-466.json), SHA-256 `c9acd3656d4b2a163bc7ed455c10be4bf8e15c6fd0572e7d32a1267805eb6125`, was analyzed after hash verification. The E2 output is [`e2-identity-partial-checkpoint-466.json`](e2-e3-readout/e2-identity-partial-checkpoint-466.json), SHA-256 `84bf19fbdb1aaa558a9c72fffa5cf366bf33c6d1307990fc4890e84856370972`. It retains 80 groups and 640 history slots: 268 computed, 325 pending and 47 explicitly not planned. All 268 supplied/recomputed expected-share checks match. Sixty-six groups have at least two computed histories and receive the marginal 10,000-draw residual interval; 14 do not. This is partial descriptive coverage and has no confirmatory verdict.
+
 ## Limitations
 
 This readout is intentionally limited to E2 family-50 identity/uniform-edge tasks on the single-edge seed. It does not analyze candidate/balanced/shuffle kernels, topology-dependent drift, E3, other schedules or initial graphs, or missing histories outside the fixed IDs. It does not verify a bundle’s artifacts itself; the incoming `e2_e3_readout.py` bundle is expected to perform state/release/artifact validation and include its checks. The module performs additional task-state and size consistency gates but cannot recover absent source rows.
@@ -44,7 +48,7 @@ SHA-256:
 
 | File | SHA-256 |
 | --- | --- |
-| `e2_identity_partial_readout.py` | `4ba9e98110b81f2efa90d743f2fa0ce21a34d9bd207826fb2244ca3581d3fd3c` |
+| `e2_identity_partial_readout.py` | `afebfa0c03f8c37125044373d3c8557420e09c85f07efecb194c943739000d54` |
 | `tests/test_e2_identity_partial_readout.py` | `547e00b897e29db76142a50d373d459ecc98ac6197dfc61010dcf9c08c76d399` |
 
 **Next step:** analyze only the drained, hash-checked bundle supplied by the coordinator, retain all eight history slots per group, and report pending/blocked/missing states separately from computed residuals.

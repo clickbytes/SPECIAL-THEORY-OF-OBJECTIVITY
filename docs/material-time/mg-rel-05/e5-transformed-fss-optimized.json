@@ -1,0 +1,42 @@
+{
+  "schema": "mgrel05.e5-transformed-fss-optimized",
+  "schema_version": 1,
+  "scope": "synthetic-only, same 200 whole-history refit draws as reference",
+  "reference_sha256": "c0a9ffb36421721e7576070d070f25e6d7724d6e089b0ad0438fb67a46a4ff38",
+  "bootstrap": {
+    "volume": {
+      "valid_replicates": 200,
+      "ci95": [
+        0.01892909766996326,
+        0.041951672919006984
+      ],
+      "mean": 0.029755492947455338
+    },
+    "return": {
+      "valid_replicates": 200,
+      "ci95": [
+        0.010079845051843152,
+        0.026419969902102623
+      ],
+      "mean": 0.018902312801977846
+    },
+    "msd": {
+      "valid_replicates": 200,
+      "ci95": [
+        0.009052877187802422,
+        0.015181538816039364
+      ],
+      "mean": 0.013329347891948822
+    }
+  },
+  "elapsed_seconds": 8.458628348016646,
+  "checks": {
+    "same_200_draw_ci_as_reference": {
+      "volume": true,
+      "return": true,
+      "msd": true
+    },
+    "paired_whole_history_refit_retained": true,
+    "heldout_prefactor_fit_absent": true
+  }
+}
