@@ -160,3 +160,5 @@ Partial E2/E3 checkpoint 585 readout now recorded: E2 340/640 history slots comp
 Second four-worker mixed checkpoint: 706/17,680 pilot (521 growth, 185/752 E1 depth), 16,974 pending, all audited, 148 verified ranks. Historical 994/1,984, 990 pending, 536 verified ranks. [g7 scratch benchmark](scratch-probe-benchmark/manifest.json) measured 717.438 s and 663,024 KiB peak, event-level E7 blocked. [Resource envelope](E4-E7-RESOURCE-ENVELOPE.md) estimates linear-size scenario only. [E5 metadata projection](E5-TRACE-FAMILY50-METADATA-PROJECTION.md) verifies 160 exact narrow released rows, no g8/g9.
 
 Partial E2/E3 checkpoint 706 readout now recorded: E2 416/640 history slots computed; H3 6/8 complete primary history blocks, small descriptive active-share differences and 175/175 available frozen intervention checks passing. [Full partial review](e2-e3-readout/PARTIAL-CHECKPOINT-706-REVIEW.md). No confirmation or power decision.
+
+[Analytical iteration summary](ITERATION-ANALYSIS-20261220.md) consolidates the current evidence and scientific decisions, including the exact g7-size synthetic BFS cache benchmark and trace worker validation gaps.
