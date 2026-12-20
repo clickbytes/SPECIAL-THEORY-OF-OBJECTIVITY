@@ -23,3 +23,5 @@ Second three-agent window: 634/1,984 computed (+33, 1,350 pending). The independ
 Third three-agent window: 672/1,984 computed (+38, 1,312 pending). Independent stored audit passed all 348 historical-extension cells: 210 spectra, 209 exact-prefix, 350 nested stages, 138 projector records, 276 verified ranks. No blocked/unverified records; retain complete denominator and resume.
 
 Fourth three-agent window: 702/1,984 computed (+30, 1,282 pending). Independent stored audit passed all 378 historical-extension cells: 228 spectra, 227 exact-prefix, 380 nested stages, 150 mode records and 300 projector ranks. No blocked/unverified records; retain denominator. Identity q=.75 ε=.10 complete in both roots. Continue shuffle and other eligible historical cells.
+
+At q=.75 ε=.10 identity, candidate and balanced each pass native G1 6/6 in both roots. Identity has no neighbor copying, so this finite-window control demonstrates that G1 does not require that mechanism at this historical parameter pair. The shuffle comparison is incomplete (T-root 1 PASS, 1 FAIL, 4 unavailable; D-root unavailable). Composition and matched-ordering criteria remain separate.
