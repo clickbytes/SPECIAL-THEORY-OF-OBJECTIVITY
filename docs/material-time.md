@@ -262,3 +262,5 @@ First partial E1 full G1 readout records candidate PASS in both roots for histor
 [Exact identity root-memory prediction](material-time/mg-rel-05/E2-IDENTITY-ROOT-MEMORY.md) derives the root-gap decay exponent `(6/5)(1−q)(a+b)`. The g7 expected gap is .03233 at q=.50 symmetric ε=.25 and .50882 at q=.75 symmetric ε=.10, providing a simple analytic explanation to test against local-copy effects. The first is descriptively close to the published fresh candidate pilot gap .03244. Asymmetry changes the expectation's fixed point without changing the gap factor at fixed a+b. No equivalence or causal geometry conclusion follows.
 
 First mixed pilot admission added 20 E1 depth and 68 independent E2/E3 growth cells. Total 229/17,680, native depth 81/752, all computed state and depth checks pass. The primary confirmation power-family definition and E2/E3 readout were refined in analysis-only code; no scientific runtime or tolerance change.
+
+Tenth historical checkpoint: 851/1,984 completed, 1,133 pending; independently verified 527 extension cells and 420 ranks.
