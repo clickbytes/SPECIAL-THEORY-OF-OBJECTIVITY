@@ -1,0 +1,63 @@
+{
+  "targets": {
+    "T_B_over_M": {
+      "expected": -1.1896280869126824e-05,
+      "sd_per_repeat": 6.312039778749389e-07,
+      "basis": "analytic"
+    },
+    "T_U": {
+      "expected": -31.95266013678115,
+      "sd_per_repeat": 1.528892728927356,
+      "basis": "empirical proxy"
+    },
+    "D_B_over_M": {
+      "expected": -5.468021475719728e-06,
+      "sd_per_repeat": 4.272908591298117e-07,
+      "basis": "analytic"
+    },
+    "D_U": {
+      "expected": -12.963114883798811,
+      "sd_per_repeat": 1.2835767322888005,
+      "basis": "empirical proxy"
+    },
+    "pooled_B_over_M": {
+      "expected": -8.682151172423278e-06,
+      "sd_per_repeat": 3.8374089172643814e-07,
+      "basis": "upper bound"
+    },
+    "pooled_U": {
+      "expected": -22.457887510289982,
+      "sd_per_repeat": 0.9310898111877249,
+      "basis": "empirical proxy"
+    }
+  },
+  "plan_grid": [
+    {
+      "K": 64,
+      "approximate_lower_power": 0.21685439328452882
+    },
+    {
+      "K": 80,
+      "approximate_lower_power": 0.5742792143076333
+    },
+    {
+      "K": 96,
+      "approximate_lower_power": 0.7732649731333759
+    },
+    {
+      "K": 112,
+      "approximate_lower_power": 0.881585498541494
+    },
+    {
+      "K": 128,
+      "approximate_lower_power": 0.9394002043095286
+    }
+  ],
+  "underpowered": false,
+  "wall_seconds_per_repeat": 307.96916843857616,
+  "cpu_seconds_per_repeat": 297.16316004000004,
+  "projected_wall_minutes": 657.0008926689625,
+  "projected_cpu_minutes": 633.948074752,
+  "decision": "NOT_RELEASED",
+  "observed_g9_scores": null
+}

@@ -1,0 +1,47 @@
+{
+  "id": "g9-plan",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "prospect.json",
+  "output_sha256": "26be9b69b2997d71b7221893b84d86df5e9f8ced9df73ce6a3743d059b1871a8",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/g9-plan/prospect9.py": "d70b42b16026d343accc32fc300174ffffcd153597493705245c0e1ba12d6d60",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "runs/NEXT-96/hour1/B/g9-plan/resources.json": "67cfcd79a703dbba425eedcdd666b9e82b267e276f2e742ceef5d171f0d9c92a",
+    "runs/NEXT-96/hour1/B/g9-plan/PROTOCOL.md": "4026a204385f17e14edd05846347e187dead6e49890d58087864f8ee33727771",
+    "runs/NEXT-96/hour1/B/B1/law-check.json": "3ba374e99b76d8d2da75a23da2d161327bb52bafde41453a5bfb0868d21e59c2",
+    "runs/NEXT-96/hour1/B/B2/targets.json": "c06115513c070677567df2cf159360fbb160feebd765ea7f1eaaf7bc41a968c2",
+    "runs/NEXT-96/hour1/B/variance/moments.json": "4b7497c0a2fc5f721386f3215cbc9ea3fb112cc7452de240ecca6e113ab4687d",
+    "runs/NEXT-96/hour1/B/variance/moments.py": "c2eee93f1c2b44b6ef3777dec6d132ba6fa63d19f11246274dd270ca0c9d2cf3",
+    "runs/NEXT-96/hour1/B/B3/core.py": "b17fc9d00e067653a5d1fbcdb3d872b1bf584b9cf9cfa2464a4af97dce3d2414",
+    "runs/NEXT-96/hour1/B/B3/tree.cpp": "f529d1aba97d68daf6910ec848b5ae52dd41d2185a22597e20221411bd9a89fd",
+    "runs/NEXT-96/hour1/B/g8/direct.cpp": "3b1116653f37c359577426eff5a968bffdfd79635c7cec8021c9da61d7039267",
+    "runs/NEXT-96/hour1/B/B3/continuations.csv": "ee44713de3deca8d5f88c5798d38a983f1ec1175fde573297f525f1b5198eac1",
+    "runs/NEXT-96/hour1/B/B1/check.py": "39cc9be09634d7a5afbdfa3e2603df7c0b9e157db5e34d1899dc302117c6ebc8",
+    "runs/NEXT-96/hour1/B/g8/statistics.json": "ff3bec9ad3224d4bfc7fe56ebc4a36384ec580aece48b2e4d1eb85b22d1b2dd8",
+    "runs/NEXT-96/hour1/B/g8/receipt.json": "e41a054e3cf4f8a232f0fdc48be4161f0cb9aa6d20fbeb936487df5b8b40962a",
+    "runs/NEXT-96/hour1/B/g8/continuations.csv": "d244a90a390d763346a4d0141c735c49ba3ea2e3711e8530c269dc75273dadaa",
+    "runs/NEXT-96/hour1/B/a3-review/receipt.json": "6dd0617f9d6216cfabbdfe97b1167d5cb3a40832114df37f4f01edae915a8818"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python g9-plan/prospect9.py",
+  "seeds": "0x4e395047",
+  "counts": {
+    "disposable_paired_starts": 2,
+    "independent_prefix_checks": 16,
+    "inference_repeats": 0
+  },
+  "missing_ids": [],
+  "tests": "Independent g7 and g8 absolute cut checks and 128-bit integer bounds.",
+  "uncertainty": "Projected conditional resolution only. U variance proxy from g6 through g8.",
+  "limitations": "Projected timing excludes independent audit and I/O. No g9 inference.",
+  "next_action": "Only proceed under separate Q release and fresh namespace.",
+  "resources": {
+    "seconds": 22.294025351002347,
+    "peak_rss_kib": 935840,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}
