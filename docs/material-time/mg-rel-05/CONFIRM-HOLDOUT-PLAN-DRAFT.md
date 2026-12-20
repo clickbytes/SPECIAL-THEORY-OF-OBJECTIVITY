@@ -37,8 +37,9 @@ the frozen `Task` schema currently accepts only families 50/51/52, an accepted
 addendum returns `BLOCKED_NAMESPACE_SCHEMA_EXTENSION` with no task IDs until a
 separately versioned schema and sealed release implementation are prepared.
 
-For held-out size checks, family 52 includes E1/E4/E5 g8/g9 extension proposal
-rows with `metrics="growth"` and `include_cheap=false`. These rows have a
+For held-out size checks, family 52 includes E1–E5 g8/g9 extension proposal
+rows with `metrics="growth"` and `include_cheap=false`. Family 51 also carries
+the E5 A/B g8/g9 extensions. These rows have a
 distinct `growth_extension` proposal kind and are not directly runnable by
 the frozen campaign schema. They cannot imply cheap metrics, depth results or
 probe outputs exist at g8/g9. A future release must explicitly implement and

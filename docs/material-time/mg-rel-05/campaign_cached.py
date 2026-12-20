@@ -28,6 +28,8 @@ OTHER_WORKER_LIMIT=3
 SYSTEM_MEMORY_RESERVE=5*1024**3
 PER_WORKER_MEMORY_BUDGET=768*1024**2
 SYSTEM_CPU_RESERVE=4
+MIXED_DEPTH_LANES=2
+MIXED_GROWTH_LANES=1
 
 
 def resource_snapshot():
@@ -204,13 +206,101 @@ def schedule(rows,workers,budget,experiment,kind,revision,*,pool_factory=Process
     return cache
 
 
-def run(release_manifest,workers=1,budget=540,experiment='E1',kind='growth'):
+def schedule_mixed(rows,workers,budget,revision,*,pool_factory=ProcessPoolExecutor,emit=print,
+                   resource_provider=resource_snapshot):
+    """Opt-in single-writer mix: two E1 depth lanes plus one E2/E3/E4 growth lane.
+
+    The total worker cap is exactly three. Lower live RAM/CPU headroom reduces
+    the wave size. The growth lane takes ready E2/E3 work first, then E4. E1
+    growth rows are prerequisites only and are never admitted by this mode.
+    """
+    if workers!=3:raise ValueError('mixed mode requires an explicit three-worker total cap')
+    cache=StateCache(rows,revision)
+    deadline=time.monotonic()+budget;attempted=set();active={};lane_by_future={}
+    admitted=Counter();completed=Counter();lane_status={}
+    lane_capacity={'e1_depth':MIXED_DEPTH_LANES,'e23_e4_growth':MIXED_GROWTH_LANES}
+    with pool_factory(max_workers=workers) as pool:
+        while True:
+            cache.persist_dependency_blocks()
+            accepting=time.monotonic()<deadline
+            allowed=resource_worker_limit(workers,'mixed',resource_provider()) if accepting else 0
+            depth_active=sum(lane_by_future[f]=='e1_depth' for f in active)
+            growth_active=sum(lane_by_future[f]=='e23_e4_growth' for f in active)
+            growth_ready=[r for r in cache.eligible(None,'growth')
+                          if r['id'] not in attempted and
+                          (set(r.get('experiments',[])) & {'E2','E3','E4'})]
+            early_growth=[r for r in growth_ready if set(r.get('experiments',[])) & {'E2','E3'}]
+            e4_growth=[r for r in growth_ready if 'E4' in r.get('experiments',[])
+                       and not (set(r.get('experiments',[])) & {'E2','E3'})]
+            growth_pending=early_growth or e4_growth
+            depth_ready=[r for r in cache.eligible('E1','depth') if r['id'] not in attempted]
+            total_slots=max(0,allowed-len(active)) if accepting else 0
+            selected=[]
+            # Depth is filled first under reduced headroom so short growth
+            # jobs cannot starve the reserved E1 lane. Growth uses remaining
+            # total capacity, or runs alone when no E1 depth is eligible.
+            depth_slots=min(total_slots,max(0,lane_capacity['e1_depth']-depth_active))
+            for row in depth_ready[:depth_slots]:selected.append((row,'e1_depth','E1_depth'))
+            total_slots-=min(depth_slots,len(depth_ready))
+            if growth_active<lane_capacity['e23_e4_growth'] and total_slots and growth_pending:
+                row=growth_pending[0]
+                if 'E2' in row.get('experiments',[]) or 'E3' in row.get('experiments',[]):
+                    sublane='E2_E3_growth'
+                else:sublane='E4_growth'
+                selected.append((row,'e23_e4_growth',sublane))
+            deferred=False
+            for row,lane,sublane in selected:
+                if not cache.revalidate_for_dispatch(row):deferred=True;continue
+                attempted.add(row['id'])
+                future=pool.submit(campaign.run_one,row,revision)
+                active[future]=row;lane_by_future[future]=lane
+                admitted[sublane]+=1
+            if not active:
+                if deferred:continue
+                pending=bool(depth_ready or growth_pending)
+                if accepting and pending and allowed==0:
+                    time.sleep(min(5.,max(0.,deadline-time.monotonic())))
+                    continue
+                break
+            future=next(as_completed(active));row=active.pop(future);lane_by_future.pop(future)
+            lane='E1_depth' if row['kind']=='depth' else (
+                'E2_E3_growth' if set(row.get('experiments',[])) & {'E2','E3'} else 'E4_growth')
+            try:
+                result=future.result();state=cache.refresh(row)
+                emit(json.dumps({k:result.get(k) for k in ('id','status','seconds','maxrss_kib','error')},allow_nan=False))
+                if state['status'] not in (result.get('status'),'STALE','CORRUPT'):
+                    raise RuntimeError(f"worker/state status mismatch for {row['id']}: {result.get('status')} vs {state['status']}")
+                completed[lane]+=1
+                lane_status.setdefault(lane,Counter())[state['status']]+=1
+                if state['status']=='COMPUTED':cache.recover_children(row)
+            except Exception as exc:
+                emit(repr(exc));state=cache.refresh(row)
+                lane_status.setdefault(lane,Counter())[state['status']]+=1
+    audit=cache.full_audit('mixed-drained')
+    lane_state_counts={}
+    for row in rows:
+        experiments=set(row.get('experiments',[]))
+        if row.get('kind')=='depth' and 'E1' in experiments:lane='E1_depth'
+        elif row.get('kind')=='growth' and experiments & {'E2','E3'}:lane='E2_E3_growth'
+        elif row.get('kind')=='growth' and 'E4' in experiments and not (experiments & {'E2','E3'}):lane='E4_growth'
+        else:continue
+        lane_state_counts.setdefault(lane,Counter())[cache.state(row)['status']]+=1
+    cache.mixed_summary=dict(total_worker_cap=workers,lane_capacity=lane_capacity,
+        admitted=dict(admitted),completed=dict(completed),lane_status_counts={k:dict(v) for k,v in lane_status.items()},
+        lane_final_state_counts={k:dict(v) for k,v in lane_state_counts.items()},full_audit=audit)
+    emit(json.dumps(dict(event='mixed_drained_full_audit',**cache.mixed_summary),allow_nan=False))
+    return cache
+
+
+def run(release_manifest,workers=1,budget=540,experiment='E1',kind='growth',mode='standard'):
     rows,manifest=load_released_rows(release_manifest)
     revision=manifest['code_sha256']
     lock=campaign.HERE/'campaign.scheduler.lock'
     with lock.open('w') as stream:
         try:fcntl.flock(stream,fcntl.LOCK_EX|fcntl.LOCK_NB)
         except BlockingIOError as exc:raise RuntimeError('another campaign scheduler owns the writer lock') from exc
+        if mode=='mixed':return schedule_mixed(rows,workers,budget,revision)
+        if mode!='standard':raise ValueError(f'unknown scheduler mode {mode}')
         return schedule(rows,workers,budget,experiment,kind,revision)
 
 
@@ -222,13 +312,15 @@ def main():
     parser.add_argument('--budget',type=float,default=540.)
     parser.add_argument('--experiment',default='E1',help='E1–E7, or all')
     parser.add_argument('--kind',choices=('growth','depth','probe','all'),default='growth')
+    parser.add_argument('--mode',choices=('standard','mixed'),default='standard',
+                        help='mixed reserves two E1 depth lanes and one E2/E3/E4 growth lane')
     args=parser.parse_args()
     rows,manifest=load_released_rows(args.release_manifest)
     if args.stage=='validate':
         print(json.dumps(dict(tasks=len(rows),code_sha256=manifest['code_sha256'],release_id=manifest['release_id']),indent=2));return
     experiment=None if args.experiment=='all' else args.experiment
     kind=None if args.kind=='all' else args.kind
-    run(args.release_manifest,args.workers,args.budget,experiment,kind)
+    run(args.release_manifest,args.workers,args.budget,experiment,kind,args.mode)
 
 
 if __name__=='__main__':main()
