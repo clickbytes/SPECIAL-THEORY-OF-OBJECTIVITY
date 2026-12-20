@@ -16,3 +16,18 @@ The result includes h12 D, where the global spectral gap is lower with long link
 The passive two-terminal reduction relies on common births and slot order. Other graph ensembles, source cohorts and active growth require separate analysis. It is an old-cohort transport result. It does not show convergence of local dimension or a common physical clock.
 
 Run `python reduce.py` with single-thread BLAS under the existing 3 GiB VM cap. [Results](summary.json) and [all graph rows](levels.csv).
+
+## Prospective g6 size extension
+
+The [forecast](G6-PROTOCOL.md) was fixed at 5e80014b before evaluating the new pairwise resistance and distance on the ARC-C2 continuation. Every generated edge array and birth stream agrees with the C2 records. Twelve independent full-graph checks, four pairs per graph, have maximum relative resistance discrepancy 2.38×10⁻¹¹ and exact distance agreement.
+
+| g6 response | Long/short ratio | Simultaneous 98.75% interval |
+|---|---:|---:|
+| Mean old-cohort resistance | .53905 | [.50958,.57017] |
+| Mean old-cohort distance | .70607 | [.67149,.74025] |
+| Original terminal resistance | .78946 | [.68085,.90900] |
+| Original terminal distance | .86218 | [.72803,1.01239] |
+
+Both main forecast intervals are wholly below one, with all 64 root pairs agreeing in direction. The terminal distance interval still crosses one. At fixed M the g6 resistance improvement corresponds to the same ratio of mean commute times for the old cohort. It is not a prediction of each individual source, global gap or clock. The continuation draws are new, conditional on the same initial 32 paired starts.
+
+[Code](g6.py), [all graph rows](g6-levels.csv) and [summary](g6-summary.json). Run `python g6.py` after the released C2 evidence is present.

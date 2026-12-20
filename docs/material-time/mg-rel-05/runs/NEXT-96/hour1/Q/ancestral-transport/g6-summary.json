@@ -1,0 +1,111 @@
+{
+  "graphs": 128,
+  "full_checks": [
+    {
+      "history": 1,
+      "root": 0,
+      "arm": "local_passive",
+      "relative_error": 2.3711810293036706e-11
+    },
+    {
+      "history": 1,
+      "root": 0,
+      "arm": "far_passive",
+      "relative_error": 2.0196511130166073e-11
+    },
+    {
+      "history": 1,
+      "root": 1,
+      "arm": "local_passive",
+      "relative_error": 1.6987189432882133e-11
+    },
+    {
+      "history": 1,
+      "root": 1,
+      "arm": "far_passive",
+      "relative_error": 5.152434034982889e-12
+    },
+    {
+      "history": 12,
+      "root": 0,
+      "arm": "local_passive",
+      "relative_error": 1.2892353851157168e-11
+    },
+    {
+      "history": 12,
+      "root": 0,
+      "arm": "far_passive",
+      "relative_error": 1.3077317007059719e-12
+    },
+    {
+      "history": 12,
+      "root": 1,
+      "arm": "local_passive",
+      "relative_error": 1.5856760349208798e-11
+    },
+    {
+      "history": 12,
+      "root": 1,
+      "arm": "far_passive",
+      "relative_error": 5.616063170066354e-12
+    },
+    {
+      "history": 20,
+      "root": 0,
+      "arm": "local_passive",
+      "relative_error": 1.5723644608556242e-11
+    },
+    {
+      "history": 20,
+      "root": 0,
+      "arm": "far_passive",
+      "relative_error": 2.6804114483525154e-12
+    },
+    {
+      "history": 20,
+      "root": 1,
+      "arm": "local_passive",
+      "relative_error": 2.0546231382922997e-11
+    },
+    {
+      "history": 20,
+      "root": 1,
+      "arm": "far_passive",
+      "relative_error": 1.3716250357731496e-11
+    }
+  ],
+  "summary": {
+    "old_mean_resistance": {
+      "ratio": 0.5390451383730379,
+      "ci": [
+        0.5095821125458004,
+        0.5701657936743096
+      ],
+      "root_pair_increases": 0
+    },
+    "old_mean_distance": {
+      "ratio": 0.706072017804895,
+      "ci": [
+        0.6714894436258936,
+        0.7402543415461892
+      ],
+      "root_pair_increases": 0
+    },
+    "terminal_resistance": {
+      "ratio": 0.7894570999798969,
+      "ci": [
+        0.6808502816890182,
+        0.909001049158594
+      ],
+      "root_pair_increases": 17
+    },
+    "terminal_distance": {
+      "ratio": 0.862176486373761,
+      "ci": [
+        0.7280265856030365,
+        1.0123905002400444
+      ],
+      "root_pair_increases": 15
+    }
+  }
+}
