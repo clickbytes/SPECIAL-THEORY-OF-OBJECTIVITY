@@ -101,10 +101,10 @@ def main():
                 assert L<=obs["diameter"]<=10*L
                 if g>=2:assert 1/(72*M*float(R))<=obs["gap"]<=144/(M*float(R))
                 rows.append(dict(rule=rule,word=word[:g],g=g,n=n,M=M,expected_R=str(R),expected_L=L,**obs))
-    for word in WORDS:
-        A=[r for r in rows if r["rule"]=="A" and r["word"]==word]
-        B=[r for r in rows if r["rule"]=="B" and r["word"]==word]
-        assert len(A)==len(B)==1 and A[0]["degree_histogram"]==B[0]["degree_histogram"]
+    for word in sorted({r["word"] for r in rows}):
+        A=[r["degree_histogram"] for r in rows if r["rule"]=="A" and r["word"]==word]
+        B=[r["degree_histogram"] for r in rows if r["rule"]=="B" and r["word"]==word]
+        assert A==B
     pure_gap_diff=math.log(12/11)/math.log(6)
     pure_diam_diff=math.log(4/3)/math.log(6)
     out=dict(motifs=motifs,checks=rows,gap_inverse_exponent_difference_per_D_fraction=pure_gap_diff,
