@@ -86,3 +86,13 @@ e8d998d47e5dca4cfc35598301498e87afdd8a5c was integrated at
 50142ca3e9750a1be3d9471ca1e9891436939391.
 [History receipt](../../window-evidence/history-1797803834861109653.json)
 and [pilot receipt](../../window-evidence/pilot-1797804450815119753.json).
+
+## Fourth closed-window use
+
+The [fourth receipt](receipt-1881.json) captures the 23:16 CET native
+historical audit while MG5 remains 8,457/17,680 from the previous
+23:11 window. Historical coverage is 1,881/1,984. This selected 46 paths
+(42 changed), 10,049,850 source bytes and 46 unique staged blobs;
+disposable index update .553 seconds. Native commit
+cef5a2aada00918d70816d839566524202bcf63b, integration 4a0358ad6cf99dbdd67a5a71e03923984bd077ce.
+[History receipt](../../window-evidence/history-1797804940734722300.json).
