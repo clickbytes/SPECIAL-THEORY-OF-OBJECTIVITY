@@ -70,3 +70,5 @@ Current drained baseline 772/1,984 historical and 110/17,680 pilot (80 growth +3
 Latest drained trial checkpoint: historical 791/1,984; E1 depth 41/752, new pilot 121/17,680 overall. Keep two capped workers in each queue and use `--budget 900` for next admissions. Actual task mix/timing remains part of resource review. No prefix activation.
 
 Current drained baseline 821/1,984 historical, 141/17,680 pilot (80 growth, 61/752 depth). Use two historical capped workers/900s. For new aggregate queue use `python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 3 --budget 900` with BLAS1 and 3 GiB VM cap, two E1 depth lanes and one E2/E3→E4 growth lane as headroom permits. See [operational addendum 04](OPERATIONAL-ADDENDUM-04.md). Keep full audits at drain.
+
+First mixed checkpoint 229/17,680, 148 growth, 81/752 E1 depth. Repeat `python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 3 --budget 900` under capped threads/VM. Independent historical two-worker queue continues. Use full state and depth audits at drain; retain E2/E3 growth labels and planned gmax denominators.
