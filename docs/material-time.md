@@ -509,3 +509,7 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-WINDOW-pilot-1797806814149798629](material-time/mg-rel-05/window-evidence/pilot-1797806814149798629.json) pilot drained audit at 2026-12-20T22:51:00Z, 8,384 pending. Next stage growth.
 
 - [E1 power sensitivity and E4 coverage](material-time/mg-rel-05/deduction/next-decision-Q-design-sensitivity/README.md), 20 December 2026. Nonzero root gaps and uncertain rates substantially change the needed sample size. All 8000 E4 tasks now covered; history 1966/1984. Complete pilot readout follows.
+
+[MG5-WINDOW-history-1797807493741654744](material-time/mg-rel-05/window-evidence/history-1797807493741654744.json) history drained audit at 2026-12-20T22:58:51Z, 0 pending. Next stage done.
+
+- [Completed native MG4 historical campaign](material-time/mg-rel-05/deduction/next-decision-Q-history/README.md), 21 December 2026. All 1,984 depth tasks complete. All branches and four parameter pairs adjudicated, including conditional depth omissions. Original .50/.25 remains the unique three-screen historical candidate. Source evidence and replay preserved.
