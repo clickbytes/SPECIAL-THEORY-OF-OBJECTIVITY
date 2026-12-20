@@ -21,3 +21,5 @@ Universality is unresolved: the historical specific-rule result has now been ind
 | U4 | NOT_RUN | No new criticality result. |
 
 Relevant earlier counterevidence: MG4 stronger memory q=.75 retains root dependence while fast mixing q=.25 ε=.50 misses F64 +.10. Full historic q=.50 ε=.25 candidate and shuffle both pass G1. The specific role of degree-dependent topology copying remains a separate unresolved causal question. [Historical source and limitations](../mg-rel-04/DEPTH-FOCUS.md), [structural mechanism](../mg-rel-04/MECHANISM-REVIEW.md).
+
+2026-12-20 H3 update: the [204-history replay analysis](historical-replay-analysis.json) observes a decline in pooled normalized imbalance at approximately stable normalized absolute mass; matched shuffle exhibits stronger cancellation than candidate. This is descriptive evidence of compensation in the archived system, with heterogeneous parameter/root strata and unavailable age vectors. H3 remains INCONCLUSIVE pending frozen interventions and independent growth comparisons. No U-level promotion.

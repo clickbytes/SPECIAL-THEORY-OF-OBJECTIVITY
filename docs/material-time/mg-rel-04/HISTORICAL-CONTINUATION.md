@@ -13,3 +13,7 @@ Resume from this directory using the exact command in [MG5 NEXT_RUN](../mg-rel-0
 ## Five-agent iteration checkpoint (2026-12-20)
 
 Full coverage is now 562/1,984 (238/1,660 historically pending-at-start cells completed; 171 added since the preceding checkpoint). 1,422 remain. Five admission windows completed 20, 35, 36, 40 and 40 cells without reported failures. The independent stored audit checks all 238 additional graph records, 144 spectra (143 exact-prefix, 240 nested stages), 94 complete projector records and 188 verified ranks, with no blocked or unverified records. [Audit](depth-historical-audit.json). Source validation passed. Resume with the capped three-worker command in [NEXT_RUN](../mg-rel-05/NEXT_RUN.md). Full historical G1 decisions remain pending.
+
+## Three-agent execution checkpoint (2026-12-20)
+
+Full coverage 601/1,984; 39 new cells since the five-agent checkpoint, 1,383 pending. Independent stored audit passed for 277/1,660 historically outstanding cells (167 spectra, 166 exact-prefix, 279 nested stages, 110 projector records, 220 ranks). No blocked or unverified records. At q=.75 ε=.10 candidate and balanced each pass native G1 in 6/6 in both roots. Identity T root 3 PASS and 3 unavailable; identity D root all unavailable; shuffle T root one FAIL and five unavailable, D root all unavailable. This is finite-window G1 coverage; root forgetting and matched F64 are distinct criteria. Resume the capped full-scope worker command without changing the historical task list.

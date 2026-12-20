@@ -1,0 +1,15 @@
+# MG5 protocol addendum 01 — proposed variant task allocation
+
+Status: prerelease draft, no fresh outcomes inspected. The original 10,640-row pilot ledger is retained byte-for-byte (`aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed`). This allocation implements the already registered E5 schedule and initial-condition contrasts. It requires the generator and schema controls and independent review before release. It does not change hypotheses, acceptance margins, or seed families.
+
+## Fixed factorial allocation
+
+Grammar A is implemented as TD: both T and D literal edge sets agree with the model definition. The existing uniform/single-edge baseline tasks for TD and B remain the baseline. Add the other five combinations of two schedules (`uniform_edge`, `synchronous_generation`) and three initial graphs (`single_edge`, `path_2`, `triangle`) for each training grammar TD/B, with eight pilot histories, both root tags, and candidate, balanced, identity, exact matched candidate shuffle. Each combination has 64 growth histories, each with a g3–g7 chain and base/10% probes. The ten new combinations imply 640 growth and 6,400 probe tasks, 7,040 unique additions, total 17,680 pilot tasks (9,248 growth, 752 depth and 7,680 probes). The original 752 E1 depth tasks and all E4 cells remain mandatory. No duplicate A baseline is created.
+
+The synchronous generation schedule makes all decisions against the same start-of-generation graph and tags, then replaces each parent edge once in canonical order. Root tags initialize every starting edge. Generation g uses t=M0(6^g−1)/5 substitutions, n=n0+4t and M=M0+5t. Uniform schedules use the same event count. This preserves the expansion factor relative to the starting graph. Record actual N/M and determine windows by the fixed protocol. Pair histories across conditions and keep variant IDs distinct; baseline stream/key compatibility is mandatory. The exact matched controls preserve chronological block counts with schedule-aware provenance. The generator contract will specify event ordering, metadata hashes and independent ancestry metrics. No inference is made from unavailable tag ancestry on rewired edges.
+
+Grammar C remains sealed to the independent family 52 with at least 32 blocks and the same predeclared schedule/start contrasts. Confirmatory family 51 allocation and blind sample size remain conditional on pilot power and sealed predictions. The pilot has no grammar C task. Larger g8/g9 jobs remain benchmark gated, as in the original protocol.
+
+## Admission and verification
+
+A defines and validates the additive Task schema and graph metadata. B validates localized sparse probes on exact synthetic graph controls, including each new variant's snapshot schema. D verifies the union of original and addendum IDs/dependencies, physical and statistical criteria and source/release hash checks. Coordinator finalizes this document, the append-only addendum task ledger, and the source/release manifest before any pilot computation. If the measured resource cost blocks a part of the planned allocation, preserve its full denominator and report the specific limitation.
