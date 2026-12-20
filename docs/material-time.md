@@ -499,3 +499,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [Second-hour consolidated decision readout](material-time/mg-rel-05/deduction/next-decision-Q-hour2/READOUT.md) · [next run](material-time/mg-rel-05/deduction/next-decision-Q-hour2/NEXT_RUN.md). Source evidence, H1–H7/U0–U4 scope, latest audited native coverage and verified replay receipts.
 
 [MG5-WINDOW-pilot-1797805628747127882](material-time/mg-rel-05/window-evidence/pilot-1797805628747127882.json) pilot drained audit at 2026-12-20T22:31:12Z, 8,838 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797805945651931762](material-time/mg-rel-05/window-evidence/history-1797805945651931762.json) history drained audit at 2026-12-20T22:33:03Z, 63 pending. Next stage history.
