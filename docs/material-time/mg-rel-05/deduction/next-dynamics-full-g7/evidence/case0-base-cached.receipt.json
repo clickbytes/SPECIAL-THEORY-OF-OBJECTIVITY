@@ -1,0 +1,245 @@
+{
+  "case": 0,
+  "schedule": "uniform_edge",
+  "initial_graph": "single_edge",
+  "tag": "base",
+  "mode": "cached",
+  "id": "MG5-D01-R3-X-21a3b74e63c692d4e16193f75323d2b33a448402a6c457106237c26e53239dd9",
+  "identity": {
+    "schema": "D01-R3-FULL-EXPLORATORY",
+    "mode": "cached",
+    "task_key": "D01-R3-EXPLORATORY-f50-h208-r0-q05000-a02500-b02500-B-candidate",
+    "source": {
+      "base_manifest_sha256": "96caf83baac16cc0be7902cfa85654b7381b0e460b0b33527a1b6124dff3bb7a",
+      "disturbance_manifest_sha256": null,
+      "g": 7,
+      "tag": "base",
+      "n": 223950,
+      "m": 279936,
+      "graph_sha256": "8bb6dca941e390932ecf8e2758f32a9cfe2617aa90708951fdf2b0a62159f5c6",
+      "snapshot_sha256": "a661f9a1a3c3ee7bc71d5d851107d3cc180a21745becf5c391d2333361a25a6f",
+      "event_index": 55987,
+      "metadata_status": "COMPLETE"
+    },
+    "seed_words": [
+      1311982151,
+      0,
+      100,
+      7,
+      0
+    ],
+    "code_sha256": "3329a51c73886f1bd796101884a0e4a5c47fceff5481bb3256510f2395570731",
+    "source_policy": "legacy same-source engineering parity"
+  },
+  "code": {
+    "files": {
+      "deduction/next-dynamics-full-g7/fixture.py": "c07ac2ceab733fbf90e34a80e865756608a0fcb293a700caac2500f76272437b",
+      "deduction/next-dynamics-full-g7/full_probe.py": "b4311e4a5d09d62ab702be40d9c61b96fc2024cce7eea5e705886897a84e8806",
+      "scaling.py": "aacf161eb1c44f1cf2a88f0f2799c82d5bbb2e6850b1130f4d95203ebae12020",
+      "runner.py": "dc64e76097a226a1e396a1f84413b798c307fb5f98522f60d7573ae60a99898e",
+      "mechanisms.py": "9bb077bbb9914af26d0d7cc372b7bb3cd8db42775244d7ee2ac8833849222c96",
+      "models.json": "2c4e3946cfc7fc096132c8747f8b354443f90bbd2ce09070217c27b84633a822",
+      "deduction/next-decision-N-supplement/native.py": "c014d0248beb3aae13eb65566aff58c20df370513135ad36638c98bc31624de9",
+      "deduction/next-dynamics-full-g7/stream_probe.py": "ca49ac0f2d63f3d53f3a2c151e837a5362dd0fc90ca84cf8141116be0ba1413f",
+      "deduction/next-dynamics-full-g7/verified_relaxation.py": "4bfea0ca1c10d76d0d2dd4d9de7d4284d63bafcc9548d9be71bbb2ce5d1beafb",
+      "deduction/next-decision-N-correction/corrected.py": "be0b7fb7246fba0320ec9b7222086b7169a965cbe7944e7d63ed6d09cc7e6306",
+      "deduction/next-decision-N/admissibility.py": "c19336df6cecb581cc33664d3a409c824ef2ebc934758ace618d75be8b0be5b1",
+      "deduction/next-decision-N-supplement/gap_index.py": "9e26aee061612ffc356f8f5ee2cb0b8f514d8175680794bf377cf6c927cd44ba",
+      "deduction/next-dynamics-full-g7/bounded_cache.py": "2f6aed0e6ca457ba6afa648e006affd6a53a10e0b2ba25180cd8a7a7c7cc0674",
+      "scaling_exact_optimizations.py": "6533736677b1407cf075ceee19e67c0d642e701fc3459950412fa0c090bf4b84"
+    },
+    "python": [
+      3,
+      13,
+      5
+    ],
+    "numpy": "2.2.4",
+    "scipy": "1.15.3"
+  },
+  "input_bytes": 3717886,
+  "distance_cache": {
+    "computations": 100,
+    "cache_hits": 64,
+    "peak_entries": 32,
+    "peak_cache_bytes": 28665600,
+    "primary_adjacency_reuses": 2,
+    "nonprimary_distance_fallbacks": 0,
+    "sparse_distance_seconds": 6.6025607793126255,
+    "uniform_cache_cleared": true
+  },
+  "status": "COMPUTED",
+  "record_sha256": "d6cb619a7f6ebb16bd2e8ffafbad42e0fd0236cf2e465a346921e80cb1e51492",
+  "raw_bytes": 2808621,
+  "compressed_bytes": 439083,
+  "n": 223950,
+  "m": 279936,
+  "relaxation": {
+    "status": "NUMERIC_INDEX_BRACKET",
+    "gap": 1.8870232651679165e-07,
+    "relaxation_time": 5299351.727446853,
+    "estimate": {
+      "status": "NUMERICALLY_RESOLVED",
+      "gap": 1.8870232651679165e-07,
+      "dense_gap": null,
+      "max_gap_rel_error": 1.6618473264173872e-10,
+      "max_residual": 2.093237882632085e-14,
+      "null_value_error": 8.748960960542305e-17,
+      "null_residual": 7.536207667885302e-16,
+      "null_overlap_error": 1.333821941784663e-12,
+      "positive_null_overlap": 9.935639084810766e-15,
+      "gap_multiplicity": null,
+      "projector_min_singular": null,
+      "projector_status": "NOT_DENSE_CHECKED",
+      "exact_lower": null,
+      "exact_upper": null
+    },
+    "brackets": [
+      {
+        "relative_halfwidth": 0.0001,
+        "lower": 1.8868345628413996e-07,
+        "upper": 1.8872119674944333e-07,
+        "lower_counts": [
+          {
+            "status": "RESOLVED",
+            "count": 1,
+            "ordering": "MMD_AT_PLUS_A",
+            "congruent": true,
+            "min_scaled_pivot": 4.638565425854903e-06,
+            "max_scaled_pivot": 0.7777776659653135,
+            "relative_symmetry_error": 4.313586333488048e-17,
+            "max_relative_action_error": 1.2913981234890402e-16,
+            "lower_nnz": 615022,
+            "upper_nnz": 615022,
+            "matrix_nnz": 783822,
+            "seconds": 0.2839661369798705
+          },
+          {
+            "status": "RESOLVED",
+            "count": 1,
+            "ordering": "MMD_ATA",
+            "congruent": true,
+            "min_scaled_pivot": 4.357050066449107e-06,
+            "max_scaled_pivot": 1.0,
+            "relative_symmetry_error": 4.232075936224403e-17,
+            "max_relative_action_error": 1.2878657309024532e-16,
+            "lower_nnz": 614124,
+            "upper_nnz": 614124,
+            "matrix_nnz": 783822,
+            "seconds": 0.3545313829672523
+          }
+        ],
+        "upper_counts": [
+          {
+            "status": "RESOLVED",
+            "count": 2,
+            "ordering": "MMD_AT_PLUS_A",
+            "congruent": true,
+            "min_scaled_pivot": 4.639589473241703e-06,
+            "max_scaled_pivot": 0.7777776659429487,
+            "relative_symmetry_error": 3.8684659497582914e-17,
+            "max_relative_action_error": 1.252154243548261e-16,
+            "lower_nnz": 615022,
+            "upper_nnz": 615022,
+            "matrix_nnz": 783822,
+            "seconds": 0.308265745989047
+          },
+          {
+            "status": "RESOLVED",
+            "count": 2,
+            "ordering": "MMD_ATA",
+            "congruent": true,
+            "min_scaled_pivot": 4.358941601686413e-06,
+            "max_scaled_pivot": 1.0,
+            "relative_symmetry_error": 3.8366423884506064e-17,
+            "max_relative_action_error": 1.2654970560027526e-16,
+            "lower_nnz": 614124,
+            "upper_nnz": 614124,
+            "matrix_nnz": 783822,
+            "seconds": 0.29714458697708324
+          }
+        ],
+        "success": true
+      }
+    ],
+    "seconds": 11.862622207030654
+  },
+  "metadata": "VERIFIED",
+  "growing": "COMPUTED",
+  "event": "BLOCKED_COST_NOT_RELEASED",
+  "timing": {
+    "input_verify_seconds": 0.004363873973488808,
+    "input_copy_verify_seconds": 0.006182051030918956,
+    "full_native_job_interface_seconds": 33.187805217981804,
+    "native_json_read_seconds": 0.02539250103291124,
+    "archive_write_seconds": 0.12851096299709752,
+    "archive_verify_seconds": 0.03910479601472616
+  },
+  "stages": {
+    "_graph": {
+      "seconds": 1.194795212999452,
+      "calls": 6
+    },
+    "_snapshot_metadata": {
+      "seconds": 1.2532550650066696,
+      "calls": 6
+    },
+    "_walk": {
+      "seconds": 3.992134554020595,
+      "calls": 2
+    },
+    "_ball_counts": {
+      "seconds": 2.3547757799969986,
+      "calls": 1
+    },
+    "_sampled_distance_scale": {
+      "seconds": 0.045992910978384316,
+      "calls": 1
+    },
+    "_contract": {
+      "seconds": 1.0920807999791577,
+      "calls": 3
+    },
+    "_maximal_matching_map": {
+      "seconds": 0.526264343992807,
+      "calls": 1
+    },
+    "propagation": {
+      "seconds": 5.998231313016731,
+      "calls": 1
+    },
+    "_energy_density": {
+      "seconds": 0.0,
+      "calls": 0
+    },
+    "_radius_summary": {
+      "seconds": 0.0,
+      "calls": 0
+    },
+    "_energy_radius_summary": {
+      "seconds": 0.0,
+      "calls": 0
+    },
+    "_relaxation": {
+      "seconds": 11.862631370022427,
+      "calls": 1
+    },
+    "_ancestry_summary": {
+      "seconds": 3.1663953990209848,
+      "calls": 1
+    },
+    "growing_generation_probe": {
+      "seconds": 1.3475347890052944,
+      "calls": 1
+    },
+    "_tag_geometry_correlation": {
+      "seconds": 0.33084777696058154,
+      "calls": 1
+    },
+    "_atomic": {
+      "seconds": 0.023552719969302416,
+      "calls": 1
+    }
+  },
+  "overall_seconds": 33.42024230299285,
+  "peak_kib": 423492
+}
