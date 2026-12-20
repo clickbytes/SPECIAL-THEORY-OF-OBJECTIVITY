@@ -326,3 +326,12 @@ includes 295/8,000 E4 growth IDs. MG4 is at 1,051/1,984. Both local
 
 [Audited snapshot at 2,551 pilot tasks](material-time/mg-rel-05/STATUS.md)
 includes 1,684 E4 growth IDs. Historical coverage reached 1,171 of 1,984.
+
+[MG5-WINDOW-history-1797780379145910412](material-time/mg-rel-05/window-evidence/history-1797780379145910412.json) history drained audit at 2026-12-20T15:26:46Z, 783 pending. Next stage history.
+
+[Recovery experiments and engine verification](material-time/mg-rel-05/RECOVERY-REPORT.md)
+found no active repair signal through g5. Pairing choices changed trajectory
+divergence. In separate histories, a rewiring shock changed the spectral gap
+and a tag permutation changed F64. Inherited shortcuts remain a simpler
+explanation for the gap shift. The latest published historical count is
+1,201/1,984. The accelerated engine remains experimental.

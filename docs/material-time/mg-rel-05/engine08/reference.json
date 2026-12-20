@@ -1,0 +1,358 @@
+{
+  "wall_s": 245.0733434879803,
+  "sampled_pair_peak_kib": 337596,
+  "runs": [
+    {
+      "grammar": "TD",
+      "root": 0,
+      "mode": "reference",
+      "repeat": 0,
+      "rows": [
+        {
+          "g": 3,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 1.934677382989321,
+          "metadata": "VERIFIED",
+          "graph": "a43be7937e013d890090eeab0ebbf5994d5cf9f45e212917f4b4571aceff3d06",
+          "digest": "749508ecec075ecd89c64e60c2276e175d341dd1ff78af6e5c5b70a3ddc14799",
+          "gap": {
+            "status": "COMPUTED",
+            "gap": 0.0033283249997623035,
+            "relaxation_time": 300.4514282924343,
+            "residual": 4.6216024039402993e-10,
+            "eigenvalues": [
+              0.0016126593115547356,
+              0.0033283249997623035
+            ],
+            "residuals": [
+              9.25274586093072e-13,
+              4.6216024039402993e-10
+            ],
+            "maxiter": 500,
+            "tolerance": 1e-06,
+            "operator": "symmetric normalized Laplacian"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED",
+          "dense_gap": 0.0016126593115547577
+        },
+        {
+          "g": 3,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 1.908562057011295,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "54c74c8bb3e4d4e905a3f98b56e966e5ad9c1404444bfb80e1ff75d85ee558cf",
+          "digest": "8c201eadbb90db8a04691db91ba8b9942aed3503d44c0e2bb094177ae3ee2837",
+          "gap": {
+            "status": "COMPUTED",
+            "gap": 0.003732074365089316,
+            "relaxation_time": 267.94750108792863,
+            "residual": 8.52011672963332e-10,
+            "eigenvalues": [
+              0.0016454415523701744,
+              0.003732074365089316
+            ],
+            "residuals": [
+              1.3084363077234286e-13,
+              8.52011672963332e-10
+            ],
+            "maxiter": 500,
+            "tolerance": 1e-06,
+            "operator": "symmetric normalized Laplacian"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED",
+          "dense_gap": 0.001645441552370194
+        },
+        {
+          "g": 4,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 2.8722263230010867,
+          "metadata": "VERIFIED",
+          "graph": "80f0540b172ebe966884ebfec4096145dbd5f16fe88d18cb0e70c2bdd5a0c63d",
+          "digest": "8015432c44a72ac98f50c661d0cc11e8563427c8dff1aac00098cb06c06639de",
+          "gap": {
+            "status": "COMPUTED",
+            "gap": 0.00019497199977895106,
+            "relaxation_time": 5128.941597428077,
+            "residual": 3.07417692753338e-15,
+            "eigenvalues": [
+              7.49255690604869e-17,
+              0.00019497199977895106
+            ],
+            "residuals": [
+              2.9921635225551755e-15,
+              3.07417692753338e-15
+            ],
+            "maxiter": 500,
+            "tolerance": 1e-06,
+            "operator": "symmetric normalized Laplacian"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 4,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 2.900110851973295,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "3b427011fc94979cf8ee66c53ec71ea543cef06935b7a9b107e35078f19a890c",
+          "digest": "a7a40082beac79c67ca453acfb6a75c5b949b5b8dd466c143267e8f2a3b627df",
+          "gap": {
+            "status": "COMPUTED",
+            "gap": 0.000193223418136509,
+            "relaxation_time": 5175.356122173128,
+            "residual": 3.1773759611078166e-15,
+            "eigenvalues": [
+              -3.636890051834229e-17,
+              0.000193223418136509
+            ],
+            "residuals": [
+              2.9694779835389687e-15,
+              3.1773759611078166e-15
+            ],
+            "maxiter": 500,
+            "tolerance": 1e-06,
+            "operator": "symmetric normalized Laplacian"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 5,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 9.695835146994796,
+          "metadata": "VERIFIED",
+          "graph": "1ebce3513d959f225e5e1f7475cd0e3d9f54513ef152fe9a7a9d173c562e98d5",
+          "digest": "e7c3b92c99828ccb4a3d349f5b1d0cbbe674b3d7e4ff7448f0d05dc9aa782d15",
+          "gap": {
+            "status": "FAILED",
+            "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 5,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 9.217863908968866,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "082edf7164f30971d8e6d10a8edece27d5c7ecf176938fafbff13670d475334d",
+          "digest": "26ea7b60397297fca93051c6ba7f90c3feed25cb1fae8389240875d0fdd35ecf",
+          "gap": {
+            "status": "FAILED",
+            "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 6,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 118.71441660396522,
+          "metadata": "VERIFIED",
+          "graph": "1a97774614db027fac8a10b20354f8cc90f9b502417a5071b9f38d9ebad1f122",
+          "digest": "1f49cc90b3b3647ebf600931aaca08768f6e46d7436d5d4184c372f0f839b952",
+          "gap": {
+            "status": "FAILED",
+            "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 6,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 90.28714968595887,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "e6087db96f2f5ed5db6096a1f42e7607193ea4bb980127d3a388053a21881a55",
+          "digest": "a53d10006f717ee0820ce0140255a52f029bf0ea848a4c63731dd07311711c23",
+          "gap": {
+            "status": "FAILED",
+            "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        }
+      ],
+      "bytes": 4541415,
+      "peak_kib": 172440
+    },
+    {
+      "grammar": "B",
+      "root": 1,
+      "mode": "reference",
+      "repeat": 0,
+      "rows": [
+        {
+          "g": 3,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 1.8596840259851888,
+          "metadata": "VERIFIED",
+          "graph": "9ca194b3053a865a20cb3c30e6421ec037d45cf4e2e1b21b008bf07fa7a2cf72",
+          "digest": "37119edb4c04cb6a9dd915b69d2e5d660759a29a60f6969ee0cbd15032f48771",
+          "gap": {
+            "status": "COMPUTED",
+            "gap": 0.004095488062189569,
+            "relaxation_time": 244.17114268558518,
+            "residual": 5.20527414383247e-10,
+            "eigenvalues": [
+              0.002161652942297902,
+              0.004095488062189569
+            ],
+            "residuals": [
+              9.243119094151707e-13,
+              5.20527414383247e-10
+            ],
+            "maxiter": 500,
+            "tolerance": 1e-06,
+            "operator": "symmetric normalized Laplacian"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED",
+          "dense_gap": 0.0021616529422987946
+        },
+        {
+          "g": 3,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 1.9238987119751982,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "0e8eb2b778a630df280a7f75329f18c834c51fd595a1783580a6aa3a453c38c1",
+          "digest": "ca044ea1340ad0e47ccdd6b3a8e5c3fc0c9d6b26280b2f3426939442e12c93a4",
+          "gap": {
+            "status": "COMPUTED",
+            "gap": 0.0022463127094663822,
+            "relaxation_time": 445.1739937123682,
+            "residual": 1.6217536382801551e-15,
+            "eigenvalues": [
+              1.3725999503648976e-16,
+              0.0022463127094663822
+            ],
+            "residuals": [
+              1.4801294206565502e-15,
+              1.6217536382801551e-15
+            ],
+            "maxiter": 500,
+            "tolerance": 1e-06,
+            "operator": "symmetric normalized Laplacian"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED",
+          "dense_gap": 0.002246312709466832
+        },
+        {
+          "g": 4,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 2.6080319460015744,
+          "metadata": "VERIFIED",
+          "graph": "9c709c174064d053e2306d6ccc15c424237fd4ab3f97f784f9f25264b0d7c133",
+          "digest": "6f25500fc2ba8cbeff1795f425087452691db03db2205f6e544c46025d59df3d",
+          "gap": {
+            "status": "COMPUTED",
+            "gap": 0.00018098981530794567,
+            "relaxation_time": 5525.172774493122,
+            "residual": 3.0606252930774823e-15,
+            "eigenvalues": [
+              -7.69211795233829e-17,
+              0.00018098981530794567
+            ],
+            "residuals": [
+              2.8171505318409867e-15,
+              3.0606252930774823e-15
+            ],
+            "maxiter": 500,
+            "tolerance": 1e-06,
+            "operator": "symmetric normalized Laplacian"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 4,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 2.5791699810069986,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "2dad7ddcace452a5f89e2de9bc958fd21ebfda46c39b7299718ac77d08faf664",
+          "digest": "be1b8a6c5a814c548e398314ab224744e5336861b1b801aab6cee494d5577702",
+          "gap": {
+            "status": "COMPUTED",
+            "gap": 0.00025019510683131597,
+            "relaxation_time": 3996.8807250663376,
+            "residual": 1.33203313282164e-10,
+            "eigenvalues": [
+              0.00018363309257033578,
+              0.00025019510683131597
+            ],
+            "residuals": [
+              3.510213327471897e-11,
+              1.33203313282164e-10
+            ],
+            "maxiter": 500,
+            "tolerance": 1e-06,
+            "operator": "symmetric normalized Laplacian"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 5,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 9.781959957035724,
+          "metadata": "VERIFIED",
+          "graph": "b54947483694fa80dc24c1b035cb9a574cd1b7d54b701ad9f3ea11506d3e719b",
+          "digest": "5c1dcb70078098817fd72f23c30360695cb10d90b782e7dbf6e60128030834af",
+          "gap": {
+            "status": "FAILED",
+            "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 5,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 9.03594490600517,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "ff7fe1e559e3c3402eedcbbe81d34510c38dd15f4b8f12945b492d960c263d69",
+          "digest": "9be17099d45e70ebad47e2fd3793dff88363ae107fde01029b5922d025d4682e",
+          "gap": {
+            "status": "FAILED",
+            "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 6,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 118.74129673995776,
+          "metadata": "VERIFIED",
+          "graph": "64a29dc09507a836ef67c7e47018914bc4b730709310768298990b5c09289a1f",
+          "digest": "69102bfb1d20cef4269116712446b17baba50d8ac2c2e068a09d7f86f7499164",
+          "gap": {
+            "status": "FAILED",
+            "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 6,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 90.27254650101531,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "cd6a442b8e60bbacd26392c1a43a1de62d22a74fb9f9aa49b9dd5b2d2fb2c410",
+          "digest": "fe6b56526e7ab8160c8becdabc3a4c9b13599e52633472f3c5a880d08be97e51",
+          "gap": {
+            "status": "FAILED",
+            "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        }
+      ],
+      "bytes": 4564738,
+      "peak_kib": 170752
+    }
+  ]
+}

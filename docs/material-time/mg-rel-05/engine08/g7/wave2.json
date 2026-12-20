@@ -1,0 +1,1211 @@
+{
+  "minimum_available_kib": 17567360,
+  "wall_s": 170.64456489501754,
+  "sampled_pair_peak_kib": 1568064,
+  "runs": [
+    {
+      "grammar": "TD",
+      "root": 0,
+      "mode": "fast",
+      "repeat": 0,
+      "rows": [
+        {
+          "g": 3,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 2.0772133850259706,
+          "metadata": "VERIFIED",
+          "graph": "a43be7937e013d890090eeab0ebbf5994d5cf9f45e212917f4b4571aceff3d06",
+          "digest": "749508ecec075ecd89c64e60c2276e175d341dd1ff78af6e5c5b70a3ddc14799",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 0.00161265931155488,
+            "n": 174,
+            "m": 216,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.436875871928885e-17,
+                  0.00161265931155488
+                ],
+                "residuals": [
+                  2.3711838139585253e-16,
+                  3.276822477870386e-16
+                ],
+                "null_alignment": 1.0000000000000009,
+                "leakage": 4.479056014972116e-15,
+                "orthogonality_error": 2.4912767226995824e-16,
+                "gap": 0.00161265931155488
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -7.926931367099768e-18,
+                  0.0016126593115548256
+                ],
+                "residuals": [
+                  2.2312715293786026e-16,
+                  2.5930371045272645e-16
+                ],
+                "null_alignment": 1.0000000000000002,
+                "leakage": 1.0547118733938987e-15,
+                "orthogonality_error": 7.130293814174435e-16,
+                "gap": 0.0016126593115548256
+              }
+            ],
+            "edge_sha256": "1b2b6463768cdda38ab08fc33e15df863eb21e986d75a6a592b0b24a4474594c",
+            "analytic_null_residual": 1.2138106967135507e-16,
+            "relaxation_time": 620.0937748195734
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED",
+          "dense_gap": 0.0016126593115547577
+        },
+        {
+          "g": 3,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 2.0283543660189025,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "54c74c8bb3e4d4e905a3f98b56e966e5ad9c1404444bfb80e1ff75d85ee558cf",
+          "digest": "8c201eadbb90db8a04691db91ba8b9942aed3503d44c0e2bb094177ae3ee2837",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 0.001645441552370151,
+            "n": 174,
+            "m": 216,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.32582251131591e-17,
+                  0.001645441552370151
+                ],
+                "residuals": [
+                  2.0974807616996218e-16,
+                  3.725612434911848e-16
+                ],
+                "null_alignment": 1.0000000000000007,
+                "leakage": 1.2281842209915794e-15,
+                "orthogonality_error": 1.2424399078227786e-15,
+                "gap": 0.001645441552370151
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  3.1644753862726635e-18,
+                  0.001645441552370104
+                ],
+                "residuals": [
+                  2.0713953221607889e-16,
+                  2.7413184265738356e-16
+                ],
+                "null_alignment": 1.0,
+                "leakage": 1.5213524884316598e-15,
+                "orthogonality_error": 7.174638879545559e-16,
+                "gap": 0.001645441552370104
+              }
+            ],
+            "edge_sha256": "0b181c0693c7fcd612ef10185e8f8740fb8ee32674b7379d858348c368ce1bc5",
+            "analytic_null_residual": 1.237382037120247e-16,
+            "relaxation_time": 607.7396055542449
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED",
+          "dense_gap": 0.001645441552370194
+        },
+        {
+          "g": 4,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 2.264976629987359,
+          "metadata": "VERIFIED",
+          "graph": "80f0540b172ebe966884ebfec4096145dbd5f16fe88d18cb0e70c2bdd5a0c63d",
+          "digest": "8015432c44a72ac98f50c661d0cc11e8563427c8dff1aac00098cb06c06639de",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 0.0001949719997791278,
+            "n": 1038,
+            "m": 1296,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.182878856547178e-17,
+                  0.0001949719997791278
+                ],
+                "residuals": [
+                  2.1117204563858484e-16,
+                  2.9255531729721154e-16
+                ],
+                "null_alignment": 1.0000000000000047,
+                "leakage": 2.1293730667615307e-15,
+                "orthogonality_error": 4.636431524684884e-15,
+                "gap": 0.0001949719997791278
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -7.860426045850505e-18,
+                  0.0001949719997790777
+                ],
+                "residuals": [
+                  2.1781858748040557e-16,
+                  2.740986417523489e-16
+                ],
+                "null_alignment": 1.0000000000000002,
+                "leakage": 1.6349768761081407e-14,
+                "orthogonality_error": 2.192211536777619e-15,
+                "gap": 0.0001949719997790777
+              }
+            ],
+            "edge_sha256": "11eca410e589a7716387e5348cb7510c79679cd18a2c3168ac3e020ecbcc26dc",
+            "analytic_null_residual": 1.5269508632971126e-16,
+            "relaxation_time": 5128.941597423428
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 4,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 1.9619478409877047,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "3b427011fc94979cf8ee66c53ec71ea543cef06935b7a9b107e35078f19a890c",
+          "digest": "a7a40082beac79c67ca453acfb6a75c5b949b5b8dd466c143267e8f2a3b627df",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 0.00019322341813667705,
+            "n": 1038,
+            "m": 1296,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.1578771157376096e-17,
+                  0.00019322341813667705
+                ],
+                "residuals": [
+                  2.0970912212618095e-16,
+                  3.073896763360944e-16
+                ],
+                "null_alignment": 1.000000000000006,
+                "leakage": 4.883029744440215e-15,
+                "orthogonality_error": 2.4539497138384485e-15,
+                "gap": 0.00019322341813667705
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -8.03693977112442e-18,
+                  0.00019322341813662847
+                ],
+                "residuals": [
+                  2.1266946134163542e-16,
+                  2.6783103871323644e-16
+                ],
+                "null_alignment": 0.9999999999999996,
+                "leakage": 5.489532439728606e-15,
+                "orthogonality_error": 7.163546842744723e-16,
+                "gap": 0.00019322341813662847
+              }
+            ],
+            "edge_sha256": "4af2e1b3c6357dd044042178f5cc88a6dd5967fede0cea1c64ad43b8369a62f7",
+            "analytic_null_residual": 1.5550709907979195e-16,
+            "relaxation_time": 5175.356122168627
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 5,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 2.3538450539927,
+          "metadata": "VERIFIED",
+          "graph": "1ebce3513d959f225e5e1f7475cd0e3d9f54513ef152fe9a7a9d173c562e98d5",
+          "digest": "e7c3b92c99828ccb4a3d349f5b1d0cbbe674b3d7e4ff7448f0d05dc9aa782d15",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.276042499333026e-05,
+            "n": 6222,
+            "m": 7776,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.2389551880309494e-17,
+                  2.276042499333026e-05
+                ],
+                "residuals": [
+                  2.0311885479847912e-16,
+                  3.1148546674852142e-16
+                ],
+                "null_alignment": 0.9999999999999958,
+                "leakage": 8.86932773047893e-15,
+                "orthogonality_error": 6.3622658870499465e-15,
+                "gap": 2.276042499333026e-05
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -8.883152155211068e-18,
+                  2.2760424993278463e-05
+                ],
+                "residuals": [
+                  1.860832677856893e-16,
+                  2.985485416023315e-16
+                ],
+                "null_alignment": 1.000000000000004,
+                "leakage": 4.500014998218976e-15,
+                "orthogonality_error": 6.064934552889659e-15,
+                "gap": 2.2760424993278463e-05
+              }
+            ],
+            "edge_sha256": "a3f0d427f6c3bd901ec4c7dc89b34912c55281fca53eadc62e0ee1942c9fafb2",
+            "analytic_null_residual": 6.85545071759368e-17,
+            "relaxation_time": 43935.910699955784
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 5,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 2.226690699986648,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "082edf7164f30971d8e6d10a8edece27d5c7ecf176938fafbff13670d475334d",
+          "digest": "26ea7b60397297fca93051c6ba7f90c3feed25cb1fae8389240875d0fdd35ecf",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.016595758770779e-05,
+            "n": 6222,
+            "m": 7776,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.333293523890428e-17,
+                  2.016595758770779e-05
+                ],
+                "residuals": [
+                  2.0663284311911667e-16,
+                  3.0535315494809517e-16
+                ],
+                "null_alignment": 1.0000000000000029,
+                "leakage": 2.4454196941069498e-14,
+                "orthogonality_error": 7.64761046315475e-15,
+                "gap": 2.016595758770779e-05
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -7.570026093840288e-18,
+                  2.016595758765679e-05
+                ],
+                "residuals": [
+                  1.868432855386947e-16,
+                  3.0561033217358843e-16
+                ],
+                "null_alignment": 1.000000000000005,
+                "leakage": 3.345916344552405e-14,
+                "orthogonality_error": 4.530203086962456e-15,
+                "gap": 2.016595758765679e-05
+              }
+            ],
+            "edge_sha256": "8f039136e001b989cc4ddb60b5b64857f7cbb4812ced08b7b1ffad198d9d444b",
+            "analytic_null_residual": 7.110779437165113e-17,
+            "relaxation_time": 49588.5204385014
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 6,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 7.0033977319835685,
+          "metadata": "VERIFIED",
+          "graph": "1a97774614db027fac8a10b20354f8cc90f9b502417a5071b9f38d9ebad1f122",
+          "digest": "1f49cc90b3b3647ebf600931aaca08768f6e46d7436d5d4184c372f0f839b952",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.7307546829377124e-06,
+            "n": 37326,
+            "m": 46656,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.1240449530553385e-17,
+                  2.7307546829377124e-06
+                ],
+                "residuals": [
+                  2.254002731106779e-16,
+                  2.798913513800547e-16
+                ],
+                "null_alignment": 0.9999999999997065,
+                "leakage": 1.636515596160123e-14,
+                "orthogonality_error": 2.7182781487507865e-13,
+                "gap": 2.7307546829377124e-06
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -8.999658890127937e-18,
+                  2.7307546828885968e-06
+                ],
+                "residuals": [
+                  2.023022062197044e-16,
+                  2.811358540415838e-16
+                ],
+                "null_alignment": 0.9999999999997268,
+                "leakage": 2.2561531466582917e-13,
+                "orthogonality_error": 2.67241945750157e-13,
+                "gap": 2.7307546828885968e-06
+              }
+            ],
+            "edge_sha256": "6fc2b1c21d92599c7c7c68b6230e395427a680be93b532828ec3591330931490",
+            "analytic_null_residual": 1.0985937656175109e-16,
+            "relaxation_time": 366199.1339786744
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 6,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 5.718973383016419,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "e6087db96f2f5ed5db6096a1f42e7607193ea4bb980127d3a388053a21881a55",
+          "digest": "a53d10006f717ee0820ce0140255a52f029bf0ea848a4c63731dd07311711c23",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.922385318901255e-06,
+            "n": 37326,
+            "m": 46656,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.2205908892131137e-17,
+                  2.922385318901255e-06
+                ],
+                "residuals": [
+                  2.255977031187846e-16,
+                  2.8121096989142785e-16
+                ],
+                "null_alignment": 0.9999999999997042,
+                "leakage": 1.2679186720725502e-13,
+                "orthogonality_error": 2.592466077161225e-13,
+                "gap": 2.922385318901255e-06
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -6.7554980359368715e-18,
+                  2.9223853188529745e-06
+                ],
+                "residuals": [
+                  2.0520306835659596e-16,
+                  2.8834625923887586e-16
+                ],
+                "null_alignment": 0.9999999999997201,
+                "leakage": 1.1075404543405432e-13,
+                "orthogonality_error": 2.2424650227663814e-13,
+                "gap": 2.9223853188529745e-06
+              }
+            ],
+            "edge_sha256": "c736bf96d0d0d7dd3c843c2e8a00a3af584896f16ccfe26003e4663198e8a241",
+            "analytic_null_residual": 1.1163365930535256e-16,
+            "relaxation_time": 342186.22490752704
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 7,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 55.812111794017255,
+          "metadata": "VERIFIED",
+          "graph": "116a52bb99d0adfeb59f0c8b2018aab1621fba7600a49facd98af50646925faa",
+          "digest": "769c1672fddfd3a8425ae254e70f3df9f8c9ec7c98f5364afb9e2d8f1b196688",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.79837489040908e-07,
+            "n": 223950,
+            "m": 279936,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.139949588962717e-17,
+                  2.79837489040908e-07
+                ],
+                "residuals": [
+                  2.1930330362723565e-16,
+                  3.0320375349770176e-16
+                ],
+                "null_alignment": 1.00000000000323,
+                "leakage": 4.8873132112303035e-14,
+                "orthogonality_error": 2.3439031127890527e-12,
+                "gap": 2.79837489040908e-07
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -8.610394311305382e-18,
+                  2.798374889914656e-07
+                ],
+                "residuals": [
+                  2.1358495710546449e-16,
+                  2.9342523607855744e-16
+                ],
+                "null_alignment": 1.000000000003242,
+                "leakage": 7.294032101267311e-13,
+                "orthogonality_error": 2.802873362104567e-12,
+                "gap": 2.798374889914656e-07
+              }
+            ],
+            "edge_sha256": "68d27e5a1da0dc3c8b714155d30eafcc004ef957807826afbec9916cd469c03a",
+            "analytic_null_residual": 1.8929756986402908e-16,
+            "relaxation_time": 3573502.619064078
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 7,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 29.56492580001941,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "759501de4573eef6498aedcdf23ab28ba5f3a5e0909ca278ff4c77e7c49a471a",
+          "digest": "cf194b476965ca48e0c35d93815b24fd9ae09ce2306fa7f9400edf06da4bc18b",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.8649825517681723e-07,
+            "n": 223950,
+            "m": 279936,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.264071327919234e-17,
+                  2.8649825517681723e-07
+                ],
+                "residuals": [
+                  2.2126047002522273e-16,
+                  3.073153639634064e-16
+                ],
+                "null_alignment": 1.000000000002266,
+                "leakage": 2.6742779231157365e-13,
+                "orthogonality_error": 1.2923271467979978e-12,
+                "gap": 2.8649825517681723e-07
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -6.5729889055831715e-18,
+                  2.86498255127994e-07
+                ],
+                "residuals": [
+                  2.1409201959165771e-16,
+                  2.9543051082566625e-16
+                ],
+                "null_alignment": 1.0000000000032028,
+                "leakage": 1.1273914676704182e-13,
+                "orthogonality_error": 2.021716182457337e-12,
+                "gap": 2.86498255127994e-07
+              }
+            ],
+            "edge_sha256": "95fc4d47670a891756e83d6a910225a29c8660805a0b34825b668810c6a1de32",
+            "analytic_null_residual": 1.9095592135601763e-16,
+            "relaxation_time": 3490422.6532996967
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        }
+      ],
+      "bytes": 23992499,
+      "peak_kib": 788464
+    },
+    {
+      "grammar": "B",
+      "root": 1,
+      "mode": "fast",
+      "repeat": 0,
+      "rows": [
+        {
+          "g": 3,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 2.2105968879768625,
+          "metadata": "VERIFIED",
+          "graph": "9ca194b3053a865a20cb3c30e6421ec037d45cf4e2e1b21b008bf07fa7a2cf72",
+          "digest": "37119edb4c04cb6a9dd915b69d2e5d660759a29a60f6969ee0cbd15032f48771",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 0.0021616529422983847,
+            "n": 174,
+            "m": 216,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.079155722368464e-17,
+                  0.0021616529422983847
+                ],
+                "residuals": [
+                  2.5014826044079225e-16,
+                  2.8442572972455856e-16
+                ],
+                "null_alignment": 1.0000000000000004,
+                "leakage": 1.795005116767001e-15,
+                "orthogonality_error": 6.280699993242814e-16,
+                "gap": 0.0021616529422983847
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -1.4803885986739026e-18,
+                  0.0021616529422983483
+                ],
+                "residuals": [
+                  2.340781147021596e-16,
+                  2.270330410596864e-16
+                ],
+                "null_alignment": 1.0000000000000002,
+                "leakage": 3.1354042626108303e-15,
+                "orthogonality_error": 5.018647367214906e-16,
+                "gap": 0.0021616529422983483
+              }
+            ],
+            "edge_sha256": "8afebd19ea79eb2e49f90920564eac8cf81388c51a9493c6d1dad529a8e2c868",
+            "analytic_null_residual": 1.3293008402823226e-16,
+            "relaxation_time": 462.6089509709855
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED",
+          "dense_gap": 0.0021616529422987946
+        },
+        {
+          "g": 3,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 1.9975894049857743,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "0e8eb2b778a630df280a7f75329f18c834c51fd595a1783580a6aa3a453c38c1",
+          "digest": "ca044ea1340ad0e47ccdd6b3a8e5c3fc0c9d6b26280b2f3426939442e12c93a4",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 0.0022463127094665626,
+            "n": 174,
+            "m": 216,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.022237279662083e-17,
+                  0.0022463127094665626
+                ],
+                "residuals": [
+                  2.070451141895133e-16,
+                  2.9262229714205933e-16
+                ],
+                "null_alignment": 1.0000000000000002,
+                "leakage": 8.353777739000812e-16,
+                "orthogonality_error": 4.96575862997897e-16,
+                "gap": 0.0022463127094665626
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -7.509608821899415e-19,
+                  0.00224631270946653
+                ],
+                "residuals": [
+                  2.1490749249052446e-16,
+                  2.5630705499361235e-16
+                ],
+                "null_alignment": 1.0000000000000002,
+                "leakage": 4.381803080100166e-16,
+                "orthogonality_error": 6.765070050223758e-16,
+                "gap": 0.00224631270946653
+              }
+            ],
+            "edge_sha256": "ae1e2d84dc461e457d50a7fed92566f9909d69e32492cf1fe7f8cb8d1e2ad6df",
+            "analytic_null_residual": 1.3000013562299846e-16,
+            "relaxation_time": 445.17399371233245
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED",
+          "dense_gap": 0.002246312709466832
+        },
+        {
+          "g": 4,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 1.9394543779781088,
+          "metadata": "VERIFIED",
+          "graph": "9c709c174064d053e2306d6ccc15c424237fd4ab3f97f784f9f25264b0d7c133",
+          "digest": "6f25500fc2ba8cbeff1795f425087452691db03db2205f6e544c46025d59df3d",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 0.00018098981530820403,
+            "n": 1038,
+            "m": 1296,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.3749978817443047e-17,
+                  0.00018098981530820403
+                ],
+                "residuals": [
+                  2.0791001780164102e-16,
+                  3.0190343075568073e-16
+                ],
+                "null_alignment": 1.000000000000001,
+                "leakage": 1.7041489747127159e-15,
+                "orthogonality_error": 4.311636008944709e-15,
+                "gap": 0.00018098981530820403
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -2.5715258534150516e-18,
+                  0.00018098981530815795
+                ],
+                "residuals": [
+                  2.1518809503906516e-16,
+                  2.739470103008239e-16
+                ],
+                "null_alignment": 0.999999999999998,
+                "leakage": 2.8841404091373146e-15,
+                "orthogonality_error": 1.2956782727966031e-15,
+                "gap": 0.00018098981530815795
+              }
+            ],
+            "edge_sha256": "1927c1af83d20ee95008464ea00a33870ebfc32e8a206d1674c0b7136f4bbfb6",
+            "analytic_null_residual": 1.7402657376242655e-16,
+            "relaxation_time": 5525.172774485235
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 4,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 1.8833942879573442,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "2dad7ddcace452a5f89e2de9bc958fd21ebfda46c39b7299718ac77d08faf664",
+          "digest": "be1b8a6c5a814c548e398314ab224744e5336861b1b801aab6cee494d5577702",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 0.00018363309257030463,
+            "n": 1038,
+            "m": 1296,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.102331027706e-17,
+                  0.00018363309257030463
+                ],
+                "residuals": [
+                  2.2522169753277227e-16,
+                  3.0641166895629396e-16
+                ],
+                "null_alignment": 0.9999999999999992,
+                "leakage": 1.8869020929068725e-14,
+                "orthogonality_error": 2.855449695221995e-15,
+                "gap": 0.00018363309257030463
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -6.513551015487561e-18,
+                  0.00018363309257025338
+                ],
+                "residuals": [
+                  2.1120469284322865e-16,
+                  2.628111284323106e-16
+                ],
+                "null_alignment": 1.0,
+                "leakage": 1.117812439832555e-15,
+                "orthogonality_error": 3.301494406099786e-15,
+                "gap": 0.00018363309257025338
+              }
+            ],
+            "edge_sha256": "ae0400bf33cac35c2296da61206ffc227be301eea8147947d56da92a20f17f4f",
+            "analytic_null_residual": 1.712375058312158e-16,
+            "relaxation_time": 5445.641556230646
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 5,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 2.323581069998909,
+          "metadata": "VERIFIED",
+          "graph": "b54947483694fa80dc24c1b035cb9a574cd1b7d54b701ad9f3ea11506d3e719b",
+          "digest": "5c1dcb70078098817fd72f23c30360695cb10d90b782e7dbf6e60128030834af",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.0013782850865143e-05,
+            "n": 6222,
+            "m": 7776,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.63182823887819e-17,
+                  2.0013782850865143e-05
+                ],
+                "residuals": [
+                  2.0538500177640894e-16,
+                  3.001281160793347e-16
+                ],
+                "null_alignment": 0.999999999999992,
+                "leakage": 2.254514392015239e-14,
+                "orthogonality_error": 3.330695404639794e-15,
+                "gap": 2.0013782850865143e-05
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -1.8444671822054424e-18,
+                  2.0013782850816632e-05
+                ],
+                "residuals": [
+                  1.8993366542120323e-16,
+                  2.8632506235549213e-16
+                ],
+                "null_alignment": 1.0000000000000178,
+                "leakage": 7.447368459770343e-14,
+                "orthogonality_error": 2.569329214379365e-14,
+                "gap": 2.0013782850816632e-05
+              }
+            ],
+            "edge_sha256": "c5b382ea8023cae374e203d2f31c271dd387ae7076718536f43ac9944f8c85e0",
+            "analytic_null_residual": 7.955650660391932e-17,
+            "relaxation_time": 49965.56660235637
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 5,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 2.294352317985613,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "ff7fe1e559e3c3402eedcbbe81d34510c38dd15f4b8f12945b492d960c263d69",
+          "digest": "9be17099d45e70ebad47e2fd3793dff88363ae107fde01029b5922d025d4682e",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 1.9886352291972235e-05,
+            "n": 6222,
+            "m": 7776,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.511165996718038e-17,
+                  1.9886352291972235e-05
+                ],
+                "residuals": [
+                  2.0447180071317376e-16,
+                  2.9630991181546377e-16
+                ],
+                "null_alignment": 0.9999999999999987,
+                "leakage": 9.964826273162197e-14,
+                "orthogonality_error": 4.482180438391502e-14,
+                "gap": 1.9886352291972235e-05
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -2.899036436426847e-18,
+                  1.9886352291927156e-05
+                ],
+                "residuals": [
+                  1.9246224363539487e-16,
+                  2.827622140411912e-16
+                ],
+                "null_alignment": 1.0000000000000047,
+                "leakage": 2.5288216074122183e-14,
+                "orthogonality_error": 1.4210922789741547e-14,
+                "gap": 1.9886352291927156e-05
+              }
+            ],
+            "edge_sha256": "3d9812231b8ccd10d4549bce718272a857dd55519b90f59cb838b22075e34b25",
+            "analytic_null_residual": 7.865302047575458e-17,
+            "relaxation_time": 50285.742971760694
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 6,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 6.943755583954044,
+          "metadata": "VERIFIED",
+          "graph": "64a29dc09507a836ef67c7e47018914bc4b730709310768298990b5c09289a1f",
+          "digest": "69102bfb1d20cef4269116712446b17baba50d8ac2c2e068a09d7f86f7499164",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.1623487064851965e-06,
+            "n": 37326,
+            "m": 46656,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.553536917389026e-17,
+                  2.1623487064851965e-06
+                ],
+                "residuals": [
+                  2.295067756529224e-16,
+                  2.945443831260882e-16
+                ],
+                "null_alignment": 0.9999999999997232,
+                "leakage": 6.442563767628667e-14,
+                "orthogonality_error": 2.2504264553187341e-13,
+                "gap": 2.1623487064851965e-06
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -1.9611327357999214e-18,
+                  2.162348706437934e-06
+                ],
+                "residuals": [
+                  2.0594006180486234e-16,
+                  2.748673006046727e-16
+                ],
+                "null_alignment": 0.9999999999997299,
+                "leakage": 1.0558682766548082e-13,
+                "orthogonality_error": 2.6712306031011675e-13,
+                "gap": 2.162348706437934e-06
+              }
+            ],
+            "edge_sha256": "0bb34a2cc5d11ff6ca670baf05f1ab972ea1b9882452121df55abe9ad2271a89",
+            "analytic_null_residual": 1.2336200778446944e-16,
+            "relaxation_time": 462460.10044580477
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 6,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 5.888968451006804,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "cd6a442b8e60bbacd26392c1a43a1de62d22a74fb9f9aa49b9dd5b2d2fb2c410",
+          "digest": "fe6b56526e7ab8160c8becdabc3a4c9b13599e52633472f3c5a880d08be97e51",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.1913702316716755e-06,
+            "n": 37326,
+            "m": 46656,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.371110443058035e-17,
+                  2.1913702316716755e-06
+                ],
+                "residuals": [
+                  2.277882372070822e-16,
+                  2.940188386979793e-16
+                ],
+                "null_alignment": 0.999999999999717,
+                "leakage": 5.146382960356712e-14,
+                "orthogonality_error": 2.367964242183445e-13,
+                "gap": 2.1913702316716755e-06
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -2.4806418651526253e-18,
+                  2.1913702316260806e-06
+                ],
+                "residuals": [
+                  2.0476524251260042e-16,
+                  2.730866676394542e-16
+                ],
+                "null_alignment": 0.9999999999997058,
+                "leakage": 3.8804280155877585e-14,
+                "orthogonality_error": 2.790750634181562e-13,
+                "gap": 2.1913702316260806e-06
+              }
+            ],
+            "edge_sha256": "3340f8057ceb2635a5708da04f8c67bdf16332f9f4a676dcb745806d5453ab88",
+            "analytic_null_residual": 1.2215412907384692e-16,
+            "relaxation_time": 456335.4861479318
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 7,
+          "tag": "base",
+          "growth": "COMPUTED",
+          "seconds": 54.53319220500998,
+          "metadata": "VERIFIED",
+          "graph": "f340777b0b227a9d5803ce80d693d4ac02ac69f2ed8002c94de5b947d1d71cfd",
+          "digest": "cb0d1b09ab578c612f80ebc42b914edc98d11c47ab003dd8262bed19265b4aea",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.3441811892830476e-07,
+            "n": 223950,
+            "m": 279936,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.6299079184066326e-17,
+                  2.3441811892830476e-07
+                ],
+                "residuals": [
+                  2.23515902139951e-16,
+                  3.0371634280000104e-16
+                ],
+                "null_alignment": 1.0000000000022804,
+                "leakage": 8.862435944312385e-13,
+                "orthogonality_error": 2.15523722938197e-12,
+                "gap": 2.3441811892830476e-07
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -1.5786179507757997e-18,
+                  2.3441811888025973e-07
+                ],
+                "residuals": [
+                  2.197656105045884e-16,
+                  2.6346478442370316e-16
+                ],
+                "null_alignment": 1.000000000003401,
+                "leakage": 3.4496162801199676e-13,
+                "orthogonality_error": 2.9787310310129338e-12,
+                "gap": 2.3441811888025973e-07
+              }
+            ],
+            "edge_sha256": "25af11d0a73723ea4169cf1b87410fe330cc0e30d5baeee358f3c77f873ce4b0",
+            "analytic_null_residual": 2.0142600222524629e-16,
+            "relaxation_time": 4265881.85491687
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        },
+        {
+          "g": 7,
+          "tag": "10",
+          "growth": "COMPUTED",
+          "seconds": 29.830833618005272,
+          "metadata": "BLOCKED_TRANSFER",
+          "graph": "765ad62f53cd67c14af0975b76820701774cff84679a5d2e9c1000219d44ed8e",
+          "digest": "59a3afc6206b4e2ff2bf45c8747f6bae8276a318912c64b06c6bc2f7cb62080c",
+          "gap": {
+            "version": "mg5-gap-08.1",
+            "status": "COMPUTED",
+            "gap": 2.3647743674723947e-07,
+            "n": 223950,
+            "m": 279936,
+            "operator": "symmetric normalized Laplacian",
+            "tolerance": 1e-10,
+            "maxiter": 500,
+            "solves": [
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-09,
+                "seed": 42,
+                "eigenvalues": [
+                  4.446224294980684e-17,
+                  2.3647743674723947e-07
+                ],
+                "residuals": [
+                  2.2241689630151936e-16,
+                  3.020109263407052e-16
+                ],
+                "null_alignment": 1.0000000000016884,
+                "leakage": 6.506068690655684e-13,
+                "orthogonality_error": 1.6293773865509354e-12,
+                "gap": 2.3647743674723947e-07
+              },
+              {
+                "status": "COMPUTED",
+                "sigma": -1e-07,
+                "seed": 43,
+                "eigenvalues": [
+                  -2.7229462276265586e-18,
+                  2.364774367001491e-07
+                ],
+                "residuals": [
+                  2.1861440564447728e-16,
+                  2.659152382986838e-16
+                ],
+                "null_alignment": 1.0000000000032796,
+                "leakage": 1.8944593716842522e-13,
+                "orthogonality_error": 2.5102223396088327e-12,
+                "gap": 2.364774367001491e-07
+              }
+            ],
+            "edge_sha256": "29bfad2fb7f19422f8ab212d7944abef8637284f12be0a531983b637f1b0af9a",
+            "analytic_null_residual": 2.0084505057520821e-16,
+            "relaxation_time": 4228733.251489261
+          },
+          "event": "BLOCKED_COST_NOT_RELEASED"
+        }
+      ],
+      "bytes": 24104133,
+      "peak_kib": 790716
+    }
+  ]
+}

@@ -199,3 +199,10 @@ pending. E1 depth 323/752, 260 verified projector ranks. E4 covers 1,684
 of 8,000 growth IDs including shared work. MG4 covers 1,171/1,984 with
 676 verified extension ranks. [Window evidence](window-evidence/SHA256SUMS)
 and [restart](WINDOWS-839.md) retain the separate denominators.
+
+[REC01–03](RECOVERY-REPORT.md) are separate exploratory controls. No
+active recovery criterion passed. REC02 found coupling sensitivity and
+REC03 found marginal shifts in the gap after rewiring and F64 after tag
+permutation. [Engine 08](engine08/README.md) remains outside production.
+Historical coverage advanced to 1,201/1,984 with 700 verified extension
+ranks. Confirmation and blind sets remain unopened.
