@@ -1,0 +1,1353 @@
+{
+  "schema": "mgrel05.e5-record-adapter-review",
+  "schema_version": 1,
+  "input_records": 194,
+  "curve_points": 2496,
+  "holdout_generations": [
+    7,
+    8
+  ],
+  "groups": [
+    {
+      "condition": {
+        "a": null,
+        "b": null,
+        "epsilon": null,
+        "initial_graph": null,
+        "kernel": null,
+        "q": null,
+        "schedule": null
+      },
+      "root": 0,
+      "tag": "base",
+      "observable": "volume",
+      "train_points": 128,
+      "heldout_points": 160,
+      "models": [
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 355.73473263093103,
+            "B": 355.73473263093103
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 1.4999999999999991,
+            "B": 1.4999999999999991
+          },
+          "heldout_relative_rmse": 1.8316639307451875e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              1.8316639307451875e-15,
+              1.8316639307451875e-15
+            ]
+          }
+        },
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 355.73473263093103,
+            "B": 355.73473263093103
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 1.4999999999999993,
+            "B": 1.5000000000000013
+          },
+          "heldout_relative_rmse": 3.186985392690242e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              3.1869853926902423e-15,
+              3.1869853926902423e-15
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 355.73473263093103,
+            "B": 355.73473263093103
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.05198603854199568,
+            "B": 0.05198603854199568
+          },
+          "heldout_relative_rmse": 4.985024217108423,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              4.985024217108423,
+              4.985024217108423
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 355.73473263093103,
+            "B": 355.73473263093103
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.051986038541995835,
+            "B": 0.05198603854199593
+          },
+          "heldout_relative_rmse": 4.985024217108617,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              4.985024217108617,
+              4.985024217108617
+            ]
+          }
+        }
+      ],
+      "status": "COMPUTED"
+    },
+    {
+      "condition": {
+        "a": null,
+        "b": null,
+        "epsilon": null,
+        "initial_graph": null,
+        "kernel": null,
+        "q": null,
+        "schedule": null
+      },
+      "root": 0,
+      "tag": "base",
+      "observable": "return",
+      "train_points": 320,
+      "heldout_points": 160,
+      "models": [
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 0.10547955614201747,
+            "B": 0.10547955614201747
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": -0.7000000000000006,
+            "B": -0.7000000000000006
+          },
+          "heldout_relative_rmse": 1.2831982500703774e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              1.2831982500703774e-15,
+              1.2831982500703774e-15
+            ]
+          }
+        },
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 0.10547955614201747,
+            "B": 0.10547955614201747
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": -0.7000000000000001,
+            "B": -0.6999999999999994
+          },
+          "heldout_relative_rmse": 1.639342664133435e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              1.6393426641334348e-15,
+              1.6393426641334348e-15
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 0.10547955614201747,
+            "B": 0.10547955614201747
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": -0.014673478620724656,
+            "B": -0.014673478620724656
+          },
+          "heldout_relative_rmse": 0.24686079183163007,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              0.24686079183163007,
+              0.24686079183163007
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 0.10547955614201747,
+            "B": 0.10547955614201747
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": -0.014673478620724658,
+            "B": -0.014673478620724654
+          },
+          "heldout_relative_rmse": 0.24686079183162954,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              0.24686079183162954,
+              0.24686079183162954
+            ]
+          }
+        }
+      ],
+      "status": "COMPUTED"
+    },
+    {
+      "condition": {
+        "a": null,
+        "b": null,
+        "epsilon": null,
+        "initial_graph": null,
+        "kernel": null,
+        "q": null,
+        "schedule": null
+      },
+      "root": 0,
+      "tag": "base",
+      "observable": "msd",
+      "train_points": 320,
+      "heldout_points": 160,
+      "models": [
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 45.864909256851476,
+            "B": 45.864909256851476
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.9000000000000021,
+            "B": 0.9000000000000021
+          },
+          "heldout_relative_rmse": 2.6632416993781425e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              2.6632416993781425e-15,
+              2.6632416993781425e-15
+            ]
+          }
+        },
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 45.864909256851476,
+            "B": 45.864909256851476
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.9000000000000008,
+            "B": 0.8999999999999999
+          },
+          "heldout_relative_rmse": 1.7815141032229004e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              1.7815141032229004e-15,
+              1.7815141032229004e-15
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 45.864909256851476,
+            "B": 45.864909256851476
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.018865901083788827,
+            "B": 0.018865901083788827
+          },
+          "heldout_relative_rmse": 0.3412552910577699,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              0.34125529105776986,
+              0.34125529105776986
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 45.864909256851476,
+            "B": 45.864909256851476
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.018865901083788852,
+            "B": 0.018865901083788817
+          },
+          "heldout_relative_rmse": 0.34125529105777186,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              0.34125529105777186,
+              0.34125529105777186
+            ]
+          }
+        }
+      ],
+      "status": "COMPUTED"
+    },
+    {
+      "condition": {
+        "a": null,
+        "b": null,
+        "epsilon": null,
+        "initial_graph": null,
+        "kernel": null,
+        "q": null,
+        "schedule": null
+      },
+      "root": 1,
+      "tag": "base",
+      "observable": "volume",
+      "train_points": 128,
+      "heldout_points": 160,
+      "models": [
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 355.73473263093103,
+            "B": 355.73473263093103
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 1.4999999999999991,
+            "B": 1.4999999999999991
+          },
+          "heldout_relative_rmse": 1.8316639307451875e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              1.8316639307451875e-15,
+              1.8316639307451875e-15
+            ]
+          }
+        },
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 355.73473263093103,
+            "B": 355.73473263093103
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 1.4999999999999993,
+            "B": 1.5000000000000013
+          },
+          "heldout_relative_rmse": 3.186985392690242e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              3.1869853926902423e-15,
+              3.1869853926902423e-15
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 355.73473263093103,
+            "B": 355.73473263093103
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.05198603854199568,
+            "B": 0.05198603854199568
+          },
+          "heldout_relative_rmse": 4.985024217108423,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              4.985024217108423,
+              4.985024217108423
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 355.73473263093103,
+            "B": 355.73473263093103
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.051986038541995835,
+            "B": 0.05198603854199593
+          },
+          "heldout_relative_rmse": 4.985024217108617,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              4.985024217108617,
+              4.985024217108617
+            ]
+          }
+        }
+      ],
+      "status": "COMPUTED"
+    },
+    {
+      "condition": {
+        "a": null,
+        "b": null,
+        "epsilon": null,
+        "initial_graph": null,
+        "kernel": null,
+        "q": null,
+        "schedule": null
+      },
+      "root": 1,
+      "tag": "base",
+      "observable": "return",
+      "train_points": 320,
+      "heldout_points": 160,
+      "models": [
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 0.10547955614201747,
+            "B": 0.10547955614201747
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": -0.7000000000000006,
+            "B": -0.7000000000000006
+          },
+          "heldout_relative_rmse": 1.2831982500703774e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              1.2831982500703774e-15,
+              1.2831982500703774e-15
+            ]
+          }
+        },
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 0.10547955614201747,
+            "B": 0.10547955614201747
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": -0.7000000000000001,
+            "B": -0.6999999999999994
+          },
+          "heldout_relative_rmse": 1.639342664133435e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              1.6393426641334348e-15,
+              1.6393426641334348e-15
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 0.10547955614201747,
+            "B": 0.10547955614201747
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": -0.014673478620724656,
+            "B": -0.014673478620724656
+          },
+          "heldout_relative_rmse": 0.24686079183163007,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              0.24686079183163007,
+              0.24686079183163007
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 0.10547955614201747,
+            "B": 0.10547955614201747
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": -0.014673478620724658,
+            "B": -0.014673478620724654
+          },
+          "heldout_relative_rmse": 0.24686079183162954,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              0.24686079183162954,
+              0.24686079183162954
+            ]
+          }
+        }
+      ],
+      "status": "COMPUTED"
+    },
+    {
+      "condition": {
+        "a": null,
+        "b": null,
+        "epsilon": null,
+        "initial_graph": null,
+        "kernel": null,
+        "q": null,
+        "schedule": null
+      },
+      "root": 1,
+      "tag": "base",
+      "observable": "msd",
+      "train_points": 320,
+      "heldout_points": 160,
+      "models": [
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 45.864909256851476,
+            "B": 45.864909256851476
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.9000000000000021,
+            "B": 0.9000000000000021
+          },
+          "heldout_relative_rmse": 2.6632416993781425e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              2.6632416993781425e-15,
+              2.6632416993781425e-15
+            ]
+          }
+        },
+        {
+          "shape": "power",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 45.864909256851476,
+            "B": 45.864909256851476
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.9000000000000008,
+            "B": 0.8999999999999999
+          },
+          "heldout_relative_rmse": 1.7815141032229004e-15,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              1.7815141032229004e-15,
+              1.7815141032229004e-15
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": true,
+          "prefactors_training_only_by_rule": {
+            "A": 45.864909256851476,
+            "B": 45.864909256851476
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.018865901083788827,
+            "B": 0.018865901083788827
+          },
+          "heldout_relative_rmse": 0.3412552910577699,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              0.34125529105776986,
+              0.34125529105776986
+            ]
+          }
+        },
+        {
+          "shape": "exponential",
+          "shared_exponent_across_rules": false,
+          "prefactors_training_only_by_rule": {
+            "A": 45.864909256851476,
+            "B": 45.864909256851476
+          },
+          "heldout_graph_specific_prefactors": 0,
+          "slopes_by_rule": {
+            "A": 0.018865901083788852,
+            "B": 0.018865901083788817
+          },
+          "heldout_relative_rmse": 0.34125529105777186,
+          "history_bootstrap": {
+            "status": "COMPUTED",
+            "resampling_unit": "whole history, paired across rules/observables",
+            "histories": [
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "replicates": 10000,
+            "seed": 20261220,
+            "ci95": [
+              0.34125529105777186,
+              0.34125529105777186
+            ]
+          }
+        }
+      ],
+      "status": "COMPUTED"
+    }
+  ],
+  "missing_or_unresolved": [
+    {
+      "id": "h201-A-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h201-A-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h201-A-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h201-A-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h201-B-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h201-B-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h201-B-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h201-B-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h202-A-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h202-A-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h202-A-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h202-A-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h202-B-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h202-B-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h202-B-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h202-B-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h203-A-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h203-A-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h203-A-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h203-A-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h203-B-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h203-B-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h203-B-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h203-B-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h204-A-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h204-A-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h204-A-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h204-A-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h204-B-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h204-B-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h204-B-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h204-B-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h205-A-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h205-A-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h205-A-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h205-A-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h205-B-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h205-B-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h205-B-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h205-B-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h206-A-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h206-A-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h206-A-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h206-A-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h206-B-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h206-B-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h206-B-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h206-B-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h207-A-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h207-A-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h207-A-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h207-A-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h207-B-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h207-B-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h207-B-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h207-B-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h208-A-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h208-A-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h208-A-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h208-A-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h208-B-r0-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h208-B-r0-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "h208-B-r1-g3",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 2
+    },
+    {
+      "id": "h208-B-r1-g4",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 3
+    },
+    {
+      "id": "blocked",
+      "status": "FAILED",
+      "reason": "record not computed"
+    },
+    {
+      "id": "short",
+      "observable": "volume",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 0
+    },
+    {
+      "id": "short",
+      "observable": "return",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 0
+    },
+    {
+      "id": "short",
+      "observable": "msd",
+      "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+      "valid_points": 0
+    }
+  ],
+  "method": "native raw arrays; fixed protocol masks; training generations 3\u20136; heldout 7\u20138; one RMS prefactor per rule/observable from training only; power log-log and exponential log-linear; descriptive point errors with paired whole-history bootstrap intervals",
+  "scope_limit": "No exponent equivalence decision; this shape adapter does not apply the full FSS transformed x domains or familywise inference."
+}
