@@ -16,3 +16,12 @@
 Project-local artifacts are traced by [FINAL.sha256](FINAL.sha256) and their nested manifests. Replay commands are in the linked reports. Runtime fields and floating-point libraries can change last digits and compressed timestamps on a new run. Complete hour-long re-execution from zero was not repeated serially. Independent focused replays, exact finite controls and all recorded inputs support the stated checks.
 
 GitHub Actions has consistently failed to start due to the repository account's billing lock, independently confirmed through check-run annotations in prior PRs. Local tests and verification are therefore the available validation. A successful merge does not imply the external CI ran.
+
+## Clean archive replays after PR 101
+
+* Verified all 709 files in the final evidence manifest from an isolated archive of the merged main branch.
+* Regenerated the canonical g9 sampler from scratch in the archive. All 6,144 signed records reproduced exactly (CSV SHA256 `e2c73abcb8058733b9ace70637ecca85e19522795c5ec9418209217f1791c3ab`). Scoring and receipt checks passed.
+* Independently replayed the A4r2 distance audit on 128 histories, including all 120 selected graphs. The verification JSON matched exactly and the maximum relative spectral-gap discrepancy was 1.2137546523405263e-10.
+* Both prospective g6 ancestral transport outputs reproduced byte-for-byte.
+* All three clock training/scoring outputs reproduced exactly from committed records.
+* PR 101's GitHub Actions annotation again identified the account billing lock as the reason CI could not start.
