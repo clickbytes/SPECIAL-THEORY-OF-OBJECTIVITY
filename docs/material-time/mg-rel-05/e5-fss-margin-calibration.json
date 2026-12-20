@@ -1,0 +1,336 @@
+{
+  "schema": "mgrel05.e5-fss-margin-calibration",
+  "schema_version": 1,
+  "scope": "synthetic-only finite-size, saturation, noise, exponent difference and curve-margin calibration",
+  "protocol_split": {
+    "train_generations": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "holdout_generations": [
+      7,
+      8
+    ],
+    "histories": 8,
+    "roots": 2
+  },
+  "exponent_difference_cases": [
+    {
+      "noise_sd_log_curve": 0.01,
+      "imposed_relative_exponent_difference": 0.0,
+      "observables": {
+        "volume": {
+          "relative_B_minus_A_mean": -0.001156004021392189,
+          "ci95": [
+            -0.004560755547797604,
+            0.001146831642799384
+          ],
+          "ci_excludes_zero": false,
+          "target_difference": 0.0,
+          "within_5pct_band": true,
+          "bootstrap_replicates": 500
+        },
+        "return": {
+          "relative_B_minus_A_mean": 0.0036911652955883617,
+          "ci95": [
+            0.000729169191602619,
+            0.005895548328624029
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.0,
+          "within_5pct_band": true,
+          "bootstrap_replicates": 500
+        },
+        "msd": {
+          "relative_B_minus_A_mean": 0.0006361392592767158,
+          "ci95": [
+            -0.0009815693481979165,
+            0.0022313880527516515
+          ],
+          "ci_excludes_zero": false,
+          "target_difference": 0.0,
+          "within_5pct_band": true,
+          "bootstrap_replicates": 500
+        }
+      }
+    },
+    {
+      "noise_sd_log_curve": 0.01,
+      "imposed_relative_exponent_difference": 0.05,
+      "observables": {
+        "volume": {
+          "relative_B_minus_A_mean": 0.05107797536253183,
+          "ci95": [
+            0.05022470277486034,
+            0.05180181050123571
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.05,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        },
+        "return": {
+          "relative_B_minus_A_mean": 0.05407456439535548,
+          "ci95": [
+            0.05095813295064551,
+            0.05825044309126472
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.05,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        },
+        "msd": {
+          "relative_B_minus_A_mean": 0.05002110704013526,
+          "ci95": [
+            0.04619825883929416,
+            0.05297640616096462
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.05,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        }
+      }
+    },
+    {
+      "noise_sd_log_curve": 0.01,
+      "imposed_relative_exponent_difference": 0.1,
+      "observables": {
+        "volume": {
+          "relative_B_minus_A_mean": 0.0988319361692038,
+          "ci95": [
+            0.09550042356933226,
+            0.10099598721118762
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.1,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        },
+        "return": {
+          "relative_B_minus_A_mean": 0.10192774339008215,
+          "ci95": [
+            0.09718509207568099,
+            0.10712773367569922
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.1,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        },
+        "msd": {
+          "relative_B_minus_A_mean": 0.09756200990586525,
+          "ci95": [
+            0.09503185650220833,
+            0.09987408301139492
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.1,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        }
+      }
+    },
+    {
+      "noise_sd_log_curve": 0.04,
+      "imposed_relative_exponent_difference": 0.0,
+      "observables": {
+        "volume": {
+          "relative_B_minus_A_mean": -0.0017085772295338056,
+          "ci95": [
+            -0.006397033437922866,
+            0.004059343577858854
+          ],
+          "ci_excludes_zero": false,
+          "target_difference": 0.0,
+          "within_5pct_band": true,
+          "bootstrap_replicates": 500
+        },
+        "return": {
+          "relative_B_minus_A_mean": 0.0015045951765846398,
+          "ci95": [
+            -0.01639850520644402,
+            0.020586585653651426
+          ],
+          "ci_excludes_zero": false,
+          "target_difference": 0.0,
+          "within_5pct_band": true,
+          "bootstrap_replicates": 500
+        },
+        "msd": {
+          "relative_B_minus_A_mean": 0.0006445838684734419,
+          "ci95": [
+            -0.014003359754303451,
+            0.01179345065306173
+          ],
+          "ci_excludes_zero": false,
+          "target_difference": 0.0,
+          "within_5pct_band": true,
+          "bootstrap_replicates": 500
+        }
+      }
+    },
+    {
+      "noise_sd_log_curve": 0.04,
+      "imposed_relative_exponent_difference": 0.05,
+      "observables": {
+        "volume": {
+          "relative_B_minus_A_mean": 0.0468657269707532,
+          "ci95": [
+            0.03730819007972273,
+            0.055244087006532334
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.05,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        },
+        "return": {
+          "relative_B_minus_A_mean": 0.04421567659068544,
+          "ci95": [
+            0.03049065600038726,
+            0.05525956206946583
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.05,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        },
+        "msd": {
+          "relative_B_minus_A_mean": 0.04312816604816234,
+          "ci95": [
+            0.028899859312047232,
+            0.05602620297667699
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.05,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        }
+      }
+    },
+    {
+      "noise_sd_log_curve": 0.04,
+      "imposed_relative_exponent_difference": 0.1,
+      "observables": {
+        "volume": {
+          "relative_B_minus_A_mean": 0.10081570903819323,
+          "ci95": [
+            0.08692729690217525,
+            0.11666029237677447
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.1,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        },
+        "return": {
+          "relative_B_minus_A_mean": 0.09557164652026215,
+          "ci95": [
+            0.07929904600894776,
+            0.1076834825631846
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.1,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        },
+        "msd": {
+          "relative_B_minus_A_mean": 0.09307163567276379,
+          "ci95": [
+            0.07848505636267789,
+            0.10543086352856887
+          ],
+          "ci_excludes_zero": true,
+          "target_difference": 0.1,
+          "within_5pct_band": false,
+          "bootstrap_replicates": 500
+        }
+      }
+    }
+  ],
+  "curve_margin_cases": [
+    {
+      "delta_full_curve_amplitude": 0.0,
+      "point_relative_rmse": 0.024612835006542547,
+      "history_bootstrap_ci95": [
+        0.02326636417440654,
+        0.02918896772964237
+      ],
+      "fraction_bootstrap_at_or_below_10pct": 1.0,
+      "resamples": 500
+    },
+    {
+      "delta_full_curve_amplitude": 0.1,
+      "point_relative_rmse": 0.10338504049175708,
+      "history_bootstrap_ci95": [
+        0.09988876025865008,
+        0.10809395298729019
+      ],
+      "fraction_bootstrap_at_or_below_10pct": 0.03,
+      "resamples": 500
+    },
+    {
+      "delta_full_curve_amplitude": 0.2,
+      "point_relative_rmse": 0.1940033641888071,
+      "history_bootstrap_ci95": [
+        0.1910303145886352,
+        0.1969925718560713
+      ],
+      "fraction_bootstrap_at_or_below_10pct": 0.0,
+      "resamples": 500
+    }
+  ],
+  "heldout_shape_alternatives": {
+    "power_law_fixture": {
+      "power_relative_rmse": 0.010780937998865207,
+      "exponential_relative_rmse": 1.8038905516873824
+    },
+    "small_world_exponential_fixture": {
+      "power_relative_rmse": 0.36304614960254467,
+      "exponential_relative_rmse": 0.01001044123578963
+    }
+  },
+  "curve_margin_interpretation": {
+    "zero_effect": "bootstrap interval lies below 10%",
+    "10pct_effect": "bootstrap interval straddles 10%; boundary is unresolved under this noise/history design",
+    "20pct_effect": "bootstrap interval lies above 10%"
+  },
+  "exponent_interpretation": {
+    "5pct_effect": "the 95% difference intervals generally exclude zero, but high-noise intervals overlap the \u00b15% equivalence band; low-noise null ds shows a small positive finite-size bias and a nominal false-positive interval",
+    "10pct_effect": "the difference is separated from zero across observables in this fixture, but that is not a familywise power claim"
+  },
+  "unresolved_control": {
+    "three_point_rows": {
+      "volume": {
+        "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+        "points": 3
+      },
+      "return": {
+        "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+        "points": 3
+      },
+      "msd": {
+        "status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+        "points": 3
+      }
+    },
+    "expected_status": "UNRESOLVED_SHORT_FIXED_WINDOW",
+    "no_overlap": {
+      "train_x_domain": [
+        0.01,
+        0.1
+      ],
+      "heldout_x_domain": [
+        0.2,
+        0.4
+      ],
+      "status": "UNRESOLVED_NO_COMMON_DOMAIN",
+      "evidence": "interval intersection is empty"
+    }
+  },
+  "caveat": "500 resamples quantify finite-sample behavior on this synthetic design only; margin coverage is not a familywise or campaign power calculation."
+}

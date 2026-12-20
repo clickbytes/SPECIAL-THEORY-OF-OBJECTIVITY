@@ -1,0 +1,109 @@
+{
+  "schema": "mgrel05.e5-transformed-fss-optimized",
+  "schema_version": 1,
+  "scope": "synthetic-only, 10000 whole-history refit draws; no campaign rows",
+  "reference_sha256": "c0a9ffb36421721e7576070d070f25e6d7724d6e089b0ad0438fb67a46a4ff38",
+  "bootstrap": {
+    "volume": {
+      "valid_replicates": 10000,
+      "ci95": [
+        0.01749086495675412,
+        0.0419516729190074
+      ],
+      "mean": 0.02991738501856193
+    },
+    "return": {
+      "valid_replicates": 10000,
+      "ci95": [
+        0.010382824278647305,
+        0.026451186120510832
+      ],
+      "mean": 0.018776623067511676
+    },
+    "msd": {
+      "valid_replicates": 10000,
+      "ci95": [
+        0.004077867417900532,
+        0.015181538816039411
+      ],
+      "mean": 0.013242577128789134
+    }
+  },
+  "elapsed_seconds": 356.69326920004096,
+  "checks": {
+    "200_draw_reference_parity": "verified separately by current-code 200-draw file",
+    "paired_whole_history_refit_retained": true,
+    "heldout_prefactor_fit_absent": true,
+    "short_window_and_no_common_domain_statuses_retained_in_point_coverage": true
+  },
+  "source_script_sha256_at_run": "26e38991724f10e5ae2b2a9ac4787be549f3b5408092bf618e370c0db9affe2b",
+  "source_code_note": "The 10000-run source predates the final coverage fields and fixed-curve cache, but uses the same numeric equations and history draw seed. Exact 200-draw CI parity was later rechecked with current code; the appended coverage table is from the deterministic current-code point pass.",
+  "point_analysis_coverage": {
+    "volume": {
+      "expected_heldout_graph_rows": 34,
+      "fixed_window_valid_rows": 33,
+      "scored_rows": 32,
+      "unresolved_rows": [
+        {
+          "history": 201,
+          "root": 2,
+          "generation": 7,
+          "status": "UNRESOLVED_SHORT_FIXED_WINDOW"
+        },
+        {
+          "history": 201,
+          "root": 3,
+          "generation": 7,
+          "status": "UNRESOLVED_NO_COMMON_DOMAIN"
+        }
+      ],
+      "training_reference_curve_count_min": 128,
+      "training_reference_curve_count_max": 128,
+      "support_note": "counts are reported; no single-reference case is promoted to an equivalence or transfer pass"
+    },
+    "return": {
+      "expected_heldout_graph_rows": 34,
+      "fixed_window_valid_rows": 33,
+      "scored_rows": 32,
+      "unresolved_rows": [
+        {
+          "history": 201,
+          "root": 2,
+          "generation": 7,
+          "status": "UNRESOLVED_SHORT_FIXED_WINDOW"
+        },
+        {
+          "history": 201,
+          "root": 3,
+          "generation": 7,
+          "status": "UNRESOLVED_NO_COMMON_DOMAIN"
+        }
+      ],
+      "training_reference_curve_count_min": 96,
+      "training_reference_curve_count_max": 128,
+      "support_note": "counts are reported; no single-reference case is promoted to an equivalence or transfer pass"
+    },
+    "msd": {
+      "expected_heldout_graph_rows": 34,
+      "fixed_window_valid_rows": 33,
+      "scored_rows": 32,
+      "unresolved_rows": [
+        {
+          "history": 201,
+          "root": 2,
+          "generation": 7,
+          "status": "UNRESOLVED_SHORT_FIXED_WINDOW"
+        },
+        {
+          "history": 201,
+          "root": 3,
+          "generation": 7,
+          "status": "UNRESOLVED_NO_COMMON_DOMAIN"
+        }
+      ],
+      "training_reference_curve_count_min": 96,
+      "training_reference_curve_count_max": 128,
+      "support_note": "counts are reported; no single-reference case is promoted to an equivalence or transfer pass"
+    }
+  }
+}
