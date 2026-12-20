@@ -52,3 +52,17 @@ these variants; all actual graph checks and normalized interface
 masses use the native exact counts. Full native source and runtime
 hash remain unchanged. Preserve all second-failure states before
 restarting with the separate validator wrapper version.
+
+## Recovery restart closure
+
+An independent reviewer confirmed that a crash between a computed
+parent's native state write and recover_children could leave eligible
+BLOCKED descendants at restart. The versioned second growth worker
+uses the existing StateCache.recover_children method once for already
+computed parents inside the scheduler lock, before admission. This
+retains native blocked-state archival and respects true blocked
+snapshot guards. This is an operational replay safeguard. Archive
+all newly identified failures separately. A real BLOCKED perturbation
+cannot be made COMPUTED by manufacturing a trap file; if original
+output_manifest demands an impossible artifact for it, preserve
+the failure and review separately.
