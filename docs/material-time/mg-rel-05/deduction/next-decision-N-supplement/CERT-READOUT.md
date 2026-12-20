@@ -8,9 +8,9 @@ comparison inverse bounds. It establishes finite-graph spectral
 index at those thresholds; it does not determine an asymptotic
 exponent or certify all other N02 fixtures.
 
-[Prospective protocol](CERT-PROTOCOL.md) committed at `934597cc3c).
+[Prospective protocol](CERT-PROTOCOL.md) committed at `934597cc3c`.
 [Implementation](certificate.py) and [five tests](test_certificate.py)
-committed at `8032b54139). [Raw exact results](certificate-large.json)
+committed at `8032b54139`. [Raw exact results](certificate-large.json)
 contain dyadic thresholds, exact rational upper bounds, residual row
 norms, factor entry counts, timings, RSS and native input hashes.
 [Certificate index](certificate-index.json) hashes each endpoint
