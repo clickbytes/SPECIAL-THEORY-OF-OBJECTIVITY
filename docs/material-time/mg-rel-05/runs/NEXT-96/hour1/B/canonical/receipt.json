@@ -1,0 +1,38 @@
+{
+  "id": "canonical",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "continuations.csv",
+  "output_sha256": "e2c73abcb8058733b9ace70637ecca85e19522795c5ec9418209217f1791c3ab",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/canonical/run9.py": "fd5af630b485d051918b436fb2497bf5ca1c53b2c56c2b7d574ce1f05a620be1",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "runs/NEXT-96/hour1/B/canonical/INPUTS.sha256": "ce828d0c9866546f7620a70c4c69fcf085550c965c3d6c0802c8aa4272c19ff0",
+    "runs/NEXT-96/hour1/Q/Q2-g9-canonical/memory-release.json": "ffb8703c053b62e40e41014ec5a6bc322ffe07cd69bee82b3b7efd19f6b4caec",
+    "runs/NEXT-96/hour1/Q/Q2-g9-canonical/receipt.json": "47cf92f709d490c7c6e934b29d7f4f65c3d83871f20b2fec1130edad7cbb021b",
+    "runs/NEXT-96/hour1/B/canonical/statistics.json": "0a776deac2991f8593a71330ef9c2673b78929ffd40d8bb2be51e96b71f1b53f",
+    "runs/NEXT-96/hour1/B/canonical/resources-main.json": "07a1aa9306515948e9dda12144ffa00b9b64b67ee630a7d79cdae0edf0f071b5"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python canonical/run9.py",
+  "seeds": "0x444d3949",
+  "counts": {
+    "repeats": 96,
+    "original_histories": 32,
+    "conditional_cells": 6,
+    "rows": 6144,
+    "explicit_offset_checks": 8
+  },
+  "missing_ids": [],
+  "tests": "First and last repeats at h12 and h20 both roots checked by explicit offset summation. Independent B,S recurrence.",
+  "uncertainty": "Six simultaneous Student intervals with Holm tests and 20000 whole-repeat resamples.",
+  "limitations": "Conditional marginal contrasts only. No absolute levels or shared root covariance.",
+  "next_action": "Review at Q.",
+  "resources": {
+    "seconds": 13.844155578990467,
+    "peak_rss_kib": 104548,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}

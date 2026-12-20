@@ -147,3 +147,9 @@ Run `bash deduction/reproduce.sh` here for the [new analysis](deduction/README.m
 ## 20 December 2026 · NEXT-96 intake
 
 From MG5 run `(cd flow-next && sha256sum --quiet -c SHA256SUMS && python dispatch.py && python -m pytest -q test_dispatch.py)`. Read [Q0](flow-next/Q.md#q0) and check `systemctl --user status mgrel839-{history,pilot}.service --no-pager` before assigning [A1](flow-next/A.md#a1), [B1](flow-next/B.md#b1) and [C1](flow-next/C.md#c1). The example status is synthetic. Preserve active queue writers. Q alone may admit further work after actual receipts and applicable releases.
+
+## 20 December 2026 · after the coordinated one-hour run
+
+[Final review and decisions](runs/NEXT-96/hour1/FINAL.md) with [verified queue status](runs/NEXT-96/hour1/QUEUE.md). Validate the completed evidence with `(cd runs/NEXT-96/hour1 && sha256sum --quiet -c FINAL.sha256)`. Reproduce the independent validated distance test via [A4r2 operations](runs/NEXT-96/hour1/A/A4r2/OPERATIONS.md), the canonical signed g9 contrasts via [B instructions](runs/NEXT-96/hour1/B/canonical/README.md), and the [independent return audit](runs/NEXT-96/hour1/C/replication-clock-audit/README.md).
+
+Keep original production supervisors active; check `systemctl --user status mgrel839-{history,pilot}.service --no-pager` and follow [the existing drain/resume instructions](WINDOWS-839.md). The next independent geometry study should freeze a prediction using several low-conductance regions and their alternative paths rather than optimizing one cut. The g9 sampler gives a separate low-cost option for studying conditional memory beyond g9 after a new precision plan. Existing g10–g12 means are deterministic predictions only. Further grammar transfer, growing-graph propagation and quantum trials remain in the original staged plan.

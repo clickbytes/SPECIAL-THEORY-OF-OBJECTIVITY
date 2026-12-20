@@ -32,16 +32,17 @@ ax.set_xticks(range(4),labels);ax.set_ylim(.94,1.43);ax.set_ylabel('Geometric ga
 ax.text(.01,.02,'128 new paired histories',transform=ax.transAxes,color=gray,fontsize=9)
 
 ax=axs[0,1];ax.set_title('B   Geometry keeps its past',loc='left',weight='bold',fontsize=13,pad=13)
-r=data('B/B3/statistics.json')['cells'];r8=data('B/g8/statistics.json')['cells']['pooled_U']
-rows=[r['pooled_g6_U'],r['pooled_g7_U'],r8]
-g=np.array([6,7,8])
+r=data('B/B3/statistics.json')['cells'];r8=data('B/g8/statistics.json')['cells']['pooled_U'];r9=data('B/canonical/statistics.json')['cells']['pooled_U']
+rows=[r['pooled_g6_U'],r['pooled_g7_U'],r8,r9]
+g=np.array([6,7,8,9])
 p=np.array([-x.get('expected',x.get('prediction')) for x in rows]);y=np.array([-x['estimate'] for x in rows])
 lo=np.array([-x['student_mean_ci'][1] for x in rows]);hi=np.array([-x['student_mean_ci'][0] for x in rows])
 ax.plot(g,p,'--',color=navy,lw=1.6,label='Exact conditional prediction')
-ax.errorbar(g+.025,y,yerr=[y-lo,hi-y],fmt='o',color=teal,ms=6,capsize=4,label='Simulation mean')
-ax.set_xticks(g,['g6','g7','g8']);ax.set_ylabel('Mean unavoidable bridges saved');ax.set_ylim(6.5,17)
+ax.errorbar(g[:3]+.025,y[:3],yerr=[y[:3]-lo[:3],hi[:3]-y[:3]],fmt='o',color=teal,ms=6,capsize=4,label='Event-level conditional mean')
+ax.errorbar(g[3]+.025,y[3],yerr=[[y[3]-lo[3]],[hi[3]-y[3]]],fmt='D',color=orange,ms=6,capsize=4,label='Canonical g9 mean')
+ax.set_xticks(g,['g6','g7','g8','g9']);ax.set_ylabel('Mean unavoidable bridges saved');ax.set_ylim(6.1,24.5)
 ax.legend(frameon=False,fontsize=8,loc='upper left')
-ax.text(.01,.02,'128 / 80 repeats of 32 original pairs',transform=ax.transAxes,color=gray,fontsize=9)
+ax.text(.01,.02,'128 / 80 / 96 repeats of 32 original pairs',transform=ax.transAxes,color=gray,fontsize=9)
 
 ax=axs[1,0];ax.set_title('C   Different modes, different rates',loc='left',weight='bold',fontsize=13,pad=13)
 modes=data('C/modes/summary.json')['results'];k=np.arange(1,9)
