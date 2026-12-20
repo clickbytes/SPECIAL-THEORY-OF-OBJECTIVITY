@@ -64,6 +64,7 @@ def main():
     parser.add_argument('--growth-workers',type=int,choices=(1,2,3),default=3)
     parser.add_argument('--probe-workers',type=int,choices=(1,2,3),default=1)
     parser.add_argument('--audit-only',action='store_true')
+    parser.add_argument('--stop-before-probe',action='store_true')
     args=parser.parse_args()
     site=args.repo.resolve()/'docs/material-time/mg-rel-05'
     if not (site/'PILOT-RELEASE.json').is_file():
@@ -78,12 +79,17 @@ def main():
     original_command=native.command
     original_audit=native.audit
     original_archive=window_evidence.archive
-    native.command=lambda stage: command(original_command,stage,args.growth_workers,args.probe_workers)
+    def dispatch(stage):
+        if stage=='probe' and args.stop_before_probe:
+            print(json.dumps(dict(event='probe_admission_held',reason='separate corrected full-probe qualification and release')),flush=True)
+            raise SystemExit(0)
+        return command(original_command,stage,args.growth_workers,args.probe_workers)
+    native.command=dispatch
     native.audit=lambda history,run: original_audit(history,run) if history else pilot_audit(native,campaign,run)
 
     def archive(summary, paths, directory, stamp):
         provenance=dict(wrapper_sha256=digest(Path(__file__)),single_pass_sha256=digest(AUDIT/'audit_once.py'),
-                        growth_workers=args.growth_workers,probe_workers=args.probe_workers)
+                        growth_workers=args.growth_workers,probe_workers=args.probe_workers,stop_before_probe=args.stop_before_probe)
         original_archive(dict(summary,manager=provenance),paths,directory,stamp)
 
     window_evidence.archive=archive
