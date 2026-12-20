@@ -170,8 +170,12 @@ def authorize_e1(data_root: Path, release_manifest: Path, revision: str|None=Non
     by_kind={kind:{status:sum(r['kind']==kind and states[r['id']]['status']==status for r in e1)
                    for status in sorted({states[r['id']]['status'] for r in e1 if r['kind']==kind})}
              for kind in ('growth','depth')}
+    by_history={str(history):{status:sum(int(r['task']['history'])==history and states[r['id']]['status']==status for r in e1)
+                              for status in sorted({states[r['id']]['status'] for r in e1 if int(r['task']['history'])==history})}
+                for history in sorted({int(r['task']['history']) for r in e1})}
     return e1,states,dict(revision=frozen,growth_tasks=80,depth_tasks=752,total_tasks=832,
-                          status_counts=status_counts,status_counts_by_kind=by_kind)
+                          status_counts=status_counts,status_counts_by_kind=by_kind,
+                          status_counts_by_history=by_history)
 
 
 def _paired_signflip_p(values,alternative='two-sided'):

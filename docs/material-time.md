@@ -264,3 +264,5 @@ First partial E1 full G1 readout records candidate PASS in both roots for histor
 First mixed pilot admission added 20 E1 depth and 68 independent E2/E3 growth cells. Total 229/17,680, native depth 81/752, all computed state and depth checks pass. The primary confirmation power-family definition and E2/E3 readout were refined in analysis-only code; no scientific runtime or tolerance change.
 
 Tenth historical checkpoint: 851/1,984 completed, 1,133 pending; independently verified 527 extension cells and 420 ranks.
+
+Second mixed pilot checkpoint: 310/17,680, 104/752 E1 depth; history 201 complete with all eight G1 rows passing, seven histories pending. Historical 881/1,984. Independent [E5 synthetic resolution calibration](material-time/mg-rel-05/E5-STOCHASTIC-RESOLUTION.md) identifies inadequate ds and return-curve precision at the fixed 32×32 walker budget. Preserve tolerances and investigate a separate calibrated estimator.
