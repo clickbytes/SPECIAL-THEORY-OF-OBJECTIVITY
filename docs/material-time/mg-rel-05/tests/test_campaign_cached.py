@@ -168,7 +168,7 @@ class ImmediatePool:
         future=Future();future.set_result(fn(*args));return future
 
 
-def _mixed_run(rows,states,resource,*,budget=30,run_delay=0):
+def _mixed_run(rows,states,resource,*,budget=30,run_delay=0,workers=3):
     submitted=[]
     def fake_run(row,revision):
         if run_delay:time.sleep(run_delay)
@@ -177,7 +177,7 @@ def _mixed_run(rows,states,resource,*,budget=30,run_delay=0):
         return dict(id=row['id'],status='COMPUTED')
     def get_state(row,revision):return dict(states[row['id']])
     with patch.object(campaign,'state',side_effect=get_state),patch.object(campaign,'run_one',side_effect=fake_run):
-        cache=cached.schedule_mixed(rows,3,budget,'rev',pool_factory=ImmediatePool,emit=lambda _:None,
+        cache=cached.schedule_mixed(rows,workers,budget,'rev',pool_factory=ImmediatePool,emit=lambda _:None,
             resource_provider=lambda:resource)
     return submitted,cache
 
@@ -281,3 +281,26 @@ def test_schedule_caps_depth_wave_with_live_resource_snapshot():
         cached.schedule(rows,6,30,'E1','depth','rev',pool_factory=InlinePool,emit=lambda _:None,
                         resource_provider=lambda:dict(mem_available_bytes=15*1024**3,load1=7.,logical_cpus=16))
     assert submitted==[str(i) for i in range(6)]
+
+
+def test_mixed_four_worker_trial_uses_two_growth_lanes_and_keeps_depth_priority():
+    rows,states=mixed_rows()
+    resource=dict(mem_available_bytes=15*1024**3,load1=7.,logical_cpus=16)
+    runtime_before=campaign.code_hash()
+    submitted,cache=_mixed_run(rows,states,resource,workers=4)
+    assert sum(x.startswith('e1-depth-') for x in submitted[:4])==2
+    assert set(submitted[2:4])=={'e2-growth','e3-growth'}
+    assert cache.mixed_summary['lane_capacity']=={'e1_depth':2,'e23_e4_growth':2}
+    assert cache.mixed_summary['completed']==cache.mixed_summary['admitted']
+    assert len(submitted)==len(set(submitted))
+    assert campaign.code_hash()==runtime_before
+
+
+def test_mixed_four_worker_trial_live_reserve_limits_growth_lane():
+    rows,states=mixed_rows(depth_count=3)
+    resource=dict(mem_available_bytes=5*1024**3+3*768*1024**2,load1=0.,logical_cpus=16)
+    assert cached.resource_worker_limit(4,'mixed',resource)==3
+    submitted,cache=_mixed_run(rows,states,resource,workers=4)
+    assert sum(x.startswith('e1-depth-') for x in submitted[:3])==2
+    assert len(submitted)==len(set(submitted))
+    assert cache.mixed_summary['completed']==cache.mixed_summary['admitted']

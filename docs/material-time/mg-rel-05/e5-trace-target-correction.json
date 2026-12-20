@@ -1,0 +1,106 @@
+{
+  "schema": "mgrel05.e5-trace-target-correction",
+  "schema_version": 1,
+  "source_file": "e5-trace-return-benchmark.json",
+  "source_sha256": "458af84d4c8a99d567c8fa4bccdb67946346eca8919a238b6d1022008bdbb1ec",
+  "bootstrap_method": "reused the archived raw per-probe curves, frozen fit masks, 2000 replicate count, seed sequence and probe bootstrap; no solver rerun",
+  "rows": [
+    {
+      "graph": "cycle_N4096",
+      "n": 4096,
+      "m_adjacency_nonzeros": 8192,
+      "m_semantics": "directed nonzero adjacency entries = 2 \u00d7 undirected edges",
+      "nprobes": 128,
+      "bootstrap_valid": 2000,
+      "continuum_target_ds": 1.0,
+      "exact_finite_window_ds": 0.9877609116747752,
+      "bootstrap_mass_within_5pct_continuum": 1.0,
+      "bootstrap_mass_within_5pct_finite_window": 1.0,
+      "bootstrap_ci95": [
+        0.9758889525115146,
+        0.9911464313035734
+      ]
+    },
+    {
+      "graph": "cycle_N4096",
+      "n": 4096,
+      "m_adjacency_nonzeros": 8192,
+      "m_semantics": "directed nonzero adjacency entries = 2 \u00d7 undirected edges",
+      "nprobes": 32,
+      "bootstrap_valid": 2000,
+      "continuum_target_ds": 1.0,
+      "exact_finite_window_ds": 0.9877609116747752,
+      "bootstrap_mass_within_5pct_continuum": 1.0,
+      "bootstrap_mass_within_5pct_finite_window": 1.0,
+      "bootstrap_ci95": [
+        0.9661264357675752,
+        0.9967107104260061
+      ]
+    },
+    {
+      "graph": "torus_128x128",
+      "n": 16384,
+      "m_adjacency_nonzeros": 65536,
+      "m_semantics": "directed nonzero adjacency entries = 2 \u00d7 undirected edges",
+      "nprobes": 128,
+      "bootstrap_valid": 2000,
+      "continuum_target_ds": 2.0,
+      "exact_finite_window_ds": 1.9755218233495435,
+      "bootstrap_mass_within_5pct_continuum": 1.0,
+      "bootstrap_mass_within_5pct_finite_window": 1.0,
+      "bootstrap_ci95": [
+        1.9704759559149743,
+        2.003343811948763
+      ]
+    },
+    {
+      "graph": "torus_128x128",
+      "n": 16384,
+      "m_adjacency_nonzeros": 65536,
+      "m_semantics": "directed nonzero adjacency entries = 2 \u00d7 undirected edges",
+      "nprobes": 32,
+      "bootstrap_valid": 2000,
+      "continuum_target_ds": 2.0,
+      "exact_finite_window_ds": 1.9755218233495435,
+      "bootstrap_mass_within_5pct_continuum": 1.0,
+      "bootstrap_mass_within_5pct_finite_window": 1.0,
+      "bootstrap_ci95": [
+        1.944736727425571,
+        2.0285084660903374
+      ]
+    },
+    {
+      "graph": "torus_256x256",
+      "n": 65536,
+      "m_adjacency_nonzeros": 262144,
+      "m_semantics": "directed nonzero adjacency entries = 2 \u00d7 undirected edges",
+      "nprobes": 128,
+      "bootstrap_valid": 2000,
+      "continuum_target_ds": 2.0,
+      "exact_finite_window_ds": 1.9755218233495504,
+      "bootstrap_mass_within_5pct_continuum": 1.0,
+      "bootstrap_mass_within_5pct_finite_window": 1.0,
+      "bootstrap_ci95": [
+        1.9674857909090626,
+        1.9857057190341427
+      ]
+    },
+    {
+      "graph": "torus_256x256",
+      "n": 65536,
+      "m_adjacency_nonzeros": 262144,
+      "m_semantics": "directed nonzero adjacency entries = 2 \u00d7 undirected edges",
+      "nprobes": 32,
+      "bootstrap_valid": 2000,
+      "continuum_target_ds": 2.0,
+      "exact_finite_window_ds": 1.9755218233495504,
+      "bootstrap_mass_within_5pct_continuum": 1.0,
+      "bootstrap_mass_within_5pct_finite_window": 1.0,
+      "bootstrap_ci95": [
+        1.9620178474045145,
+        1.997235218726528
+      ]
+    }
+  ],
+  "edge_count_note": "regular trace benchmark m counts directed adjacency nonzeros; irregular tree extension m counts undirected edges. Compare N/m only after converting regular m to undirected edges by dividing by two."
+}
