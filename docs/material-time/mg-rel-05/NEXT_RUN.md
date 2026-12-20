@@ -56,3 +56,5 @@ python campaign.py status --release-manifest PILOT-RELEASE.json
 ```
 
 Subsequent admissions: `python campaign.py resume --release-manifest PILOT-RELEASE.json --experiment E1 --workers 3 --budget 540` once measured capacity allows, then `python campaign.py resume --release-manifest PILOT-RELEASE.json --workers 3 --budget 540` for remaining ready tasks. The exclusive queue lock prevents concurrent MG5 schedulers. Independent MG4 queue remains capped; adjust workers to keep system reserve. Run `python campaign.py audit --release-manifest PILOT-RELEASE.json` on drained checkpoints. Do not open confirmation or blind from this manifest.
+
+First pilot admission drained 4/17,680, no failures; audited. Resume E1 growth with `python campaign.py resume --release-manifest PILOT-RELEASE.json --experiment E1 --kind growth --workers 3 --budget 540` within the stated cap and reserve, then E1 depth and all ready tasks. The first 4 states and associated raw data are retained.

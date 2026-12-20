@@ -228,3 +228,5 @@ At the first three-agent execution checkpoint, historical depth coverage is 601/
 Second three-agent historical checkpoint: 634/1,984 computed; 1,350 pending. The independent audit verifies all 310 measurements added after the original focused baseline.
 
 The three-agent integration has passed the final synthetic readiness checks (58 tests) and frozen the 17,680-task pilot union, retaining the original task ledger. [Pilot readiness review](material-time/mg-rel-05/PILOT-READINESS.md). The first production admission begins with E1 growth; independent confirmation and blind validation remain unreleased.
+
+The first independent MG5 pilot admission completed four E1 growth tasks through g7, with all artifact checks passing. [Pilot status](material-time/mg-rel-05/campaign-status.json). No complete history block has yet been evaluated for new replication.
