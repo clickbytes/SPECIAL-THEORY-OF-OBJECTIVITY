@@ -96,3 +96,5 @@ Third historical window drained at 672/1,984 (+38, 1,312 pending); independent a
 ## Second scientific pilot admission
 
 Three-worker E1 growth admission added 43 tasks (47/17,680 total, 17,633 pending). First four history growth blocks complete; history 205 partial. All 47 artifact states independently checked with zero audit errors. Task wall times across admissions 19.75–43.28 s, median 32.95 s, maximum RSS 562,760 KiB; data 305 MiB. No native depth cells yet; no complete G1 or independent replication decision. Continue remaining E1 growth histories and then E1 depth. [Audit](campaign-audit.json), [status](campaign-status.json).
+
+Fourth historical window drained at 702/1,984 (+30, 1,282 pending); independent audit passes all 378 historical-extension cells (228 spectra, 300 projector ranks). Fresh E1 growth admissions proceed separately.
