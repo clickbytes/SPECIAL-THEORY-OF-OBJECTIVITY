@@ -305,3 +305,37 @@ eight histories. The published 896-state subset is independently audited.
 [Audited publication at 1,069 pilot tasks](material-time/mg-rel-05/campaign-status.json)
 includes 295/8,000 E4 growth IDs. MG4 is at 1,051/1,984. Both local
 [supervisors](material-time/mg-rel-05/WINDOWS-839.md) resumed after audit.
+
+[MG5-WINDOW-pilot-1797775209192528202](material-time/mg-rel-05/window-evidence/pilot-1797775209192528202.json) pilot drained audit at 2026-12-20T14:00:55Z, 16,487 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797775895749535145](material-time/mg-rel-05/window-evidence/history-1797775895749535145.json) history drained audit at 2026-12-20T14:12:00Z, 903 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797776250947160232](material-time/mg-rel-05/window-evidence/pilot-1797776250947160232.json) pilot drained audit at 2026-12-20T14:18:27Z, 16,145 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797776982566085091](material-time/mg-rel-05/window-evidence/history-1797776982566085091.json) history drained audit at 2026-12-20T14:30:09Z, 873 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797777294376426297](material-time/mg-rel-05/window-evidence/pilot-1797777294376426297.json) pilot drained audit at 2026-12-20T14:36:03Z, 15,805 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797778103705398251](material-time/mg-rel-05/window-evidence/history-1797778103705398251.json) history drained audit at 2026-12-20T14:48:49Z, 843 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797778521739934107](material-time/mg-rel-05/window-evidence/pilot-1797778521739934107.json) pilot drained audit at 2026-12-20T14:56:34Z, 15,455 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797779182502559025](material-time/mg-rel-05/window-evidence/history-1797779182502559025.json) history drained audit at 2026-12-20T15:06:47Z, 813 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797779633119495964](material-time/mg-rel-05/window-evidence/pilot-1797779633119495964.json) pilot drained audit at 2026-12-20T15:15:09Z, 15,129 pending. Next stage mixed.
+
+[Audited snapshot at 2,551 pilot tasks](material-time/mg-rel-05/STATUS.md)
+includes 1,684 E4 growth IDs. Historical coverage reached 1,171 of 1,984.
+
+[MG5-WINDOW-history-1797780379145910412](material-time/mg-rel-05/window-evidence/history-1797780379145910412.json) history drained audit at 2026-12-20T15:26:46Z, 783 pending. Next stage history.
+
+[Recovery experiments and engine verification](material-time/mg-rel-05/RECOVERY-REPORT.md)
+found no active repair signal through g5. Pairing choices changed trajectory
+divergence. In separate histories, a rewiring shock changed the spectral gap
+and a tag permutation changed F64. Inherited shortcuts remain a simpler
+explanation for the gap shift. The latest published historical count is
+1,201/1,984. The accelerated engine remains experimental.
+
+[Engine 08 large-graph cross-check](material-time/mg-rel-05/engine08/g7/REVIEW.md)
+matched four g7 gaps by generalized block iteration. The production worker
+and its interpretation restrictions remain unchanged.
