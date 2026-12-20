@@ -42,3 +42,21 @@ before executing the new audit.
 5. Resource cap 3 GiB VM, one thread BLAS, low-priority process.
    Deterministic outputs stored separately from runtime/RSS. No solver
    release follows. Larger g8, event-level and H7 transfer remain gated.
+
+## D02 stratified return variance, version 1 (after D01, before D02)
+Retrospective three A4r2 histories 1, 33 and 107, both roots, g6.
+These are known development controls; 107 is selected because of its prior
+dominant error and 1/33 were split-boundary replay controls. No inference
+across histories. On the exact archived graph pairs verify equal degrees
+and hashes using the existing independent replay. Common-edge distance
+to edit endpoints defines strata 0,1,2,3,>=4 (including infinity).
+At lazy walk tick 8 the latter stratum has exactly zero difference by the
+closed-path bound. Directly evaluate the return difference for all
+vertices in the other strata in blocks of at most 32 source columns.
+Compute finite-population unbiased means and exact conditional sampling
+variance for simple random sample of 8 and stratified allocation 2 per
+nonempty near stratum (census if fewer than 2). Use the exact stratum
+population weights, no draws from known-zero stratum, and retain actual
+draw count. Compare variances, no fitted reallocation. Check three far
+vertices directly for each graph pair. This is a feasibility demonstration
+of source-distance sampling for a single observable and selected graphs.
