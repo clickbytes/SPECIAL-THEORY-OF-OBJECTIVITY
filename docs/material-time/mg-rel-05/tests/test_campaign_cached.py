@@ -337,3 +337,31 @@ def test_changed_prerequisite_before_submit_invalidates_siblings(tmp_path, monke
     assert not cache.revalidate_for_dispatch(child)
     assert cache.persist_dependency_blocks() == 2
     assert cache.state(sibling)['status'] == 'BLOCKED'
+
+
+def test_mixed_reconsiders_cpu_headroom_before_slow_jobs_finish():
+    rows, states = mixed_rows(depth_count=2)
+    limits = iter([10., 8.])
+    calls = []
+    original = cached.as_completed
+
+    def wait(active, timeout=None):
+        calls.append((len(active), timeout))
+        if len(calls) == 1:
+            raise TimeoutError
+        return original(active, timeout=timeout)
+
+    def complete(row, revision):
+        states[row['id']] = dict(status='COMPUTED')
+        return dict(id=row['id'], status='COMPUTED')
+
+    def resource():
+        return dict(logical_cpus=16, load1=next(limits, 8.), mem_available_bytes=20 * 1024**3)
+
+    with patch.object(campaign, 'state', side_effect=lambda r, rev: dict(states[r['id']])), \
+         patch.object(campaign, 'run_one', side_effect=complete), \
+         patch.object(cached, 'as_completed', side_effect=wait):
+        cache = cached.schedule_mixed(rows, 4, 30, 'rev', pool_factory=ImmediatePool,
+                                      emit=lambda _: None, resource_provider=resource)
+    assert calls[:2] == [(2, 5.), (4, None)]
+    assert sum(cache.mixed_summary['completed'].values()) == 5

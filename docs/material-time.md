@@ -290,3 +290,7 @@ Final paused analytical checkpoint: 839/17,680 pilot (209/752 E1 depth), 1,021/1
 [Full TD scratch profile](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-07.md) found failed relaxation inside a completed g7 probe. The experimental solver passed two shifts at g5–g7. The g7 job ran 11.32× faster with 18% higher peak RSS on one history. Production and scientific decisions remain unchanged.
 
 [Remaining MG-REL work](material-time/mg-rel-05/REMAINING-FLOW-839.md) maps 963 historical and 16,841 distinct pilot IDs to three agents, then separate confirmation and blind gates. [Printable graph](material-time/mg-rel-05/MG-REL-flow-839.pdf).
+
+[MG5-WINDOW-pilot-1797774191110722468](material-time/mg-rel-05/window-evidence/pilot-1797774191110722468.json) pilot drained audit at 2026-12-20T13:43:53Z, 16,787 pending. Next stage mixed.
+
+[Resumed MG5](material-time/mg-rel-05/WINDOWS-839.md) passed its first recovery audit at 893 completed states. [Independent checks](material-time/mg-rel-05/e5-trace-scratch-d839/REVIEW.md) show that the frozen E6 solver can return a higher eigenvalue as the gap. All relaxation inferences remain withheld. The [E4 method decision](material-time/mg-rel-05/E4-R01-FREEZE.md) fixes both adjacency directions before real ranking.

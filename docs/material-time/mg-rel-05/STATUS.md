@@ -170,3 +170,11 @@ Final partial E1 [G1 readout](e1-growth-readout/E1-PARTIAL-CHECKPOINT-839.md): h
 [Operational addendum 06](OPERATIONAL-ADDENDUM-06.md) enables incremental scheduling on resume. The zero-admission audit confirmed 839 computed pilot tasks. Sparse walk acceleration remains an analysis prototype.
 
 [Operational addendum 07](OPERATIONAL-ADDENDUM-07.md) records full scratch parity outside E6 relaxation. The frozen solver failed on g5–g7. A checked shift-invert prototype succeeded on one TD history. Further topology and memory validation precede release. Pilot and historical counts are unchanged.
+
+Resumed from the [839 graph](REMAINING-FLOW-839.md). The first recovered
+pilot audit checked 893/17,680 states with no errors, including 220/752
+E1 depth cells and 178 verified projector ranks. E2 was complete at 512,
+E3 at 141/144. [Repeated admissions](WINDOWS-839.md) are active beyond
+this immutable point. [Controlled B0 comparison](B0-TRANSFER-839.md)
+and [independent review](e5-trace-scratch-d839/REVIEW.md) rule out using
+the bare frozen E6 success flag for inference.
