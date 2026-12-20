@@ -112,3 +112,5 @@ Fifth historical window drained at 734/1,984 (+32, 1,250 pending); independent a
 ## First native depth window
 
 12/752 E1 depth tasks completed (92/17,680 total pilot, 17,588 pending), all state/artifact audits pass. Independent native stored [depth audit](e1-depth-audit.json) verifies 8 spectra, 14 nested stages, 4 mode records and 8 projector ranks, zero unavailable computed results, 740 pending. g7 native pure-T spectrum 387.28 s and pure-D base/10 spectra 563.93/567.33 s, random 219.90 s; actual measured cost exceeds prior historical prefix estimates. Continue unchanged native solver; exact-prefix synthetic transfer benchmark under independent review.
+
+Sixth historical window drained at 752/1,984 (+18, 1,232 pending); independent audit passes all 428 extension cells (258 spectra, 340 projector ranks). Native g7 cost elevated during concurrent MG5 depth run; no thresholds or numerical results changed.

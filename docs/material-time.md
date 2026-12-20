@@ -244,3 +244,5 @@ Fifth historical checkpoint: 734/1,984 computed, 1,250 pending. Audit passes 410
 Fresh independent E1 pilot growth reproduces the historical cheap-effect direction and magnitude on eight whole-history blocks: disturbed F64 benefit .12497 [.12082,.12912] and .13230 [.12418,.14043] (T and D roots, simultaneous 95% intervals); active/cumulative root-gap intervals fit within ±.10. [Exploratory growth readout](material-time/mg-rel-05/E1-GROWTH-READOUT.md). Full G1 and independent confirmation remain necessary before promoting H1/H2/U1.
 
 First native E1 depth window completed 12/752 cells and independently verified eight spectra and eight projector ranks. Actual g7 native solver times are substantially larger than earlier prefix-optimized historical results; exact-prefix transfer requires separate validation.
+
+Sixth historical checkpoint: 752/1,984 computed, 1,232 pending; independent stored audit of 428 extension records passes, including 340 projector ranks.
