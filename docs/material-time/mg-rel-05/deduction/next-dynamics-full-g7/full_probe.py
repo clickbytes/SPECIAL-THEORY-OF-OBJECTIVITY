@@ -60,7 +60,7 @@ def code_manifest(mode):
                 python=list(sys.version_info[:3]),numpy=np.__version__,scipy=scipy.__version__)
 
 
-def verify_fixture(root,case,tag):
+def verify_fixture(root,case,tag,generation=7):
     case_root=root/f"case{case}"
     task=task_for(case)
     folder=case_root/"data"/task.key
@@ -71,20 +71,21 @@ def verify_fixture(root,case,tag):
         raise ValueError("fixture source manifest mismatch")
     files=list(manifest["files"])
     manifest_sha=sha(manifest_path)
-    source=next(row for row in manifest["snapshots"] if row["g"]==7)
+    source=next(row for row in manifest["snapshots"] if row["g"]==generation)
     if tag=="10":
         disturbance_path=case_root/"disturbance-manifest.json"
         disturbance=json.loads(disturbance_path.read_bytes())
         if disturbance["base_manifest_sha256"]!=manifest_sha:
             raise ValueError("disturbance source manifest mismatch")
         files.extend(disturbance["files"])
-        source=next(row for row in disturbance["snapshots"] if row["g"]==7)
+        source=next(row for row in disturbance["snapshots"] if row["g"]==generation)
     else:
         disturbance_path=None
     for entry in files:
         p=folder/entry["path"]
         if p.parent!=folder or not p.is_file() or p.is_symlink() or p.stat().st_size!=entry["size"] or sha(p)!=entry["sha256"]:
             raise ValueError("fixture artifact digest mismatch")
+    files=[entry for entry in files if int(entry["path"].split("-")[0][1:])<=generation]
     return task,folder,files,dict(base_manifest_sha256=manifest_sha,
                                   disturbance_manifest_sha256=sha(disturbance_path) if disturbance_path else None,
                                   **source)
@@ -100,27 +101,27 @@ def atomic_gzip(path,value):
     return len(raw),len(payload)
 
 
-def run(root,case,tag,mode,output):
+def run(root,case,tag,mode,output,generation=7):
     enforce_resources()
     root=safe_root(root)
     if not headroom(root)["ok"]:
         raise RuntimeError("resource headroom insufficient")
     output=Path(output).absolute()
     output.mkdir(parents=True,exist_ok=True)
-    label=f"case{case}-{tag}-{mode}"
+    label=f"case{case}-{tag}-{mode}" if generation==7 else f"case{case}-g{generation}-{tag}-{mode}"
     receipt_path=output/(label+".receipt.json")
     result_path=output/(label+".json.gz")
     if receipt_path.exists() or result_path.exists():
         raise ValueError("refusing to overwrite benchmark evidence")
     start=time.perf_counter()
-    timing={};stats={};receipt=dict(case=case,schedule=CASES[case][0],initial_graph=CASES[case][1],tag=tag,mode=mode)
+    timing={};stats={};receipt=dict(case=case,schedule=CASES[case][0],initial_graph=CASES[case][1],tag=tag,mode=mode,generation=generation)
     try:
         verify_start=time.perf_counter()
-        task,folder,files,source=verify_fixture(root,case,tag)
+        task,folder,files,source=verify_fixture(root,case,tag,generation)
         timing["input_verify_seconds"]=time.perf_counter()-verify_start
         revision=code_manifest(mode)
         identity=dict(schema="D01-R3-FULL-EXPLORATORY",mode=mode,task_key=task.key,
-                      source=source,seed_words=[ENTROPY,case,100,7,int(tag=="10")],
+                      source=source,seed_words=[ENTROPY,case,100,generation,int(tag=="10")],
                       code_sha256=digest(revision),source_policy="legacy same-source engineering parity")
         receipt.update(id="MG5-D01-R3-X-"+digest(identity),identity=identity,code=revision)
         with tempfile.TemporaryDirectory(dir=root,prefix=f".{label}-") as temp,ExitStack() as stack:
@@ -159,9 +160,9 @@ def run(root,case,tag,mode,output):
                 stats[stage]=dict(seconds=0.,calls=0)
                 stack.enter_context(patch.object(scaling,stage,timed(getattr(scaling,stage),stats[stage],stage)))
             job_start=time.perf_counter()
-            status=scaling.job(task,7,tag)
+            status=scaling.job(task,generation,tag)
             timing["full_native_job_interface_seconds"]=time.perf_counter()-job_start
-            result=scaling.result_path(task,7,tag)
+            result=scaling.result_path(task,generation,tag)
             read_start=time.perf_counter()
             record=json.loads(result.read_bytes())
             timing["native_json_read_seconds"]=time.perf_counter()-read_start
@@ -204,5 +205,6 @@ if __name__=="__main__":
     p.add_argument("--tag",choices=("base","10"),required=True)
     p.add_argument("--mode",choices=("reference","corrected","cached"),required=True)
     p.add_argument("--output",required=True)
+    p.add_argument("--generation",type=int,choices=(3,4,5,6,7),default=7)
     args=p.parse_args()
-    run(args.root,args.case,args.tag,args.mode,args.output)
+    run(args.root,args.case,args.tag,args.mode,args.output,args.generation)

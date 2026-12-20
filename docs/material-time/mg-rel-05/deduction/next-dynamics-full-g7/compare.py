@@ -35,8 +35,8 @@ def difference(a,b,path="",out=None):
     return out
 
 
-def load_result(directory,case,tag,mode):
-    label=f"case{case}-{tag}-{mode}"
+def load_result(directory,case,tag,mode,generation=7):
+    label=f"case{case}-{tag}-{mode}" if generation==7 else f"case{case}-g{generation}-{tag}-{mode}"
     receipt=json.loads((directory/(label+".receipt.json")).read_bytes())
     if receipt["status"]!="COMPUTED":
         return receipt,None
@@ -63,12 +63,14 @@ def split_record(record):
     return core,gap,e7
 
 
-def compare_pair(directory,case,tag,reference_mode="reference",candidate_mode="corrected"):
-    a,old=load_result(directory,case,tag,reference_mode)
-    b,new=load_result(directory,case,tag,candidate_mode)
+def compare_pair(directory,case,tag,reference_mode="reference",candidate_mode="corrected",generation=7):
+    a,old=load_result(directory,case,tag,reference_mode,generation)
+    b,new=load_result(directory,case,tag,candidate_mode,generation)
     summary=dict(case=case,tag=tag,reference_status=a["status"],corrected_status=b["status"],
                  reference_seconds=a.get("overall_seconds"),corrected_seconds=b.get("overall_seconds"),
                  reference_peak_kib=a.get("peak_kib"),corrected_peak_kib=b.get("peak_kib"))
+    if generation!=7:
+        summary["generation"]=generation
     if old is None or new is None:
         return dict(summary,status="INCOMPLETE_PAIR")
     if a["identity"]["source"]!=b["identity"]["source"] or a["identity"]["seed_words"]!=b["identity"]["seed_words"]:
@@ -128,8 +130,9 @@ if __name__=="__main__":
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--candidate-mode",choices=("corrected","cached"),default="corrected")
     p.add_argument("--cache-only",action="store_true")
+    p.add_argument("--generation",type=int,choices=(3,4,5,6,7),default=7)
     args=p.parse_args()
-    result=compare_cache(args.directory,args.case,args.tag) if args.cache_only else compare_pair(args.directory,args.case,args.tag,candidate_mode=args.candidate_mode)
+    result=compare_cache(args.directory,args.case,args.tag) if args.cache_only else compare_pair(args.directory,args.case,args.tag,candidate_mode=args.candidate_mode,generation=args.generation)
     if args.output.exists():
         raise ValueError("comparison evidence already exists")
     args.output.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")

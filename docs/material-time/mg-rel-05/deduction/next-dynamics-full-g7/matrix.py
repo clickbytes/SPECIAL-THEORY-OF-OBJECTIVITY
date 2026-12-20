@@ -38,7 +38,7 @@ def execute(command,label,log_dir,root,deadline,timeout):
                 log=str(log.name),log_sha256=sha(log))
 
 
-def run(root,output,minutes,max_fixtures):
+def run(root,output,minutes,max_fixtures,candidate_mode="cached",start_index=0):
     enforce_resources()
     root=safe_root(root)
     output=Path(output).absolute()
@@ -49,7 +49,7 @@ def run(root,output,minutes,max_fixtures):
     for index,(case,tag) in enumerate(ORDER):
         row=dict(case=case,tag=tag,methods=[])
         report["fixtures"].append(row)
-        if index>=max_fixtures or time.monotonic()>=deadline:
+        if index<start_index or index>=max_fixtures or time.monotonic()>=deadline:
             row["status"]="NOT_RUN_BUDGET"
             write_json(output/"matrix-status.json",report)
             continue
@@ -85,7 +85,7 @@ def run(root,output,minutes,max_fixtures):
                     write_json(output/"matrix-status.json",report)
                     continue
             shutil.copyfile(disturbance,output/f"fixture-case{case}-10-manifest.json")
-        for mode in (("reference","corrected") if index%2==0 else ("corrected","reference")):
+        for mode in (("reference",candidate_mode) if index%2==0 else (candidate_mode,"reference")):
             label=f"case{case}-{tag}-{mode}"
             receipt_path=output/(label+".receipt.json")
             if receipt_path.exists():
@@ -100,10 +100,10 @@ def run(root,output,minutes,max_fixtures):
             row["methods"].append(dict(mode=mode,status=receipt["status"],attempt=result))
             print(case,tag,mode,receipt["status"],receipt.get("overall_seconds"),flush=True)
             write_json(output/"matrix-status.json",report)
-        comparison=output/(f"case{case}-{tag}-comparison.json")
+        comparison=output/(f"case{case}-{tag}-reference-cached-comparison.json" if candidate_mode=="cached" else f"case{case}-{tag}-comparison.json")
         if not comparison.exists():
             try:
-                result=compare_pair(output,case,tag)
+                result=compare_pair(output,case,tag,candidate_mode=candidate_mode)
             except Exception as error:
                 result=dict(case=case,tag=tag,status="COMPARISON_ERROR",reason=repr(error))
             write_json(comparison,result)
@@ -121,5 +121,7 @@ if __name__=="__main__":
     p.add_argument("--output",required=True)
     p.add_argument("--minutes",type=float,required=True)
     p.add_argument("--max-fixtures",type=int,default=len(ORDER))
+    p.add_argument("--start-index",type=int,default=0)
+    p.add_argument("--candidate-mode",choices=("corrected","cached"),default="cached")
     args=p.parse_args()
-    run(args.root,args.output,args.minutes,args.max_fixtures)
+    run(args.root,args.output,args.minutes,args.max_fixtures,args.candidate_mode,args.start_index)
