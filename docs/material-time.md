@@ -411,3 +411,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 ### 2026-12-20 · NEXT-96 first results
 
 [Integrated execution checkpoint](material-time/mg-rel-05/runs/NEXT-96/hour1/CHECKPOINT-01.md) records independent geometry diagnostics, conditional validation of the bridge recurrence, exact short-return locality and the negative g3 shared-clock prediction. Original three-band admission remains held after the failed feasibility check. New continuation and feasibility work uses separately frozen designs.
+
+[MG5-WINDOW-pilot-1797795092299552541](material-time/mg-rel-05/window-evidence/pilot-1797795092299552541.json) pilot drained audit at 2026-12-20T19:34:46Z, 10,977 pending. Next stage mixed.
