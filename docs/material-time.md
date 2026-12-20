@@ -299,3 +299,9 @@ Final paused analytical checkpoint: 839/17,680 pilot (209/752 E1 depth), 1,021/1
 passed the replay checks. Reversing copying on frozen graphs worked as
 designed. A persistent effect during growth remains inconclusive across
 eight histories. The published 896-state subset is independently audited.
+
+[MG5-WINDOW-history-1797774771843217561](material-time/mg-rel-05/window-evidence/history-1797774771843217561.json) history drained audit at 2026-12-20T13:53:16Z, 933 pending. Next stage history.
+
+[Audited publication at 1,069 pilot tasks](material-time/mg-rel-05/campaign-status.json)
+includes 295/8,000 E4 growth IDs. MG4 is at 1,051/1,984. Both local
+[supervisors](material-time/mg-rel-05/WINDOWS-839.md) resumed after audit.
