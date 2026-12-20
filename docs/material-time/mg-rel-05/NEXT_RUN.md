@@ -82,3 +82,23 @@ Fourth mixed checkpoint: 466/17,680, 321 growth and 145/752 depth; historical 94
 Four-worker trial checkpoint 585/17,680, 420 growth and 165/752 depth; historical 971/1,984. Continue `python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 4 --budget 900` with existing 3 GiB VM cap/BLAS1, separately capped two historical workers. Revert to three if reserve/throughput degrades. Scratch g7 probe benchmark is independent; no real trace method amendment released.
 
 Second four-worker checkpoint 706/17,680, 521 growth and 185/752 depth; historical 994/1,984. Continue `python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 4 --budget 900` with established caps and historical 2/900s. Full scratch g7 benchmark measured 717.438 s under cap; independent exact-equivalence optimization work is synthetic only. No trace amendment released.
+
+## Final paused handoff — 2026-12-20
+
+Both queues drained normally; no admission is currently active. Historical 1,021/1,984 (963 pending); pilot 839/17,680 (16,841 pending), E1 depth 209/752 (543 pending), E2/E3 growth 614/656 (42 pending). Resume from this worktree using two separate shells with existing caps:
+
+```bash
+cd docs/material-time/mg-rel-04
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+python depth_historical.py run --scope full --workers 2 --budget 900
+```
+
+```bash
+cd docs/material-time/mg-rel-05
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 4 --budget 900
+```
+
+Repeat admissions to completion, with full audits at each drain. The remaining E2/E3 growth tasks precede E4 grid growth in mixed mode. Retain the frozen release; do not activate the proposed trace or cache optimization without separate reviewed parity/calibration. [Analytical review](ITERATION-ANALYSIS-20261220.md).
