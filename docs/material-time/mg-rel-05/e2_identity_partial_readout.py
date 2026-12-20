@@ -68,7 +68,8 @@ def _expected(root: int, q_pct: float, a_pct: float, b_pct: float,
     return float(share), int(events), int(initial_m + 5 * events)
 
 
-def analyze_bundle(bundle: dict[str, Any]) -> dict[str, Any]:
+def analyze_bundle(bundle: dict[str, Any], *, bootstrap_replicates: int = 10_000,
+                   bootstrap_seed: int = 920) -> dict[str, Any]:
     """Analyze an explicit state-gated bundle while retaining full denominators."""
     if bundle.get("schema") != INPUT_SCHEMA:
         raise ValueError(f"expected input schema {INPUT_SCHEMA}")
@@ -79,6 +80,8 @@ def analyze_bundle(bundle: dict[str, Any]) -> dict[str, Any]:
     rows = bundle.get("rows")
     if not isinstance(tasks, list) or not isinstance(rows, list):
         raise ValueError("input bundle must contain task and row arrays")
+    if int(bootstrap_replicates) < 1:
+        raise ValueError("bootstrap_replicates must be positive")
 
     task_index = {}
     for record in tasks:
@@ -215,7 +218,17 @@ def analyze_bundle(bundle: dict[str, Any]) -> dict[str, Any]:
                 for record in history_rows:
                     if record["status"] != "COMPUTED":
                         missing_statuses[record["status"]] = missing_statuses.get(record["status"], 0) + 1
-                residuals = [x["residual"] for x in history_rows if x["status"] == "COMPUTED"]
+                complete_rows = [x for x in history_rows if x["status"] == "COMPUTED"]
+                residuals = [x["residual"] for x in complete_rows]
+                if len(residuals) >= 2:
+                    rng = np.random.default_rng(int(bootstrap_seed) + len(groups) * 1009)
+                    samples = np.asarray(residuals, dtype=float)[rng.integers(
+                        0, len(residuals), size=(int(bootstrap_replicates), len(residuals)))].mean(axis=1)
+                    residual_ci = np.quantile(samples, [0.025, 0.975]).tolist()
+                    residual_bootstrap_status = "COMPUTED_COMPLETE_CASE_DESCRIPTIVE"
+                else:
+                    residual_ci = None
+                    residual_bootstrap_status = "UNAVAILABLE_INSUFFICIENT_COMPLETE_HISTORIES"
                 groups.append({"condition": condition, "root": root, "generation": generation,
                     "expected_histories": len(HISTORIES), "computed_histories": len(residuals),
                     "missing_histories": len(HISTORIES) - len(residuals),
@@ -223,6 +236,11 @@ def analyze_bundle(bundle: dict[str, Any]) -> dict[str, Any]:
                     "expected_mean": float(np.mean(expected_values)) if expected_values else None,
                     "observed_mean": float(np.mean(observed)) if observed else None,
                     "mean_observed_minus_expected": float(np.mean(residuals)) if residuals else None,
+                    "residual_bootstrap_ci95": residual_ci,
+                    "residual_bootstrap_status": residual_bootstrap_status,
+                    "residual_bootstrap_replicates": int(bootstrap_replicates),
+                    "residual_bootstrap_unit": "whole history; complete computed histories only, groupwise marginal descriptive interval",
+                    "complete_history_ids": [x["history"] for x in complete_rows],
                     "history_rows": history_rows,
                     "status": "PARTIAL_DESCRIPTIVE" if len(residuals) < len(HISTORIES) else "COMPLETE_DESCRIPTIVE"})
 
@@ -232,6 +250,8 @@ def analyze_bundle(bundle: dict[str, Any]) -> dict[str, Any]:
         "expected_history_ids": list(HISTORIES), "expected_roots": list(ROOTS),
         "expected_generations": list(GENERATIONS),
         "expected_condition_count": len(AB_PCT), "expected_group_count": len(groups),
+        "residual_bootstrap_replicates": int(bootstrap_replicates),
+        "residual_bootstrap_seed": int(bootstrap_seed),
         "release_ledger_validation": ("CHECKED_OK" if release_checks is not None else "SYNTHETIC_OR_UNSPECIFIED"),
         "identity_null": "exact finite-event identity-kernel expectation; topology-free",
         "residual_orientation": "observed active_D_share minus expected identity share",
