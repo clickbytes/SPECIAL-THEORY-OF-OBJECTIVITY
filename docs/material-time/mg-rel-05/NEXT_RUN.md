@@ -40,3 +40,5 @@ Historical coverage is 562/1,984 with 1,422 pending. Repeat the historical comma
 For the revised concurrent allocation, dispatch three Luna High agents using [THREE-AGENT-COORDINATION.md](THREE-AGENT-COORDINATION.md) and their separate graphs. Use the existing historical resume command and the frozen pilot release gates. The three-agent allocation supersedes the five-role dispatch instructions while retaining the original scientific plan and tasks.
 
 Three-agent historical checkpoint: 601/1,984 computed, 1,383 pending. Resume 3 capped workers as above. The E5 addendum draft union is 17,680 tasks; do not activate the new ledger until coordinator release. Archive mechanism summary is complete and can be regenerated read-only with `python archive_analysis.py`.
+
+Latest historical drain: 634/1,984, 1,350 pending; repeat the capped historical admission. Pilot runner now accepts a hash-pinned `--release-manifest` containing the original and E5 addendum ledgers; no production release is created until the coordinator records the readiness decision.
