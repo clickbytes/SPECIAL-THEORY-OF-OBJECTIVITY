@@ -469,3 +469,9 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-WINDOW-history-1797801666319111061](material-time/mg-rel-05/window-evidence/history-1797801666319111061.json) history drained audit at 2026-12-20T21:21:40Z, 193 pending. Next stage history.
 
 [MG5-WINDOW-pilot-1797801687347921628](material-time/mg-rel-05/window-evidence/pilot-1797801687347921628.json) pilot drained audit at 2026-12-20T21:25:09Z, 9,581 pending. Next stage mixed.
+
+### NEXT-96 second coordinated hour (20 December 2026)
+
+- [Full E1 gate power feasibility](material-time/mg-rel-05/deduction/next-decision-Q-power/README.md). Result-blind synthetic margins expose the missing H2 sample-mean condition and namespace-sensitive power requirements.
+- [Exact-path verified archival staging](material-time/mg-rel-05/deduction/next-decision-Q-archive/README.md). Native drained windows, checked indexed blobs and staging recovery.
+- [Active-source pilot](material-time/mg-rel-05/deduction/next-decision-M-active-pilot/README.md). Explicit fresh g4/g5 trajectories, martingale residuals, source decomposition and unresolved precision.
