@@ -90,3 +90,8 @@ This is meaningful live recovery progress; the full recovery and
 remaining native growth are still ongoing. The old supervisor
 was inactive, the original ledger and runtime file hashes were
 retained.
+
+The first-live checksum scan actually caught five recovered tasks
+by 00:39:42; the earlier three-event journal checkpoint was the
+first reported subset. All five retained their 50 previous artifact
+hashes and four new measured trap files.
