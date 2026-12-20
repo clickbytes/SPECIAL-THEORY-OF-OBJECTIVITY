@@ -172,3 +172,35 @@ Source revision and data hashes are in [SHA256SUMS](SHA256SUMS).
 The scientific curves are deterministic numerical evaluations of exact
 recurrences, without history-sampling confidence intervals. The
 discretized variance maxima are reported on the fixed sampled set only.
+
+## Exact common-stream identity complementarity
+
+The ordinary native growth RNG words omit the root. When the two
+single-edge roots use the same parent-slot and branch draws under
+symmetric identity, their tags in each aligned physical slot are
+complements by induction. Selecting the same index removes complementary
+parents, the same flip indicator produces complementary births, and
+swapping the final slot into the vacancy then appending six new tags
+preserves the slotwise relation. Graph topology can differ throughout.
+Consequently the paired-root mean magnetization is identically zero at
+each size, and the paired D-share gap is the D-root magnetization on
+that draw. The paired-mean Binder ratio is undefined (zero second
+moment), even when each fixed root has nonzero fluctuation and retained
+memory. The root-average variance should not be used by itself as a
+measure of identity geometry or disappearance of memory.
+
+The [prospective pairing amendment](PAIR-ADDENDUM.md) at ef1852c241
+uses an unrelated synthetic namespace and native graph replacement.
+[Verification code](pair_complement.py) and [raw paired counts](pair-complement.json)
+check all 49,728 paired explicit events across 32 draws and six symmetric
+parameter pairs through g4. All 24 parameter/size summaries have exactly
+zero paired mean variance. The native Binder routine returns unresolved
+for every paired mean because its second moment is zero. This confirms
+the coupling semantics in the uniform asynchronous physical-slot
+schedule; a different coupling or synchronous ordering has its own law.
+No E4 pilot data were read.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python pair_complement.py | cmp - pair-complement.json
+sha256sum -c PAIR-FREEZE.sha256
+```
