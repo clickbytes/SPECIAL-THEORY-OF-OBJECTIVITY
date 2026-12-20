@@ -63,9 +63,9 @@ def split_record(record):
     return core,gap,e7
 
 
-def compare_pair(directory,case,tag):
-    a,old=load_result(directory,case,tag,"reference")
-    b,new=load_result(directory,case,tag,"corrected")
+def compare_pair(directory,case,tag,reference_mode="reference",candidate_mode="corrected"):
+    a,old=load_result(directory,case,tag,reference_mode)
+    b,new=load_result(directory,case,tag,candidate_mode)
     summary=dict(case=case,tag=tag,reference_status=a["status"],corrected_status=b["status"],
                  reference_seconds=a.get("overall_seconds"),corrected_seconds=b.get("overall_seconds"),
                  reference_peak_kib=a.get("peak_kib"),corrected_peak_kib=b.get("peak_kib"))
@@ -102,14 +102,34 @@ def compare_pair(directory,case,tag):
                 old_archive_bytes=a["compressed_bytes"],new_archive_bytes=b["compressed_bytes"])
 
 
+def compare_cache(directory,case,tag):
+    a,old=load_result(directory,case,tag,"corrected")
+    b,new=load_result(directory,case,tag,"cached")
+    shared=compare_pair(directory,case,tag,"corrected","cached")
+    if old is None or new is None:
+        return shared
+    corrected=difference(old["corrected_propagation"],new["corrected_propagation"])
+    old_gap=old["E6"]["relaxation"];new_gap=new["E6"]["relaxation"]
+    gap_agreement=(old_gap["status"]==new_gap["status"]=="NUMERIC_INDEX_BRACKET"
+                   and abs(old_gap["gap"]/new_gap["gap"]-1)<=1e-7)
+    stats=b["distance_cache"];bounded=(stats["peak_entries"]<=32 and stats["peak_cache_bytes"]<=32*b["n"]*4
+                                       and stats["uniform_cache_cleared"])
+    shared.update(corrected_propagation=corrected,gap_agreement=bool(gap_agreement),distance_cache=stats,
+                  bounded_cache=bool(bounded),
+                  status="PASS" if shared["status"]=="PASS" and not corrected["mismatches"] and gap_agreement and bounded else "HELD")
+    return shared
+
+
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--directory",type=Path,required=True)
     p.add_argument("--case",type=int,required=True)
     p.add_argument("--tag",required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--candidate-mode",choices=("corrected","cached"),default="corrected")
+    p.add_argument("--cache-only",action="store_true")
     args=p.parse_args()
-    result=compare_pair(args.directory,args.case,args.tag)
+    result=compare_cache(args.directory,args.case,args.tag) if args.cache_only else compare_pair(args.directory,args.case,args.tag,candidate_mode=args.candidate_mode)
     if args.output.exists():
         raise ValueError("comparison evidence already exists")
     args.output.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
