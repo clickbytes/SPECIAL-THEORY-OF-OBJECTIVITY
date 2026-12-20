@@ -19,7 +19,10 @@ def digest(path):
         return hashlib.file_digest(stream,'sha256').hexdigest()
 
 
-def command(previous, stage, growth_workers, probe_workers):
+def command(previous, stage, growth_workers, probe_workers, stop_before_probe=False):
+    if stage=='probe' and stop_before_probe:
+        print(json.dumps(dict(event='probe_admission_held',reason='separate corrected full-probe qualification and release')),flush=True)
+        raise SystemExit(0)
     args = previous(stage)
     if stage in ('growth','probe'):
         index = args.index('--workers') + 1
@@ -79,12 +82,7 @@ def main():
     original_command=native.command
     original_audit=native.audit
     original_archive=window_evidence.archive
-    def dispatch(stage):
-        if stage=='probe' and args.stop_before_probe:
-            print(json.dumps(dict(event='probe_admission_held',reason='separate corrected full-probe qualification and release')),flush=True)
-            raise SystemExit(0)
-        return command(original_command,stage,args.growth_workers,args.probe_workers)
-    native.command=dispatch
+    native.command=lambda stage: command(original_command,stage,args.growth_workers,args.probe_workers,args.stop_before_probe)
     native.audit=lambda history,run: original_audit(history,run) if history else pilot_audit(native,campaign,run)
 
     def archive(summary, paths, directory, stamp):
