@@ -21,3 +21,7 @@ Existing historical and MG5 supervisors continued concurrently. As of the captur
 - Coordinator focused registry, compile and evidence-source tests: 40 passed. Whole-registry validation currently requires 47 uninitialized submodules; no pins or frozen projects were changed.
 
 All H-level and U-level decisions remain scoped by the original protocol. This checkpoint evaluates mechanisms and numerical assumptions within the stated data and finite test ranges.
+
+## D01-R1 implementation follow-up
+
+The [correction prototype](../next-decision-N-correction/README.md) passed 54 exact control rows and five focused tests. All 12 paired benchmark comparisons preserve legacy amplitude and energy radii (maximum numerical discrepancy 2.22e-15). Median paired timing ratios old/new are .985, 2.267 and 4.329 at g3, g4 and g5. The coordinator independently recomputed the ratios from all 24 benchmark rows. Source-specific distance reuse and vectorized edge energy accumulation are the main optimizations. A versioned E7 supplemental task design is documented. Larger production-size checks, provenance validation and recovery of atomic supplemental states remain open. No frozen worker was changed.
