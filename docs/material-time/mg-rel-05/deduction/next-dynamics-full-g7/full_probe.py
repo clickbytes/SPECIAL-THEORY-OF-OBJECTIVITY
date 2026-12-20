@@ -48,11 +48,13 @@ def code_manifest(mode):
     source=[HERE/"fixture.py",HERE/"full_probe.py",LAB/"scaling.py",LAB/"runner.py",
             LAB/"mechanisms.py",LAB/"models.json",
             HERE.parent/"next-decision-N-supplement/native.py"]
-    if mode in ("corrected","cached"):
-        source.extend([HERE/"stream_probe.py",HERE/"verified_relaxation.py",
+    if mode in ("corrected","cached","gap_only"):
+        source.extend([HERE/"verified_relaxation.py",
                        HERE.parent/"next-decision-N-correction/corrected.py",
                        HERE.parent/"next-decision-N/admissibility.py",
                        HERE.parent/"next-decision-N-supplement/gap_index.py"])
+    if mode in ("corrected","cached"):
+        source.append(HERE/"stream_probe.py")
     if mode=="cached":
         source.extend([HERE/"bounded_cache.py",LAB/"scaling_exact_optimizations.py"])
     import scipy
@@ -146,16 +148,17 @@ def run(root,case,tag,mode,output,generation=7):
             if mode=="cached":
                 from bounded_cache import install
                 receipt["distance_cache"]=install(stack)
+            if mode in ("corrected","cached","gap_only"):
+                from verified_relaxation import verified_gap
+                stack.enter_context(patch.object(scaling,"_relaxation",verified_gap))
             if mode in ("corrected","cached"):
                 from stream_probe import stream_propagate
-                from verified_relaxation import verified_gap
                 def hook(n,edges):
                     legacy,new=stream_propagate(n,edges,identity["seed_words"],legacy_sources=True)
                     corrected["legacy_sources"]=legacy
                     corrected["corrected_propagation"]=new
                     return {}
                 stack.enter_context(patch.object(scaling,"propagation",hook))
-                stack.enter_context(patch.object(scaling,"_relaxation",verified_gap))
             for stage in STAGES:
                 stats[stage]=dict(seconds=0.,calls=0)
                 stack.enter_context(patch.object(scaling,stage,timed(getattr(scaling,stage),stats[stage],stage)))
@@ -203,7 +206,7 @@ if __name__=="__main__":
     p.add_argument("--root",required=True)
     p.add_argument("--case",type=int,choices=range(6),required=True)
     p.add_argument("--tag",choices=("base","10"),required=True)
-    p.add_argument("--mode",choices=("reference","corrected","cached"),required=True)
+    p.add_argument("--mode",choices=("reference","corrected","cached","gap_only"),required=True)
     p.add_argument("--output",required=True)
     p.add_argument("--generation",type=int,choices=(3,4,5,6,7),default=7)
     args=p.parse_args()

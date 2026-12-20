@@ -19,11 +19,13 @@ def digest(path):
         return hashlib.file_digest(stream,'sha256').hexdigest()
 
 
-def command(previous, stage, growth_workers, probe_workers, stop_before_probe=False):
+def command(previous, stage, growth_workers, probe_workers, stop_before_probe=False, growth_worker=None):
     if stage=='probe' and stop_before_probe:
         print(json.dumps(dict(event='probe_admission_held',reason='separate corrected full-probe qualification and release')),flush=True)
         raise SystemExit(0)
     args = previous(stage)
+    if stage=='growth' and growth_worker is not None:
+        args[0]=str(growth_worker)
     if stage in ('growth','probe'):
         index = args.index('--workers') + 1
         args[index] = str(growth_workers if stage=='growth' else probe_workers)
@@ -68,6 +70,7 @@ def main():
     parser.add_argument('--probe-workers',type=int,choices=(1,2,3),default=1)
     parser.add_argument('--audit-only',action='store_true')
     parser.add_argument('--stop-before-probe',action='store_true')
+    parser.add_argument('--variant-growth-worker',type=Path)
     args=parser.parse_args()
     site=args.repo.resolve()/'docs/material-time/mg-rel-05'
     if not (site/'PILOT-RELEASE.json').is_file():
@@ -79,15 +82,21 @@ def main():
     import campaign
     import window_evidence
     assert native.HERE==site and campaign.HERE==site and window_evidence.HERE==site
+    variant_worker=args.variant_growth_worker.resolve() if args.variant_growth_worker else None
+    if variant_worker and not (variant_worker.parent/'variant_trap.py').is_file():
+        raise ValueError('versioned variant trap augmentation source required')
     original_command=native.command
     original_audit=native.audit
     original_archive=window_evidence.archive
-    native.command=lambda stage: command(original_command,stage,args.growth_workers,args.probe_workers,args.stop_before_probe)
+    native.command=lambda stage: command(original_command,stage,args.growth_workers,args.probe_workers,args.stop_before_probe,variant_worker)
     native.audit=lambda history,run: original_audit(history,run) if history else pilot_audit(native,campaign,run)
 
     def archive(summary, paths, directory, stamp):
         provenance=dict(wrapper_sha256=digest(Path(__file__)),single_pass_sha256=digest(AUDIT/'audit_once.py'),
                         growth_workers=args.growth_workers,probe_workers=args.probe_workers,stop_before_probe=args.stop_before_probe)
+        if variant_worker:
+            provenance.update(variant_growth_worker_sha256=digest(variant_worker),
+                              variant_trap_sha256=digest(variant_worker.parent/'variant_trap.py'))
         original_archive(dict(summary,manager=provenance),paths,directory,stamp)
 
     window_evidence.archive=archive

@@ -1,0 +1,1796 @@
+{
+  "case": 1,
+  "tag": "base",
+  "source": {
+    "base_manifest_sha256": "5187f48456773e562a146c08fc40917cc369af71265781f8697ae90937be1c71",
+    "disturbance_manifest_sha256": null,
+    "g": 7,
+    "tag": "base",
+    "n": 223950,
+    "m": 279936,
+    "graph_sha256": "a75177afe5c3d7e01298a39138b56023ef693e45d629fab2390d9a1eb365fcdf",
+    "snapshot_sha256": "0694645dddd3fb80e0f6040e15bcabe9762df1720abf542ca2416a7040bedf8b",
+    "event_index": 55987,
+    "metadata_status": "COMPLETE"
+  },
+  "cached_receipt_sha256": "90d3d8fe6f576d8f85d6ffe47d6af7318de999e1a5f263c23f50e2cbc2464aa2",
+  "exact_controls": [
+    {
+      "graph": "K2",
+      "threshold": 0.0,
+      "exact_negative": 0,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.00031265203142538667
+    },
+    {
+      "graph": "K2",
+      "threshold": 0.1,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "3602879701896397",
+        "denominator": "36028797018963968",
+        "approximate": 0.1
+      },
+      "bound": {
+        "numerator": "6941659425644525",
+        "denominator": "1267650600228229401496703205376",
+        "approximate": 5.476003738249909e-15
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "7928293754020012789693186326973",
+        "denominator": "45671926166590716193865151022383844364247891968",
+        "approximate": 1.735922790972544e-16
+      },
+      "residual_nonzero": 4,
+      "min_scaled_diagonal": {
+        "numerator": "1901519842667543",
+        "denominator": "562949953421312",
+        "approximate": 3.377777777777778
+      },
+      "max_comparison_transpose": 6.444444444444445,
+      "max_comparison_forward": 1.3690009345624772e-15,
+      "min_abs_pivot": 0.21111111111111114,
+      "factor_entry_count": 3,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00042633397970348597,
+        "transpose_bound_seconds": 6.122904596850276e-05,
+        "exact_residual_seconds": 9.154196595773101e-05,
+        "forward_bound_seconds": 2.8053997084498405e-05
+      },
+      "seconds": 0.0006386360037140548
+    },
+    {
+      "graph": "K2",
+      "threshold": 0.5,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "1",
+        "denominator": "2",
+        "approximate": 0.5
+      },
+      "bound": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "residual_nonzero": 0,
+      "min_scaled_diagonal": {
+        "numerator": "3",
+        "denominator": "2",
+        "approximate": 1.5
+      },
+      "max_comparison_transpose": 4.0,
+      "max_comparison_forward": 0.0,
+      "min_abs_pivot": 0.5,
+      "factor_entry_count": 3,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0004110769950784743,
+        "transpose_bound_seconds": 4.549301229417324e-05,
+        "exact_residual_seconds": 3.5931007005274296e-05,
+        "forward_bound_seconds": 2.1326006390154362e-05
+      },
+      "seconds": 0.0005381330265663564
+    },
+    {
+      "graph": "K2",
+      "threshold": 1.0,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "CertificationHold('factor permutations not one valid congruence')",
+      "timing": {},
+      "seconds": 0.0002895559882745147
+    },
+    {
+      "graph": "K2",
+      "threshold": 1.5,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "3",
+        "denominator": "2",
+        "approximate": 1.5
+      },
+      "bound": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "residual_nonzero": 0,
+      "min_scaled_diagonal": {
+        "numerator": "3",
+        "denominator": "2",
+        "approximate": 1.5
+      },
+      "max_comparison_transpose": 4.0,
+      "max_comparison_forward": 0.0,
+      "min_abs_pivot": 0.5,
+      "factor_entry_count": 3,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00035911501618102193,
+        "transpose_bound_seconds": 4.1852996218949556e-05,
+        "exact_residual_seconds": 3.528496017679572e-05,
+        "forward_bound_seconds": 1.4582998119294643e-05
+      },
+      "seconds": 0.0004716420080512762
+    },
+    {
+      "graph": "K2",
+      "threshold": 2.0,
+      "exact_negative": 1,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.0002715489827096462
+    },
+    {
+      "graph": "K2",
+      "threshold": 1.99999998,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "9007199164668999",
+        "denominator": "4503599627370496",
+        "approximate": 1.99999998
+      },
+      "bound": {
+        "numerator": "83841369612431",
+        "denominator": "9444732965739290427392",
+        "approximate": 8.87705030058182e-09
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "8054554271644910790746067176559",
+        "denominator": "91343852333181432387730302044767688728495783936",
+        "approximate": 8.817839477872585e-17
+      },
+      "residual_nonzero": 3,
+      "min_scaled_diagonal": {
+        "numerator": "45035997",
+        "denominator": "16777216",
+        "approximate": 2.684354603290558
+      },
+      "max_comparison_transpose": 8194.000163840004,
+      "max_comparison_forward": 1.0836243042702418e-12,
+      "min_abs_pivot": 4.000000064507958e-08,
+      "factor_entry_count": 3,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00035176699748262763,
+        "transpose_bound_seconds": 5.132303340360522e-05,
+        "exact_residual_seconds": 6.14890013821423e-05,
+        "forward_bound_seconds": 2.4196982849389315e-05
+      },
+      "seconds": 0.0005100390408188105
+    },
+    {
+      "graph": "K2",
+      "threshold": 2.00000002,
+      "exact_negative": 2,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 2,
+      "exact_threshold": {
+        "numerator": "1125899918101623",
+        "denominator": "562949953421312",
+        "approximate": 2.00000002
+      },
+      "bound": {
+        "numerator": "670704045521743",
+        "denominator": "75557863725914323419136",
+        "approximate": 8.876694131463506e-09
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "251704968072877521562051443807",
+        "denominator": "2854495385411919762116571938898990272765493248",
+        "approximate": 8.81784463058626e-17
+      },
+      "residual_nonzero": 3,
+      "min_scaled_diagonal": {
+        "numerator": "562949964680311",
+        "denominator": "562949953421312",
+        "approximate": 1.0000000199999999
+      },
+      "max_comparison_transpose": 8192.999836160005,
+      "max_comparison_forward": 1.0835808265946663e-12,
+      "min_abs_pivot": 3.999999931281195e-08,
+      "factor_entry_count": 3,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00037135096499696374,
+        "transpose_bound_seconds": 4.845100920647383e-05,
+        "exact_residual_seconds": 5.876499926671386e-05,
+        "forward_bound_seconds": 2.3778993636369705e-05
+      },
+      "seconds": 0.0005374269676394761
+    },
+    {
+      "graph": "path17",
+      "threshold": 0.0,
+      "exact_negative": 0,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.0002669219975359738
+    },
+    {
+      "graph": "path17",
+      "threshold": 0.1,
+      "exact_negative": 3,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 3,
+      "exact_threshold": {
+        "numerator": "3602879701896397",
+        "denominator": "36028797018963968",
+        "approximate": 0.1
+      },
+      "bound": {
+        "numerator": "6922321959690229",
+        "denominator": "158456325028528675187087900672",
+        "approximate": 4.368599333882018e-14
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "9026974908223081547867059847717",
+        "denominator": "22835963083295358096932575511191922182123945984",
+        "approximate": 3.952964398872394e-16
+      },
+      "residual_nonzero": 49,
+      "min_scaled_diagonal": {
+        "numerator": "4820519601148419",
+        "denominator": "4503599627370496",
+        "approximate": 1.0703703703703702
+      },
+      "max_comparison_transpose": 23.327362416674816,
+      "max_comparison_forward": 3.303502698049347e-14,
+      "min_abs_pivot": 0.34838709677419355,
+      "factor_entry_count": 33,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00048770097782835364,
+        "transpose_bound_seconds": 0.00027678802143782377,
+        "exact_residual_seconds": 0.0005245009670034051,
+        "forward_bound_seconds": 0.00016697001410648227
+      },
+      "seconds": 0.0014867089921608567
+    },
+    {
+      "graph": "path17",
+      "threshold": 0.5,
+      "exact_negative": 6,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 6,
+      "exact_threshold": {
+        "numerator": "1",
+        "denominator": "2",
+        "approximate": 0.5
+      },
+      "bound": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "residual_nonzero": 0,
+      "min_scaled_diagonal": {
+        "numerator": "1",
+        "denominator": "1",
+        "approximate": 1.0
+      },
+      "max_comparison_transpose": 18.0,
+      "max_comparison_forward": 0.0,
+      "min_abs_pivot": 0.5,
+      "factor_entry_count": 33,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00040198996430262923,
+        "transpose_bound_seconds": 0.0002793330349959433,
+        "exact_residual_seconds": 0.00022704398725181818,
+        "forward_bound_seconds": 9.03909676708281e-05
+      },
+      "seconds": 0.0010197649826295674
+    },
+    {
+      "graph": "path17",
+      "threshold": 1.0,
+      "exact_negative": 8,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.0002809780417010188
+    },
+    {
+      "graph": "path17",
+      "threshold": 1.5,
+      "exact_negative": 11,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 11,
+      "exact_threshold": {
+        "numerator": "3",
+        "denominator": "2",
+        "approximate": 1.5
+      },
+      "bound": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "residual_nonzero": 0,
+      "min_scaled_diagonal": {
+        "numerator": "1",
+        "denominator": "1",
+        "approximate": 1.0
+      },
+      "max_comparison_transpose": 18.0,
+      "max_comparison_forward": 0.0,
+      "min_abs_pivot": 0.5,
+      "factor_entry_count": 33,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.000392409972846508,
+        "transpose_bound_seconds": 0.00023887102724984288,
+        "exact_residual_seconds": 0.00023146398598328233,
+        "forward_bound_seconds": 9.273597970604897e-05
+      },
+      "seconds": 0.0009754029451869428
+    },
+    {
+      "graph": "path17",
+      "threshold": 2.0,
+      "exact_negative": 16,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.00027576403226703405
+    },
+    {
+      "graph": "path17",
+      "threshold": 0.01921471940462183,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "5538265801643745",
+        "denominator": "288230376151711744",
+        "approximate": 0.01921471940462183
+      },
+      "bound": {
+        "numerator": "790435234581513",
+        "denominator": "295147905179352825856",
+        "approximate": 2.678098745444893e-06
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "241001128866835865663053",
+        "denominator": "162259276829213363391578010288128",
+        "approximate": 1.4852841302904521e-09
+      },
+      "residual_nonzero": 49,
+      "min_scaled_diagonal": {
+        "numerator": "1147957613455503",
+        "denominator": "562949953421312",
+        "approximate": 2.0391823580032717
+      },
+      "max_comparison_transpose": 72996.00048643127,
+      "max_comparison_forward": 0.010969492461342281,
+      "min_abs_pivot": 4.038813261608709e-08,
+      "factor_entry_count": 33,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0004435370210558176,
+        "transpose_bound_seconds": 0.0002949349582195282,
+        "exact_residual_seconds": 0.0005471970071084797,
+        "forward_bound_seconds": 0.0001762860338203609
+      },
+      "seconds": 0.0014899669913575053
+    },
+    {
+      "graph": "path17",
+      "threshold": 0.019214719788916222,
+      "exact_negative": 2,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 2,
+      "exact_threshold": {
+        "numerator": "2769132956204531",
+        "denominator": "144115188075855872",
+        "approximate": 0.019214719788916222
+      },
+      "bound": {
+        "numerator": "8143136498238051",
+        "denominator": "2361183241434822606848",
+        "approximate": 3.4487524539983195e-06
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "2668212442735520073223",
+        "denominator": "2535301200456458802993406410752",
+        "approximate": 1.0524242414491547e-09
+      },
+      "residual_nonzero": 49,
+      "min_scaled_diagonal": {
+        "numerator": "2295915133266485",
+        "denominator": "1125899906842624",
+        "approximate": 2.039182274830229
+      },
+      "max_comparison_transpose": 72996.17385014873,
+      "max_comparison_forward": 0.014126090051577117,
+      "min_abs_pivot": 4.0387913236017425e-08,
+      "factor_entry_count": 33,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00048769201384857297,
+        "transpose_bound_seconds": 0.00028823496541008353,
+        "exact_residual_seconds": 0.0005312130087986588,
+        "forward_bound_seconds": 0.0001742080203257501
+      },
+      "seconds": 0.0015055019757710397
+    },
+    {
+      "graph": "cycle24",
+      "threshold": 0.0,
+      "exact_negative": 0,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.00037574797170236707
+    },
+    {
+      "graph": "cycle24",
+      "threshold": 0.1,
+      "exact_negative": 3,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 3,
+      "exact_threshold": {
+        "numerator": "3602879701896397",
+        "denominator": "36028797018963968",
+        "approximate": 0.1
+      },
+      "bound": {
+        "numerator": "6695377173126939",
+        "denominator": "39614081257132168796771975168",
+        "approximate": 1.6901508152284852e-13
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "499272390551694747264093877662545",
+        "denominator": "730750818665451459101842416358141509827966271488",
+        "approximate": 6.832320646092482e-16
+      },
+      "residual_nonzero": 114,
+      "min_scaled_diagonal": {
+        "numerator": "582740282332597",
+        "denominator": "562949953421312",
+        "approximate": 1.0351546861155416
+      },
+      "max_comparison_transpose": 15.15120152449398,
+      "max_comparison_forward": 1.6901508152284852e-13,
+      "min_abs_pivot": 0.20716845878136214,
+      "factor_entry_count": 69,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.000633903022389859,
+        "transpose_bound_seconds": 0.000488477002363652,
+        "exact_residual_seconds": 0.0011768490076065063,
+        "forward_bound_seconds": 0.0002996079856529832
+      },
+      "seconds": 0.0026368440012447536
+    },
+    {
+      "graph": "cycle24",
+      "threshold": 0.5,
+      "exact_negative": 7,
+      "exact_nullity": 2,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.0004622410051524639
+    },
+    {
+      "graph": "cycle24",
+      "threshold": 1.0,
+      "exact_negative": 11,
+      "exact_nullity": 2,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.0003216619952581823
+    },
+    {
+      "graph": "cycle24",
+      "threshold": 1.5,
+      "exact_negative": 15,
+      "exact_nullity": 2,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.00030655000591650605
+    },
+    {
+      "graph": "cycle24",
+      "threshold": 2.0,
+      "exact_negative": 23,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.0003123470232822001
+    },
+    {
+      "graph": "cycle24",
+      "threshold": 0.034074173370189836,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "1227651475943557",
+        "denominator": "36028797018963968",
+        "approximate": 0.034074173370189836
+      },
+      "bound": {
+        "numerator": "5631137908809069",
+        "denominator": "590295810358705651712",
+        "approximate": 9.539518678587927e-06
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "92939788686325923070228813222907",
+        "denominator": "182687704666362864775460604089535377456991567872",
+        "approximate": 5.087358717219591e-16
+      },
+      "residual_nonzero": 114,
+      "min_scaled_diagonal": {
+        "numerator": "2691877896209475",
+        "denominator": "2251799813685248",
+        "approximate": 1.1954339279405146
+      },
+      "max_comparison_transpose": 65757.06312203371,
+      "max_comparison_forward": 5.822460130974076e-10,
+      "min_abs_pivot": 8.177807320208785e-09,
+      "factor_entry_count": 69,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0004824039642699063,
+        "transpose_bound_seconds": 0.0004737810231745243,
+        "exact_residual_seconds": 0.0012260740040801466,
+        "forward_bound_seconds": 0.00029488600557669997
+      },
+      "seconds": 0.002504018018953502
+    },
+    {
+      "graph": "cycle24",
+      "threshold": 0.03407417405167331,
+      "exact_negative": 3,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 3,
+      "exact_threshold": {
+        "numerator": "4910606001986347",
+        "denominator": "144115188075855872",
+        "approximate": 0.03407417405167331
+      },
+      "bound": {
+        "numerator": "4881329024983063",
+        "denominator": "1180591620717411303424",
+        "approximate": 4.134646510549364e-06
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "53694149378487404969224019609817",
+        "denominator": "91343852333181432387730302044767688728495783936",
+        "approximate": 5.878244458382948e-16
+      },
+      "residual_nonzero": 114,
+      "min_scaled_diagonal": {
+        "numerator": "168242372212445",
+        "denominator": "140737488355328",
+        "approximate": 1.1954339542259973
+      },
+      "max_comparison_transpose": 65757.062332868,
+      "max_comparison_forward": 2.523587958098977e-10,
+      "min_abs_pivot": 8.17779886863601e-09,
+      "factor_entry_count": 69,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0004934800090268254,
+        "transpose_bound_seconds": 0.0004648800240829587,
+        "exact_residual_seconds": 0.001186760957352817,
+        "forward_bound_seconds": 0.00029597501270473003
+      },
+      "seconds": 0.0024686800315976143
+    },
+    {
+      "graph": "star32",
+      "threshold": 0.0,
+      "exact_negative": 0,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.00030588003573939204
+    },
+    {
+      "graph": "star32",
+      "threshold": 0.1,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "3602879701896397",
+        "denominator": "36028797018963968",
+        "approximate": 0.1
+      },
+      "bound": {
+        "numerator": "2341644845313937",
+        "denominator": "316912650057057350374175801344",
+        "approximate": 7.388928289521874e-15
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "615931081641263381717526112105955",
+        "denominator": "45671926166590716193865151022383844364247891968",
+        "approximate": 1.348598873177853e-14
+      },
+      "residual_nonzero": 94,
+      "min_scaled_diagonal": {
+        "numerator": "460524336896045",
+        "denominator": "281474976710656",
+        "approximate": 1.6361111111111093
+      },
+      "max_comparison_transpose": 2.555555555555556,
+      "max_comparison_forward": 1.4777856579043748e-14,
+      "min_abs_pivot": 0.9,
+      "factor_entry_count": 63,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0009910590015351772,
+        "transpose_bound_seconds": 0.0005095240194350481,
+        "exact_residual_seconds": 0.0009229709976352751,
+        "forward_bound_seconds": 0.0003065639757551253
+      },
+      "seconds": 0.002762235002592206
+    },
+    {
+      "graph": "star32",
+      "threshold": 0.5,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "1",
+        "denominator": "2",
+        "approximate": 0.5
+      },
+      "bound": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "residual_nonzero": 0,
+      "min_scaled_diagonal": {
+        "numerator": "2",
+        "denominator": "1",
+        "approximate": 2.0
+      },
+      "max_comparison_transpose": 2.5,
+      "max_comparison_forward": 0.0,
+      "min_abs_pivot": 0.5,
+      "factor_entry_count": 63,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0007045000093057752,
+        "transpose_bound_seconds": 0.00044715701369568706,
+        "exact_residual_seconds": 0.00043797300895676017,
+        "forward_bound_seconds": 0.00016645697178319097
+      },
+      "seconds": 0.0017804839881137013
+    },
+    {
+      "graph": "star32",
+      "threshold": 1.0,
+      "exact_negative": 1,
+      "exact_nullity": 30,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('failed to factorize matrix at line 110 in file ../scipy/sparse/linalg/_dsolve/SuperLU/SRC/dsnode_bmod.c\\n')",
+      "timing": {},
+      "seconds": 0.00038079102523624897
+    },
+    {
+      "graph": "star32",
+      "threshold": 1.5,
+      "exact_negative": 31,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 31,
+      "exact_threshold": {
+        "numerator": "3",
+        "denominator": "2",
+        "approximate": 1.5
+      },
+      "bound": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "residual_nonzero": 0,
+      "min_scaled_diagonal": {
+        "numerator": "2",
+        "denominator": "1",
+        "approximate": 2.0
+      },
+      "max_comparison_transpose": 2.5,
+      "max_comparison_forward": 0.0,
+      "min_abs_pivot": 0.5,
+      "factor_entry_count": 63,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0005811570445075631,
+        "transpose_bound_seconds": 0.0004479549825191498,
+        "exact_residual_seconds": 0.0004355440032668412,
+        "forward_bound_seconds": 0.0001666969619691372
+      },
+      "seconds": 0.0016593270120210946
+    },
+    {
+      "graph": "star32",
+      "threshold": 2.0,
+      "exact_negative": 31,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.0004707039915956557
+    },
+    {
+      "graph": "star32",
+      "threshold": 0.9999999899999974,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "562949947791811",
+        "denominator": "562949953421312",
+        "approximate": 0.9999999899999974
+      },
+      "bound": {
+        "numerator": "5041423444171433",
+        "denominator": "2535301200456458802993406410752",
+        "approximate": 1.988490930885754e-15
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "5348402462702602076475789",
+        "denominator": "2535301200456458802993406410752",
+        "approximate": 2.1095728041069317e-06
+      },
+      "residual_nonzero": 63,
+      "min_scaled_diagonal": {
+        "numerator": "5629501",
+        "denominator": "2097152",
+        "approximate": 2.6843552589416504
+      },
+      "max_comparison_transpose": 19435.75701789555,
+      "max_comparison_forward": 6.515887082326438e-11,
+      "min_abs_pivot": 1.000000260376055e-08,
+      "factor_entry_count": 63,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0006734820199199021,
+        "transpose_bound_seconds": 0.0004929080023430288,
+        "exact_residual_seconds": 0.0007484490051865578,
+        "forward_bound_seconds": 0.0002819829969666898
+      },
+      "seconds": 0.0022241860278882086
+    },
+    {
+      "graph": "star32",
+      "threshold": 1.0000000099999973,
+      "exact_negative": 31,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 31,
+      "exact_threshold": {
+        "numerator": "281474979525405",
+        "denominator": "281474976710656",
+        "approximate": 1.0000000099999973
+      },
+      "bound": {
+        "numerator": "333901856637369",
+        "denominator": "316912650057057350374175801344",
+        "approximate": 1.0536084835277257e-15
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "1372154925418435380410779",
+        "denominator": "1267650600228229401496703205376",
+        "approximate": 1.082439376569057e-06
+      },
+      "residual_nonzero": 63,
+      "min_scaled_diagonal": {
+        "numerator": "2814749",
+        "denominator": "1048576",
+        "approximate": 2.684353828430176
+      },
+      "max_comparison_transpose": 19435.758644198828,
+      "max_comparison_forward": 3.4524642788236515e-11,
+      "min_abs_pivot": 9.999997274690031e-09,
+      "factor_entry_count": 63,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0006730100139975548,
+        "transpose_bound_seconds": 0.0005056519876234233,
+        "exact_residual_seconds": 0.0007554719923064113,
+        "forward_bound_seconds": 0.00028822204330936074
+      },
+      "seconds": 0.002249061013571918
+    },
+    {
+      "graph": "barbell24",
+      "threshold": 0.0,
+      "exact_negative": 0,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD_BOUND_GE_ONE",
+      "count": null,
+      "exact_threshold": {
+        "numerator": "0",
+        "denominator": "1",
+        "approximate": 0.0
+      },
+      "bound": {
+        "numerator": "4049336869800039",
+        "denominator": "1125899906842624",
+        "approximate": 3.5965336218524504
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "11587567917842662382176728338407911",
+        "denominator": "2923003274661805836407369665432566039311865085952",
+        "approximate": 3.964267853645615e-15
+      },
+      "residual_nonzero": 288,
+      "min_scaled_diagonal": {
+        "numerator": "1125899906842635",
+        "denominator": "1125899906842624",
+        "approximate": 1.0000000000000098
+      },
+      "max_comparison_transpose": 8388610.509938587,
+      "max_comparison_forward": 4.2874021790652876e-07,
+      "min_abs_pivot": 1.9539925233402755e-14,
+      "factor_entry_count": 157,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0005200579762458801,
+        "transpose_bound_seconds": 0.0007648290484212339,
+        "exact_residual_seconds": 0.004444037971552461,
+        "forward_bound_seconds": 0.0005050349864177406
+      },
+      "seconds": 0.006259893998503685
+    },
+    {
+      "graph": "barbell24",
+      "threshold": 0.1,
+      "exact_negative": 2,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 2,
+      "exact_threshold": {
+        "numerator": "3602879701896397",
+        "denominator": "36028797018963968",
+        "approximate": 0.1
+      },
+      "bound": {
+        "numerator": "4969971376984805",
+        "denominator": "39614081257132168796771975168",
+        "approximate": 1.2545971581986406e-13
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "66229006815073159048361520333386605",
+        "denominator": "2923003274661805836407369665432566039311865085952",
+        "approximate": 2.2657862681572233e-14
+      },
+      "residual_nonzero": 290,
+      "min_scaled_diagonal": {
+        "numerator": "681794943588025",
+        "denominator": "562949953421312",
+        "approximate": 1.2111111111110962
+      },
+      "max_comparison_transpose": 4.144539184149698,
+      "max_comparison_forward": 1.0036777265589125e-12,
+      "min_abs_pivot": 1.2111111111110962,
+      "factor_entry_count": 157,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0007946420228108764,
+        "transpose_bound_seconds": 0.0008308059768751264,
+        "exact_residual_seconds": 0.004761878051795065,
+        "forward_bound_seconds": 0.0005490399780683219
+      },
+      "seconds": 0.006973128009121865
+    },
+    {
+      "graph": "barbell24",
+      "threshold": 0.5,
+      "exact_negative": 2,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 2,
+      "exact_threshold": {
+        "numerator": "1",
+        "denominator": "2",
+        "approximate": 0.5
+      },
+      "bound": {
+        "numerator": "8112238672387039",
+        "denominator": "4951760157141521099596496896",
+        "approximate": 1.6382535532718435e-12
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "3932046346018245884694198613156491",
+        "denominator": "182687704666362864775460604089535377456991567872",
+        "approximate": 2.1523322290349127e-14
+      },
+      "residual_nonzero": 288,
+      "min_scaled_diagonal": {
+        "numerator": "1306848106156617",
+        "denominator": "1125899906842624",
+        "approximate": 1.1607142857142856
+      },
+      "max_comparison_transpose": 37.714175590491394,
+      "max_comparison_forward": 3.276507106543687e-12,
+      "min_abs_pivot": 2.166666666666665,
+      "factor_entry_count": 157,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0005642019677907228,
+        "transpose_bound_seconds": 0.0008028540178202093,
+        "exact_residual_seconds": 0.004609461990185082,
+        "forward_bound_seconds": 0.0005237350123934448
+      },
+      "seconds": 0.00652952998643741
+    },
+    {
+      "graph": "barbell24",
+      "threshold": 1.0,
+      "exact_negative": 2,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "CertificationHold('factor permutations not one valid congruence')",
+      "timing": {},
+      "seconds": 0.0004050839925184846
+    },
+    {
+      "graph": "barbell24",
+      "threshold": 1.5,
+      "exact_negative": 24,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 24,
+      "exact_threshold": {
+        "numerator": "3",
+        "denominator": "2",
+        "approximate": 1.5
+      },
+      "bound": {
+        "numerator": "3697368870924771",
+        "denominator": "2535301200456458802993406410752",
+        "approximate": 1.4583548772268526e-15
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "2803998479669754761515545592612909",
+        "denominator": "1461501637330902918203684832716283019655932542976",
+        "approximate": 1.918573615005053e-15
+      },
+      "residual_nonzero": 288,
+      "min_scaled_diagonal": {
+        "numerator": "5415966793260209",
+        "denominator": "4503599627370496",
+        "approximate": 1.2025862068965518
+      },
+      "max_comparison_transpose": 2.312851782363978,
+      "max_comparison_forward": 2.9167097544537052e-15,
+      "min_abs_pivot": 4.810344827586207,
+      "factor_entry_count": 157,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0004776099813170731,
+        "transpose_bound_seconds": 0.000821659981738776,
+        "exact_residual_seconds": 0.004722302022855729,
+        "forward_bound_seconds": 0.0005165479960851371
+      },
+      "seconds": 0.00656679697567597
+    },
+    {
+      "graph": "barbell24",
+      "threshold": 2.0,
+      "exact_negative": 24,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 24,
+      "exact_threshold": {
+        "numerator": "2",
+        "denominator": "1",
+        "approximate": 2.0
+      },
+      "bound": {
+        "numerator": "8171270754519183",
+        "denominator": "10141204801825835211973625643008",
+        "approximate": 8.057495055269979e-16
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "654886287063289360366537104313215",
+        "denominator": "365375409332725729550921208179070754913983135744",
+        "approximate": 1.7923655241585327e-15
+      },
+      "residual_nonzero": 288,
+      "min_scaled_diagonal": {
+        "numerator": "21",
+        "denominator": "8",
+        "approximate": 2.625
+      },
+      "max_comparison_transpose": 1.2155947441217152,
+      "max_comparison_forward": 1.6114990110539957e-15,
+      "min_abs_pivot": 10.5,
+      "factor_entry_count": 157,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0004934839671477675,
+        "transpose_bound_seconds": 0.0007942760130390525,
+        "exact_residual_seconds": 0.004553796024993062,
+        "forward_bound_seconds": 0.0005181349697522819
+      },
+      "seconds": 0.006391886970959604
+    },
+    {
+      "graph": "barbell24",
+      "threshold": 0.013048217876595481,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "3760892746680605",
+        "denominator": "288230376151711744",
+        "approximate": 0.013048217876595481
+      },
+      "bound": {
+        "numerator": "7946944855407529",
+        "denominator": "2361183241434822606848",
+        "approximate": 3.3656620612716195e-06
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "4186534145378773557664857769869317",
+        "denominator": "1461501637330902918203684832716283019655932542976",
+        "approximate": 2.8645429046692804e-15
+      },
+      "residual_nonzero": 290,
+      "min_scaled_diagonal": {
+        "numerator": "1539640389786329",
+        "denominator": "1125899906842624",
+        "approximate": 1.3674753683069065
+      },
+      "max_comparison_transpose": 9568.733710233388,
+      "max_comparison_forward": 4.1084741958882074e-10,
+      "min_abs_pivot": 4.6178842527666575e-08,
+      "factor_entry_count": 157,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0005951829953119159,
+        "transpose_bound_seconds": 0.0007990869926288724,
+        "exact_residual_seconds": 0.0049799440312199295,
+        "forward_bound_seconds": 0.0005352100124582648
+      },
+      "seconds": 0.006939175014849752
+    },
+    {
+      "graph": "barbell24",
+      "threshold": 0.01304821813755984,
+      "exact_negative": 2,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 2,
+      "exact_threshold": {
+        "numerator": "7521785643796921",
+        "denominator": "576460752303423488",
+        "approximate": 0.01304821813755984
+      },
+      "bound": {
+        "numerator": "2823931523321501",
+        "denominator": "590295810358705651712",
+        "approximate": 4.783926082086674e-06
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "12669327374957430949992769777202365",
+        "denominator": "2923003274661805836407369665432566039311865085952",
+        "approximate": 4.334352781874076e-15
+      },
+      "residual_nonzero": 290,
+      "min_scaled_diagonal": {
+        "numerator": "1125899932838683",
+        "denominator": "1125899906842624",
+        "approximate": 1.0000000230891386
+      },
+      "max_comparison_transpose": 9567.565716845422,
+      "max_comparison_forward": 5.839753518172209e-10,
+      "min_abs_pivot": 4.6178276646990923e-08,
+      "factor_entry_count": 157,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0005294629954732955,
+        "transpose_bound_seconds": 0.0007865849765948951,
+        "exact_residual_seconds": 0.005114282015711069,
+        "forward_bound_seconds": 0.0005260520265437663
+      },
+      "seconds": 0.006989664980210364
+    },
+    {
+      "graph": "D",
+      "threshold": 0.0,
+      "exact_negative": 0,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.0002687720116227865
+    },
+    {
+      "graph": "D",
+      "threshold": 0.1,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "3602879701896397",
+        "denominator": "36028797018963968",
+        "approximate": 0.1
+      },
+      "bound": {
+        "numerator": "1333958340330659",
+        "denominator": "79228162514264337593543950336",
+        "approximate": 1.6836921342085795e-14
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "6269716269521598883424764725129",
+        "denominator": "11417981541647679048466287755595961091061972992",
+        "approximate": 5.491089862645586e-16
+      },
+      "residual_nonzero": 20,
+      "min_scaled_diagonal": {
+        "numerator": "3577859703966561",
+        "denominator": "2251799813685248",
+        "approximate": 1.588888888888889
+      },
+      "max_comparison_transpose": 6.835293905061349,
+      "max_comparison_forward": 1.6836921342085795e-14,
+      "min_abs_pivot": 0.5412587412587413,
+      "factor_entry_count": 13,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0003942200564779341,
+        "transpose_bound_seconds": 0.00012657599290832877,
+        "exact_residual_seconds": 0.0002487679594196379,
+        "forward_bound_seconds": 7.194001227617264e-05
+      },
+      "seconds": 0.0008692980045452714
+    },
+    {
+      "graph": "D",
+      "threshold": 0.5,
+      "exact_negative": 2,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 2,
+      "exact_threshold": {
+        "numerator": "1",
+        "denominator": "2",
+        "approximate": 0.5
+      },
+      "bound": {
+        "numerator": "1632554864921805",
+        "denominator": "2535301200456458802993406410752",
+        "approximate": 6.439293542825909e-16
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "8106479329266893",
+        "denominator": "20282409603651670423947251286016",
+        "approximate": 3.9968028886505636e-16
+      },
+      "residual_nonzero": 3,
+      "min_scaled_diagonal": {
+        "numerator": "5",
+        "denominator": "4",
+        "approximate": 1.25
+      },
+      "max_comparison_transpose": 15.200000000000001,
+      "max_comparison_forward": 6.439293542825909e-16,
+      "min_abs_pivot": 0.5,
+      "factor_entry_count": 13,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00042375101475045085,
+        "transpose_bound_seconds": 0.0001131269964389503,
+        "exact_residual_seconds": 0.00012477498967200518,
+        "forward_bound_seconds": 4.800799069926143e-05
+      },
+      "seconds": 0.0007310649962164462
+    },
+    {
+      "graph": "D",
+      "threshold": 1.0,
+      "exact_negative": 2,
+      "exact_nullity": 2,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.00026980898110195994
+    },
+    {
+      "graph": "D",
+      "threshold": 1.5,
+      "exact_negative": 4,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "CERTIFIED",
+      "count": 4,
+      "exact_threshold": {
+        "numerator": "3",
+        "denominator": "2",
+        "approximate": 1.5
+      },
+      "bound": {
+        "numerator": "1632554864921805",
+        "denominator": "2535301200456458802993406410752",
+        "approximate": 6.439293542825909e-16
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "8106479329266893",
+        "denominator": "20282409603651670423947251286016",
+        "approximate": 3.9968028886505636e-16
+      },
+      "residual_nonzero": 3,
+      "min_scaled_diagonal": {
+        "numerator": "5",
+        "denominator": "4",
+        "approximate": 1.25
+      },
+      "max_comparison_transpose": 15.200000000000001,
+      "max_comparison_forward": 6.439293542825909e-16,
+      "min_abs_pivot": 0.5,
+      "factor_entry_count": 13,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0003748559975065291,
+        "transpose_bound_seconds": 0.00011604902101680636,
+        "exact_residual_seconds": 0.00012525497004389763,
+        "forward_bound_seconds": 4.7876033931970596e-05
+      },
+      "seconds": 0.0006852439837530255
+    },
+    {
+      "graph": "D",
+      "threshold": 2.0,
+      "exact_negative": 5,
+      "exact_nullity": 1,
+      "wrong": false,
+      "status": "HELD",
+      "reason": "RuntimeError('Factor is exactly singular')",
+      "timing": {},
+      "seconds": 0.00027692399453371763
+    },
+    {
+      "graph": "D",
+      "threshold": 0.4226497265838771,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "HELD_BOUND_GE_ONE",
+      "count": null,
+      "exact_threshold": {
+        "numerator": "1903445151151391",
+        "denominator": "4503599627370496",
+        "approximate": 0.4226497265838771
+      },
+      "bound": {
+        "numerator": "6007830987024675",
+        "denominator": "2251799813685248",
+        "approximate": 2.6680129159405097
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "36355343513215628337436039358857",
+        "denominator": "1361129467683753853853498429727072845824",
+        "approximate": 2.6709688076242917e-08
+      },
+      "residual_nonzero": 18,
+      "min_scaled_diagonal": {
+        "numerator": "5292709398781479",
+        "denominator": "4503599627370496",
+        "approximate": 1.1752175674354335
+      },
+      "max_comparison_transpose": 136625075.12932378,
+      "max_comparison_forward": 2.6680129159405097,
+      "min_abs_pivot": 2.5358982691514598e-08,
+      "factor_entry_count": 13,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0003742819535546005,
+        "transpose_bound_seconds": 0.0001247120089828968,
+        "exact_residual_seconds": 0.0002249759854748845,
+        "forward_bound_seconds": 6.832601502537727e-05
+      },
+      "seconds": 0.0008053959463723004
+    },
+    {
+      "graph": "D",
+      "threshold": 0.4226497350368717,
+      "exact_negative": 2,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "HELD_BOUND_GE_ONE",
+      "count": null,
+      "exact_threshold": {
+        "numerator": "7613780756881177",
+        "denominator": "18014398509481984",
+        "approximate": 0.4226497350368717
+      },
+      "bound": {
+        "numerator": "1528617635316737",
+        "denominator": "281474976710656",
+        "approximate": 5.430740782645447
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "134923510850439492619955",
+        "denominator": "10141204801825835211973625643008",
+        "approximate": 1.3304485363134339e-08
+      },
+      "residual_nonzero": 20,
+      "min_scaled_diagonal": {
+        "numerator": "661588642084197",
+        "denominator": "562949953421312",
+        "approximate": 1.1752175092357877
+      },
+      "max_comparison_transpose": 136625064.36410472,
+      "max_comparison_forward": 5.430740782645447,
+      "min_abs_pivot": 2.5358984689916042e-08,
+      "factor_entry_count": 13,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0004055780009366572,
+        "transpose_bound_seconds": 0.00012492603855207562,
+        "exact_residual_seconds": 0.00022618798539042473,
+        "forward_bound_seconds": 6.796600064262748e-05
+      },
+      "seconds": 0.0008373110322281718
+    },
+    {
+      "graph": "D",
+      "threshold": 0.4226497308103741,
+      "exact_negative": 1,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "HELD_BOUND_GE_ONE",
+      "count": null,
+      "exact_threshold": {
+        "numerator": "7613780680743365",
+        "denominator": "18014398509481984",
+        "approximate": 0.4226497308103741
+      },
+      "bound": {
+        "numerator": "2468242814991565",
+        "denominator": "1",
+        "approximate": 2468242814991565.0
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "1393418573997631",
+        "denominator": "9007199254740992",
+        "approximate": 0.15470053837925224
+      },
+      "residual_nonzero": 12,
+      "min_scaled_diagonal": {
+        "numerator": "1",
+        "denominator": "1",
+        "approximate": 1.0
+      },
+      "max_comparison_transpose": 3900231802012945.0,
+      "max_comparison_forward": 2468242814991565.0,
+      "min_abs_pivot": 8.881784197001252e-16,
+      "factor_entry_count": 13,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.0003859350108541548,
+        "transpose_bound_seconds": 0.00012209400301799178,
+        "exact_residual_seconds": 0.00018368096789345145,
+        "forward_bound_seconds": 6.516900612041354e-05
+      },
+      "seconds": 0.0007695769891142845
+    },
+    {
+      "graph": "D",
+      "threshold": 1.5773502691896257,
+      "exact_negative": 4,
+      "exact_nullity": 0,
+      "wrong": false,
+      "status": "HELD_BOUND_GE_ONE",
+      "count": null,
+      "exact_threshold": {
+        "numerator": "3551877042277575",
+        "denominator": "2251799813685248",
+        "approximate": 1.5773502691896257
+      },
+      "bound": {
+        "numerator": "8391187077249307",
+        "denominator": "1",
+        "approximate": 8391187077249307.0
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "1494094569972216129953695705771",
+        "denominator": "1267650600228229401496703205376",
+        "approximate": 1.1786327949540807
+      },
+      "residual_nonzero": 18,
+      "min_scaled_diagonal": {
+        "numerator": "1300077228592327",
+        "denominator": "562949953421312",
+        "approximate": 2.309401076758503
+      },
+      "max_comparison_transpose": 5200309108095913.0,
+      "max_comparison_forward": 8391187077249307.0,
+      "min_abs_pivot": 6.661338147750939e-16,
+      "factor_entry_count": 13,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.00038343702908605337,
+        "transpose_bound_seconds": 0.00012290599988773465,
+        "exact_residual_seconds": 0.00020241399761289358,
+        "forward_bound_seconds": 6.658799247816205e-05
+      },
+      "seconds": 0.0007877580355852842
+    }
+  ],
+  "n02_gap": 3.921274044479332e-08,
+  "n02_seconds": 16.857865092984866,
+  "fast_candidate": {
+    "status": "NUMERIC_INDEX_BRACKET",
+    "gap": 3.921274051780168e-08,
+    "runs": [
+      {
+        "shift": -1e-09,
+        "seed": 5124865,
+        "values": [
+          2.948229756674534e-17,
+          3.921274051780168e-08
+        ],
+        "residuals": [
+          2.2115487366913948e-16,
+          7.214635303927319e-16
+        ],
+        "null_alignment_error": 1.9773072068574038e-13,
+        "positive_null_overlap": 1.478278688730203e-11,
+        "valid": true
+      },
+      {
+        "shift": -1e-07,
+        "seed": 5124866,
+        "values": [
+          5.434654710323217e-17,
+          3.921274054145769e-08
+        ],
+        "residuals": [
+          2.672760385029499e-16,
+          2.9523074827084034e-16
+        ],
+        "null_alignment_error": 7.349676423018536e-14,
+        "positive_null_overlap": 1.7402286339297752e-11,
+        "valid": true
+      }
+    ],
+    "relative_agreement": 6.032736532546323e-10,
+    "brackets": [
+      {
+        "relative_halfwidth": 0.0001,
+        "lower": 3.92088192437499e-08,
+        "upper": 3.921666179185346e-08,
+        "lower_counts": [
+          {
+            "status": "RESOLVED",
+            "count": 1,
+            "ordering": "MMD_AT_PLUS_A",
+            "congruent": true,
+            "min_scaled_pivot": 3.0488097886066866e-07,
+            "max_scaled_pivot": 0.77777775454292,
+            "relative_symmetry_error": 5.91142580799438e-17,
+            "max_relative_action_error": 1.3116867282852444e-16,
+            "lower_nnz": 610271,
+            "upper_nnz": 610271,
+            "matrix_nnz": 783822,
+            "seconds": 0.1965719599975273
+          },
+          {
+            "status": "RESOLVED",
+            "count": 1,
+            "ordering": "MMD_ATA",
+            "congruent": true,
+            "min_scaled_pivot": 6.729457748442956e-07,
+            "max_scaled_pivot": 0.8571428416727093,
+            "relative_symmetry_error": 5.655651936658035e-17,
+            "max_relative_action_error": 1.2965788342940634e-16,
+            "lower_nnz": 607678,
+            "upper_nnz": 607678,
+            "matrix_nnz": 783822,
+            "seconds": 0.22054783400380984
+          }
+        ],
+        "upper_counts": [
+          {
+            "status": "RESOLVED",
+            "count": 2,
+            "ordering": "MMD_AT_PLUS_A",
+            "congruent": true,
+            "min_scaled_pivot": 3.049319195837146e-07,
+            "max_scaled_pivot": 0.7777777545382726,
+            "relative_symmetry_error": 6.695415887879696e-17,
+            "max_relative_action_error": 1.3451190924931194e-16,
+            "lower_nnz": 610271,
+            "upper_nnz": 610271,
+            "matrix_nnz": 783822,
+            "seconds": 0.21127152704866603
+          },
+          {
+            "status": "RESOLVED",
+            "count": 2,
+            "ordering": "MMD_ATA",
+            "congruent": true,
+            "min_scaled_pivot": 6.733521865846044e-07,
+            "max_scaled_pivot": 0.8571428416696149,
+            "relative_symmetry_error": 6.575962552743116e-17,
+            "max_relative_action_error": 1.3373294314858373e-16,
+            "lower_nnz": 607678,
+            "upper_nnz": 607678,
+            "matrix_nnz": 783822,
+            "seconds": 0.22939792700344697
+          }
+        ],
+        "success": true
+      }
+    ],
+    "seconds": 2.4834890519850887,
+    "peak_kib": 245288
+  },
+  "fast_agrees_n02": true,
+  "endpoints": [
+    {
+      "status": "CERTIFIED",
+      "count": 1,
+      "exact_threshold": {
+        "numerator": "1481267307878729",
+        "denominator": "37778931862957161709568",
+        "approximate": 3.920881917074884e-08
+      },
+      "bound": {
+        "numerator": "2424830046444471",
+        "denominator": "9223372036854775808",
+        "approximate": 0.0002629006004263222
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "17209963341664340336010609008934001",
+        "denominator": "11692013098647223345629478661730264157247460343808",
+        "approximate": 1.4719418458105858e-15
+      },
+      "residual_nonzero": 996592,
+      "min_scaled_diagonal": {
+        "numerator": "2252426379643767",
+        "denominator": "2251799813685248",
+        "approximate": 1.0002782511814376
+      },
+      "max_comparison_transpose": 3153.5980992405994,
+      "max_comparison_forward": 1.9922898302535822e-07,
+      "min_abs_pivot": 9.146699499092137e-07,
+      "factor_entry_count": 610271,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.20590379304485396,
+        "transpose_bound_seconds": 4.624962617002893,
+        "exact_residual_seconds": 11.646243411989417,
+        "forward_bound_seconds": 2.8905585929751396
+      },
+      "seconds": 19.368925316026434,
+      "factor_witness": {
+        "shape": [
+          223950,
+          223950
+        ],
+        "row_perm_sha256": "068bd8e00be802e8ea4d9991d4f110068508065816ca572b348a6b65feec27bd",
+        "column_perm_sha256": "068bd8e00be802e8ea4d9991d4f110068508065816ca572b348a6b65feec27bd",
+        "lower_indices_sha256": "ba940c40cd774628057f9e440dae973835ff7bbb3aa76f6d830a10cb5905ae20",
+        "lower_indptr_sha256": "19596e2693149ffc429dc5fa438ca85b4a920088ee41a0cd81cf81ad1074ca21",
+        "lower_data_sha256": "e7bab186ce90be12aa752e53c7ff8a4cbd749e0e1e559d98978c6298392b5d95",
+        "upper_diagonal_sha256": "57b262b2ebac3f84161edb62b0dd1c535a84aeca0a6e8480cfcba298da2a2930",
+        "factor_witness_sha256": "2d10aaeb97d46b0a9f7cdcdcdccf560d098fdedd94e46f6c670f646f0ddfc92f"
+      },
+      "peak_kib": 333416,
+      "side": "lower",
+      "threshold": 3.920881917074884e-08,
+      "headroom": {
+        "mem_available": 20781510656,
+        "load": 4.84,
+        "cpus": 16,
+        "disk_free": 244799860736,
+        "ok": true
+      },
+      "receipt_sha256": "2a772e604543dc1b7f2d91b0abf76fe0ae213f70213035de6e917e9c7a4327ce"
+    },
+    {
+      "status": "CERTIFIED",
+      "count": 2,
+      "exact_threshold": {
+        "numerator": "2963127181937227",
+        "denominator": "75557863725914323419136",
+        "approximate": 3.9216661718837794e-08
+      },
+      "bound": {
+        "numerator": "6436545179100801",
+        "denominator": "36893488147419103232",
+        "approximate": 0.00017446290666205472
+      },
+      "exact_residual_max_row_sum": {
+        "numerator": "19447794127859449905141802875161505",
+        "denominator": "11692013098647223345629478661730264157247460343808",
+        "approximate": 1.663340090690591e-15
+      },
+      "residual_nonzero": 996592,
+      "min_scaled_diagonal": {
+        "numerator": "563106594018149",
+        "denominator": "562949953421312",
+        "approximate": 1.0002782495955191
+      },
+      "max_comparison_transpose": 3154.770817634514,
+      "max_comparison_forward": 1.2849178299084468e-07,
+      "min_abs_pivot": 9.147877575010205e-07,
+      "factor_entry_count": 610271,
+      "permutation": "verified_equal_row_and_column",
+      "timing": {
+        "factor_seconds": 0.19450233603129163,
+        "transpose_bound_seconds": 4.522642808966339,
+        "exact_residual_seconds": 10.912724404013716,
+        "forward_bound_seconds": 2.931970302015543
+      },
+      "seconds": 18.562836789991707,
+      "factor_witness": {
+        "shape": [
+          223950,
+          223950
+        ],
+        "row_perm_sha256": "068bd8e00be802e8ea4d9991d4f110068508065816ca572b348a6b65feec27bd",
+        "column_perm_sha256": "068bd8e00be802e8ea4d9991d4f110068508065816ca572b348a6b65feec27bd",
+        "lower_indices_sha256": "ba940c40cd774628057f9e440dae973835ff7bbb3aa76f6d830a10cb5905ae20",
+        "lower_indptr_sha256": "19596e2693149ffc429dc5fa438ca85b4a920088ee41a0cd81cf81ad1074ca21",
+        "lower_data_sha256": "856a122772879fa264bd708672de18e68ecb8c6249e45d1a82be496e79f114f2",
+        "upper_diagonal_sha256": "26228169389ecede975403d8ebe4ce391e52d9bc576d62c24a5d5a353d2690e1",
+        "factor_witness_sha256": "f5ad01f87a6dddecf9c26e3a750b0e57ee3139acd620268e48c596a8a0abca6e"
+      },
+      "peak_kib": 335052,
+      "side": "upper",
+      "threshold": 3.9216661718837794e-08,
+      "headroom": {
+        "mem_available": 20687880192,
+        "load": 4.73,
+        "cpus": 16,
+        "disk_free": 244796813312,
+        "ok": true
+      },
+      "receipt_sha256": "406c7701db615eae4414c3904deda9e6848dc455ccbcc67836ee51d9a6ba9b05"
+    }
+  ],
+  "exact_status": "CERTIFIED_INDEX_BRACKET"
+}

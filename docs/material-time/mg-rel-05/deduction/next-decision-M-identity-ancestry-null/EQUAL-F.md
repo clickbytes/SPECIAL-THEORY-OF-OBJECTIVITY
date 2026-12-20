@@ -1,0 +1,7 @@
+# Equal-flip-rate identity law
+
+For the symmetric identity rule the only event-level transition parameter is f=(1−q)ε. Independently of the physical slot tree, the source label sequence is completely determined by the root and iid Bernoulli(f) flip bits. It follows that two q,ε pairs with the same f have exactly the same identity graph and exact/age-shuffle observable marginal distributions at all sizes, including F64 after independently sampled diagnostic randomness with the same law. This statement concerns the identity update, not copying kernels in general.
+
+Using the native separate inheritance and innovation uniforms across two parameter pairs with equal product f need not give identical flip decisions on each event. For a pathwise coupled test, reserve a dedicated common independent Bernoulli(f) stream and identical diagnostic seed words across pairs. This represents the same identity marginal process and makes every birth/graph observable agree pathwise. If diagnostic seeds vary by condition, equality is distributional rather than pathwise.
+
+Candidate has additional neighbor-copy probability r=(1−q)(1−ε)=1−q−f, which can differ at equal f. Comparing its behavior at equal f against the analytic identity null isolates sensitivity to that additional rule parameter within the tested design, subject to finite uncertainty. The E4 agent's reported equal-f differences near .09 and .16 motivate such a prospective test. No new data or adaptive extension of the current identity null/parity experiment is authorized by this note.

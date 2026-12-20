@@ -60,3 +60,7 @@ Run python experiment.py for the recorded cohort or in a temporary
 sibling directory to execute a fresh reproducibility replay. Run
 python audit.py to regenerate audit JSON. Use one BLAS thread and a
 3 GiB VM cap. [Source and results manifest](SHA256SUMS).
+
+Full independent execution from a disposable sibling directory completed
+after publication. All 32 fresh history records and the analysis summary
+match byte-for-byte, as retained in [replay receipt](replay-receipt.json).

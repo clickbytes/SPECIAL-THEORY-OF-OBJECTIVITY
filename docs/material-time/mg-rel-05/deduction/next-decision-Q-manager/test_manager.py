@@ -28,3 +28,10 @@ def test_hold_before_probe(capsys):
         command(native.command,'probe',3,1,True)
     assert exc.value.code==0
     assert 'probe_admission_held' in capsys.readouterr().out
+
+
+def test_variant_route():
+    expected=native.command('growth')
+    expected[0]='/path/versioned/growth_worker.py'
+    expected[-1]='3'
+    assert command(native.command,'growth',3,1,True,'/path/versioned/growth_worker.py')==expected

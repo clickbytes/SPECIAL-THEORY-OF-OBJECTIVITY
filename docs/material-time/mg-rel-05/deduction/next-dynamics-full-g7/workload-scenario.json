@@ -1,0 +1,141 @@
+{
+  "status": "ILLUSTRATIVE_SINGLE_HISTORY_CELLS_NO_ETA",
+  "assumption": "Each released size has the same measured wall as case0 B uniform single-edge root0 base; failed original gap costs included, no completed-gap equivalence",
+  "rows": [
+    {
+      "g": 3,
+      "n": 174,
+      "ledger_ids": 1536,
+      "old_attempt_s": 1.5032715139677748,
+      "cached_s": 1.486686616030056,
+      "old_gap_status": "COMPUTED",
+      "old_gap_metadata_admissible": false,
+      "new_gap_status": "NUMERIC_INDEX_BRACKET",
+      "old_gap_s": 0.006759603973478079,
+      "new_gap_s": 0.022468290000688285,
+      "old_attempt_scenario_hours": 0.6413958459595839,
+      "cached_scenario_hours": 0.6343196228394906,
+      "old_stage_subtraction_hours": 0.6385117482642333,
+      "cached_stage_subtraction_hours": 0.6247331524391969
+    },
+    {
+      "g": 4,
+      "n": 1038,
+      "ledger_ids": 1536,
+      "old_attempt_s": 1.7519050620030612,
+      "cached_s": 1.7659223469672725,
+      "old_gap_status": "COMPUTED",
+      "old_gap_metadata_admissible": false,
+      "new_gap_status": "NUMERIC_INDEX_BRACKET",
+      "old_gap_s": 0.11860500602051616,
+      "new_gap_s": 0.03026786004193127,
+      "old_attempt_scenario_hours": 0.7474794931213061,
+      "cached_scenario_hours": 0.7534602013727029,
+      "old_stage_subtraction_hours": 0.6968746905525526,
+      "cached_stage_subtraction_hours": 0.7405459144214789
+    },
+    {
+      "g": 5,
+      "n": 6222,
+      "ledger_ids": 1536,
+      "old_attempt_s": 6.940841433999594,
+      "cached_s": 2.11210722301621,
+      "old_gap_status": "FAILED",
+      "old_gap_metadata_admissible": false,
+      "new_gap_status": "NUMERIC_INDEX_BRACKET",
+      "old_gap_s": 3.5579234110191464,
+      "new_gap_s": 0.14030849799746647,
+      "old_attempt_scenario_hours": 2.9614256785064934,
+      "cached_scenario_hours": 0.9011657484869162,
+      "old_stage_subtraction_hours": 1.4433783564716578,
+      "cached_stage_subtraction_hours": 0.8413007893413306
+    },
+    {
+      "g": 6,
+      "n": 37326,
+      "ledger_ids": 1536,
+      "old_attempt_s": 36.53102560696425,
+      "cached_s": 5.1650305049843155,
+      "old_gap_status": "FAILED",
+      "old_gap_metadata_admissible": false,
+      "new_gap_status": "NUMERIC_INDEX_BRACKET",
+      "old_gap_s": 21.272952981002163,
+      "new_gap_s": 1.087854290031828,
+      "old_attempt_scenario_hours": 15.58657092563808,
+      "cached_scenario_hours": 2.2037463487933078,
+      "old_stage_subtraction_hours": 6.510110987077157,
+      "cached_stage_subtraction_hours": 1.7395951850463947
+    },
+    {
+      "g": 7,
+      "n": 223950,
+      "ledger_ids": 1536,
+      "old_attempt_s": 399.96644410904264,
+      "cached_s": 33.42024230299285,
+      "old_gap_status": "FAILED",
+      "old_gap_metadata_admissible": false,
+      "new_gap_status": "NUMERIC_INDEX_BRACKET",
+      "old_gap_s": 298.0015444959863,
+      "new_gap_s": 11.862631370022427,
+      "old_attempt_scenario_hours": 170.65234948652486,
+      "cached_scenario_hours": 14.259303382610282,
+      "old_stage_subtraction_hours": 43.50502383490404,
+      "cached_stage_subtraction_hours": 9.19791399806738
+    }
+  ],
+  "totals": {
+    "ledger_ids": 7680,
+    "old_attempt_scenario_hours": 190.58922142975032,
+    "cached_scenario_hours": 18.7519953041027,
+    "old_stage_subtraction_hours": 52.79389961726964,
+    "cached_stage_subtraction_hours": 13.14408903931578
+  },
+  "source_sha256": {
+    "case0-g3-base-reference.receipt.json": "a54e9e18d7afed23c95976cb5acd7f228d408b7fd620b355de13bcd274b49a86",
+    "case0-g3-base-cached.receipt.json": "bff3aca57540d51bab8864367ed0551d8fc68c183ed563563a5a7c874ddb0f60",
+    "case0-g3-base-reference-cached-comparison.json": "7e977ed1bcbd1cd1802281cda168869aec35f6e6f16062b89d938ba45a14aa6d",
+    "case0-g4-base-reference.receipt.json": "be00ce12a60d7af4f43d5c5d13fb0ea0373bc745de7d17fa27c8fa1a460b2377",
+    "case0-g4-base-cached.receipt.json": "6e340b6ce9c369d543a82e0b9e1f0f5644a1c1a7f9534bd245518065085b8453",
+    "case0-g4-base-reference-cached-comparison.json": "7f9533aa251d82d573848e15cabff22133706f6781730fe99a5110747b804c0e",
+    "case0-g5-base-reference.receipt.json": "23a69413723100a920324bd153c491638b67f4dcfe8e76ef547644272186edbd",
+    "case0-g5-base-cached.receipt.json": "289a4e1e3c251eb2ef50b07ce9ddfc3a706ed83506f2cf91a303d8d8b793d2a2",
+    "case0-g5-base-reference-cached-comparison.json": "5ee4040a3166db47c26db69c6f65cccad5751cbbaaff704c48418dcc4b4e8c4e",
+    "case0-g6-base-reference.receipt.json": "1b572f15cac69b853724c3b4fd5b9e8d2287e30f05331e44c1af63b021de8371",
+    "case0-g6-base-cached.receipt.json": "c4c8ad2f8f84eddf1833b57a3c325acb9c62f7bde867fcf61b8a994a97a69af3",
+    "case0-g6-base-reference-cached-comparison.json": "df3f46fbaf9b702cf8164281f30f2592053a0e91e7b506a821cff397dc518ecc",
+    "case0-base-reference.receipt.json": "23191f41572e536e834af8699f7143775da6adc2ca47c61c685e6a4f35368b71",
+    "case0-base-cached.receipt.json": "f713f6b1bbe1bd80dd00c639d59d2395d0500899c6fc023143f43659c408720f",
+    "case0-base-reference-cached-comparison.json": "3a62991ade5b66b58c433ae5c0bf789e48fe89fc44821e38240d1227149f9b7d",
+    "case1-base-reference.receipt.json": "70fc98c3f8b4118208d5df2c28079411942a6385ea3d4ce90dcf10c76e19422a",
+    "case1-base-cached.receipt.json": "90d3d8fe6f576d8f85d6ffe47d6af7318de999e1a5f263c23f50e2cbc2464aa2",
+    "case0-base-gap-certificate.json": "bf59b7cbc4737d617d5b8f79bd7c5d9387588b0551c4eff025699b8f840f2c0e",
+    "case1-base-gap-certificate.json": "f3f106df5b12bb99cd8db538dd9d320d98f7551dbba6480d304751623dff5ec5"
+  },
+  "coverage_sha256": "22a908bda75dbe3a96f8f67b514d04d6a9fe1c98e7872c44ac713c5c87be7f8d",
+  "g7_two_schedule_range": {
+    "old_attempt_s": [
+      245.69243849004852,
+      399.96644410904264
+    ],
+    "cached_s": [
+      33.42024230299285,
+      33.67689497297397
+    ]
+  },
+  "exact_certificate_calibration": [
+    {
+      "case": 0,
+      "status": "CERTIFIED_INDEX_BRACKET",
+      "certificate_seconds": 43.35315606405493,
+      "fast_candidate_seconds": 2.599790815031156,
+      "n02_seconds": 11.862622207030654
+    },
+    {
+      "case": 1,
+      "status": "CERTIFIED_INDEX_BRACKET",
+      "certificate_seconds": 37.93176210601814,
+      "fast_candidate_seconds": 2.4834890519850887,
+      "n02_seconds": 16.857865092984866
+    }
+  ]
+}
