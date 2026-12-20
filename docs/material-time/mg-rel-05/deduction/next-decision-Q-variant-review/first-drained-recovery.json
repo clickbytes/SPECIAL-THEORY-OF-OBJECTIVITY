@@ -1,0 +1,4183 @@
+{
+  "transitions": {
+    "BLOCKED->BLOCKED": 30,
+    "BLOCKED->PENDING": 560,
+    "FAILED->COMPUTED": 44,
+    "BLOCKED->COMPUTED": 12,
+    "BLOCKED->FAILED": 3
+  },
+  "details": [
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "9b2a3085238aa1b482085c21aed1d9e9d97d814a0e3ec8110be558208d86c0dd"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "1c05a394a3606b982ae99fa0bd6858c279762101da1f3f36b2fd578f5b7a3080"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "8eb2aa16b5d4b7d7f7ff3119524af7b693a2be993498f834835be662fd46f37a"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "b29b3a0f08b46508d6a7177035482ace3c734e11a5d945c7bf6b0d2de050da9e"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "a5a5ef810be1e063a6f09e8b51efbade751fb3ed18a6c7e758336b55e583a03b"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "6a795c83a24f731a022dfa3585c7f7f4316c749a5b63fddfb9f5c1fb7a33c848"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "224af046b3efcda01765dfdbd3bbf80ece656891e0d6a55049e4c199aef0565c"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "e75c3809e0e2445610891ca5db06a22b33c69f61f747573784bb153f0f58842c"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "e5c11a7df87bf5bfe72aee233f070fc10af52f8da6ba99ee03ef8804300c1f09"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "93a8d46ff46448c3ed29b2da3df52f969207efcaefa1533c22126c0fbe2cd4b3"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "50d75c89d03e9207ba7314c0be0d1ec3fe5712e91ad25f5871d4288c1237d5ad"
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "b3a1e395acce5d2ecb269e9f555f21481f289610b1a13f74fd7c531129c766c7"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "81e724a5c50fa1383f3666048c85ed43a272cab9113fef8b6b4b6392634a54fd"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "c0bb166b64d6565188c0bb16fe0f37aba0c75d8ca2d42dd43a15cf98b029b3ae"
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "23b064cef0834dd3e8bd0012731c769f03a1861202dec991dbdf97af23dc91f7"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "8afc472e44c0fb19f877a618b558e4f222f88d5e79621e1b3db6198e8aacfaff"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "e8f3e8e8f8d1a00a0e08e9c4151ab5b425f878628c26d8412758e2e79addfb74"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "57230dc35012dedd2b4ccd836d821ce0446e4f8af8e127a8a7089f6e6f9c42df"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "f54c4402c297c840a7d4bebba7013c1535850ea37a2fcec2aa1fc821b0158187"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "c770cc83781ac1faae87e868e487ab218a8cf51b8a329859f2d831ee2833cc3d"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "5c043a5e2d8f03b0d8ea2221271c6ac59e277132a9ca52fc12da61582ae411e0"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "6a4c07b31410454d705d73bc4957bafeec9565b440edea993d6820edabef70b7"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "8bf2383a0a39b30cbc4e04e861d38acf7de99dd26d745ba046f54585d03866fc"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "91a669f573c2c693128b516c6cb5fd93a076d8cf3d20a87e3cf010c98e7360da"
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "412f0de99c01d81000e54a7e958093f2959b11092017d34f607850f8d6525360"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "a7c358475689dc046e1ceb80c8faa72bb83031bf6fe6cf8ed47ebec27ad3ac07"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "d05f22e7349ed66e7180ed6201029da34cc6194807bc91a2253b009a018500c5"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "FAILED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "FAILED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "fa79ac7e73c9b45b976d7fa258631d0457fbf8ccdd18ed7d9b2a67624d6b7d9b"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "FAILED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "ef513eaea31a2489a0c2e179438daf1a51a65231545c26fbb0fae380c68b7bc6"
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "d5fbacf486e75c9a42e774a9f37a23833899d779f63d55afe201d19dde7891b5"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "95c83db42c5d11ab75af825a525d9bdd3c05c353f706610da3610e55e56e8378"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "1faf3e73247f1745fb6f7855bb6e8c5429af1e69eeacaee386dc60b11be2b83f"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "1c301825895e3591116586b6ae3e8f52546e636f525db27d6837c72d25e856c8"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "a7440d4640b14c28f08f37af859356ec7ad77936bfb3b5b1df80e898dc82808a"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "c80f2f537b4b5811b494a80c36d3fa3688dac8962d3451832224075e74ce10fa"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity/g7-10-trap.json"
+      ],
+      "state_sha256": "3a46df2ec544d3e4eb50b91891e431cbca4a0d295e20ee694b40a61d48d06d41"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "dc75cd721df6551b9d5c0f04b9de1299d68b9e630c14a3bfe472ff971c6fc6e5"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "9bd04c09866336e71a0856ce73100f4e4818edda550a0f5516e96808b186c8d6"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "92cfb611de52e560536b7054a106c331c12f00c64b604d9e4d19e1400ba49e72"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "94e6d5f4d60e36d219d7fb7a52c06b679f5062a80cbeebbc539002cacadea582"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate/g6-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate/g6-10-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate/g7-base-trap.json",
+        "data/f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "e2e5ab6f05a24ee3da45b6ee10e284ccc86d2404e337d03e6d8366840b778e3b"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "de8ee47f011e774e19b181cc21d55093bc40b7a48d5f928bd6bfdd39dcbc936d"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-identity:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate/g7-10-trap.json"
+      ],
+      "state_sha256": "f677d26516f2ccbcdb775e99b66c4e5b93ff16354e03d231db733f5c20ddc608"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-shuffle-candidate",
+      "prior": "BLOCKED",
+      "current": "COMPUTED",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-balanced:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-identity:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-shuffle-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g5:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g6:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "BLOCKED"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-triangle-balanced:g7:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-identity:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-balanced:g4:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced:g3:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g3:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced",
+      "prior": "FAILED",
+      "current": "COMPUTED",
+      "unchanged_original_artifacts": 50,
+      "added_trap_artifacts": [
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced/g6-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced/g6-10-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced/g7-base-trap.json",
+        "data/f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-path_2-balanced/g7-10-trap.json"
+      ],
+      "state_sha256": "fed232a2a9a9874d6e40b2500056926835b13bc2e8b69a611fcc35310cb2e0b9"
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-uniform_edge-init-path_2-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-shuffle-candidate:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g7:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g5:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-TD-sched-synchronous_generation-init-triangle-shuffle-candidate:g6:base",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    },
+    {
+      "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-path_2-balanced:g4:10",
+      "prior": "BLOCKED",
+      "current": "PENDING",
+      "archived_blocked_version": true
+    }
+  ]
+}
