@@ -232,3 +232,5 @@ The three-agent integration has passed the final synthetic readiness checks (58 
 The first independent MG5 pilot admission completed four E1 growth tasks through g7, with all artifact checks passing. [Pilot status](material-time/mg-rel-05/campaign-status.json). No complete history block has yet been evaluated for new replication.
 
 Third three-agent historical checkpoint: 672/1,984 computed, 1,312 pending; independent stored audit of 348 post-focus cells passes. The fresh pilot queue is running separately.
+
+Second scientific pilot checkpoint: 47 E1 growth tasks completed and artifact-audited, 17,633 remaining pilot tasks. Independent replication conclusions await complete growth/depth history blocks.
