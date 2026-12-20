@@ -241,7 +241,7 @@ def analyze(output):
         reports[str(g)]=dict(complete=n,missing=missing,status="EXPLORATORY" if not missing else "INCOMPLETE",contrasts=tests)
     if 6 in arrays and 7 in arrays and len(arrays[6])==32 and len(arrays[7])==8:
         reports["chronological_g7_minus_g6"]=dict(first_eight_root_averaged_disturbed=(arrays[7]-arrays[6][:8]).mean(axis=(0,2))[:,1].tolist())
-    atomic(output/"report.json",reports)
+    atomic(output/("report.json" if "7" in reports else "report-g6.json"),reports)
 
 
 def main():
