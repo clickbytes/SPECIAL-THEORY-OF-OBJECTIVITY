@@ -367,3 +367,5 @@ and its interpretation restrictions remain unchanged.
 ### 2026-12-20 · Matched shortcut challenge
 
 [REC04 and REC05](material-time/mg-rel-05/SHORTCUTS-REPORT.md) found larger g5 normalized gaps with long links even when both branches replaced the same original edges. Passive growth replay preserved the contrast. The role of intermediate distances, cycles and bottlenecks remains open. The checkpoint covers 4,513 MG5 pilot tasks and 1,381 MG4 depth tasks. Universal geometry and physical calibration remain unresolved.
+
+The [three-agent graph](material-time/mg-rel-05/SHORTCUTS-FLOW.md) assigns the next feasibility, independent calibration and queue audit steps after PR 93. The proposed intermediate-distance challenge remains unrun.
