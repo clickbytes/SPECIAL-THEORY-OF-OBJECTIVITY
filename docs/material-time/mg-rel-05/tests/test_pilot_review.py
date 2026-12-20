@@ -47,6 +47,12 @@ def test_summarize_preserves_denominator_and_reports_exact_binomial_missingness(
     assert len(result['records'])==8*(len(review.ROOTS)*len(review.BRANCHES)+len(review.REFERENCES))
 
 
+def test_report_json_conversion_handles_numpy_gate_scalars():
+    import json
+    payload={'ok':np.bool_(True),'count':np.int64(8),'value':np.float64(.25)}
+    assert json.loads(json.dumps(payload,default=review._json_default))=={'ok':True,'count':8,'value':.25}
+
+
 def test_collector_marks_absent_records_without_dropping_history(tmp_path):
     import mechanisms as m
     tasks=[m.Task(50,201,root=r,kernel=k,match_kernel=('candidate' if k=='shuffle' else None))
@@ -67,6 +73,7 @@ def test_release_adapter_checks_exact_ledger_coverage_and_never_reads_pending_fi
          patch.object(campaign,'state',return_value={'status':'PENDING'}):
         rows,states,coverage=review.authorize_e1(tmp_path,tmp_path/'manifest.json','frozen')
     assert coverage['growth_tasks']==80 and coverage['depth_tasks']==752 and coverage['total_tasks']==832
+    assert coverage['status_counts_by_kind']=={'growth':{'PENDING':80},'depth':{'PENDING':752}}
     task=m.Task(50,201,root=0,kernel='candidate')
     folder=tmp_path/task.key;folder.mkdir(parents=True)
     (folder/'g7-growth.json').write_text('{ malformed partial file')
@@ -74,6 +81,24 @@ def test_release_adapter_checks_exact_ledger_coverage_and_never_reads_pending_fi
     candidate=next(r for r in records if r['root']==0 and r['kernel']=='candidate')
     assert candidate['composition']['7']['status']=='PENDING'
     assert len(rows)==832
+
+
+def test_release_adapter_resolves_relative_data_root_before_state_validation(tmp_path, monkeypatch):
+    import os
+    import campaign
+    plan=campaign.load_plan()
+    monkeypatch.chdir(tmp_path.parent)
+    relative=Path(os.path.relpath(tmp_path,tmp_path.parent))
+    seen=[]
+    def fake_state(row, frozen):
+        seen.append(review.runner.DATA)
+        return {'status':'PENDING'}
+    with patch.object(campaign,'validate_release',return_value=(plan,{'code_sha256':'frozen'})), \
+         patch.object(campaign,'state',side_effect=fake_state):
+        rows,states,coverage=review.authorize_e1(relative,tmp_path/'manifest.json','frozen')
+    assert seen and all(path==tmp_path.resolve() for path in seen)
+    assert review.runner.DATA==review.runner.HERE/'data'
+    assert coverage['status_counts']=={'PENDING':832}
 
 
 def test_stale_artifact_hash_state_blocks_native_row_read(tmp_path):

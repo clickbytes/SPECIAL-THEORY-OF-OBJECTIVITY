@@ -140,7 +140,10 @@ def _collect_history(history: int,row_states) -> list[dict]:
 def collect_history(data_root: Path, history: int, row_states) -> list[dict]:
     """Collect one history and restore runner state even on parse errors."""
     previous=runner.DATA
-    runner.DATA=Path(data_root)
+    # runner.task_folder() feeds paths into campaign's artifact validator,
+    # which requires a path under the absolute campaign root. Resolve here
+    # so CLI-relative roots behave exactly like absolute roots.
+    runner.DATA=Path(data_root).resolve()
     try:return _collect_history(history,row_states)
     finally:runner.DATA=previous
 
@@ -157,11 +160,15 @@ def authorize_e1(data_root: Path, release_manifest: Path, revision: str|None=Non
     if len(growth)!=80 or len(depth)!=752 or len(e1)!=832:
         raise ValueError(f'wrong frozen E1 ledger coverage: growth={len(growth)} depth={len(depth)} total={len(e1)}')
     if len({r['id'] for r in e1})!=832:raise ValueError('duplicate E1 task IDs in release union')
-    previous=runner.DATA;runner.DATA=Path(data_root)
+    previous=runner.DATA;runner.DATA=Path(data_root).resolve()
     try:states={r['id']:campaign.state(r,frozen) for r in e1}
     finally:runner.DATA=previous
+    status_counts={k:sum(v['status']==k for v in states.values()) for k in sorted({v['status'] for v in states.values()})}
+    by_kind={kind:{status:sum(r['kind']==kind and states[r['id']]['status']==status for r in e1)
+                   for status in sorted({states[r['id']]['status'] for r in e1 if r['kind']==kind})}
+             for kind in ('growth','depth')}
     return e1,states,dict(revision=frozen,growth_tasks=80,depth_tasks=752,total_tasks=832,
-                          status_counts={k:sum(v['status']==k for v in states.values()) for k in sorted({v['status'] for v in states.values()})})
+                          status_counts=status_counts,status_counts_by_kind=by_kind)
 
 
 def _paired_signflip_p(values):
@@ -290,6 +297,14 @@ def power_plan(summary, *, target_effects, equivalence_name, equivalence_margin,
     return dict(status='COMPUTED',plan_status=result.status,**{k:v for k,v in result.__dict__.items() if k!='status'})
 
 
+def _json_default(value):
+    """Convert NumPy scalars emitted by numerical gates into JSON values."""
+    if isinstance(value,np.generic):return value.item()
+    if isinstance(value,np.ndarray):return value.tolist()
+    if isinstance(value,Path):return str(value)
+    raise TypeError(f'not JSON serializable: {type(value).__name__}')
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--data-root',type=Path,required=True)
@@ -303,8 +318,10 @@ def main():
     for history in HISTORIES:rows.extend(collect_history(a.data_root,history,states))
     report=summarize(rows,bootstrap_replicates=a.bootstrap_replicates)
     report['authorization']=authorization
+    report['power']={'status':'POWER_UNAVAILABLE_INCOMPLETE_PILOT',
+                     'confirm_n':None,'blind_n':None,'estimated_family_power':None}
     a.output.parent.mkdir(parents=True,exist_ok=True)
-    a.output.write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')
+    a.output.write_text(json.dumps(report,indent=2,allow_nan=False,default=_json_default)+'\n')
     print(json.dumps(dict(output=str(a.output),histories=len(HISTORIES),coverage=authorization,g1=report['g1']['exact_binomial'],
                           contrast_columns=len(report['continuous']['contrast_names'])),indent=2))
 

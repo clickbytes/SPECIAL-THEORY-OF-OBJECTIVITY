@@ -31,3 +31,5 @@ Archive scope clarification: low normalized interface mass and increasingly bala
 Independent E1 growth/cheap reproduction (separate reviewer): all 83 contrasts and bootstrap intervals exact, source evidence verified. [Review](E1-GROWTH-READOUT-INDEPENDENT-VERIFY.md). Current H1/H2 confirmation and U1 remain NOT_RUN pending complete G1, power and independent samples.
 
 H3 further archive evidence: candidate has lower gross interface mass than matched shuffle in all 40 explored strata; it has higher imbalance ratio (weaker relative compensation) in 39/40. Six historical paired blocks and marginal uncertainty support descriptive contrast only. [Independent archive contrast](ARCHIVE-COMPENSATION-EXPLORATORY.md). H3 remains INCONCLUSIVE pending independent prospective frozen interventions.
+
+First partial fresh G1 checkpoint records candidate h201 PASS in both roots and balanced, identity, shuffle T-root h201 PASS. Other history/arm gates remain pending. [State-gated readout](e1-growth-readout/E1-CHECKPOINT-20261220.md). Missing-as-failure exact bounds are far below the required success probability. No H1/H2/U1 promotion or power release.
