@@ -13,7 +13,7 @@ import argparse
 import json
 
 import numpy as np
-from scipy.stats import beta
+from scipy.stats import beta, norm
 
 import diagnostics
 import mechanisms as m
@@ -26,6 +26,9 @@ BRANCHES=('candidate','balanced','identity','shuffle')
 REFERENCES=('pure_t','pure_d')
 GENERATIONS=(6,7)
 TAGS=('base','10')
+PRIMARY_DIRECTED=tuple(f'f64_shuffle_minus_candidate_10_g7:r{root}' for root in ROOTS)
+PRIMARY_EQUIVALENCE=('active_root_gap_g7:candidate','cumulative_root_gap_g7:candidate')
+PRIMARY_G1=tuple(f'{kernel}:r{root}' for kernel in BRANCHES for root in ROOTS)
 
 
 def _read(path):
@@ -171,17 +174,22 @@ def authorize_e1(data_root: Path, release_manifest: Path, revision: str|None=Non
                           status_counts=status_counts,status_counts_by_kind=by_kind)
 
 
-def _paired_signflip_p(values):
+def _paired_signflip_p(values,alternative='two-sided'):
     x=np.asarray(values,dtype=float);x=x[np.isfinite(x)]
     n=len(x)
     if n<2:return None
-    observed=abs(float(np.mean(x)))
+    if alternative not in ('two-sided','greater','less'):raise ValueError('invalid sign-flip alternative')
+    mean=float(np.mean(x));observed=abs(mean) if alternative=='two-sided' else mean if alternative=='greater' else -mean
     if n<=20:
-        means=[abs(float(np.mean(x*np.asarray(s)))) for s in product((-1.,1.),repeat=n)]
+        raw=[float(np.mean(x*np.asarray(s))) for s in product((-1.,1.),repeat=n)]
+        means=[abs(v) for v in raw] if alternative=='two-sided' else raw if alternative=='greater' else [-v for v in raw]
         return float(sum(v>=observed-1e-14 for v in means)/len(means))
     rng=np.random.default_rng(814)
     signs=rng.choice((-1.,1.),size=(100_000,n))
-    return float((1+np.sum(np.abs((signs*x).mean(axis=1))>=observed))/(1+len(signs)))
+    simulated=(signs*x).mean(axis=1)
+    if alternative=='two-sided':simulated=np.abs(simulated)
+    elif alternative=='less':simulated=-simulated
+    return float((1+np.sum(simulated>=observed))/(1+len(simulated)))
 
 
 def _history_lookup(rows):
@@ -218,6 +226,9 @@ def build_contrast_vectors(rows, histories=HISTORIES):
         for tag in TAGS:
             add(f'f64_candidate_minus_shuffle_{tag}_g7:r{root}',
                 lambda h,tag=tag: subtract(lookup.get((h,root,'candidate'),{}).get('f64',{}).get('7',{}).get(tag,{}).get('F64'),lookup.get((h,root,'shuffle'),{}).get('f64',{}).get('7',{}).get(tag,{}).get('F64')))
+    for root in ROOTS:
+        add(f'f64_shuffle_minus_candidate_10_g7:r{root}',
+            lambda h: subtract(lookup.get((h,root,'shuffle'),{}).get('f64',{}).get('7',{}).get('10',{}).get('F64'),lookup.get((h,root,'candidate'),{}).get('f64',{}).get('7',{}).get('10',{}).get('F64')))
     return names,np.asarray(columns,dtype=float).T
 
 
@@ -240,8 +251,12 @@ def summarize(rows, *, histories=HISTORIES, bootstrap_replicates=10_000, seed=81
     for i,name in enumerate(names):
         x=matrix[:,i];missing[name]=int((~np.isfinite(x)).sum())
         valid_p[name]=_paired_signflip_p(x)
-    adjusted=stats.holm_adjust([valid_p[n] if valid_p[n] is not None else 1. for n in names]) if names else np.asarray([])
-    holm={n:float(v) for n,v in zip(names,adjusted)}
+    exploratory_names=[n for n in names if n not in PRIMARY_DIRECTED]
+    exploratory_adjusted=stats.holm_adjust([valid_p[n] if valid_p[n] is not None else 1. for n in exploratory_names]) if exploratory_names else np.asarray([])
+    holm={n:float(v) for n,v in zip(exploratory_names,exploratory_adjusted)}
+    primary_p={name:_paired_signflip_p(matrix[:,names.index(name)],alternative='greater') for name in PRIMARY_DIRECTED}
+    primary_adjusted=stats.holm_adjust([primary_p[n] if primary_p[n] is not None else 1. for n in PRIMARY_DIRECTED])
+    primary_holm={n:float(v) for n,v in zip(PRIMARY_DIRECTED,primary_adjusted)}
     # Whole-history rows stay intact; incomplete rows are counted explicitly by
     # the primitive and excluded only from continuous complete-case intervals.
     available=[i for i in range(matrix.shape[1]) if np.isfinite(matrix[:,i]).sum()>=2]
@@ -260,17 +275,27 @@ def summarize(rows, *, histories=HISTORIES, bootstrap_replicates=10_000, seed=81
     return dict(schema='mgrel05.e1-pilot-review',schema_version=1,
         denominator=dict(histories=list(histories),n=len(histories),branches=list(BRANCHES),roots=list(ROOTS)),
         g1=dict(status_counts=statuses,exact_binomial=exact),
-        continuous=dict(contrast_names=names,contrasts=bootstrap,missing_by_contrast=missing,
-                        p_values=valid_p,holm_adjusted=holm,holm_missing_as_p1=True,
-                        holm_family='all fixed E1 continuous contrast columns jointly',
-                        interval_method='whole-history paired max-|t| bootstrap'),
+        continuous=dict(contrast_names=exploratory_names,contrasts=bootstrap,missing_by_contrast=missing,
+                        p_values={n:valid_p[n] for n in exploratory_names},holm_adjusted=holm,holm_missing_as_p1=True,
+                        holm_family='20 fixed legacy E1 exploratory continuous contrast columns jointly',
+                        interval_method='whole-history paired max-|t| bootstrap',
+                        exploratory_multiple_testing_limit='At n=8 the exact two-sided sign-flip p-value floor is 2/256=0.0078125; Holm adjustment across 20 exploratory columns has minimum attainable value 0.15625. These p-values have coarse resolution and are exploratory; bootstrap intervals are separate summaries and need not agree with a rejection decision.'),
+        primary_directed_family=dict(names=list(PRIMARY_DIRECTED),direction='shuffle minus candidate, F64 at 10%, g7; positive is the preregistered direction',
+                        legacy_sign_conversion='The legacy candidate-minus-shuffle 10% contrast is retained; primary contrast equals its negative.',
+                        contrasts={name:bootstrap[name] for name in PRIMARY_DIRECTED},
+                        p_values=primary_p,holm_adjusted=primary_holm,holm_family_size=len(PRIMARY_DIRECTED),
+                        exact_signflip='one-sided greater; at n=8 minimum attainable p is 1/256 per contrast'),
         records=rows)
 
 
 def power_plan(summary, *, target_effects, equivalence_name, equivalence_margin,
                success_probability, success_lower_bound, target_power=.90,
                alpha_family=.05, max_n=4096, simulations=20_000):
-    """Use pilot SDs only; fixed effect/margin inputs define the planned tests."""
+    """Legacy single-equivalence planner; not valid for the fixed primary family.
+
+    Confirmation planning must use ``primary_power_plan`` so both H1
+    equivalences and all eight G1 branch/root probabilities are included.
+    """
     contrasts=summary.get('continuous',{}).get('contrasts') or {}
     expected=summary.get('denominator',{}).get('n')
     incomplete=[]
@@ -282,7 +307,7 @@ def power_plan(summary, *, target_effects, equivalence_name, equivalence_margin,
         if value.get('status')!='COMPUTED' or value.get('missing_blocks')!=0:
             incomplete.append(f'contrast {name} has missing/blocked histories')
     if incomplete:
-        return dict(status='POWER_UNAVAILABLE_INCOMPLETE_PILOT',reasons=incomplete,
+        return dict(status='POWER_UNAVAILABLE_INCOMPLETE_PILOT',scope='LEGACY_SINGLE_EQUIVALENCE_EXPLORATORY',reasons=incomplete,
                     confirm_n=None,blind_n=None,estimated_family_power=None)
     if not target_effects:raise ValueError('fixed target effects are required')
     missing=[name for name in target_effects if name not in contrasts or contrasts[name].get('sample_sd') is None]
@@ -294,7 +319,90 @@ def power_plan(summary, *, target_effects, equivalence_name, equivalence_margin,
         equivalence_sd=contrasts[equivalence_name]['sample_sd'],equivalence_margin=equivalence_margin,equivalence_effect=0.,
         success_probability=success_probability,success_lower_bound=success_lower_bound,
         target_power=target_power,alpha_family=alpha_family,max_n=max_n,simulations=simulations)
-    return dict(status='COMPUTED',plan_status=result.status,**{k:v for k,v in result.__dict__.items() if k!='status'})
+    return dict(status='COMPUTED',scope='LEGACY_SINGLE_EQUIVALENCE_EXPLORATORY',
+                plan_status=result.status,**{k:v for k,v in result.__dict__.items() if k!='status'})
+
+
+def primary_power_plan(summary, *, directed_effects, equivalence_margins,
+                       g1_success_probabilities, g1_lower_bound,
+                       target_power=.90, alpha_family=.05, max_n=4096,
+                       simulations=10_000, seed=901):
+    """Plan the fixed primary E1 families with a conservative joint-power bound.
+
+    The directed family contains shuffle-minus-candidate F64 reduction at 10%
+    for both roots. H1 requires both candidate active and cumulative root gaps
+    to satisfy equivalence. G1 requires all eight branch/root CP lower bounds.
+    Inputs are fixed design alternatives, never estimated pilot effects.
+    """
+    expected_directed=set(PRIMARY_DIRECTED);expected_equivalence=set(PRIMARY_EQUIVALENCE)
+    expected_g1=set(PRIMARY_G1)
+    for label,actual,expected in (
+            ('directed_effects',set(directed_effects),expected_directed),
+            ('equivalence_margins',set(equivalence_margins),expected_equivalence),
+            ('g1_success_probabilities',set(g1_success_probabilities),expected_g1)):
+        if actual!=expected:raise ValueError(f'{label} must specify exactly {sorted(expected)}')
+    if not (0<target_power<1 and 0<alpha_family<1 and 0<g1_lower_bound<1 and max_n>=32 and simulations>=1000):
+        raise ValueError('invalid power planning inputs')
+    if any(not np.isfinite(v) or v<=0 for v in directed_effects.values()):
+        raise ValueError('directed effects must be finite and positive in shuffle-minus-candidate direction')
+    if any(not np.isfinite(v) or v<=0 for v in equivalence_margins.values()):
+        raise ValueError('equivalence margins must be finite and positive')
+    if any(not np.isfinite(v) or not 0<=v<=1 for v in g1_success_probabilities.values()):
+        raise ValueError('G1 probabilities must be in [0,1]')
+
+    incomplete=[]
+    if summary.get('denominator',{}).get('n')!=len(HISTORIES):incomplete.append('pilot history denominator is not frozen n=8')
+    exact=summary.get('g1',{}).get('exact_binomial',{})
+    for arm in sorted(expected_g1):
+        row=exact.get(arm,{})
+        if row.get('trials')!=len(HISTORIES) or row.get('missing',len(HISTORIES))!=0:
+            incomplete.append(f'G1 {arm} has missing/blocked histories')
+    contrasts=summary.get('continuous',{}).get('contrasts',{})
+    required=expected_directed|expected_equivalence
+    for name in sorted(required):
+        value=contrasts.get(name,{})
+        if value.get('status')!='COMPUTED' or value.get('complete_blocks')!=len(HISTORIES) or value.get('missing_blocks')!=0:
+            incomplete.append(f'contrast {name} has missing/blocked histories')
+        if value.get('sample_sd') is None or not np.isfinite(value.get('sample_sd',np.nan)) or value.get('sample_sd',0)<=0:
+            incomplete.append(f'contrast {name} lacks positive finite pilot variance')
+    if incomplete:
+        return dict(status='POWER_UNAVAILABLE_INCOMPLETE_PILOT',reasons=incomplete,
+                    confirm_n=None,blind_n=None,estimated_family_power=None,
+                    fixed_primary_families=dict(directed=list(PRIMARY_DIRECTED),
+                        equivalence=list(PRIMARY_EQUIVALENCE),g1=list(PRIMARY_G1)))
+
+    family_size=len(expected_directed)+len(expected_equivalence)+len(expected_g1)
+    alpha_cell=alpha_family/family_size
+    chosen=None;power_components={};family_lower=0.
+    for n in range(32,max_n+1):
+        directed={}
+        critical=norm.ppf(1-alpha_cell)
+        for i,name in enumerate(PRIMARY_DIRECTED):
+            sd=float(contrasts[name]['sample_sd']);effect=float(directed_effects[name])
+            directed[name]=float(norm.sf(critical-effect*np.sqrt(n)/sd))
+        equivalence={}
+        for i,name in enumerate(PRIMARY_EQUIVALENCE):
+            equivalence[name]=stats.equivalence_power(n=n,sd=float(contrasts[name]['sample_sd']),
+                margin=float(equivalence_margins[name]),true_effect=0.,alpha_family=alpha_cell,
+                family_size=1,simulations=simulations,seed=seed+n+i)
+        g1={name:stats.exact_binomial_success_power(n=n,success_probability=float(g1_success_probabilities[name]),
+                target_lower_bound=g1_lower_bound,alpha=alpha_cell) for name in PRIMARY_G1}
+        components={**{f'directed:{k}':v for k,v in directed.items()},
+                    **{f'equivalence:{k}':v for k,v in equivalence.items()},
+                    **{f'g1:{k}':v for k,v in g1.items()}}
+        # Union bound: this lower bound needs no independence assumptions.
+        family_lower=max(0.,1.-sum(1.-v for v in components.values()))
+        power_components=components
+        if family_lower>=target_power:chosen=n;break
+    if chosen is None:chosen=max_n
+    return dict(status='COMPUTED',plan_status='TARGET_REACHED' if family_lower>=target_power else 'TARGET_NOT_REACHED_WITHIN_MAX_N',
+                confirm_n=chosen,blind_n=max(32,chosen),estimated_family_power=family_lower,
+                component_power=power_components,per_test_alpha=alpha_cell,family_size=family_size,
+                joint_bound='Bonferroni alpha allocation plus union-bound family power; no independence assumption',
+                target_power=target_power,alpha_family=alpha_family,
+                directed_effects=dict(directed_effects),equivalence_margins=dict(equivalence_margins),
+                g1_success_probabilities=dict(g1_success_probabilities),g1_lower_bound=g1_lower_bound,
+                confirm_floor=32,blind_floor=32)
 
 
 def _json_default(value):

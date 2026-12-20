@@ -16,12 +16,13 @@ def fixture_rows():
         for root,kernel in arms:
             g1='REFERENCE' if kernel in review.REFERENCES else ('PENDING' if history==208 and root==1 and kernel=='candidate' else 'PASS')
             row=dict(history=history,root=root,kernel=kernel,task_id=f'{history}-{root}-{kernel}',g1_status=g1,g1={},composition={},f64={})
+            i=history-201
             for g in review.GENERATIONS:
-                active=.44+.01*root+.001*(history-201)
-                cumulative=.49+(.01+.001*(history-201))*root+.0005*(history-201)
+                active=.44+(.01+.0007*i)*root+.001*i
+                cumulative=.49+(.01+.001*i)*root+.0005*i
                 row['composition'][str(g)]=dict(status='COMPUTED',active_D_share=active,cumulative_D_fraction=cumulative)
-                row['f64'][str(g)]={'base':dict(status='COMPUTED',F64=.50+.001*(history-201)),
-                                    '10':dict(status='COMPUTED',F64=.35+.001*(history-201))}
+                row['f64'][str(g)]={'base':dict(status='COMPUTED',F64=.50+.0005*i),
+                                    '10':dict(status='COMPUTED',F64=.35+.0005*i+(.01+.0003*i if kernel=='shuffle' else 0.))}
             rows.append(row)
     rows[0]['composition']['7']['active_D_share']=None
     return rows
@@ -51,6 +52,43 @@ def test_report_json_conversion_handles_numpy_gate_scalars():
     import json
     payload={'ok':np.bool_(True),'count':np.int64(8),'value':np.float64(.25)}
     assert json.loads(json.dumps(payload,default=review._json_default))=={'ok':True,'count':8,'value':.25}
+
+
+def test_directed_shuffle_minus_candidate_primary_is_separate_from_legacy_20():
+    rows=fixture_rows()
+    names,matrix=review.build_contrast_vectors(rows)
+    r0=names.index('f64_candidate_minus_shuffle_10_g7:r0')
+    primary=names.index('f64_shuffle_minus_candidate_10_g7:r0')
+    assert np.allclose(matrix[:,primary],-matrix[:,r0])
+    result=review.summarize(rows,bootstrap_replicates=10_000)
+    assert len(result['continuous']['contrast_names'])==20
+    assert len(result['primary_directed_family']['names'])==2
+    assert result['primary_directed_family']['p_values']['f64_shuffle_minus_candidate_10_g7:r0']==pytest.approx(1/256)
+    assert result['continuous']['exploratory_multiple_testing_limit'].find('0.15625')>=0
+
+
+def test_primary_power_requires_both_equivalences_and_all_eight_g1_arms():
+    summary=review.summarize(fixture_rows(),bootstrap_replicates=10_000)
+    directed={name:.01 for name in review.PRIMARY_DIRECTED}
+    equivalence={name:.10 for name in review.PRIMARY_EQUIVALENCE}
+    probabilities={name:.99 for name in review.PRIMARY_G1}
+    blocked=review.primary_power_plan(summary,directed_effects=directed,equivalence_margins=equivalence,
+        g1_success_probabilities=probabilities,g1_lower_bound=.8,max_n=32,simulations=1000)
+    assert blocked['status']=='POWER_UNAVAILABLE_INCOMPLETE_PILOT'
+    assert blocked['confirm_n'] is None
+    complete=fixture_rows()
+    complete[0]['composition']['7']['active_D_share']=.44
+    for row in complete:
+        if row['g1_status']=='PENDING':row['g1_status']='PASS'
+    complete_summary=review.summarize(complete,bootstrap_replicates=10_000)
+    planned=review.primary_power_plan(complete_summary,directed_effects=directed,equivalence_margins=equivalence,
+        g1_success_probabilities=probabilities,g1_lower_bound=.8,target_power=.80,max_n=32,simulations=1000)
+    assert planned['status']=='COMPUTED'
+    assert planned['family_size']==12
+    assert planned['per_test_alpha']==pytest.approx(.05/12)
+    assert planned['confirm_n']==32 and planned['blind_n']==32
+    assert set(planned['component_power'])==({f'directed:{x}' for x in review.PRIMARY_DIRECTED} |
+        {f'equivalence:{x}' for x in review.PRIMARY_EQUIVALENCE} | {f'g1:{x}' for x in review.PRIMARY_G1})
 
 
 def test_collector_marks_absent_records_without_dropping_history(tmp_path):
@@ -133,6 +171,7 @@ def test_power_plan_uses_explicit_effect_targets_and_protocol_floors():
         equivalence_name='cumulative_root_gap_g7:candidate',equivalence_margin=.10,
         success_probability=.99,success_lower_bound=.8,max_n=128,simulations=1200,target_power=.80)
     assert blocked['status']=='POWER_UNAVAILABLE_INCOMPLETE_PILOT'
+    assert blocked['scope']=='LEGACY_SINGLE_EQUIVALENCE_EXPLORATORY'
     complete=fixture_rows()
     complete[0]['composition']['7']['active_D_share']=.44
     for row in complete:
@@ -143,5 +182,6 @@ def test_power_plan_uses_explicit_effect_targets_and_protocol_floors():
         equivalence_margin=.10,success_probability=.99,success_lower_bound=.8,
         max_n=128,simulations=1200,target_power=.80)
     assert plan['status']=='COMPUTED'
+    assert plan['scope']=='LEGACY_SINGLE_EQUIVALENCE_EXPLORATORY'
     assert plan['confirm_n']>=32 and plan['blind_n']>=32
     assert plan['target_family_power']==pytest.approx(.8)
