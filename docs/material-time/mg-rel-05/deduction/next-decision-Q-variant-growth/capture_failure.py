@@ -27,15 +27,21 @@ def main():
         fcntl.flock(scheduler,fcntl.LOCK_EX|fcntl.LOCK_NB)
         states={}
         for p in (site/'state').glob('*.json'):
+            if len(p.stem)!=64:continue  # prior recovery artifacts are separate
             v=json.loads(p.read_bytes())
             assert p.stem==hashlib.sha256(v['id'].encode()).hexdigest()
             states[v['id']]=(p,v)
         failures={k:(p,v) for k,(p,v) in states.items() if v['status']=='FAILED'}
         if not failures:raise ValueError('no failed native states')
+        included=set(failures)
+        while True:
+            descendants={ident for ident,(_,value) in states.items()
+                         if value['status']=='BLOCKED' and any(d.get('id') in included for d in value.get('dependencies',[]))}
+            if descendants <= included:break
+            included.update(descendants)
         records=[]
         for ident,(path,value) in states.items():
-            dependent=value['status']=='BLOCKED' and any(d.get('id') in failures for d in value.get('dependencies',[]))
-            if ident not in failures and not dependent:continue
+            if ident not in included:continue
             copy=out/path.name
             shutil.copyfile(path,copy)
             record=dict(id=ident,status=value['status'],state_sha256=sha(copy),file=copy.name)
