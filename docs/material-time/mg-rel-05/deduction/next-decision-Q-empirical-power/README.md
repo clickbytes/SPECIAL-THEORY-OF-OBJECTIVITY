@@ -60,3 +60,9 @@ The proposed readout is not a family release. If a credible design exceeds
 extension before materializing any jobs. If it is underpowered, retain that
 status. The [normal-model boundary diagnostic](../next-decision-Q-power/README.md)
 explains why the power alternative must exceed the sample-mean floor.
+
+Independent replay returned the same 9,983 continuous passes and bounds in
+67.95 seconds with process peak receipt 159,744 KiB. The two high-water
+receipts differ substantially, so they are retained as observations;
+the lower value should not be used to increase concurrency without a
+separate controlled process-memory benchmark.
