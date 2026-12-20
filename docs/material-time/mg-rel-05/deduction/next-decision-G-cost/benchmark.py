@@ -143,16 +143,30 @@ def rules():
         archive.append(dict(cohort=r["cohort"],h=int(r["history"]),root=int(r["root"]),arm=r["arm"],
                             lower=float(r["lower"]),upper=float(r["upper"]),admitted=r["admitted"]=="True"))
     fresh=[]
-    for h in range(1,17):
-        pred=json.loads((FRESH/"predictions"/f"h{h:02d}.json").read_text())
-        target=json.loads((FRESH/"targets"/f"h{h:02d}.json").read_text())
-        for pr,tr in zip(pred["roots"],target["roots"]):
-            for a,b in zip(pr["prediction"]["arms"],tr["arms"]):
-                exact=b["levels"][0]["gap"]
-                fresh.append(dict(h=h,root=pr["root"],arm=a["arm"],lower=a["lower"],upper=a["upper"],
-                                  admitted=a["lower"]<=exact<=a["upper"]))
+    with tempfile.TemporaryDirectory() as temp:
+        reducer=BlockReducer(Q/"elimination.cpp",temp)
+        for h in range(1,17):
+            pred=json.loads((FRESH/"predictions"/f"h{h:02d}.json").read_text())
+            target=json.loads((FRESH/"targets"/f"h{h:02d}.json").read_text())
+            stream=draws(h,5)
+            for pr,tr in zip(pred["roots"],target["roots"]):
+                control=Growth(pr["root"]);control.grow(stream,3)
+                original=np.asarray(control.edges,dtype="<i4")
+                assert digest(original.tobytes())==pr["choice"]["edges_sha256"]
+                control.grow(stream,5)
+                assert digest(np.asarray(control.edges,dtype="<i4").tobytes())==pr["prediction"]["control5_sha256"]
+                births=np.asarray(control.births)
+                for a,b in zip(pr["prediction"]["arms"],tr["arms"]):
+                    exact=b["levels"][0]["gap"]
+                    old=switched(original,edits_for(pr["choice"],a["arm"]))
+                    lo,_=reducer.count(stream.slots,births,43,old,a["lower"])
+                    hi,_=reducer.count(stream.slots,births,43,old,a["upper"])
+                    fresh.append(dict(h=h,root=pr["root"],arm=a["arm"],lower=a["lower"],upper=a["upper"],
+                                      count_lower=lo,count_upper=hi,
+                                      admitted=a["lower"]<=exact<=a["upper"] and lo==1 and hi is not None and hi>=2))
     return dict(archive=rule_summary(archive,lambda r:(r["cohort"],r["h"],r["root"])),
-                fresh_coverage_without_dynamic_endpoint_admission=rule_summary(fresh,lambda r:(r["h"],r["root"])))
+                fresh=rule_summary(fresh,lambda r:(r["h"],r["root"])),
+                fresh_endpoint_checks=fresh)
 
 
 def summarize(common,records):
