@@ -400,3 +400,7 @@ At 46764045 with the [secondary design](docs/material-time/mg-rel-05/deduction/t
 **MG5-WINDOW-pilot-1797805628747127882 — OPERATIONAL COUNTS.** pilot drained audit at 2026-12-20T22:31:12Z, 8,838 pending. Next stage mixed. [Audit summary](docs/material-time/mg-rel-05/window-evidence/pilot-1797805628747127882.json) and [method](docs/material-time/mg-rel-05/WINDOWS-839.md). Coverage only. Pending counts exclude held-out families.
 
 **MG5-WINDOW-history-1797805945651931762 — OPERATIONAL COUNTS.** history drained audit at 2026-12-20T22:33:03Z, 63 pending. Next stage history. [Audit summary](docs/material-time/mg-rel-05/window-evidence/history-1797805945651931762.json) and [method](docs/material-time/mg-rel-05/WINDOWS-839.md). Coverage only. Pending counts exclude held-out families.
+
+**MG5-WINDOW-history-1797806924285438944 — OPERATIONAL COUNTS.** history drained audit at 2026-12-20T22:49:22Z, 18 pending. Next stage history. [Audit summary](docs/material-time/mg-rel-05/window-evidence/history-1797806924285438944.json) and [method](docs/material-time/mg-rel-05/WINDOWS-839.md). Coverage only. Pending counts exclude held-out families.
+
+**MG5-WINDOW-pilot-1797806814149798629 — OPERATIONAL COUNTS.** pilot drained audit at 2026-12-20T22:51:00Z, 8,384 pending. Next stage growth. [Audit summary](docs/material-time/mg-rel-05/window-evidence/pilot-1797806814149798629.json) and [method](docs/material-time/mg-rel-05/WINDOWS-839.md). Coverage only. Pending counts exclude held-out families.
