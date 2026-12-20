@@ -36,3 +36,5 @@ For Luna High dispatch, use [AGENT-FLOW.md](AGENT-FLOW.md) and [AGENT-BRIEFS.md]
 ## Latest checkpoint (2026-12-20)
 
 Historical coverage is 562/1,984 with 1,422 pending. Repeat the historical command above. E3 archive queue is complete (204/204); audit using `python replay.py --queue-status`. New pilot remains unopened. Follow the ordered prerelease fixes in [ITERATION-REVIEW.md](ITERATION-REVIEW.md), including real runner/probe integration and independent power/analysis controls before release.
+
+For the revised concurrent allocation, dispatch three Luna High agents using [THREE-AGENT-COORDINATION.md](THREE-AGENT-COORDINATION.md) and their separate graphs. Use the existing historical resume command and the frozen pilot release gates. The three-agent allocation supersedes the five-role dispatch instructions while retaining the original scientific plan and tasks.

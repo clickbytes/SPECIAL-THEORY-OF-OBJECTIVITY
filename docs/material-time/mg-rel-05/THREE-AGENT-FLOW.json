@@ -1,0 +1,667 @@
+{
+  "campaign": "MG-REL-05",
+  "revision": "three-agent-v1",
+  "parent_plan": "AGENT-FLOW.json",
+  "baseline_commit": "7bf3af69e26c2c23098e43eab4f5fa71879f7724",
+  "agents": [
+    {
+      "id": "A",
+      "title": "Growth and historical evidence",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "fork_turns": "none"
+    },
+    {
+      "id": "B",
+      "title": "Geometry and propagation",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "fork_turns": "none"
+    },
+    {
+      "id": "D",
+      "title": "Integrity, statistics and independent review",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "high",
+      "fork_turns": "none"
+    }
+  ],
+  "coordinator": {
+    "role": "C",
+    "owns": [
+      "resource_admission",
+      "release_gates",
+      "shared_scheduler",
+      "checkpoints",
+      "publication"
+    ]
+  },
+  "resources": {
+    "research_agent_roles": 3,
+    "actual_session_slots_including_coordinator": 4,
+    "maximum_active_agent_roles_in_session": 3,
+    "historical_worker_max": 3,
+    "historical_worker_virtual_memory_gib": 3,
+    "new_initial_workers": 1,
+    "new_initial_worker_max_after_benchmark": 3,
+    "minimum_system_reserve_gib": 5,
+    "blas_threads_per_worker": 1,
+    "checkpoint_minutes": 30,
+    "one_mg5_scheduler": true
+  },
+  "coverage": {
+    "historical": {
+      "COMPUTED": 562,
+      "PENDING": 1422
+    },
+    "archive_replay_completed": 204,
+    "pilot_unique": 10640,
+    "pilot_computed": 0,
+    "confirm_min_blocks": 32,
+    "blind_min_blocks": 32
+  },
+  "nodes": [
+    {
+      "id": "U0",
+      "owner": "D",
+      "depends_on": [],
+      "title": "Accepted historical reconstruction",
+      "exit_criteria": "40/40 replica scientific cells exact; historical source manifests and small controls verified",
+      "resource": "light",
+      "status": "COMPLETE",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "R0",
+      "owner": "C",
+      "depends_on": [
+        "U0"
+      ],
+      "title": "Resource and integrity preflight",
+      "exit_criteria": "Detect actual RAM/CPU/disk and active work; verify branch, manifests and limits",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "L1-01",
+      "owner": "A",
+      "depends_on": [
+        "R0"
+      ],
+      "title": "Historical full-depth continuation",
+      "exit_criteria": "All 1593 remaining original tasks measured or explicitly classified with solver evidence",
+      "resource": "legacy_cpu",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "L1-02",
+      "owner": "D",
+      "depends_on": [
+        "L1-01"
+      ],
+      "title": "Historical independent audit",
+      "exit_criteria": "Independent checks for newly computed original tasks, summary for full 1984 denominator and observed G1 status",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "L2-01",
+      "owner": "A",
+      "depends_on": [
+        "R0",
+        "A-01",
+        "A-02"
+      ],
+      "title": "Complete E1\u2013E3 task integration",
+      "exit_criteria": "Queue IDs, exact-size expansion and dependencies, native G1 diagnostics, replay and source tests ready",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ]
+    },
+    {
+      "id": "L3-01",
+      "owner": "B",
+      "depends_on": [
+        "R0",
+        "B-01",
+        "B-02"
+      ],
+      "title": "Implement independent scaling and E4 measurement",
+      "exit_criteria": "Sparse estimators, alternate schedule/roots, motif enumeration, calibration and fixed grid analysis tests",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [
+        "E4",
+        "E5"
+      ],
+      "hypotheses": [
+        "H4",
+        "H5"
+      ]
+    },
+    {
+      "id": "L4-01",
+      "owner": "B",
+      "depends_on": [
+        "R0",
+        "B-01"
+      ],
+      "title": "Implement scale and propagation probes",
+      "exit_criteria": "Exact small controls, conservation, step halving, coarse-graining and growth state-transfer tests",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [
+        "E6",
+        "E7"
+      ],
+      "hypotheses": [
+        "H6",
+        "H7"
+      ]
+    },
+    {
+      "id": "L5-01",
+      "owner": "D",
+      "depends_on": [
+        "R0",
+        "D-03"
+      ],
+      "title": "Independent readiness review",
+      "exit_criteria": "Power procedure, simultaneous paired bootstrap, Holm, missing-data policy, blind access plan and code review",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "C-01",
+      "owner": "C",
+      "depends_on": [
+        "L2-01",
+        "L3-01",
+        "L4-01",
+        "L5-01"
+      ],
+      "title": "Scheduler recovery and pilot resource benchmark",
+      "exit_criteria": "Interrupted and corrupt file tests; one worker measured RSS/time/disk; no unapproved scientific result access",
+      "resource": "benchmark",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "C-02",
+      "owner": "C",
+      "depends_on": [
+        "C-01"
+      ],
+      "title": "Pilot release freeze",
+      "exit_criteria": "Validated stable plan and source manifest, immutable release commit; family 50 only",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "L2-02",
+      "owner": "A",
+      "depends_on": [
+        "C-02"
+      ],
+      "title": "E1 fresh pilot growth and exact controls",
+      "exit_criteria": "80 branch histories through g7, hashes and all fixed controls",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E1"
+      ],
+      "hypotheses": [
+        "H1",
+        "H2"
+      ]
+    },
+    {
+      "id": "L2-03",
+      "owner": "A",
+      "depends_on": [
+        "L2-02"
+      ],
+      "title": "E1 pilot full G1",
+      "exit_criteria": "752 fixed cells, all histories and observed/blocked statuses retained",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E1"
+      ],
+      "hypotheses": [
+        "H1",
+        "H2"
+      ]
+    },
+    {
+      "id": "L2-04",
+      "owner": "A",
+      "depends_on": [
+        "C-02"
+      ],
+      "title": "E3 historical replay and frozen graph interventions",
+      "exit_criteria": "Use completed 204/204 archive replay and A-02 readout; finish frozen interventions and audit; no duplicate archive calculations",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E3"
+      ],
+      "hypotheses": [
+        "H3"
+      ]
+    },
+    {
+      "id": "L2-05",
+      "owner": "A",
+      "depends_on": [
+        "C-02"
+      ],
+      "title": "E2 and E3 new growth comparisons",
+      "exit_criteria": "All asymmetric and absorbing variants and K+/K\u2212/K0 matched shuffles, both roots",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [
+        "H3"
+      ]
+    },
+    {
+      "id": "L3-02",
+      "owner": "B",
+      "depends_on": [
+        "C-02"
+      ],
+      "title": "E4 full pilot map",
+      "exit_criteria": "125 points, 8 paired histories per point, all controls and edges, overlap deduplicated",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E4"
+      ],
+      "hypotheses": [
+        "H5"
+      ]
+    },
+    {
+      "id": "L3-03",
+      "owner": "B",
+      "depends_on": [
+        "C-02"
+      ],
+      "title": "E5 training grammar pilot",
+      "exit_criteria": "A/B, multiple schedules and starts, full curves and independent dH/ds/dw, g3-g7",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E5"
+      ],
+      "hypotheses": [
+        "H4"
+      ]
+    },
+    {
+      "id": "L3-04",
+      "owner": "B",
+      "depends_on": [
+        "L3-03"
+      ],
+      "title": "Larger graph benchmarks",
+      "exit_criteria": "g8 benchmark; g9 only after measured capacity; actual size, memory, time, failures; explicit unavailable sizes",
+      "resource": "benchmark",
+      "status": "PENDING",
+      "experiments": [
+        "E5"
+      ],
+      "hypotheses": [
+        "H4"
+      ]
+    },
+    {
+      "id": "L4-02",
+      "owner": "B",
+      "depends_on": [
+        "L3-03",
+        "C-02"
+      ],
+      "title": "E6 scales and coarse grouping",
+      "exit_criteria": "Graph scale vs size comparisons, two grouping methods and independent-observable predictions",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E6"
+      ],
+      "hypotheses": [
+        "H6"
+      ]
+    },
+    {
+      "id": "L4-03",
+      "owner": "B",
+      "depends_on": [
+        "L3-03",
+        "C-02"
+      ],
+      "title": "E7 pilot propagation",
+      "exit_criteria": "Walk, heat and wave probes, static and growing; source/radius/threshold checks and convergence",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E7"
+      ],
+      "hypotheses": [
+        "H7"
+      ]
+    },
+    {
+      "id": "L5-02",
+      "owner": "D",
+      "depends_on": [
+        "L2-03",
+        "L2-04",
+        "L2-05",
+        "L3-02",
+        "L3-03",
+        "L3-04",
+        "L4-02",
+        "L4-03"
+      ],
+      "title": "Pilot review, fixed densification and power",
+      "exit_criteria": "All pilot outputs audited; 90% familywise power and 5% familywise error planning, minimum 32 whole-history blocks; report underpowered families",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "C-03",
+      "owner": "C",
+      "depends_on": [
+        "L5-02"
+      ],
+      "title": "Confirmatory release freeze",
+      "exit_criteria": "Family 51 IDs, n, numerical predictions, code/analysis hash and fixed comparisons committed before result access",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "L2-06",
+      "owner": "A",
+      "depends_on": [
+        "C-03"
+      ],
+      "title": "E1\u2013E3 independent confirmation",
+      "exit_criteria": "All fixed rule/control histories, both roots; full G1 for E1, causal drift and matched age/composition comparisons",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H3"
+      ]
+    },
+    {
+      "id": "L3-05",
+      "owner": "B",
+      "depends_on": [
+        "C-03"
+      ],
+      "title": "E4\u2013E5 independent confirmation",
+      "exit_criteria": "All frozen cross sections, neighbors, alternatives and A/B size tests; no exclusion based on outcomes",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E4",
+        "E5"
+      ],
+      "hypotheses": [
+        "H4",
+        "H5"
+      ]
+    },
+    {
+      "id": "L4-04",
+      "owner": "B",
+      "depends_on": [
+        "C-03"
+      ],
+      "title": "E6\u2013E7 independent confirmation",
+      "exit_criteria": "Independent scale tests and propagation curves/controls within frozen scope",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [
+        "E6",
+        "E7"
+      ],
+      "hypotheses": [
+        "H6",
+        "H7"
+      ]
+    },
+    {
+      "id": "L5-03",
+      "owner": "D",
+      "depends_on": [
+        "L2-06",
+        "L3-05",
+        "L4-04"
+      ],
+      "title": "Independent confirmation audit",
+      "exit_criteria": "Paired blocks, simultaneous intervals, Holm, exact binomial bounds, separately recalculated counterexamples",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "C-04",
+      "owner": "C",
+      "depends_on": [
+        "L5-03"
+      ],
+      "title": "Blind release seal",
+      "exit_criteria": "Freeze family 52 >=32 independent blocks, withheld C grammar/size/parameter predictions and normalization; commit hashes",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "L5-04",
+      "owner": "D",
+      "depends_on": [
+        "C-04"
+      ],
+      "title": "Independent blind validation",
+      "exit_criteria": "Independent family 52 with >=32 blocks, sealed predictions, grammar C and withheld size/parameters; A/B execute assigned tasks through coordinator queue, D controls access and review",
+      "resource": "mg5_cpu",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "L5-05",
+      "owner": "D",
+      "depends_on": [
+        "L5-04"
+      ],
+      "title": "Final independent reviewer",
+      "exit_criteria": "Independent estimators, counterexample reproduction, scope and novelty check; prepare H1-H7 U0-U4 status with uncertainty",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "C-05",
+      "owner": "C",
+      "depends_on": [
+        "L1-02",
+        "L5-05"
+      ],
+      "title": "Final integration",
+      "exit_criteria": "Complete or explicitly classified scopes, stage artifacts, key findings and limitations; native tests, link/hash validation, push merge",
+      "resource": "light",
+      "status": "PENDING",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "A-01",
+      "owner": "A",
+      "depends_on": [
+        "R0"
+      ],
+      "title": "Snapshot and generator contract",
+      "exit_criteria": "Version tags, ancestry, actual graph size, event schedule, alternate schedules and initial graphs; retain TD=A alias, original IDs and graph hash; deterministic small controls",
+      "status": "PENDING",
+      "resource": "light",
+      "experiments": [
+        "E1",
+        "E3",
+        "E5",
+        "E7"
+      ],
+      "hypotheses": []
+    },
+    {
+      "id": "A-02",
+      "owner": "A",
+      "depends_on": [
+        "R0"
+      ],
+      "title": "Archive mechanism readout",
+      "exit_criteria": "Analyze all 204 already replayed histories for interface scarcity, cancellation, age and drift; no rerun of verified tasks",
+      "status": "PENDING",
+      "resource": "light",
+      "experiments": [
+        "E3"
+      ],
+      "hypotheses": [
+        "H3"
+      ]
+    },
+    {
+      "id": "B-01",
+      "owner": "B",
+      "depends_on": [
+        "A-01"
+      ],
+      "title": "Sparse probe integration and calibration",
+      "exit_criteria": "Read actual base/10 snapshot; integer seed words; sampled localized sources, no dense N\u00d7N; endpoint MSD, exact heat/wave, energy, arrival and ancestry controls; benchmark RSS",
+      "status": "PENDING",
+      "resource": "light",
+      "experiments": [
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "hypotheses": [
+        "H4",
+        "H6",
+        "H7"
+      ]
+    },
+    {
+      "id": "B-02",
+      "owner": "B",
+      "depends_on": [
+        "A-01"
+      ],
+      "title": "Phase and held-out analysis repair",
+      "exit_criteria": "Active edge share, actual sizes, condition grouping, normalized holdout index, fixed windows, competing models and curve equivalence",
+      "status": "PENDING",
+      "resource": "light",
+      "experiments": [
+        "E4",
+        "E5"
+      ],
+      "hypotheses": [
+        "H4",
+        "H5"
+      ]
+    },
+    {
+      "id": "D-01",
+      "owner": "D",
+      "depends_on": [
+        "R0"
+      ],
+      "title": "Scheduler release and recovery safeguards",
+      "exit_criteria": "Bind code/task/data hashes, exclusive writer, real process interruption in temporary synthetic queue; validate corruption recovery and explicit blocked children",
+      "status": "PENDING",
+      "resource": "light",
+      "experiments": [],
+      "hypotheses": []
+    },
+    {
+      "id": "D-02",
+      "owner": "D",
+      "depends_on": [
+        "R0"
+      ],
+      "title": "Statistical calibration and power",
+      "exit_criteria": "Rename statistics module; equivalence and exact binomial power; complete families, history blocks, missing outcomes and coverage controls",
+      "status": "PENDING",
+      "resource": "light",
+      "experiments": [
+        "E1",
+        "E4",
+        "E5"
+      ],
+      "hypotheses": [
+        "H1",
+        "H2",
+        "H4",
+        "H5"
+      ]
+    },
+    {
+      "id": "D-03",
+      "owner": "D",
+      "depends_on": [
+        "A-01",
+        "B-01",
+        "B-02",
+        "D-01",
+        "D-02"
+      ],
+      "title": "Independent end-to-end readiness audit",
+      "exit_criteria": "Synthetic growth\u2192cheap\u2192depth/probe\u2192audit, schema and task coverage, release integrity, TD alias, separate family 52 blind minimum and versioned addendum",
+      "status": "PENDING",
+      "resource": "light",
+      "experiments": [],
+      "hypotheses": []
+    }
+  ]
+}

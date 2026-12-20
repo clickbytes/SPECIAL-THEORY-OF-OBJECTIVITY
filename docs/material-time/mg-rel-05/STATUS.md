@@ -70,3 +70,7 @@ The scheduler now writes BLOCKED child records with dependency IDs and terminal 
 ## Five Luna High iteration checkpoint
 
 [Iteration review](ITERATION-REVIEW.md) records all five assignments, the current 562/1,984 historical measurements (171 added, 1,422 pending), 204/204 archive replays with 1,020 checkpoints, implementation controls and concrete prerelease blockers. New pilot remains 0/10,640, with confirmation and blind unopened. The coordinator found that TD and model A have equal literal motif edge sets, corrected endpoint MSD and identified unresolved snapshot, source-rank, phase-analysis and power issues. The review supersedes any premature claim of readiness in individual implementation reports.
+
+## Three-agent coordination revision
+
+[Shared three-agent contract](THREE-AGENT-COORDINATION.md) and [machine-readable DAG](THREE-AGENT-FLOW.json) replace the five-role rotation for future execution. Three Luna High agents own [growth/history](FLOW-AGENT-A.md), [geometry/propagation](FLOW-AGENT-B.md), and [integrity/statistics/review](FLOW-AGENT-D.md). The 36-node, 60-edge graph retains all prior scientific nodes and dependencies and adds seven concrete readiness prerequisites. The coordinator retains release, scheduling and integration authority. Baseline 562/1,984 historical, 204/204 archive replays, 0/10,640 fresh pilot; no new measurements in this revision.
