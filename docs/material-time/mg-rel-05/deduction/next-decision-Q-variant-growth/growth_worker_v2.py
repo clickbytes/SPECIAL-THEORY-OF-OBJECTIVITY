@@ -10,6 +10,17 @@ sys.path.insert(0,str(HERE))
 from variant_trap import augment
 from variant_verify import install
 
+def recovery_cache_type(original_cache):
+    class RecoveryCache(original_cache):
+        def __init__(self,*args,**kwargs):
+            super().__init__(*args,**kwargs)
+            reopened=[]
+            for row in self.rows:
+                if self.states[row['id']]['status']=='COMPUTED':
+                    reopened.extend(self.recover_children(row))
+            print(json.dumps(dict(event='startup_dependency_recovery',reopened=len(reopened))),flush=True)
+    return RecoveryCache
+
 def main():
     site=Path.cwd()
     if not (site/'PILOT-RELEASE.json').is_file():raise ValueError('native MG5 cwd required')
@@ -30,17 +41,7 @@ def main():
             result['legacy_degree_weighted_total_initial_offset']={'path_2':2,'triangle':6}[task.initial_graph]
         return result
     runner.run_task=wrapped
-    original_cache=scheduler.StateCache
-
-    class RecoveryCache(original_cache):
-        def __init__(self,*args,**kwargs):
-            super().__init__(*args,**kwargs)
-            reopened=[]
-            for row in self.rows:
-                if self.states[row['id']]['status']=='COMPUTED':
-                    reopened.extend(self.recover_children(row))
-            print(json.dumps(dict(event='startup_dependency_recovery',reopened=len(reopened))),flush=True)
-    scheduler.StateCache=RecoveryCache
+    scheduler.StateCache=recovery_cache_type(scheduler.StateCache)
     print(json.dumps(dict(event='variant_trap_and_initial_vertex_augmentation',
                           native_runtime_unchanged=True,validator=provenance)),flush=True)
     scheduler.main()
