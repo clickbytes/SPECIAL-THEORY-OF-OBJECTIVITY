@@ -24,3 +24,13 @@ with exact paired sign diagnostic (secondary). Fixed n32 for exploratory
 transfer, no formal power guarantee. No change to native E4 or family
 51/52. This prospective study tests difference versus a practical
 margin; a small nonzero effect can coexist with equivalence.
+
+## Mechanical input serializer correction
+
+The first invocation imported the earlier target-study helper that uses
+a NumPy uint8 sum for active D counts. A runtime overflow warning
+occurred before outcomes were inspected. The run was interrupted and
+the separately recorded upstream correction 4d5549aff1 integrated.
+The source helper's graph, perturbation and F64 routines are unchanged.
+All seeds, test margins and estimator remain identical. Retain any
+pre-correction records if created and regenerate the entire cohort.
