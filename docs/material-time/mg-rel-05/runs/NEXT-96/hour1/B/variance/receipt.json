@@ -1,0 +1,38 @@
+{
+  "id": "variance",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "moments.json",
+  "output_sha256": "4b7497c0a2fc5f721386f3215cbc9ea3fb112cc7452de240ecca6e113ab4687d",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/variance/moments.py": "c2eee93f1c2b44b6ef3777dec6d132ba6fa63d19f11246274dd270ca0c9d2cf3",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "runs/NEXT-96/hour1/B/B1/check.py": "39cc9be09634d7a5afbdfa3e2603df7c0b9e157db5e34d1899dc302117c6ebc8",
+    "runs/NEXT-96/hour1/B/B2/targets.json": "c06115513c070677567df2cf159360fbb160feebd765ea7f1eaaf7bc41a968c2",
+    "runs/NEXT-96/hour1/B/B3/continuations.csv": "ee44713de3deca8d5f88c5798d38a983f1ec1175fde573297f525f1b5198eac1",
+    "runs/NEXT-96/hour1/B/B3/receipt.json": "569c96c6d1ef92001142419a2d40893454c30128d57758b843b78348a61e16ed",
+    "runs/NEXT-96/hour1/B/variance/PROTOCOL.md": "c30c72cb46fc7e8251ea1f732e64a30c68baa2c034a6ff23bc4991a866eb189b"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python variance/moments.py",
+  "seeds": "deterministic",
+  "counts": {
+    "repeats": 128,
+    "paired_histories": 32,
+    "root_starts": 64,
+    "source_rows": 16384
+  },
+  "missing_ids": [],
+  "tests": "Conditional urn moments through order four, independent B2 mean checks, per-start records.",
+  "uncertainty": "Exact finite sample standard errors of each average within-root variance and covariance.",
+  "limitations": "Dependent diagnostic on B3. Cross-root overlap only bounded. No asymptotic U variance.",
+  "next_action": "Review directional disagreement law and empirical U variation.",
+  "resources": {
+    "seconds": 0.6025380360078998,
+    "peak_rss_kib": 935840,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}
