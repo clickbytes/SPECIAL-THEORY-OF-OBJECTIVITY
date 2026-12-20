@@ -21,4 +21,4 @@ This worker reports within-graph probe uncertainty only. It does not aggregate r
 - Worker: `1048294ce7728a7608bef4284b8bd3c589c4b5ce3570893cfbfa8ecd14853efb`
 - Independent validator: `8a1bc8acca24151e779606e6f4e0a85474dace6311d24f442c6e0f1dfddc801d`
 - Tests: `0e5d780eb9fd6c05dc2b3f0fc279bfde3e4a355c9237f207efca0b4e9e604a2b`
-- Proposal: `31b3c4df3c40db810500dcfb9eea316a1fb9a12385f90b594aa635009747a174`
+- Proposal: `49768dba8538dd57c6368a071f97cec23b08cdddaa0f5584e35eec405c1ad040`

@@ -304,3 +304,36 @@ def test_mixed_four_worker_trial_live_reserve_limits_growth_lane():
     assert sum(x.startswith('e1-depth-') for x in submitted[:3])==2
     assert len(submitted)==len(set(submitted))
     assert cache.mixed_summary['completed']==cache.mixed_summary['admitted']
+
+
+def test_incremental_blocks_propagate_in_reverse_order_and_skip_unrelated_rows(tmp_path, monkeypatch):
+    parent, child, other = rows_small()
+    leaf = dict(child, id='leaf', dependencies=['child'])
+    rows = [leaf, child, parent, other]
+    cache = cached.StateCache(rows, 'rev', initial={r['id']: {'status': 'PENDING'} for r in rows})
+    monkeypatch.setattr(campaign, 'STATE', tmp_path)
+    assert cache.persist_dependency_blocks() == 0
+    monkeypatch.setattr(campaign, 'state', lambda row, revision: {'status': 'FAILED'})
+    cache.refresh(parent)
+    with patch.object(cache, 'state', wraps=cache.state) as read:
+        assert cache.persist_dependency_blocks() == 2
+        assert all(call.args[0] != other for call in read.call_args_list)
+        read.reset_mock()
+        assert cache.persist_dependency_blocks() == 0
+        read.assert_not_called()
+    assert cache.state(leaf)['dependencies'] == [{'id': 'child', 'status': 'BLOCKED'}]
+
+
+def test_changed_prerequisite_before_submit_invalidates_siblings(tmp_path, monkeypatch):
+    parent, child, _ = rows_small()
+    sibling = dict(child, id='sibling')
+    initial = {'root': {'status': 'COMPUTED'}, 'child': {'status': 'PENDING'},
+               'sibling': {'status': 'PENDING'}}
+    cache = cached.StateCache([parent, child, sibling], 'rev', initial=initial)
+    monkeypatch.setattr(campaign, 'STATE', tmp_path)
+    assert cache.persist_dependency_blocks() == 0
+    initial['root'] = {'status': 'FAILED'}
+    monkeypatch.setattr(campaign, 'state', lambda row, revision: initial[row['id']])
+    assert not cache.revalidate_for_dispatch(child)
+    assert cache.persist_dependency_blocks() == 2
+    assert cache.state(sibling)['status'] == 'BLOCKED'

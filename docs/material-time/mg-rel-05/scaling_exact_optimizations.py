@@ -9,6 +9,8 @@ from __future__ import annotations
 from collections import deque
 
 import numpy as np
+from scipy.sparse import csr_matrix
+from scipy.sparse.csgraph import dijkstra
 
 import scaling
 
@@ -33,10 +35,30 @@ def ball_counts_deque(adj, sources, radii):
     return counts / len(sources)
 
 
+def _distance_graph(adj):
+    # The original neighbor order stays intact for the scalar walk RNG.
+    offsets = np.empty(len(adj) + 1, dtype=np.int64)
+    offsets[0] = 0
+    np.cumsum([len(row) for row in adj], out=offsets[1:])
+    indices = np.fromiter((v for row in adj for v in row), dtype=np.int32, count=offsets[-1])
+    return csr_matrix((np.ones(len(indices)), indices, offsets), shape=(len(adj), len(adj)))
+
+
+def _extend_cache(graph, sources, distances):
+    for source in map(int, sources):
+        if source in distances:
+            continue
+        # One source at a time bounds temporary storage to a single vector.
+        values = dijkstra(graph, indices=source, directed=True, unweighted=True)
+        if not np.isfinite(values).all():
+            raise ValueError('walk probe requires a connected graph')
+        distances[source] = values.astype(np.int32)
+
+
 def build_distance_cache(adj, sources):
-    """Compute each requested source BFS once, keyed by its integer vertex ID."""
-    return {int(source): scaling._distances(adj, int(source))
-            for source in sorted({int(x) for x in sources})}
+    distances = {}
+    _extend_cache(_distance_graph(adj), sources, distances)
+    return distances
 
 
 def ball_counts_cached(adj, sources, radii, distances):
@@ -128,16 +150,17 @@ def cached_walk_bundle(n, adj, rng):
     """Same sequence as the reference, with source BFS results shared exactly."""
     sources = (np.arange(n, dtype=int) if n <= scaling.SOURCES else
                np.sort(rng.choice(n, scaling.SOURCES, replace=False)))
-    uniform_distances = build_distance_cache(adj, sources)
+    graph = _distance_graph(adj)
+    uniform_distances = {}
+    _extend_cache(graph, sources, uniform_distances)
     volumes = ball_counts_cached(adj, sources, scaling.RADII, uniform_distances)
     ret, msd, ret_se, msd_se = walk_cached(adj, sources, rng, uniform_distances)
     degree = np.asarray([len(row) for row in adj], dtype=float)
     stationary_sources = rng.choice(n, size=len(sources), replace=True,
                                     p=degree / degree.sum())
-    stationary_distances = dict(uniform_distances)
-    stationary_distances.update(build_distance_cache(adj, stationary_sources))
+    _extend_cache(graph, stationary_sources, uniform_distances)
     stat_ret, stat_msd, stat_ret_se, stat_msd_se = walk_cached(
-        adj, stationary_sources, rng, stationary_distances)
+        adj, stationary_sources, rng, uniform_distances)
     distance_scale = sampled_distance_scale_cached(sources, uniform_distances)
     return {"sources": sources, "volumes": volumes, "return": ret, "msd": msd,
             "return_se": ret_se, "msd_se": msd_se,
