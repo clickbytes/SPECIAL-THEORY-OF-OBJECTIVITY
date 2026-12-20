@@ -1,0 +1,50 @@
+{
+  "id": "C3",
+  "owner": "C",
+  "revision": "hour1",
+  "status": "SUBMITTED",
+  "requires": [
+    "C2"
+  ],
+  "input_sha256": {
+    "runs/NEXT-96/hour1/C/C2/receipt.json": "1579e331873ea581447cd294606961d2c3e494a58a0028f654d661c527470904",
+    "runs/NEXT-96/hour1/C/C2/costs.csv": "593ccf5bcd4f123072055d02a88cea3e787072e4821ced835eedac0aab329e6c",
+    "flow-next/C.md": "3b0a80000bac5c277d9c2113bd2e52836f2f83ef915514c10dfbeb9041598116",
+    "flow-next/plan.json": "c71b37ae65fa2950944ee9a6e84c173888b2975859125fee02d3fa44c89a3202"
+  },
+  "code_sha256": {
+    "handoff.py": "07877077d96dfc83c429a60e2367ba1c22e084808c17f12351b1f27170671ab4",
+    "clock_design.py": "c3e7871cbb21ae730829f812351f3de1cc2026e1a9b79ecdb3b2b8380cb3719a"
+  },
+  "protocol": "NEXT-96 flow-next/C.md at cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "command": "export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 && ulimit -v 3145728 && python clock_design.py --publish",
+  "cwd": "runs/NEXT-96/hour1/C",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.2.4",
+    "scipy": "1.15.3"
+  },
+  "seed": "deterministic design, proposed namespaces in artifact, no draws",
+  "observed": {
+    "processes": 3,
+    "scales": 61,
+    "score_ticks": 4,
+    "calibrations_run": 0
+  },
+  "tests": [
+    "C2 output and code hashes verified",
+    "design only"
+  ],
+  "uncertainty": "Calibration and transfer not run",
+  "limitations": "Q3 and Q4 releases pending",
+  "next": "Q3 lock sources, controls, tolerances and training inputs before C4",
+  "missing": [],
+  "output_sha256": "59dc8a2656ba2a35df47cc049a60a685dc557756e6a96337e8818ba5109d6c17",
+  "resources": {
+    "wall_s": 0.0012388229952193797,
+    "peak_rss_kib": 935840,
+    "output_bytes": 6018,
+    "blas_threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}

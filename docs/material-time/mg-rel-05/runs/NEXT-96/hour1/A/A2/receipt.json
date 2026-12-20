@@ -1,0 +1,55 @@
+{
+  "code_revision": {
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A2/diagnose.py": "023bfddcd048230fc6c1c92ff33a770aecce77a2b3eabccded2943753573e6de"
+  },
+  "counts": {
+    "bridges": 18476,
+    "certified_pairs": 6,
+    "graphs": 48,
+    "max_residual": 6.5373005639250435e-15,
+    "min_relative_separation": 0.24396229471816655,
+    "passive_pairs": 12
+  },
+  "id": "A2",
+  "input_sha256": {
+    "deduction/transport/certificate.json": "3627500143f64f0d83e0a12e43dfc5cb031e66b38b832852f581a7629bddc520",
+    "deduction/transport/certificate.py": "49b23298cb51d7faa8cf267969ed761997ea3a2281de09636e5ab24f7e263951",
+    "deduction/transport/rec05-levels.csv": "2fe9ea555096709a5a2c7668a41e63e1e44bcbfdacec392632b6c26dc7042fb2",
+    "flow-next/A.md": "d2b2fe77cce6a8969326b6752f10e12c243792b3b031b973514e8d938fd19ba0",
+    "flow-next/README.md": "f525b074cf7a524414340e6f973f7895b5de56259dfc31601b9bdeea80b11a0e",
+    "flow-next/plan.json": "c71b37ae65fa2950944ee9a6e84c173888b2975859125fee02d3fa44c89a3202",
+    "recovery05/PROTOCOL.md": "564462d9636cd85cef9bf265f5060094f4a135b428a0140af835bcc44aaa27e2",
+    "recovery05/observations.json": "cb51e87a4b8a90dbabe251a57a67a63ecb8264a59b5d7e90bc6af76a406adf90",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A1/pairs.csv": "ceaeafd20e969271555813924416da1a362b3547d5e0fa95325875392d83308b",
+    "runs/NEXT-96/hour1/A/A1/receipt.json": "77bf43b5ac3e3a3b347af8346b229158cbdbde7d66a08aa01d7e6de5318b8692"
+  },
+  "invocation": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python runs/NEXT-96/hour1/A/A2/diagnose.py",
+  "limitations": "Selected cases only. Gap order exact for h12 D. Modal summaries are FP64, block terms are signed identities, not independent intervention effects.",
+  "missing_ids": [],
+  "next_safe_action": "Review A2. A3 also requires B1.",
+  "output_sha256": "d18c1179935525a44b611f393df9b8b34d6e7c5cf195d8f4cb906e0e6e9c97d2",
+  "outputs": {
+    "runs/NEXT-96/hour1/A/A2/bridge-sides.csv": "72e9dd6e9128ab974611e2b70f9905531e918c04ebff299c6aae497afef785bf",
+    "runs/NEXT-96/hour1/A/A2/bypasses.csv": "e765511cf54f37f10e98f0da395551d11058f429752ee04153b7bd436f83273d",
+    "runs/NEXT-96/hour1/A/A2/cuts.csv": "d18c1179935525a44b611f393df9b8b34d6e7c5cf195d8f4cb906e0e6e9c97d2",
+    "runs/NEXT-96/hour1/A/A2/passive.csv": "82adc49ce5f93ed31739912956ae2a0f4e0a6b34b1ac54c50e27cdedbb963b84"
+  },
+  "owner": "A",
+  "protocol": "flow-next/A.md",
+  "resources": {
+    "blas_threads": 1,
+    "max_rss_KiB": 935840,
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scipy": "1.15.3",
+    "seconds": 17.302324905002024
+  },
+  "revision": "hour1",
+  "seeds": "deterministic",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "tests": "Reverse-label exact congruence, independent low links and direct edge-deletion BFS, modal flux and block sum identities.",
+  "uncertainty": "Selected cases only. Gap order exact for h12 D. Modal summaries are FP64, block terms are signed identities, not independent intervention effects."
+}

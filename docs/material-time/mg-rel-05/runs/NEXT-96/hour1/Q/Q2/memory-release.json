@@ -1,0 +1,13 @@
+{
+  "id": "Q2",
+  "scope": "exact conditional passive replay g6/g7, fixed 128 repeats over 32 archived paired roots",
+  "requires": [
+    "B2",
+    "C2"
+  ],
+  "targets_sha256": "c06115513c070677567df2cf159360fbb160feebd765ea7f1eaaf7bc41a968c2",
+  "namespace": "0x4e394249",
+  "power_estimate": 0.93589,
+  "budget": "one CPU, single BLAS thread, 3 GiB VM, measured ~5 minutes, no adaptive extra repeats",
+  "decision": "B2 protocol v1 exactly, independent sparse crosschecks"
+}

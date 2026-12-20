@@ -1,0 +1,54 @@
+{
+  "code_revision": {
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A3/fixed.py": "8ef296b646c07b6afc3472c9c529671d2b54af2146a9cc08032e430f33ebfbc4"
+  },
+  "counts": {
+    "far": 64,
+    "far10": 54,
+    "far20": 0,
+    "history_roots": 64,
+    "middle": 12,
+    "paired_triples": 2,
+    "short": 64,
+    "smallest_observed_relative_span": 0.14621676891615543
+  },
+  "id": "A3",
+  "input_sha256": {
+    "flow-next/A.md": "d2b2fe77cce6a8969326b6752f10e12c243792b3b031b973514e8d938fd19ba0",
+    "flow-next/README.md": "f525b074cf7a524414340e6f973f7895b5de56259dfc31601b9bdeea80b11a0e",
+    "flow-next/plan.json": "c71b37ae65fa2950944ee9a6e84c173888b2975859125fee02d3fa44c89a3202",
+    "recovery05/PROTOCOL.md": "564462d9636cd85cef9bf265f5060094f4a135b428a0140af835bcc44aaa27e2",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "review05/selection.py": "9e7b782ae9bcc45ce70bf601ce2562100a2db7202bea87d69e9b20c5837f9208",
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A2/cuts.csv": "d18c1179935525a44b611f393df9b8b34d6e7c5cf195d8f4cb906e0e6e9c97d2",
+    "runs/NEXT-96/hour1/A/A2/receipt.json": "130efe776ec4b33d1aff5526bc0bf733c6748d7dd0bb7d3836960283bf78b689",
+    "runs/NEXT-96/hour1/A/A3/search.py": "3b86dc83c0d78037ee43d8694869d5eff663464a06e04ffdd435961fa88ea98c",
+    "runs/NEXT-96/hour1/B/B1/law-check.json": "3ba374e99b76d8d2da75a23da2d161327bb52bafde41453a5bfb0868d21e59c2",
+    "runs/NEXT-96/hour1/B/B1/receipt.json": "e654ef9043eea8b6b57f2ae3884ee6f8021e9dee95e7ff0d06096ee9a271e9c7"
+  },
+  "invocation": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python runs/NEXT-96/hour1/A/A3/fixed.py",
+  "limitations": "Fixed REC05 slots. Exact no_matching means impossible before connectivity. Witness Z ranges are sampled, limited to 128 matchings in both traversal orders plus archived arms. No gap selection.",
+  "missing_ids": [],
+  "next_safe_action": "Hold Q1 for revised archival design. No new histories.",
+  "output_sha256": "4b47300670bee3c8d656df5dfa2c309e8251087e6f5354be651c2119f27d1f23",
+  "outputs": {
+    "runs/NEXT-96/hour1/A/A3/eligibility.csv": "4b47300670bee3c8d656df5dfa2c309e8251087e6f5354be651c2119f27d1f23"
+  },
+  "owner": "A",
+  "protocol": "flow-next/A.md",
+  "resources": {
+    "blas_threads": 1,
+    "max_rss_KiB": 935840,
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scipy": "1.15.3",
+    "seconds": 12.269674435025081
+  },
+  "revision": "hour1",
+  "seeds": "REC05 stream 5, h1..32, deterministic enumeration",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "tests": "Rebuilt archived switches. Exhaustive perfect matching existence by residual degree recursion. Replayed prefixes, degrees and endpoint roles.",
+  "uncertainty": "Fixed REC05 slots. Exact no_matching means impossible before connectivity. Witness Z ranges are sampled, limited to 128 matchings in both traversal orders plus archived arms. No gap selection."
+}

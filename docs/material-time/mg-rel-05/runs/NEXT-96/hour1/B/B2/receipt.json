@@ -1,0 +1,56 @@
+{
+  "id": "B2",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "targets.json",
+  "output_sha256": "c06115513c070677567df2cf159360fbb160feebd765ea7f1eaaf7bc41a968c2",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/B2/seal.py": "0ebf5e2ed34c1516926dfeb2405cdda7c4317667bd1db43164f800754464ae15",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "runs/NEXT-96/hour1/B/B1/receipt.json": "e654ef9043eea8b6b57f2ae3884ee6f8021e9dee95e7ff0d06096ee9a271e9c7",
+    "runs/NEXT-96/hour1/B/B1/law-check.json": "3ba374e99b76d8d2da75a23da2d161327bb52bafde41453a5bfb0868d21e59c2",
+    "runs/NEXT-96/hour1/B/B3/pilot.json": "9fc7d5d91ddb8c1ba85f286e21ffbe41b79cb2550762a713659aebd0c3f32c14",
+    "deduction/transport/laws.json": "a3217c6e1297b260af86abf1957d0ec11c873237cfb9fbb66cf396a75336425f",
+    "runs/NEXT-96/hour1/B/B3/core.py": "b17fc9d00e067653a5d1fbcdb3d872b1bf584b9cf9cfa2464a4af97dce3d2414",
+    "runs/NEXT-96/hour1/B/B3/tree.cpp": "f529d1aba97d68daf6910ec848b5ae52dd41d2185a22597e20221411bd9a89fd",
+    "runs/NEXT-96/hour1/B/B3/benchmark.py": "1a77b927eb3d672f2c2b41925595589a8c45ac505c485f4b0d7b46e2446d4c87",
+    "runs/NEXT-96/hour1/B/B3/resources.json": "1c8a2a3e5dfa814b721dbcb84afce5890b8e8cac51aff1383eef06cdb1ce8622"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python B3/benchmark.py && python B2/seal.py",
+  "seeds": {
+    "pilot": "0x4e394250",
+    "power": [
+      1312375376,
+      0,
+      1
+    ],
+    "original": [
+      1312375376,
+      0,
+      2
+    ],
+    "inference_reserved": "0x4e394249"
+  },
+  "counts": {
+    "original_histories": 32,
+    "paired_roots": 64,
+    "targets": 12,
+    "disposable_repeats": 8,
+    "planned_repeats": 128,
+    "power_trials": 100000,
+    "history_resamples": 20000
+  },
+  "missing_ids": [],
+  "tests": "Direct B,S recurrence agrees with published pooled B,Z predictions. Archived replay checked 384 graph counts.",
+  "uncertainty": "20000 paired history resamples of predictions. Bonferroni percentile intervals over 12 cells, distinct from conditional simulation.",
+  "limitations": "No additional independent g3 histories. No test of a gap, active drift or asymptotic universality.",
+  "next_action": "Q reviews for Q1 and Q2. No inference before Q2.",
+  "resources": {
+    "seconds": 0.4961342790047638,
+    "peak_rss_kib": 154476,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}

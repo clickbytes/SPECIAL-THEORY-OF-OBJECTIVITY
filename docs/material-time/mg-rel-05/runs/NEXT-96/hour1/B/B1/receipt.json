@@ -1,0 +1,38 @@
+{
+  "id": "B1",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "law-check.json",
+  "output_sha256": "3ba374e99b76d8d2da75a23da2d161327bb52bafde41453a5bfb0868d21e59c2",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/B1/check.py": "39cc9be09634d7a5afbdfa3e2603df7c0b9e157db5e34d1899dc302117c6ebc8",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "runs/NEXT-96/hour1/Q/Q0/receipt.json": "e9a2626165940e6a21111d69ff35591b96baf875124feec43d5ab3d27ee15645",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "deduction/transport/rec05-levels.csv": "2fe9ea555096709a5a2c7668a41e63e1e44bcbfdacec392632b6c26dc7042fb2",
+    "deduction/transport/cumulative.csv": "55e5a7de07a70203275bda1823bf3100c4ddaa078b7d302db50c939d9dc0ceb0",
+    "deduction/transport/laws.json": "a3217c6e1297b260af86abf1957d0ec11c873237cfb9fbb66cf396a75336425f",
+    "deduction/transport/PROOFS.md": "e131951d29e3f6c017958f0e962b10c64a40976841c7263813343331540b8108"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python B1/check.py",
+  "seeds": "deterministic",
+  "counts": {
+    "graphs": 128,
+    "paired_histories": 32,
+    "transitions": 554,
+    "envelope_rows": 7
+  },
+  "missing_ids": [],
+  "tests": "Integer recurrence totals by direct deletion, original degree volumes. Decimal replay of composition.",
+  "uncertainty": "Deterministic. Archived B/M and U tolerance 1e-14. Eight-decimal outward envelopes.",
+  "limitations": "One-step exhaustion through depth three. Conditioning is at g3 only.",
+  "next_action": "Review for A3 and B2.",
+  "resources": {
+    "seconds": 1.4843607190414332,
+    "peak_rss_kib": 935840,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}

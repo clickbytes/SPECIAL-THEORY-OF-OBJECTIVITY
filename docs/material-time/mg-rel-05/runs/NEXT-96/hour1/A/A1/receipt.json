@@ -1,0 +1,51 @@
+{
+  "code_revision": {
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A1/rebuild.py": "0fcca6af7f564d3d96325a9d608a37100dac7eb47266efb81adc437e3d583583"
+  },
+  "counts": {
+    "graphs": 60,
+    "intermediate_switch_checks": 80,
+    "pairs": 24
+  },
+  "id": "A1",
+  "input_sha256": {
+    "flow-next/A.md": "d2b2fe77cce6a8969326b6752f10e12c243792b3b031b973514e8d938fd19ba0",
+    "flow-next/README.md": "f525b074cf7a524414340e6f973f7895b5de56259dfc31601b9bdeea80b11a0e",
+    "flow-next/plan.json": "c71b37ae65fa2950944ee9a6e84c173888b2975859125fee02d3fa44c89a3202",
+    "recovery05/PROTOCOL.md": "564462d9636cd85cef9bf265f5060094f4a135b428a0140af835bcc44aaa27e2",
+    "recovery05/observations.json": "cb51e87a4b8a90dbabe251a57a67a63ecb8264a59b5d7e90bc6af76a406adf90",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "recovery_review01/audit.py": "f0f59c026818a54f8bd0e5659a3ad64cc948f9d6079fe2779cc2253ef2e06b1b",
+    "recovery_review01/rec02_check.py": "94fbe2b851457623bb941555aa1b06069403505fe82f459c8578a4cc03de5f43",
+    "review04/check04.py": "1c33948fb2bc3fd9c4be0b7ffcf8cc493c83ec3527d3bd58c8c1911b3e18a5ce",
+    "review05/check05.py": "f04d6e8b72152a6a0c96272847a371f0a06f52c0cdf196d38e52c8fb50012e36",
+    "review05/selection.py": "9e7b782ae9bcc45ce70bf601ce2562100a2db7202bea87d69e9b20c5837f9208",
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/Q/Q0/intake.json": "a9a16dfa64425373bcfc405e648b625f62c8c3aba8a5bf82c59a55ec502d3977",
+    "runs/NEXT-96/hour1/Q/Q0/receipt.json": "e9a2626165940e6a21111d69ff35591b96baf875124feec43d5ab3d27ee15645"
+  },
+  "invocation": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python runs/NEXT-96/hour1/A/A1/rebuild.py",
+  "limitations": "Selected archival histories only. Active tags and degrees may diverge after g3.",
+  "missing_ids": [],
+  "next_safe_action": "Q verifies A1 before A2.",
+  "output_sha256": "ceaeafd20e969271555813924416da1a362b3547d5e0fa95325875392d83308b",
+  "outputs": {
+    "runs/NEXT-96/hour1/A/A1/pairs.csv": "ceaeafd20e969271555813924416da1a362b3547d5e0fa95325875392d83308b"
+  },
+  "owner": "A",
+  "protocol": "flow-next/A.md",
+  "resources": {
+    "blas_threads": 1,
+    "max_rss_KiB": 935840,
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scipy": "1.15.3",
+    "seconds": 1.719805944012478
+  },
+  "revision": "hour1",
+  "seeds": "REC05 0x52564335 histories 12 and 20, streams 0..3,5",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "tests": "First feasible groups, both endpoint roles, original distances, connectivity, births, tags, degrees and slot identity.",
+  "uncertainty": "Selected archival histories only. Active tags and degrees may diverge after g3."
+}
