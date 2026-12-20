@@ -1,0 +1,164 @@
+{
+  "order": [
+    [
+      0,
+      "base"
+    ],
+    [
+      1,
+      "base"
+    ],
+    [
+      0,
+      "10"
+    ],
+    [
+      1,
+      "10"
+    ],
+    [
+      2,
+      "base"
+    ],
+    [
+      3,
+      "base"
+    ],
+    [
+      4,
+      "base"
+    ],
+    [
+      5,
+      "base"
+    ]
+  ],
+  "fixtures": [
+    {
+      "case": 0,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 1,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 0,
+      "tag": "10",
+      "methods": [
+        {
+          "mode": "gap_only",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 117.30753131798701,
+            "headroom": {
+              "mem_available": 21884940288,
+              "load": 7.91,
+              "cpus": 16,
+              "disk_free": 242797879296,
+              "ok": true
+            },
+            "log": "case0-10-gap_only.log",
+            "log_sha256": "5367bc8a98e4215f667378165abd16c9bbf6bd7c67b10aa76905feaf86130090"
+          }
+        },
+        {
+          "mode": "cached",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 29.42674420203548,
+            "headroom": {
+              "mem_available": 22352195584,
+              "load": 6.91,
+              "cpus": 16,
+              "disk_free": 242786967552,
+              "ok": true
+            },
+            "log": "case0-10-cached.log",
+            "log_sha256": "b6207db7ff01317770404c466c9a4b0ca805cd1912d75884ab55b4be1861a961"
+          }
+        }
+      ],
+      "unmodified_native_reference_status": "NOT_RUN_REPLACEMENT_CONTROL",
+      "status": "PASS"
+    },
+    {
+      "case": 1,
+      "tag": "10",
+      "methods": [
+        {
+          "mode": "cached",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 32.089888868969865,
+            "headroom": {
+              "mem_available": 22042750976,
+              "load": 6.45,
+              "cpus": 16,
+              "disk_free": 242779271168,
+              "ok": true
+            },
+            "log": "case1-10-cached.log",
+            "log_sha256": "49a2ee0357689bf3febfa268c55e625099bc93a6bbce44e9843dd7d1cb640785"
+          }
+        },
+        {
+          "mode": "gap_only",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 101.21866965800291,
+            "headroom": {
+              "mem_available": 22138556416,
+              "load": 6.82,
+              "cpus": 16,
+              "disk_free": 242771578880,
+              "ok": true
+            },
+            "log": "case1-10-gap_only.log",
+            "log_sha256": "a003af2b9da85d17e5b146012dd890c1e0aa2f5b6581cf95c3fb30e3d40a5b8b"
+          }
+        }
+      ],
+      "unmodified_native_reference_status": "NOT_RUN_REPLACEMENT_CONTROL",
+      "status": "PASS"
+    },
+    {
+      "case": 2,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 3,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 4,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 5,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    }
+  ],
+  "reference_mode": "gap_only",
+  "candidate_mode": "cached"
+}
