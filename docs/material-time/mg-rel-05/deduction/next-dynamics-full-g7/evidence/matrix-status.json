@@ -1,0 +1,148 @@
+{
+  "order": [
+    [
+      0,
+      "base"
+    ],
+    [
+      1,
+      "base"
+    ],
+    [
+      0,
+      "10"
+    ],
+    [
+      1,
+      "10"
+    ],
+    [
+      2,
+      "base"
+    ],
+    [
+      3,
+      "base"
+    ],
+    [
+      4,
+      "base"
+    ],
+    [
+      5,
+      "base"
+    ]
+  ],
+  "fixtures": [
+    {
+      "case": 0,
+      "tag": "base",
+      "methods": [
+        {
+          "mode": "reference",
+          "status": "COMPUTED",
+          "retained": true
+        },
+        {
+          "mode": "cached",
+          "status": "COMPUTED",
+          "retained": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": 1,
+      "tag": "base",
+      "methods": [
+        {
+          "mode": "cached",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 33.99317719298415,
+            "headroom": {
+              "mem_available": 20405465088,
+              "load": 5.92,
+              "cpus": 16,
+              "disk_free": 244940365824,
+              "ok": true
+            },
+            "log": "case1-base-cached.log",
+            "log_sha256": "5db825cc96e4f544b51ba0da6e03c91f12daec0d6f2c1609b1cbd2ca555feb0c"
+          }
+        },
+        {
+          "mode": "reference",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 245.98808900802396,
+            "headroom": {
+              "mem_available": 20361179136,
+              "load": 6.18,
+              "cpus": 16,
+              "disk_free": 244901384192,
+              "ok": true
+            },
+            "log": "case1-base-reference.log",
+            "log_sha256": "04c15911df1f952d631ce02566e82fc1cd724c562b922b45a51b27545703ac2c"
+          }
+        }
+      ],
+      "generation_attempt": {
+        "status": "EXITED",
+        "returncode": 0,
+        "process_wall_seconds": 5.174859193037264,
+        "headroom": {
+          "mem_available": 20654252032,
+          "load": 5.92,
+          "cpus": 16,
+          "disk_free": 244944691200,
+          "ok": true
+        },
+        "log": "fixture-case1-base.log",
+        "log_sha256": "31d0459a8013caf53f7b627bcefc1e139415268d4055ec2f406faef461ded03a"
+      },
+      "status": "PASS"
+    },
+    {
+      "case": 0,
+      "tag": "10",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 1,
+      "tag": "10",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 2,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 3,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 4,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 5,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    }
+  ]
+}
