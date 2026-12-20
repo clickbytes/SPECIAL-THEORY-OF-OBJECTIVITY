@@ -1,0 +1,161 @@
+{
+  "case": 4,
+  "n": 671847,
+  "m": 839808,
+  "source": {
+    "base_manifest_sha256": "a7f53b84a0082ba2e903595999d276471736b52e166da4eeba7c4cb87ebfa92a",
+    "disturbance_manifest_sha256": null,
+    "g": 7,
+    "tag": "base",
+    "n": 671847,
+    "m": 839808,
+    "graph_sha256": "1a900c4a85d15ed0aa41990b7f53ca0cd32423faa7f9aaca96ee6b4c54ee6e72",
+    "snapshot_sha256": "6f9c111b75a75c345359be79d5021d5d9fe879242966026b54e0da6082486a6a",
+    "event_index": 167961,
+    "metadata_status": "COMPLETE"
+  },
+  "cached_receipt_sha256": "7bd3b46d097de7f9ae7cb7ad67f0b5dc5cf2faeb66066eb278e4ad4715c9bfd6",
+  "code_sha256": {
+    "FAST-VARIANT-PROTOCOL.md": "1713565e1a3a04e92f5dc88161d5a0e7c6e297e94cda79d38913b95d6e3dbb81",
+    "fast_variant_control.py": "3ab4129fffd04884ff5115a8496e8784c3c44ff4a2960030de853a255cc20c01",
+    "gap_bench.py": "5479de933a8e321d9fa814ef74db12ba1a0c06c1b7bd8e73ae0ec9ba1bf8b766"
+  },
+  "native_dependency_code": {
+    "files": {
+      "deduction/next-dynamics-full-g7/fixture.py": "c07ac2ceab733fbf90e34a80e865756608a0fcb293a700caac2500f76272437b",
+      "deduction/next-dynamics-full-g7/full_probe.py": "b172a56ddb34c8f6a5ad3a9572b1c1d3d6b32a72e56a9f139cbd69bc363d5e46",
+      "scaling.py": "aacf161eb1c44f1cf2a88f0f2799c82d5bbb2e6850b1130f4d95203ebae12020",
+      "runner.py": "dc64e76097a226a1e396a1f84413b798c307fb5f98522f60d7573ae60a99898e",
+      "mechanisms.py": "9bb077bbb9914af26d0d7cc372b7bb3cd8db42775244d7ee2ac8833849222c96",
+      "models.json": "2c4e3946cfc7fc096132c8747f8b354443f90bbd2ce09070217c27b84633a822",
+      "deduction/next-decision-N-supplement/native.py": "c014d0248beb3aae13eb65566aff58c20df370513135ad36638c98bc31624de9",
+      "deduction/next-dynamics-full-g7/verified_relaxation.py": "4bfea0ca1c10d76d0d2dd4d9de7d4284d63bafcc9548d9be71bbb2ce5d1beafb",
+      "deduction/next-decision-N-correction/corrected.py": "be0b7fb7246fba0320ec9b7222086b7169a965cbe7944e7d63ed6d09cc7e6306",
+      "deduction/next-decision-N/admissibility.py": "c19336df6cecb581cc33664d3a409c824ef2ebc934758ace618d75be8b0be5b1",
+      "deduction/next-decision-N-supplement/gap_index.py": "9e26aee061612ffc356f8f5ee2cb0b8f514d8175680794bf377cf6c927cd44ba",
+      "deduction/next-dynamics-full-g7/stream_probe.py": "332435c4571e8a74eb43b0e413c7db3fa8a6c69104a9a45bfc14e54090a1f15e",
+      "deduction/next-dynamics-full-g7/bounded_cache.py": "2f6aed0e6ca457ba6afa648e006affd6a53a10e0b2ba25180cd8a7a7c7cc0674",
+      "scaling_exact_optimizations.py": "6533736677b1407cf075ceee19e67c0d642e701fc3459950412fa0c090bf4b84"
+    },
+    "python": [
+      3,
+      13,
+      5
+    ],
+    "numpy": "2.2.4",
+    "scipy": "1.15.3"
+  },
+  "n02_gap": 6.241754570713812e-08,
+  "n02_seconds": 79.3152352720499,
+  "n02_bracket_sha256": "13a18e81d8df40ad7ebb8a7787b60ac5090afb1f2a4d0f3dbafcbd83049ced09",
+  "candidate": {
+    "status": "NUMERIC_INDEX_BRACKET",
+    "gap": 6.241754577975668e-08,
+    "runs": [
+      {
+        "shift": -1e-09,
+        "seed": 5124865,
+        "values": [
+          3.709765336494869e-17,
+          6.241754577975668e-08
+        ],
+        "residuals": [
+          2.3335326525644146e-16,
+          3.5664388240472336e-16
+        ],
+        "null_alignment_error": 9.023892744153272e-12,
+        "positive_null_overlap": 5.7408758327722424e-12,
+        "valid": true
+      },
+      {
+        "shift": -1e-07,
+        "seed": 5124866,
+        "values": [
+          5.3901431289450033e-17,
+          6.241754579704574e-08
+        ],
+        "residuals": [
+          2.618678732216708e-16,
+          3.2217983351727895e-16
+        ],
+        "null_alignment_error": 1.1606271499431386e-11,
+        "positive_null_overlap": 1.0822135397662807e-12,
+        "valid": true
+      }
+    ],
+    "relative_agreement": 2.769902085475451e-10,
+    "brackets": [
+      {
+        "relative_halfwidth": 0.0001,
+        "lower": 6.241130402517871e-08,
+        "upper": 6.242378753433465e-08,
+        "lower_counts": [
+          {
+            "status": "RESOLVED",
+            "count": 1,
+            "ordering": "MMD_AT_PLUS_A",
+            "congruent": true,
+            "min_scaled_pivot": 8.559378597005841e-07,
+            "max_scaled_pivot": 0.7777777407932964,
+            "relative_symmetry_error": 4.0079468285063754e-17,
+            "max_relative_action_error": 1.3285871626584414e-16,
+            "lower_nnz": 1838479,
+            "upper_nnz": 1838479,
+            "matrix_nnz": 2351463,
+            "seconds": 1.0892718270188197
+          },
+          {
+            "status": "RESOLVED",
+            "count": 1,
+            "ordering": "MMD_ATA",
+            "congruent": true,
+            "min_scaled_pivot": 9.600872605205918e-06,
+            "max_scaled_pivot": 1.0,
+            "relative_symmetry_error": 3.861437806072047e-17,
+            "max_relative_action_error": 1.3221778096502453e-16,
+            "lower_nnz": 1835175,
+            "upper_nnz": 1835175,
+            "matrix_nnz": 2351463,
+            "seconds": 1.394148972001858
+          }
+        ],
+        "upper_counts": [
+          {
+            "status": "RESOLVED",
+            "count": 2,
+            "ordering": "MMD_AT_PLUS_A",
+            "congruent": true,
+            "min_scaled_pivot": 8.559331995683361e-07,
+            "max_scaled_pivot": 0.7777777407858987,
+            "relative_symmetry_error": 2.0264928782673526e-17,
+            "max_relative_action_error": 1.2604217230621233e-16,
+            "lower_nnz": 1838479,
+            "upper_nnz": 1838479,
+            "matrix_nnz": 2351463,
+            "seconds": 1.2331216390011832
+          },
+          {
+            "status": "RESOLVED",
+            "count": 2,
+            "ordering": "MMD_ATA",
+            "congruent": true,
+            "min_scaled_pivot": 9.614843526618436e-06,
+            "max_scaled_pivot": 1.0,
+            "relative_symmetry_error": 2.3705113074845336e-17,
+            "max_relative_action_error": 1.2664760292035734e-16,
+            "lower_nnz": 1835175,
+            "upper_nnz": 1835175,
+            "matrix_nnz": 2351463,
+            "seconds": 2.0174108569626696
+          }
+        ],
+        "success": true
+      }
+    ],
+    "seconds": 12.371517454041168
+  },
+  "relative_difference": 1.1634317953479467e-09,
+  "status": "PARITY_PASS",
+  "peak_kib": 546524,
+  "total_seconds": 12.435724973969627
+}
