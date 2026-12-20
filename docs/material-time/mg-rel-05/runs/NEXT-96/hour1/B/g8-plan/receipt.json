@@ -1,0 +1,43 @@
+{
+  "id": "g8-plan",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "prospect.json",
+  "output_sha256": "b8bfb0ef051c8c22158ed87ed3c361f0575277c4573d23d0a5ab8d4d7624527c",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/g8-plan/prospect.py": "28a32267a8c8ee0471165673f577cf916eed47f31721e701f732dd6a91ba58e4",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "runs/NEXT-96/hour1/B/g8-plan/resources.json": "58c4b23f527e96b5ebd67e498c3343c917bb4f9e1b7d484ee720da3711b46f9f",
+    "runs/NEXT-96/hour1/B/g8-plan/PROTOCOL.md": "b172c78a894c13f7e4e193374da2d085b322c7cb71ec31f26f73196f05b95932",
+    "runs/NEXT-96/hour1/B/B1/law-check.json": "3ba374e99b76d8d2da75a23da2d161327bb52bafde41453a5bfb0868d21e59c2",
+    "runs/NEXT-96/hour1/B/B2/targets.json": "c06115513c070677567df2cf159360fbb160feebd765ea7f1eaaf7bc41a968c2",
+    "runs/NEXT-96/hour1/B/variance/moments.json": "4b7497c0a2fc5f721386f3215cbc9ea3fb112cc7452de240ecca6e113ab4687d",
+    "runs/NEXT-96/hour1/B/variance/moments.py": "c2eee93f1c2b44b6ef3777dec6d132ba6fa63d19f11246274dd270ca0c9d2cf3",
+    "runs/NEXT-96/hour1/B/B3/core.py": "b17fc9d00e067653a5d1fbcdb3d872b1bf584b9cf9cfa2464a4af97dce3d2414",
+    "runs/NEXT-96/hour1/B/B3/tree.cpp": "f529d1aba97d68daf6910ec848b5ae52dd41d2185a22597e20221411bd9a89fd",
+    "runs/NEXT-96/hour1/B/B3/independent.py": "07c99c8d855ecad253e0fd4ef0967b6da34c87b31c7c218fd319c545793ea2ac",
+    "runs/NEXT-96/hour1/B/B3/continuations.csv": "ee44713de3deca8d5f88c5798d38a983f1ec1175fde573297f525f1b5198eac1",
+    "runs/NEXT-96/hour1/B/B1/check.py": "39cc9be09634d7a5afbdfa3e2603df7c0b9e157db5e34d1899dc302117c6ebc8"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python g8-plan/prospect.py",
+  "seeds": "0x4e384250",
+  "counts": {
+    "disposable_paired_starts": 2,
+    "independent_prefix_checks": 16,
+    "inference_repeats": 0
+  },
+  "missing_ids": [],
+  "tests": "Independent g7 prefixes and signed integer bounds.",
+  "uncertainty": "Projected conditional resolution only. U variance proxy from g6 and g7.",
+  "limitations": "Projected timing excludes independent audit and I/O. No g8 inference.",
+  "next_action": "Only proceed under separate Q release and fresh namespace.",
+  "resources": {
+    "seconds": 0.5817541949800216,
+    "peak_rss_kib": 935840,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}
