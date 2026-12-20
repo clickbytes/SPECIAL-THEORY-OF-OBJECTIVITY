@@ -518,3 +518,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [Complete E4 map and joint finite identity null](material-time/mg-rel-05/deduction/next-decision-E4-joint-null/FULL-READOUT.md). All 125 cells. Positive and negative ordering effects separate by parameter regime, with selected endpoints requiring independent confirmation. Exact joint model fidelity verified; no geometric-criticality promotion.
 
 - [Exploratory E4 flip-rate collapse](material-time/mg-rel-05/deduction/next-decision-Q-rate/README.md). Effective flip rate explains much of the finite F64 pattern; 89 same-rate pairs with maximum mean difference .013724, two descriptive residual contrasts. Independent equal-rate transfer remains prospective.
+
+- [First full grammar B corrected probe](material-time/mg-rel-05/deduction/next-dynamics-full-g7/FIRST-READOUT.md) · [cache and certified gap](material-time/mg-rel-05/deduction/next-dynamics-full-g7/CACHE-GAP-READOUT.md). g7 original failed-gap workload 400s, corrected 106s, bounded-cache 33s. Exact legacy compatible core/summary fields on one fresh fixture. Broader release mapping and benchmark underway.
