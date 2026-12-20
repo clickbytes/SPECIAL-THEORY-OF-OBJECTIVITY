@@ -44,3 +44,7 @@ The four h121 root/candidate/shuffle histories were fully recreated, and all 40/
 ## Execution allocation
 
 [Staged execution plan](EXECUTION-PLAN.md) and [measured-cost budget](execution-budget.json) define the resource and dependency sequence from release preparation to final blind validation. The historical remaining queue has estimated 21.46 CPU-hours (ideal 7.15 wall hours at three workers); E1 pilot depth has estimated 10.14 CPU-hours (ideal 3.38 wall hours). The minimum 32+32 independent E1 confirmation and holdout depth alone extrapolate to about 27 ideal wall hours, before the other experiments. These estimates are based on recorded MG4 timings and must be revised after actual MG5 benchmarks. The campaign is a multi-day allocation. No new scientific pilot run was started in producing this schedule.
+
+## Five-agent dispatch graph
+
+[Five-agent flow](AGENT-FLOW.md), [machine-readable DAG](AGENT-FLOW.json), [agent briefs](AGENT-BRIEFS.md), [validation output](agent-flow-validation.json). Five `gpt-6-luna` high-reasoning roles are available; the current session has three concurrent child slots, so the five logical roles are rotated by dependency readiness. The graph contains 29 nodes and 43 edges, with separate pilot/confirmation/blind release gates, independent historical continuation, and a single new-campaign queue. Validated against the stored historical and pilot denominators. No agents were dispatched or results computed solely by this operational graph revision.
