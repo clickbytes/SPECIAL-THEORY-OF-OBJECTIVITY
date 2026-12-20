@@ -48,11 +48,13 @@ def code_manifest(mode):
     source=[HERE/"fixture.py",HERE/"full_probe.py",LAB/"scaling.py",LAB/"runner.py",
             LAB/"mechanisms.py",LAB/"models.json",
             HERE.parent/"next-decision-N-supplement/native.py"]
-    if mode=="corrected":
+    if mode in ("corrected","cached"):
         source.extend([HERE/"stream_probe.py",HERE/"verified_relaxation.py",
                        HERE.parent/"next-decision-N-correction/corrected.py",
                        HERE.parent/"next-decision-N/admissibility.py",
                        HERE.parent/"next-decision-N-supplement/gap_index.py"])
+    if mode=="cached":
+        source.extend([HERE/"bounded_cache.py",LAB/"scaling_exact_optimizations.py"])
     import scipy
     return dict(files={str(path.relative_to(LAB)):sha(path) for path in source},
                 python=list(sys.version_info[:3]),numpy=np.__version__,scipy=scipy.__version__)
@@ -140,7 +142,10 @@ def run(root,case,tag,mode,output):
                 return correlation(n,edges,tags,seed=ENTROPY+case*1000+seed+int(tag=="10"),**kwargs)
             stack.enter_context(patch.object(scaling,"_tag_geometry_correlation",exploratory_correlation))
             corrected={}
-            if mode=="corrected":
+            if mode=="cached":
+                from bounded_cache import install
+                receipt["distance_cache"]=install(stack)
+            if mode in ("corrected","cached"):
                 from stream_probe import stream_propagate
                 from verified_relaxation import verified_gap
                 def hook(n,edges):
@@ -162,7 +167,7 @@ def run(root,case,tag,mode,output):
             timing["native_json_read_seconds"]=time.perf_counter()-read_start
             if record["source_graph_sha256"]!=source["graph_sha256"] or record["snapshot_sha256"]!=source["snapshot_sha256"]:
                 raise ValueError("probe source identity mismatch")
-            if mode=="corrected":
+            if mode in ("corrected","cached"):
                 if record["propagation"]["sources"] or not corrected:
                     raise ValueError("corrected hook did not replace native propagation")
                 record["propagation"]["sources"]=corrected["legacy_sources"]
@@ -197,7 +202,7 @@ if __name__=="__main__":
     p.add_argument("--root",required=True)
     p.add_argument("--case",type=int,choices=range(6),required=True)
     p.add_argument("--tag",choices=("base","10"),required=True)
-    p.add_argument("--mode",choices=("reference","corrected"),required=True)
+    p.add_argument("--mode",choices=("reference","corrected","cached"),required=True)
     p.add_argument("--output",required=True)
     args=p.parse_args()
     run(args.root,args.case,args.tag,args.mode,args.output)

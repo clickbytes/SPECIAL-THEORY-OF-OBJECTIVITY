@@ -4,6 +4,9 @@ import argparse
 import gzip
 import json
 import math
+import sys
+HERE=Path(__file__).resolve().parent
+sys.path.insert(0,str(HERE.parent/"next-decision-N-supplement"))
 
 from native import sha,digest,canonical
 
