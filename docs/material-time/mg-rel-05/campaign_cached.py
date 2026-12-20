@@ -29,7 +29,7 @@ SYSTEM_MEMORY_RESERVE=5*1024**3
 PER_WORKER_MEMORY_BUDGET=768*1024**2
 SYSTEM_CPU_RESERVE=4
 MIXED_DEPTH_LANES=2
-MIXED_GROWTH_LANES=1
+MIXED_WORKER_LIMIT=4
 
 
 def resource_snapshot():
@@ -54,9 +54,9 @@ def resource_worker_limit(requested,kind,snapshot):
 
     The 768 MiB per-task budget is three times the measured ~250 MiB RSS.
     MemAvailable and load average include current unrelated/historical load.
-    Depth can use six workers; all other kinds remain capped at three.
+    Depth can use six workers; mixed can explicitly use four; other kinds are capped at three.
     """
-    ceiling=DEPTH_WORKER_LIMIT if kind=='depth' else OTHER_WORKER_LIMIT
+    ceiling={'depth':DEPTH_WORKER_LIMIT,'mixed':MIXED_WORKER_LIMIT}.get(kind,OTHER_WORKER_LIMIT)
     if requested<1 or requested>ceiling:
         raise ValueError(f'{kind} worker request must be between 1 and {ceiling}')
     ram=max(0,(int(snapshot['mem_available_bytes'])-SYSTEM_MEMORY_RESERVE)//PER_WORKER_MEMORY_BUDGET)
@@ -208,17 +208,17 @@ def schedule(rows,workers,budget,experiment,kind,revision,*,pool_factory=Process
 
 def schedule_mixed(rows,workers,budget,revision,*,pool_factory=ProcessPoolExecutor,emit=print,
                    resource_provider=resource_snapshot):
-    """Opt-in single-writer mix: two E1 depth lanes plus one E2/E3/E4 growth lane.
+    """Opt-in single-writer mix: two E1 depth lanes plus one or two E2/E3/E4 growth lanes.
 
-    The total worker cap is exactly three. Lower live RAM/CPU headroom reduces
+    The explicit total worker cap is three or four. Lower live RAM/CPU headroom reduces
     the wave size. The growth lane takes ready E2/E3 work first, then E4. E1
     growth rows are prerequisites only and are never admitted by this mode.
     """
-    if workers!=3:raise ValueError('mixed mode requires an explicit three-worker total cap')
+    if workers not in (3,4):raise ValueError('mixed mode requires an explicit three- or four-worker total cap')
     cache=StateCache(rows,revision)
     deadline=time.monotonic()+budget;attempted=set();active={};lane_by_future={}
     admitted=Counter();completed=Counter();lane_status={}
-    lane_capacity={'e1_depth':MIXED_DEPTH_LANES,'e23_e4_growth':MIXED_GROWTH_LANES}
+    lane_capacity={'e1_depth':MIXED_DEPTH_LANES,'e23_e4_growth':workers-MIXED_DEPTH_LANES}
     with pool_factory(max_workers=workers) as pool:
         while True:
             cache.persist_dependency_blocks()
@@ -242,8 +242,8 @@ def schedule_mixed(rows,workers,budget,revision,*,pool_factory=ProcessPoolExecut
             depth_slots=min(total_slots,max(0,lane_capacity['e1_depth']-depth_active))
             for row in depth_ready[:depth_slots]:selected.append((row,'e1_depth','E1_depth'))
             total_slots-=min(depth_slots,len(depth_ready))
-            if growth_active<lane_capacity['e23_e4_growth'] and total_slots and growth_pending:
-                row=growth_pending[0]
+            growth_slots=min(total_slots,max(0,lane_capacity['e23_e4_growth']-growth_active))
+            for row in growth_pending[:growth_slots]:
                 if 'E2' in row.get('experiments',[]) or 'E3' in row.get('experiments',[]):
                     sublane='E2_E3_growth'
                 else:sublane='E4_growth'
@@ -313,7 +313,7 @@ def main():
     parser.add_argument('--experiment',default='E1',help='E1–E7, or all')
     parser.add_argument('--kind',choices=('growth','depth','probe','all'),default='growth')
     parser.add_argument('--mode',choices=('standard','mixed'),default='standard',
-                        help='mixed reserves two E1 depth lanes and one E2/E3/E4 growth lane')
+                        help='mixed reserves two E1 depth lanes and one or two E2/E3/E4 growth lanes')
     args=parser.parse_args()
     rows,manifest=load_released_rows(args.release_manifest)
     if args.stage=='validate':

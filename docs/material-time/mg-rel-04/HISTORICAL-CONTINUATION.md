@@ -41,3 +41,5 @@ Tenth historical window, two capped workers concurrent with mixed MG5: 851/1,984
 Eleventh historical window: 881/1,984 (+30, 1,103 pending), two capped workers/900s admission, 1011.027s elapsed. Independent audit verified 557 extension cells, 335 spectra, 334 exact-prefix spectra, 557 nested stages, 222 mode records and 444 ranks. Continue original queue.
 
 Twelfth historical window: 911/1,984 (+30, 1,073 pending), two capped workers/900s admission, 1125.638 s elapsed. Independent audit verified 587 extension cells, 353 spectra, 352 exact-prefix spectra, 587 nested stages, 234 mode records and 468 ranks. Continue original queue.
+
+Thirteenth historical window: 941/1,984 (+30, 1,043 pending), two capped workers/900s admission, 1069.618 s elapsed. Independent audit verified 617 extension cells, 371 spectra, 370 exact-prefix spectra, 617 nested stages, 246 mode records and 492 ranks. Current ledger/audit are recorded by the new MG5 checkpoint manifest; the original historical manifest describes its initial recorded snapshot. Continue original queue.
