@@ -1,0 +1,118 @@
+[
+  {
+    "tag": "base",
+    "graph": "a43be7937e013d890090eeab0ebbf5994d5cf9f45e212917f4b4571aceff3d06",
+    "n": 174,
+    "baseline": {
+      "status": "COMPUTED",
+      "gap": 0.0033283249997623035,
+      "relaxation_time": 300.4514282924343,
+      "residual": 4.6216024039402993e-10,
+      "eigenvalues": [
+        0.0016126593115547356,
+        0.0033283249997623035
+      ],
+      "residuals": [
+        9.25274586093072e-13,
+        4.6216024039402993e-10
+      ],
+      "maxiter": 500,
+      "tolerance": 1e-06,
+      "operator": "symmetric normalized Laplacian"
+    },
+    "independent": [
+      4.7635542153906516e-17,
+      0.0016126593115541135,
+      0.0033283249997624114
+    ],
+    "fast": {
+      "status": "COMPUTED",
+      "sigma": -1e-09,
+      "gap": 0.00161265931155488,
+      "eigenvalues": [
+        4.436875871928885e-17,
+        0.00161265931155488
+      ],
+      "residuals": [
+        2.3711838139585253e-16,
+        3.276822477870386e-16
+      ],
+      "crosscheck": {
+        "status": "COMPUTED",
+        "sigma": -1e-07,
+        "gap": 0.0016126593115548256,
+        "eigenvalues": [
+          -7.926931367099768e-18,
+          0.0016126593115548256
+        ],
+        "residuals": [
+          2.2312715293786026e-16,
+          2.5930371045272645e-16
+        ]
+      },
+      "relaxation_time": 620.0937748195734,
+      "residual": 3.276822477870386e-16,
+      "operator": "symmetric normalized Laplacian",
+      "maxiter": 500,
+      "tolerance": 1e-10
+    }
+  },
+  {
+    "tag": "10",
+    "graph": "54c74c8bb3e4d4e905a3f98b56e966e5ad9c1404444bfb80e1ff75d85ee558cf",
+    "n": 174,
+    "baseline": {
+      "status": "COMPUTED",
+      "gap": 0.003732074365089316,
+      "relaxation_time": 267.94750108792863,
+      "residual": 8.52011672963332e-10,
+      "eigenvalues": [
+        0.0016454415523701744,
+        0.003732074365089316
+      ],
+      "residuals": [
+        1.3084363077234286e-13,
+        8.52011672963332e-10
+      ],
+      "maxiter": 500,
+      "tolerance": 1e-06,
+      "operator": "symmetric normalized Laplacian"
+    },
+    "independent": [
+      4.635078988853186e-16,
+      0.001645441552370291,
+      0.0037320743650890303
+    ],
+    "fast": {
+      "status": "COMPUTED",
+      "sigma": -1e-09,
+      "gap": 0.001645441552370151,
+      "eigenvalues": [
+        4.32582251131591e-17,
+        0.001645441552370151
+      ],
+      "residuals": [
+        2.0974807616996218e-16,
+        3.725612434911848e-16
+      ],
+      "crosscheck": {
+        "status": "COMPUTED",
+        "sigma": -1e-07,
+        "gap": 0.001645441552370104,
+        "eigenvalues": [
+          3.1644753862726635e-18,
+          0.001645441552370104
+        ],
+        "residuals": [
+          2.0713953221607889e-16,
+          2.7413184265738356e-16
+        ]
+      },
+      "relaxation_time": 607.7396055542449,
+      "residual": 3.725612434911848e-16,
+      "operator": "symmetric normalized Laplacian",
+      "maxiter": 500,
+      "tolerance": 1e-10
+    }
+  }
+]

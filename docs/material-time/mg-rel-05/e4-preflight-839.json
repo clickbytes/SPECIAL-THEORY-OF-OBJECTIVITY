@@ -1,0 +1,200 @@
+{
+  "release": "MG5-PILOT-20261220-01",
+  "coverage": {
+    "cells": 125,
+    "tasks": 8000,
+    "generations_3_to_6": 32000,
+    "paired_histories_per_cell": 8,
+    "deterministic_boundary_cells": 21
+  },
+  "synthetic": {
+    "adapter": {
+      "expected_edges": 220,
+      "actual_edges": 110,
+      "epsilon_edges": 0,
+      "g3_first": 0.0,
+      "g3_last": 3.0000000000000004,
+      "missing_f64": "TypeError"
+    },
+    "legacy_order": [
+      {
+        "score": 0.09999999999999999,
+        "edge": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "endpoints": [
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.2,
+            0.0
+          ]
+        ]
+      },
+      {
+        "score": 0.04,
+        "edge": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "endpoints": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "both_scaled_order": [
+      {
+        "score": 0.39999999999999997,
+        "edge": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "endpoints": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.1,
+            0.0
+          ]
+        ]
+      },
+      {
+        "score": 0.09999999999999999,
+        "edge": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "endpoints": [
+          [
+            0.1,
+            0.0
+          ],
+          [
+            0.2,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "opposite_pure": {
+      "root0": {
+        "mean": -1.0,
+        "variance": 0.0,
+        "variation": "NO_VARIATION",
+        "binder": {
+          "value": 0.6666666666666667,
+          "status": "COMPUTED",
+          "second_moment": 1.0,
+          "fourth_moment": 1.0
+        }
+      },
+      "root1": {
+        "mean": 1.0,
+        "variance": 0.0,
+        "variation": "NO_VARIATION",
+        "binder": {
+          "value": 0.6666666666666667,
+          "status": "COMPUTED",
+          "second_moment": 1.0,
+          "fourth_moment": 1.0
+        }
+      },
+      "mean": {
+        "mean": 0.0,
+        "variance": 0.0,
+        "variation": "NO_VARIATION",
+        "binder": {
+          "value": null,
+          "status": "UNRESOLVED",
+          "reason": "zero or invalid second moment",
+          "second_moment": 0.0,
+          "fourth_moment": 0.0
+        }
+      },
+      "gap": {
+        "mean": -2.0,
+        "variance": 0.0,
+        "variation": "NO_VARIATION"
+      }
+    },
+    "centered": {
+      "root0": {
+        "mean": 0.0,
+        "variance": 0.0,
+        "variation": "NO_VARIATION",
+        "binder": {
+          "value": null,
+          "status": "UNRESOLVED",
+          "reason": "zero or invalid second moment",
+          "second_moment": 0.0,
+          "fourth_moment": 0.0
+        }
+      },
+      "root1": {
+        "mean": 0.0,
+        "variance": 0.0,
+        "variation": "NO_VARIATION",
+        "binder": {
+          "value": null,
+          "status": "UNRESOLVED",
+          "reason": "zero or invalid second moment",
+          "second_moment": 0.0,
+          "fourth_moment": 0.0
+        }
+      },
+      "mean": {
+        "mean": 0.0,
+        "variance": 0.0,
+        "variation": "NO_VARIATION",
+        "binder": {
+          "value": null,
+          "status": "UNRESOLVED",
+          "reason": "zero or invalid second moment",
+          "second_moment": 0.0,
+          "fourth_moment": 0.0
+        }
+      },
+      "gap": {
+        "mean": 0.0,
+        "variance": 0.0,
+        "variation": "NO_VARIATION"
+      }
+    }
+  }
+}

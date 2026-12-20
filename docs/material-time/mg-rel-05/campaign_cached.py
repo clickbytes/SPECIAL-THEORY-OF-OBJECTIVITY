@@ -302,7 +302,14 @@ def schedule_mixed(rows,workers,budget,revision,*,pool_factory=ProcessPoolExecut
                     time.sleep(min(5.,max(0.,deadline-time.monotonic())))
                     continue
                 break
-            future=next(as_completed(active));row=active.pop(future);lane_by_future.pop(future)
+            # A temporary resource dip can leave both growth slots empty
+            # while two long spectra run. Re-evaluate the live reserve.
+            timeout = 5.0 if accepting and allowed < workers and len(active) < workers else None
+            try:
+                future = next(as_completed(active, timeout=timeout))
+            except TimeoutError:
+                continue
+            row=active.pop(future);lane_by_future.pop(future)
             lane='E1_depth' if row['kind']=='depth' else (
                 'E2_E3_growth' if set(row.get('experiments',[])) & {'E2','E3'} else 'E4_growth')
             try:

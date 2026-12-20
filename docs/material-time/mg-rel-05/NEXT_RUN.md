@@ -106,3 +106,12 @@ Repeat admissions to completion, with full audits at each drain. The remaining E
 ## Handoff after PR 87
 
 Use the [remaining work graph](REMAINING-FLOW-839.md) for the current queue split. The preceding mixed command covers E1 depth and E2/E3/E4 growth only. Switch to separate standard E5 growth and probe windows as shown in the graph document after mixed work drains. Both queues remain paused at this checkpoint.
+
+## 2026-12-20 — active supervised continuation from 839
+
+The historical and pilot queues have resumed. Check [user units and drain
+instructions](WINDOWS-839.md) before running any manual commands. The first
+pilot scheduler exited with code 143 before the planned drain. The supervisor
+audited 893 computed rows and resumed pending IDs. Do not interpret an
+outer COMPUTED flag as proof of a valid E6 gap. Confirmation and blind
+remain unreleased.

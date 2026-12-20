@@ -1,12 +1,12 @@
 {
   "expected": 752,
   "counts": {
-    "CHECKED": 209,
-    "spectra": 125,
-    "nested_stages": 210,
-    "mode_records": 84,
-    "verified_projector_ranks": 168,
-    "PENDING": 543
+    "CHECKED": 220,
+    "spectra": 131,
+    "nested_stages": 220,
+    "mode_records": 89,
+    "verified_projector_ranks": 178,
+    "PENDING": 532
   },
   "records": [
     {
@@ -1265,43 +1265,63 @@
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-candidate:g7:random:spectrum",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "c2b415b6342995fd9bbeee838671f3391d5f42bf0669bd6967b888858564f30a",
+      "result_sha256": "34b7939c166c0ce07ec024e43ef1cea14ef67673a5f1ec683c6f423c4dee673d"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-candidate:g7:base:modes",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "c2b415b6342995fd9bbeee838671f3391d5f42bf0669bd6967b888858564f30a",
+      "result_sha256": "fb58e587c166cce9778665982fa90acd25fa3e633562a95009bcd2444fa52794"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-candidate:g7:10:modes",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "c15f7bb2e7835d04d265408c369f867b80cc37af4c41a0b3bbe2a5192bc73e7f",
+      "result_sha256": "f718be607837a9deab38c5cecfdb127aea0b0cad71eec783a3017988cff22543"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g6:base:spectrum",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "d5dba6b85cb604bc7a22c264c4d66e5267a04aa15f67557f7bd5498c28fb671a",
+      "result_sha256": "0aed26e154f074b90642d7dc74304ac95af5b0b9fca0c874187843c3a17a759f"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g6:10:spectrum",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "3e01547aed8937bbae03a2715605ab233b880250193430f40377f37e3dc54195",
+      "result_sha256": "9df28950c06701134ac6c240712cd91d827c67bc41c1e81b1601c3d70535bdcd"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g6:random:spectrum",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "d5dba6b85cb604bc7a22c264c4d66e5267a04aa15f67557f7bd5498c28fb671a",
+      "result_sha256": "c90399500ee103be3d77dbd6d8ff3127882b97185f76733b12b0b3566a6986bb"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g6:base:modes",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "d5dba6b85cb604bc7a22c264c4d66e5267a04aa15f67557f7bd5498c28fb671a",
+      "result_sha256": "e3db4381a62c6795ed88d7a058b38529da6795bd20d6b480f955fbbac0c5304f"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g6:10:modes",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "3e01547aed8937bbae03a2715605ab233b880250193430f40377f37e3dc54195",
+      "result_sha256": "3c2633a4550137eafe8c6ab307fcd2ca3eaa133e1d3cd350863c14d672b7abe7"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g7:base:spectrum",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "037b86092f361b61016bcc26c2e848d5cc15c6d356e524c52e97081303a5b5c2",
+      "result_sha256": "07241960bef613ff5f58b992527c005acfc34972153f7c5451f007578d5da1fa"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g7:10:spectrum",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "b4a99cf46863f012ea617a69efbff0d39185bbc57a7ac3f7c6c8a9c7376e698e",
+      "result_sha256": "655e96020494f7044439b1674a1efbb98e761922497b449c56e354b50eb8ac6c"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g7:random:spectrum",
@@ -1309,7 +1329,9 @@
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g7:base:modes",
-      "status": "PENDING"
+      "status": "CHECKED",
+      "source_sha256": "037b86092f361b61016bcc26c2e848d5cc15c6d356e524c52e97081303a5b5c2",
+      "result_sha256": "355993d1d68e791f0846ca2a065071d4f35d5cbb8deb48c54cfbb25401f161f1"
     },
     {
       "id": "depth:f50-h203-r0-q05000-a02500-b02500-TD-balanced:g7:10:modes",
