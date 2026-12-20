@@ -496,3 +496,4 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [Whole-window archived audit parity](material-time/mg-rel-05/deduction/next-decision-Q-audit/README.md). Full verified 8,268-task native snapshot and later archive receipt.
 
 [MG5-WINDOW-history-1797804940734722300](material-time/mg-rel-05/window-evidence/history-1797804940734722300.json) history drained audit at 2026-12-20T22:16:25Z, 103 pending. Next stage history.
+- [Second-hour consolidated decision readout](material-time/mg-rel-05/deduction/next-decision-Q-hour2/READOUT.md) · [next run](material-time/mg-rel-05/deduction/next-decision-Q-hour2/NEXT_RUN.md). Source evidence, H1–H7/U0–U4 scope, latest audited native coverage and verified replay receipts.
