@@ -294,3 +294,8 @@ Final paused analytical checkpoint: 839/17,680 pilot (209/752 E1 depth), 1,021/1
 [MG5-WINDOW-pilot-1797774191110722468](material-time/mg-rel-05/window-evidence/pilot-1797774191110722468.json) pilot drained audit at 2026-12-20T13:43:53Z, 16,787 pending. Next stage mixed.
 
 [Resumed MG5](material-time/mg-rel-05/WINDOWS-839.md) passed its first recovery audit at 893 completed states. [Independent checks](material-time/mg-rel-05/e5-trace-scratch-d839/REVIEW.md) show that the frozen E6 solver can return a higher eigenvalue as the gap. All relaxation inferences remain withheld. The [E4 method decision](material-time/mg-rel-05/E4-R01-FREEZE.md) fixes both adjacency directions before real ranking.
+
+[All 656 E2/E3 pilot tasks](material-time/mg-rel-05/e2-e3-readout/COMPLETE-PILOT-656-REVIEW.md)
+passed the replay checks. Reversing copying on frozen graphs worked as
+designed. A persistent effect during growth remains inconclusive across
+eight histories. The published 896-state subset is independently audited.
