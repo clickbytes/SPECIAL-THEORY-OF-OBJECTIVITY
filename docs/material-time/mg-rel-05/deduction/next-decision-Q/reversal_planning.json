@@ -1,0 +1,36 @@
+{
+  "observed_reversals": 5,
+  "histories": 128,
+  "scenarios": {
+    "lower95": {
+      "p": 0.012803176945744028,
+      "probability_zero_n32": 0.6620944846505855,
+      "probability_at_least_five_n32": 5.191969113219972e-05,
+      "histories_for_90pct_occurrence": {
+        "1": 179,
+        "5": 623,
+        "10": 1107
+      }
+    },
+    "observed": {
+      "p": 0.0390625,
+      "probability_zero_n32": 0.279411667610109,
+      "probability_at_least_five_n32": 0.007585163507820866,
+      "histories_for_90pct_occurrence": {
+        "1": 58,
+        "5": 203,
+        "10": 362
+      }
+    },
+    "upper95": {
+      "p": 0.08880442645593108,
+      "probability_zero_n32": 0.051000125261436914,
+      "probability_at_least_five_n32": 0.15005518270683987,
+      "histories_for_90pct_occurrence": {
+        "1": 25,
+        "5": 88,
+        "10": 158
+      }
+    }
+  }
+}
