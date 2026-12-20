@@ -527,3 +527,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [Independent E4 sign-reversal transfer](material-time/mg-rel-05/deduction/next-decision-E4-sign-transfer/README.md). 32 new g6 pairs and fixed first-eight g7 transfer, both selected extrema and reference retain direction. General always-positive ordering effect contradicted in tested range.
 
 [MG5-WINDOW-pilot-1797808529513432316](material-time/mg-rel-05/window-evidence/pilot-1797808529513432316.json) pilot drained audit at 2026-12-20T23:17:30Z, 8,348 pending. Next stage growth.
+
+- [Independent equal-flip-rate mechanism transfer](material-time/mg-rel-05/deduction/next-decision-Q-equal-flip/README.md). Two selected same-rate pairs, 32/32 fresh g6 blocks, all exact/age root and pooled contrasts within ±.02 (within ±.01 descriptively). This supports an approximate f-only ordering-benefit description in the tested ordinary range.

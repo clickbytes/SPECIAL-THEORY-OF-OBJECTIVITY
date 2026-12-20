@@ -35,3 +35,9 @@ grammar B gap measurements have omitted the null mode or failed.
 Corrected tasks use separate provenance/IDs; original results actually
 measured retain their own status. Do not equate release coverage
 across methods without the explicit mapping and verification.
+
+The first actual v2 [native compact receipt](../../window-evidence/pilot-1797808529513432316.json)
+retains wrapper and one-pass source SHA256s, three growth workers and
+stop-before-probe. [Archive verification](start-archive.json) source
+b63863965dcb7530ee868acc9ccc7a129c4f10b1. At 00:18 CET three native pool workers were active; first
+completed growth rows had reported RSS approximately 751–762 MiB.
