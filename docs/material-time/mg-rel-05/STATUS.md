@@ -1,5 +1,6 @@
 # MG-REL-05 campaign handoff and documentation map
 
+[NEXT-96 dispatch guide](flow-next/README.md) assigns three agent graphs with [coordinator checkpoints](flow-next/Q.md). Its pinned queue counts are historical snapshots.
 [Analytical deductions and counterexamples](deduction/README.md) extend the 20 December review with finite composition bounds, bridge dynamics and conditional terminal scaling.
 
 [20 December retrospective](RETROSPECTIVE-5182.md) covers successes, failed criteria, corrections, evidence limits and the 5,182-task pilot checkpoint.

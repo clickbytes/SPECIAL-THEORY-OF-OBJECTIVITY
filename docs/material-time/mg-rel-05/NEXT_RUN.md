@@ -143,3 +143,7 @@ The [next test](RECOVERY-REPORT.md) separates local rewiring from shortcuts.
 ## 20 December 2026 · After the secondary transport analysis
 
 Run `bash deduction/reproduce.sh` here for the [new analysis](deduction/README.md). It uses the published paths only. Keep the existing queues under their supervisors. Before any new distance experiment, check common-slot feasibility and support for comparable weighted cut sums across length bands without looking at gaps. Freeze a rank-independent coupling control alongside ordered-neighbor sampling. Keep the [conditional g6/g7 means](deduction/transport/RESULTS.md) separate from prospective active-gap forecasts. No new histories were released by this analysis.
+
+## 20 December 2026 · NEXT-96 intake
+
+From MG5 run `(cd flow-next && sha256sum --quiet -c SHA256SUMS && python dispatch.py && python -m pytest -q test_dispatch.py)`. Read [Q0](flow-next/Q.md#q0) and check `systemctl --user status mgrel839-{history,pilot}.service --no-pager` before assigning [A1](flow-next/A.md#a1), [B1](flow-next/B.md#b1) and [C1](flow-next/C.md#c1). The example status is synthetic. Preserve active queue writers. Q alone may admit further work after actual receipts and applicable releases.

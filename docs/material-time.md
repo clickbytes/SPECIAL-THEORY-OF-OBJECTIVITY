@@ -389,3 +389,17 @@ The [evidence review and decision table](material-time/mg-rel-05/RETROSPECTIVE-5
 ### 2026-12-20 · Local composition and global transport
 
 The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives positive g7 expected root contrasts inside the practical margin, separate terminal growth rates for pure T and D, and an exact recurrence for degree-weighted bridge cuts. [Matched passive replay](material-time/mg-rel-05/deduction/transport/RESULTS.md) shows that the average number of unavoidable bridges falls by 48.5% with long links at g5. An exact spectral counterexample excludes a deterministic improvement rule. Cross-grammar transfer and physical calibration remain open.
+
+[MG5-WINDOW-history-1797791153684611249](material-time/mg-rel-05/window-evidence/history-1797791153684611249.json) history drained audit at 2026-12-20T18:26:29Z, 483 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797791206846172413](material-time/mg-rel-05/window-evidence/pilot-1797791206846172413.json) pilot drained audit at 2026-12-20T18:29:33Z, 11,879 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797792170023306742](material-time/mg-rel-05/window-evidence/history-1797792170023306742.json) history drained audit at 2026-12-20T18:43:24Z, 453 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797792355395131456](material-time/mg-rel-05/window-evidence/pilot-1797792355395131456.json) pilot drained audit at 2026-12-20T18:48:49Z, 11,542 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797793147973037372](material-time/mg-rel-05/window-evidence/history-1797793147973037372.json) history drained audit at 2026-12-20T18:59:41Z, 423 pending. Next stage history.
+
+### 2026-12-20 · Three coordinated investigations after PR 96
+
+[The NEXT-96 guide](material-time/mg-rel-05/flow-next/README.md) gives geometry, memory and dynamics separate starting tasks, files and stopping conditions. The [full dependency graph](material-time/mg-rel-05/flow-next/all.md) connects their reviews to a conditional transfer test. [The coordinator](material-time/mg-rel-05/flow-next/Q.md) checks current windows and resource availability first. No additional study is released by this plan.
