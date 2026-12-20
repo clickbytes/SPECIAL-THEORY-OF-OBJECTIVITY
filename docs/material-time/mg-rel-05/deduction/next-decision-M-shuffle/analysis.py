@@ -59,7 +59,7 @@ def vectors(histories,g=6,tag='10',field='F64'):
                       +[b[r,'identity',sh] for sh in SHUFFLES for r in (0,1)])
     return ids,np.asarray(values,dtype=float).reshape(-1,len(LABELS))
 
-def primary(x,family):
+def primary(x,family,interpret=True):
     n=len(x)
     rng=np.random.default_rng([20261222,family,900])
     boot=x[rng.integers(n,size=(20000,n))].mean(axis=1)
@@ -75,7 +75,9 @@ def primary(x,family):
             decision='positive' if lo>0 else 'negative' if hi<0 else 'unresolved'
             sensitivity={}
         out[k]=dict(mean=float(mean[i]),sd=float(x[:,i].std(ddof=1)),simultaneous_ci=[float(lo),float(hi)],
-                    pointwise_bootstrap=np.quantile(boot[:,i],[.025,.975]).tolist(),decision=decision,sensitivity=sensitivity)
+                    pointwise_bootstrap=np.quantile(boot[:,i],[.025,.975]).tolist())
+        if interpret:
+            out[k].update(decision=decision,sensitivity=sensitivity)
     return out
 
 def secondary(histories,family):
@@ -94,7 +96,7 @@ def secondary(histories,family):
                         data[f'{rule}/{sh}/r{r}']=dict(n=len(v),mean=float(v.mean()),pointwise_ci=ci,history_ids=[h for h,y in observations if y is not None])
         if data:
             out[f'g{g}/{tag}/{field}']=dict(benefits=data,complete_family_ids=ids,difference_vectors=x.tolist(),
-                differences=primary(x,family) if len(x)>=2 else None)
+                differences=primary(x,family,interpret=False) if len(x)>=2 else None)
     return out
 
 def readout(folder,family):
@@ -108,7 +110,7 @@ def readout(folder,family):
                 primary=primary(x,family) if n>=2 else None,secondary=secondary(histories,family))
     if n>=2:
         decisions=[r['decision'] for r in result['primary'].values()]
-        result['shared_benefit']='SUPPORTED_IN_TESTED_RANGE' if family==VALIDATION and n>=32 and decisions[:12]==['inside']*12 and decisions[12:]==['positive']*4 else 'INCONCLUSIVE' if 'outside' not in decisions[:12] else 'CONTRADICTED_IN_TESTED_RANGE'
+        result['shared_benefit']='PILOT_ONLY' if family==PILOT else 'SUPPORTED_IN_TESTED_RANGE' if n>=32 and decisions[:12]==['inside']*12 and decisions[12:]==['positive']*4 else 'INCONCLUSIVE' if 'outside' not in decisions[:12] else 'CONTRADICTED_IN_TESTED_RANGE'
     return result
 
 def sizing(pilot):
