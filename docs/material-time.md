@@ -286,3 +286,5 @@ Second four-worker mixed checkpoint: 706/17,680 pilot, 185/752 E1 depth; histori
 Final paused analytical checkpoint: 839/17,680 pilot (209/752 E1 depth), 1,021/1,984 historical. E2/E3 growth union 614/656. Both queues drained and audited; [analytical report](material-time/mg-rel-05/ITERATION-ANALYSIS-20261220.md), [restart](material-time/mg-rel-05/NEXT_RUN.md).
 
 [MG5 performance checkpoint](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-06.md) records incremental dispatch, audit parity and a sparse distance prototype on the preserved TD g7 fixture. The real queue remains paused at 839 completed pilot tasks. End-to-end probe profiling is the next optimization priority.
+
+[Full TD scratch profile](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-07.md) found failed relaxation inside a completed g7 probe. The experimental solver passed two shifts at g5–g7. The g7 job ran 11.32× faster with 18% higher peak RSS on one history. Production and scientific decisions remain unchanged.
