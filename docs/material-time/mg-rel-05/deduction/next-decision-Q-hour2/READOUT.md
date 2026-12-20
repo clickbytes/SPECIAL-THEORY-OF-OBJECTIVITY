@@ -35,11 +35,11 @@
 
 ## Native operational coverage
 
-Three closed-window archives in this hour are retained under the native source revision and [verified archive receipts](../next-decision-Q-archive/README.md).
+Four closed-window archives in this hour are retained under the native source revision and [verified archive receipts](../next-decision-Q-archive/README.md).
 
-| Lane | At start (latest audited) | Latest integrated at 22:58 / 23:11 | Remaining |
+| Lane | At start (latest audited) | Latest integrated at 23:16 / 23:11 | Remaining |
 |---|---:|---:|---:|
-| MG4 historical | 1,791/1,984 | 1,851/1,984 | 133 |
+| MG4 historical | 1,791/1,984 | 1,881/1,984 | 103 |
 | MG5 unique pilot | 8,099/17,680 | 8,457/17,680 | 9,223 |
 | E1 | 779/832 | 819/832 | 13 |
 | E4 | 6,856/8,000 | 7,174/8,000 | 826 |
@@ -55,3 +55,21 @@ MG5 remaining tasks partition into 839 mixed, 704 growth-only and 7,680 shared-p
 5. Apply corrected E7 metrics through a versioned supplement or an explicitly reviewed compatible release extension. Benchmark full production workloads, not just fixed propagation. Use independent numerical gap indexing as a screening path and exact certificates for selected finite endpoints when the decision requires them. Preserve old release state and every admissibility failure.
 
 [Reproduction and operational commands](NEXT_RUN.md).
+
+## Final local validation
+
+All three research agents supplied their immutable frozen protocols,
+source manifests, negative controls and complete independent replay
+receipts. The geometry branch finished all four replays. The active
+branch independently reconstructed every recorded endpoint and replayed
+the pilot, ordinary transfer, targeted comparison, boundary and g6
+calibration, including incomplete selections and exact coupling checks.
+The supplement branch verified seven evidence manifests, 13 targeted
+tests and four independent receipt validators, including all 16 exact
+native spectral endpoint certificates. The coordinator's four synthetic
+interval calibration and null-test artifacts, E2 secondary check and
+common-slot control all reproduced byte-for-byte; the exact moment tables
+also replayed. Full nested empirical power synthetic result reproduced
+after excluding machine-specific resource fields. Exact archived
+8,268-state audit/report objects match the original native snapshot.
+Both production supervisors remain active.
