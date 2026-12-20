@@ -1,0 +1,47 @@
+{
+  "id": "B3",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "continuations.csv",
+  "output_sha256": "ee44713de3deca8d5f88c5798d38a983f1ec1175fde573297f525f1b5198eac1",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/B3/run.py": "4ac0fcef94cb7ed1d32a7ca9ca2148b2d71ea178972cd44009ec56dfb1d980a5",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "runs/NEXT-96/hour1/B/B2/targets.json": "c06115513c070677567df2cf159360fbb160feebd765ea7f1eaaf7bc41a968c2",
+    "runs/NEXT-96/hour1/Q/Q2/memory-release.json": "1a397cf10ccbf80e72856502249a4499de8fca562e39ddd3ad7a8a417c04786a",
+    "runs/NEXT-96/hour1/Q/Q2/receipt.json": "6ffcc43488f39671327f7059f84ad7120f8463a245471cc9d29be5e8cba89aa3",
+    "runs/NEXT-96/hour1/B/B2/receipt.json": "13c3f8313f8955b34957abbce2d6f28831f4b28a35103e3ccab7e1da6d4675b7",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "runs/NEXT-96/hour1/B/B1/check.py": "39cc9be09634d7a5afbdfa3e2603df7c0b9e157db5e34d1899dc302117c6ebc8",
+    "runs/NEXT-96/hour1/B/B3/core.py": "b17fc9d00e067653a5d1fbcdb3d872b1bf584b9cf9cfa2464a4af97dce3d2414",
+    "runs/NEXT-96/hour1/B/B3/tree.cpp": "f529d1aba97d68daf6910ec848b5ae52dd41d2185a22597e20221411bd9a89fd",
+    "runs/NEXT-96/hour1/B/B3/score.py": "dc47bb431fb415831e8704ba0aa2058c50b68ed5e3b04609ef91474d1a9c1b12",
+    "runs/NEXT-96/hour1/B/B3/independent.py": "07c99c8d855ecad253e0fd4ef0967b6da34c87b31c7c218fd319c545793ea2ac",
+    "runs/NEXT-96/hour1/B/B3/statistics.json": "cd2439330d9e5f3054b51aebb612ba961ba169f171ec21adafed1ab586b22c78",
+    "runs/NEXT-96/hour1/B/B3/resources-main.json": "aaa55e89725e83ddb15875b0834906426910c3d828b2e93a2e4a92087dd22a51"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python B3/run.py",
+  "seeds": "0x4e394249 as in accepted B2 v1",
+  "counts": {
+    "repeats": 128,
+    "rows": 16384,
+    "original_histories": 32,
+    "common_streams": 8192,
+    "independently_regrown_streams": 8,
+    "independent_graph_checks": 32,
+    "conditional_cells": 12
+  },
+  "missing_ids": [],
+  "tests": "History 12 and 20, both roots, first and last repeat. Independent untreated replay plus forward sparse low-link B,S for short and long at g6 and g7.",
+  "uncertainty": "Bonferroni Student and 20000 whole-repeat bootstrap. Holm over 12 cells.",
+  "limitations": "Fixed REC05 g3 histories. No predictions for gaps or extrapolation to new histories.",
+  "next_action": "Review at Q5.",
+  "resources": {
+    "seconds": 215.97337725397665,
+    "peak_rss_kib": 935840,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}

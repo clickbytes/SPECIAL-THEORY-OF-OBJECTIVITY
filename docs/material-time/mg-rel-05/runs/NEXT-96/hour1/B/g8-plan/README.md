@@ -1,0 +1,9 @@
+# Passive g8 cost and precision forecast
+
+This [disposable benchmark](resources.json) used h12 and h20 both roots. Forward untreated simulations, g6–g8 reverse passes and graph intake took 0.513 and 0.539 seconds per paired start. Sixteen g6 and g7 prefix graphs were checked by separate sparse reconstruction. The Linux process peak RSS was 240,044 KiB. No g8 score was retained. The first attempt saved benchmark resources and then failed on a NumPy boolean during JSON serialization of the plan. Casting that flag to a Python boolean let the plan finish from saved resources without another trajectory.
+
+The [prospective table](prospect.json) gives ΔB/M = −0.00003640393 and ΔU = −15.694202 averaged over both roots. At K = 80 the planning model estimates at least 93.44% family resolution using the specified Gaussian approximation. Under the [frozen cost rule](PROTOCOL.md) this would require 28.76 minutes on one CPU before additional checks. Actual runtime can vary. U variation beyond g7 is unknown. The U power calculation relies on a proxy and does not establish the variance law. No inference is authorized by this table.
+
+At M = 1,679,616 the naive bound M(2M)² exceeds signed 64-bit capacity. A tighter path bound suffices. Each terminal split adds one separating lead, so a slot's terminal path contains at most 335,881 cuts after g3. The second offset moment and its nonnegative intermediate terms are bounded by 335,881(2M)². The product formula uses at most twice that bound in absolute intermediate magnitude, below signed 64-bit capacity. The final sum S is bounded by M³. The [script](prospect.py) checks these inequalities.
+
+From B, under the one-thread 3 GiB VM settings, run `python g8-plan/prospect.py`. Existing benchmark records are reused. The [receipt](receipt.json) captures the plan calculation after the serialization fix. Timing varies on a fresh isolated copy.

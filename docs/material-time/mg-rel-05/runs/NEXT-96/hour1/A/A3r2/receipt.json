@@ -1,0 +1,94 @@
+{
+  "code_revision": {
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A3r2/pilot.py": "8db64be1d43e436712469f86902659f7dfdb372269e2c17ce68d6ff12fd47174"
+  },
+  "counts": {
+    "0": {
+      "paired": 3,
+      "roots": 11
+    },
+    "1": {
+      "paired": 6,
+      "roots": 14
+    },
+    "10": {
+      "paired": 8,
+      "roots": 16
+    },
+    "5": {
+      "paired": 8,
+      "roots": 16
+    },
+    "all": {
+      "paired": 0,
+      "roots": 5
+    },
+    "attempts": 3756,
+    "decision": "REVIEW_DISTANCE_ONLY",
+    "far": {
+      "paired": 3,
+      "roots": 11
+    },
+    "feasible_proposals": 1463,
+    "interval95": [
+      0.6305833524471807,
+      1
+    ],
+    "middle": {
+      "paired": 4,
+      "roots": 10
+    },
+    "paired_n": 8,
+    "paired_pass": 8,
+    "short": {
+      "paired": 2,
+      "roots": 9
+    }
+  },
+  "id": "A3r2",
+  "input_sha256": {
+    "flow-next/A.md": "d2b2fe77cce6a8969326b6752f10e12c243792b3b031b973514e8d938fd19ba0",
+    "recovery05/PROTOCOL.md": "564462d9636cd85cef9bf265f5060094f4a135b428a0140af835bcc44aaa27e2",
+    "recovery_review01/audit.py": "f0f59c026818a54f8bd0e5659a3ad64cc948f9d6079fe2779cc2253ef2e06b1b",
+    "recovery_review01/rec02_check.py": "94fbe2b851457623bb941555aa1b06069403505fe82f459c8578a4cc03de5f43",
+    "review05/selection.py": "9e7b782ae9bcc45ce70bf601ce2562100a2db7202bea87d69e9b20c5837f9208",
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A3/README.md": "08ba705ee0acd37c69ef64b82cae8b5c401eb9d79fa1e76bde03d5567221f3f0",
+    "runs/NEXT-96/hour1/A/A3/fixed.py": "8ef296b646c07b6afc3472c9c529671d2b54af2146a9cc08032e430f33ebfbc4",
+    "runs/NEXT-96/hour1/A/A3/receipt.json": "dde20e17885af9510d82e67571be08f64d74f2d48888f14c8cb821fa68384840",
+    "runs/NEXT-96/hour1/A/A3/revision/checks.json": "d827d54b94fbe1db3c1ea27a505f7aa38f8ba95936deafb612ff625a437d01f2",
+    "runs/NEXT-96/hour1/A/A3/revision/receipt.json": "da41cb6a12ddaee99e999bc09cbcb4eb1aee130f01eed05622b9f3fc7fe51ed2",
+    "runs/NEXT-96/hour1/A/A3/revision/recheck.py": "214812fe5577aea6db5020273605e8053f2e1cd512b610f877f31eb70394d7cb",
+    "runs/NEXT-96/hour1/A/A3/revision/redesign.py": "cea6bff6bc2dda7958fec735cf4c1611b5acbdb39c6b6ae592deaa21cb64d23e",
+    "runs/NEXT-96/hour1/A/A3/search.py": "3b86dc83c0d78037ee43d8694869d5eff663464a06e04ffdd435961fa88ea98c",
+    "runs/NEXT-96/hour1/A/A3r2/FREEZE.sha256": "a33cd7d49a678c846de017f03998e40387b5f2e3f4c18a3af9600e3ff257b306",
+    "runs/NEXT-96/hour1/A/A3r2/PROTOCOL.md": "085b09841ba3ab2e3142440509ec1ef37babb984c46f00ce7abebed026de0970",
+    "runs/NEXT-96/hour1/A/A3r2/pilot.py": "8db64be1d43e436712469f86902659f7dfdb372269e2c17ce68d6ff12fd47174",
+    "seeds.json": "2b434e83cf577458c6133c80a78572b49868133e3ac2996629dd0cd81e4f89d2"
+  },
+  "invocation": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python runs/NEXT-96/hour1/A/A3r2/pilot.py",
+  "limitations": "Eight paired pilot histories only. Exact binomial interval on complete-pair success. Selection measures feasibility only.",
+  "missing_ids": [],
+  "next_safe_action": "Return to Q for review. No release of further growth.",
+  "output_sha256": "448b589067b066eec81115d3fadf7b0ca75e328d4b22e6520c928586160939ba",
+  "outputs": {
+    "runs/NEXT-96/hour1/A/A3r2/pilot.json": "448b589067b066eec81115d3fadf7b0ca75e328d4b22e6520c928586160939ba",
+    "runs/NEXT-96/hour1/A/A3r2/trace.json.gz": "de20ad011688e96fdd565902eb4917a499a1ec36ab0d5e9cc320e61a6188e15d"
+  },
+  "owner": "A",
+  "protocol": "flow-next/A.md",
+  "resources": {
+    "blas_threads": 1,
+    "max_rss_KiB": 935840,
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scipy": "1.15.3",
+    "seconds": 11.813358709972817
+  },
+  "revision": "hour1",
+  "seeds": "1312375090 h1..8 streams 0..3, deterministic optimizer Random(5)",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "tests": "Recomputed witness distances and pre-deletion volumes, all switch prefixes and paired slots.",
+  "uncertainty": "Eight paired pilot histories only. Exact binomial interval on complete-pair success. Selection measures feasibility only."
+}

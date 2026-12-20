@@ -1,0 +1,80 @@
+{
+  "code_revision": {
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A4/pilot4.py": "2160fcd5d92fa3718b40ef71240364504cd01bc0588bf031a124b8f059825727"
+  },
+  "counts": {
+    "accepted_roots": 16,
+    "bytes": 6717989,
+    "complete": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "exact": [
+      4
+    ],
+    "failed": 0,
+    "max_residual": 5.965691517794867e-14,
+    "missing": [],
+    "rows": 480
+  },
+  "id": "A4",
+  "input_sha256": {
+    "deduction/transport/certificate.py": "49b23298cb51d7faa8cf267969ed761997ea3a2281de09636e5ab24f7e263951",
+    "flow-next/A.md": "d2b2fe77cce6a8969326b6752f10e12c243792b3b031b973514e8d938fd19ba0",
+    "recovery02/PROTOCOL.md": "19cc1562a5018d8bf5903eb099a5cfc07720576f4d9496b5d6b6ad70900a0d52",
+    "recovery05/PROTOCOL.md": "564462d9636cd85cef9bf265f5060094f4a135b428a0140af835bcc44aaa27e2",
+    "recovery_review01/audit.py": "f0f59c026818a54f8bd0e5659a3ad64cc948f9d6079fe2779cc2253ef2e06b1b",
+    "recovery_review01/rec02_check.py": "94fbe2b851457623bb941555aa1b06069403505fe82f459c8578a4cc03de5f43",
+    "review04/check04.py": "1c33948fb2bc3fd9c4be0b7ffcf8cc493c83ec3527d3bd58c8c1911b3e18a5ce",
+    "review05/selection.py": "9e7b782ae9bcc45ce70bf601ce2562100a2db7202bea87d69e9b20c5837f9208",
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A2/diagnose.py": "023bfddcd048230fc6c1c92ff33a770aecce77a2b3eabccded2943753573e6de",
+    "runs/NEXT-96/hour1/A/A3/fixed.py": "8ef296b646c07b6afc3472c9c529671d2b54af2146a9cc08032e430f33ebfbc4",
+    "runs/NEXT-96/hour1/A/A3/revision/recheck.py": "214812fe5577aea6db5020273605e8053f2e1cd512b610f877f31eb70394d7cb",
+    "runs/NEXT-96/hour1/A/A3/revision/redesign.py": "cea6bff6bc2dda7958fec735cf4c1611b5acbdb39c6b6ae592deaa21cb64d23e",
+    "runs/NEXT-96/hour1/A/A3/search.py": "3b86dc83c0d78037ee43d8694869d5eff663464a06e04ffdd435961fa88ea98c",
+    "runs/NEXT-96/hour1/A/A3r2/EVIDENCE.sha256": "a4da8eb68e4dbc9e49484c1f5a8a632bfc38ce63af81e3edb31e8aee77e5d04c",
+    "runs/NEXT-96/hour1/A/A3r2/FREEZE.sha256": "a33cd7d49a678c846de017f03998e40387b5f2e3f4c18a3af9600e3ff257b306",
+    "runs/NEXT-96/hour1/A/A3r2/RESULTS.md": "faa763847b56e754e40744d2f649a0b1220497765e76b6ca8ae061b9f290a320",
+    "runs/NEXT-96/hour1/A/A3r2/receipt.json": "3b42cb5d76074e836c14e8dd35573a4c0d506fe0b6e3c2262592d2a57f6add61",
+    "runs/NEXT-96/hour1/A/A4/FREEZE.sha256": "9fc2d1c317ff309ac62198c8e10e7dfd98f45dded67eba7297d2222e26bc17d1",
+    "runs/NEXT-96/hour1/A/A4/PROTOCOL.md": "0f3d7f837a0b8ca137650239e3bea7d6af5cd5a42bdea132b74c7b0a2fa0edd9",
+    "runs/NEXT-96/hour1/A/A4/pilot4.py": "2160fcd5d92fa3718b40ef71240364504cd01bc0588bf031a124b8f059825727",
+    "runs/NEXT-96/hour1/A/A4/summarize.py": "22fe79d0761920928fe11fd6c371f53db31e3dfdf53616e91626bfbfdf1012ce",
+    "seeds.json": "2b434e83cf577458c6133c80a78572b49868133e3ac2996629dd0cd81e4f89d2"
+  },
+  "invocation": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python runs/NEXT-96/hour1/A/A4/pilot4.py",
+  "limitations": "Eight exploratory paired histories only. Any incomplete history withholds interval and p summaries. See failures.json.",
+  "missing_ids": [],
+  "next_safe_action": "Q reviews before any new work. No transfer or promotion.",
+  "output_sha256": "9a729f20eed634bd5cbf0fbe60fb09da2bf22b6e64eea755d06aaecfcdcfed1e",
+  "outputs": {
+    "runs/NEXT-96/hour1/A/A4/contrasts.json": "db007f5ffe039cd040818a9350c34734485e8ef8fab1792ea9b87e932b1805ee",
+    "runs/NEXT-96/hour1/A/A4/eligibility.json": "bafbaa8eed4e76abb7e36a6a9ff6a07cb0dc4730a51944fbbece08167b543ae2",
+    "runs/NEXT-96/hour1/A/A4/failures.json": "416c5e39cada35c29f401a98f8103e580020043cb9a8af88020318e2a8732e0a",
+    "runs/NEXT-96/hour1/A/A4/snapshots.npz": "cd1a72be29b07add205f9f15a579684e56fefa0dd111fd25fe4cebe63b02b05a",
+    "runs/NEXT-96/hour1/A/A4/training.jsonl": "9a729f20eed634bd5cbf0fbe60fb09da2bf22b6e64eea755d06aaecfcdcfed1e"
+  },
+  "owner": "A",
+  "protocol": "flow-next/A.md",
+  "resources": {
+    "blas_threads": 1,
+    "max_rss_KiB": 935840,
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scipy": "1.15.3",
+    "seconds": 43.89422503102105
+  },
+  "revision": "hour1",
+  "seeds": "1312375092 h1..8 streams 0..3,7. Resampling h0 stream 8. Optimizer Random(5).",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "tests": "Independent g3 witness checks, shared slot streams, passive birth/tag/degree checks, modal flux and residuals.",
+  "uncertainty": "Eight exploratory paired histories only. Any incomplete history withholds interval and p summaries. See failures.json."
+}

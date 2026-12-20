@@ -1,0 +1,7 @@
+# Passive g8 · time allowance v2
+
+The first five repetitions took 113.8 s, giving a 30.3 minute projection before any scores were inspected. Q authorized a time-only amendment while the sealed process was still running. Neither targets nor statistical procedures are changed.
+
+The [original job](../g8/PROTOCOL.md) must finish or automatically hold first. Only if it holds, the [extension](resume.py) requires a second signed-off resource record and verifies the entire original input manifest. The extension's generation function is compared to the frozen function byte for byte except for the single admission constant, increased from 1,690 s to 1,890 s. Checkpoint stamps, arrays, RNG streams, 80 repetitions, checks and all scoring logic remain the original ones. The wrapper checks only elapsed metadata before admission. It forecasts remaining duration from mean elapsed time per completed repeat plus five seconds for reinitialization. It refuses to start when that estimate exceeds either remaining limit. A hard timer also limits the new invocation to the lesser of the remaining cumulative allowance and the time until 20:58 CET. If exact completion is infeasible, no endpoint scores are produced for partial data.
+
+Run only after the original hold from B, under the same one-thread settings, using `python g8-extension/resume.py`. A separate extension record identifies this command if actually used. No new namespace or replacement repetitions are permitted.

@@ -1,0 +1,51 @@
+{
+  "targets": {
+    "T_B_over_M": {
+      "expected": -4.988065220398806e-05,
+      "sd_per_repeat": 2.5694826523944716e-06,
+      "basis": "analytic"
+    },
+    "T_U": {
+      "expected": -22.329416972116782,
+      "sd_per_repeat": 0.9895401781060397,
+      "basis": "empirical proxy"
+    },
+    "D_B_over_M": {
+      "expected": -2.2927205609456394e-05,
+      "sd_per_repeat": 1.7396161667074462e-06,
+      "basis": "analytic"
+    },
+    "D_U": {
+      "expected": -9.058986782683196,
+      "sd_per_repeat": 0.646485996354278,
+      "basis": "empirical proxy"
+    },
+    "pooled_B_over_M": {
+      "expected": -3.640392890672222e-05,
+      "sd_per_repeat": 1.5615516637544305e-06,
+      "basis": "upper bound"
+    },
+    "pooled_U": {
+      "expected": -15.694201877399992,
+      "sd_per_repeat": 0.598546301114884,
+      "basis": "empirical proxy"
+    }
+  },
+  "plan_grid": [
+    {
+      "K": 64,
+      "approximate_lower_power": 0.7857266897345982
+    },
+    {
+      "K": 80,
+      "approximate_lower_power": 0.9343762373880913
+    }
+  ],
+  "underpowered": false,
+  "wall_seconds_per_repeat": 21.57199271954596,
+  "cpu_seconds_per_repeat": 21.558932039999945,
+  "projected_wall_minutes": 28.762656959394615,
+  "projected_cpu_minutes": 28.745242719999926,
+  "decision": "NOT_RELEASED",
+  "observed_g8_scores": null
+}
