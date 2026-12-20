@@ -383,3 +383,9 @@ The [three-agent graph](material-time/mg-rel-05/SHORTCUTS-FLOW.md) assigns the n
 ### 2026-12-20 · MG-REL retrospective
 
 The [evidence review and decision table](material-time/mg-rel-05/RETROSPECTIVE-5182.md) separates reproducible shortcut effects from unresolved active repair and universal geometry. It records the coupling sensitivity, two corrections, engineering limits and 17:49 UTC audit snapshot. The [next test](material-time/mg-rel-05/SHORTCUTS-FLOW.md) remains at design stage.
+
+[MG5-WINDOW-pilot-1797789997722984883](material-time/mg-rel-05/window-evidence/pilot-1797789997722984883.json) pilot drained audit at 2026-12-20T18:09:07Z, 12,171 pending. Next stage mixed.
+
+### 2026-12-20 · Local composition and global transport
+
+The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives positive g7 expected root contrasts inside the practical margin, separate terminal growth rates for pure T and D, and an exact recurrence for degree-weighted bridge cuts. [Matched passive replay](material-time/mg-rel-05/deduction/transport/RESULTS.md) shows that the average number of unavoidable bridges falls by 48.5% with long links at g5. An exact spectral counterexample excludes a deterministic improvement rule. Cross-grammar transfer and physical calibration remain open.
