@@ -1,0 +1,50 @@
+{
+  "schema": "mgrel05.full-probe.R3-executor-v1",
+  "stage": "REVIEWABLE_SEPARATE_FULL_PROBE_CANDIDATE",
+  "native_root": "/home/ppotepa/git/labs/physics/STO-NEXT-N-full/docs/material-time/mg-rel-05",
+  "native_release_sha256": "c89a1a3d837d939e0d92014b94b54a8238c4d356b25fc4e854bf96aae491ee70",
+  "seed": 3043235587,
+  "code": {
+    "schema": "mgrel05.full-probe.R3-executor-v1",
+    "files": {
+      "deduction/next-dynamics-full-g7/executor.py": "18eacaa964fcced40d8b59481cb735c9e62c13b77363f49fd7130d0021c42aa6",
+      "deduction/next-dynamics-full-g7/coverage_mapping.py": "b2769ef39964fe21829826b190bac1ba909189444a0dbbe71408eb003d3b6e4f",
+      "deduction/next-dynamics-full-g7/stream_probe.py": "332435c4571e8a74eb43b0e413c7db3fa8a6c69104a9a45bfc14e54090a1f15e",
+      "deduction/next-dynamics-full-g7/bounded_cache.py": "2f6aed0e6ca457ba6afa648e006affd6a53a10e0b2ba25180cd8a7a7c7cc0674",
+      "deduction/next-dynamics-full-g7/verified_relaxation.py": "4bfea0ca1c10d76d0d2dd4d9de7d4284d63bafcc9548d9be71bbb2ce5d1beafb",
+      "scaling.py": "aacf161eb1c44f1cf2a88f0f2799c82d5bbb2e6850b1130f4d95203ebae12020",
+      "scaling_exact_optimizations.py": "6533736677b1407cf075ceee19e67c0d642e701fc3459950412fa0c090bf4b84",
+      "runner.py": "dc64e76097a226a1e396a1f84413b798c307fb5f98522f60d7573ae60a99898e",
+      "mechanisms.py": "9bb077bbb9914af26d0d7cc372b7bb3cd8db42775244d7ee2ac8833849222c96",
+      "campaign.py": "5d2149b02e721215bd60bbf8a32d876d111f7e635e56197d17b226bf527d74aa",
+      "models.json": "2c4e3946cfc7fc096132c8747f8b354443f90bbd2ce09070217c27b84633a822",
+      "deduction/next-decision-N-supplement/native.py": "c014d0248beb3aae13eb65566aff58c20df370513135ad36638c98bc31624de9",
+      "deduction/next-decision-N-supplement/supplement.py": "d627869d285ab34558bd9be7afbdeb1c4336b769b241fdc57d2894dfac03ff2f",
+      "deduction/next-decision-N-supplement/gap_index.py": "9e26aee061612ffc356f8f5ee2cb0b8f514d8175680794bf377cf6c927cd44ba",
+      "deduction/next-decision-N/admissibility.py": "c19336df6cecb581cc33664d3a409c824ef2ebc934758ace618d75be8b0be5b1",
+      "deduction/next-decision-N-correction/corrected.py": "be0b7fb7246fba0320ec9b7222086b7169a965cbe7944e7d63ed6d09cc7e6306"
+    },
+    "python": [
+      3,
+      13,
+      5
+    ],
+    "numpy": "2.2.4",
+    "scipy": "1.15.3",
+    "config": {
+      "gap": "N02 numerical index bracket with explicit hold",
+      "E5": "native seed and unchanged estimators",
+      "E7": "verified baseline-paired sources, streamed corrected fixed propagation",
+      "cache": "bounded uniform distances, exact scalar RNG order"
+    }
+  },
+  "code_sha256": "2f29a5ea7aa8e70a9f23b5dad4c1b98d6023df8111d16d35a68f9105561dc829",
+  "requested": 1,
+  "ready": 0,
+  "coverage_counts": {
+    "BLOCKED_GROWTH": 1
+  },
+  "tasks_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "coverage_sha256": "aa143ee32bcf48b8b502738453c64ba01d249df04307f608bd03a3f81e893b63",
+  "manifest_sha256": "eba4ce66881b6ef2553ef0bfaa39c6a6950086ddd177165bff2b4b16eba0e7cc"
+}
