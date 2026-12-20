@@ -1,0 +1,17 @@
+# Native manager continuation after mixed-stage closure
+
+20 December 2026. Preserve the native campaign, ledger, worker code, state
+records, E1 depth audit, gap screen, fatal-status guard, scheduler and
+window locks, progress records, and 900-second admission windows.
+A separate manager imports the native supervisor using explicit worktree
+routing. Its pilot audit validates the native release, performs one pass
+over native state plus output validation, writes both existing reports
+atomically, then runs the existing E1 depth audit and gap inventory.
+The pending phase split must reconcile. Add the wrapper and one-pass
+function hashes to each compact archive. It invokes only native released
+jobs. Compare reports against a fully drained original native window before
+admission and retain mismatch handling. Use up to three growth workers with
+the native standard scheduler's resource guard, 3 GiB VM per process,
+one BLAS thread, and the original system reserve; probe workers default
+to one until full benchmark and admission review. The manager must fail
+closed on a nonmatching site, report, release or source. No 51/52 admission.
