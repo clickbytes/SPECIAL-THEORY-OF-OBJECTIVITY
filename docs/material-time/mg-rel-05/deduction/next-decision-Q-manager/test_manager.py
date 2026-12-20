@@ -20,3 +20,11 @@ def test_worker_override_only():
             assert actual==original
     with pytest.raises(ValueError):
         command(native.command,'confirm',3,1)
+
+
+def test_hold_before_probe(capsys):
+    assert command(native.command,'growth',3,1,True)[-1]=='3'
+    with pytest.raises(SystemExit) as exc:
+        command(native.command,'probe',3,1,True)
+    assert exc.value.code==0
+    assert 'probe_admission_held' in capsys.readouterr().out

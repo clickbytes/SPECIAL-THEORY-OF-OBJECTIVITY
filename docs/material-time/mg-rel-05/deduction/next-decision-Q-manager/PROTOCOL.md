@@ -15,3 +15,17 @@ the native standard scheduler's resource guard, 3 GiB VM per process,
 one BLAS thread, and the original system reserve; probe workers default
 to one until full benchmark and admission review. The manager must fail
 closed on a nonmatching site, report, release or source. No 51/52 admission.
+
+## 21 December operational admission addendum
+
+After independently observing original relaxation failures and omitted
+zero modes in the production-size grammar-B qualification, use
+--stop-before-probe for the growth-only handoff. The manager drains,
+audits, and archives the entire growth stage normally, and exits
+successfully before the first native probe admission. The native
+7,680 probe states remain pending. A separately validated corrected
+full-probe release may be reviewed against the same immutable input
+snapshot identities. Do not equate this operational hold with completed
+native tasks or skip a released task silently. Original scientific
+protocol and historical task ledger remain frozen; corrected results
+may only use distinct IDs and explicit source provenance.

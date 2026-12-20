@@ -13,7 +13,7 @@ gzip -n "$scratch"/rows.csv
 for file in rows.csv.gz moments-readout.csv intervals.csv readout.json; do
     cmp "full-readout/$file" "$scratch/$file"
 done
-python plot_readout.py
-rm "$scratch"/rows.csv.gz "$scratch"/moments-readout.csv "$scratch"/intervals.csv "$scratch"/readout.json
+python plot_readout.py "$scratch"
+rm "$scratch"/phase-map.png "$scratch"/phase-map.svg "$scratch"/rows.csv.gz "$scratch"/moments-readout.csv "$scratch"/intervals.csv "$scratch"/readout.json
 rmdir "$scratch"
 echo 'Closed E4 full readout replay verified'

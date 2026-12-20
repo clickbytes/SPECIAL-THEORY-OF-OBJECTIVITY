@@ -1,5 +1,6 @@
 """Render complete regular E4 grid from audited rows, retaining sign uncertainty."""
 import csv
+import sys
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
@@ -8,7 +9,8 @@ from matplotlib.colors import TwoSlopeNorm
 import numpy as np
 
 HERE=Path(__file__).resolve().parent
-DATA=HERE/"full-readout"
+DATA=Path(sys.argv[1]) if len(sys.argv)>1 else HERE/"full-readout"
+matplotlib.rcParams["svg.hashsalt"]="E4-20261220"
 intervals=list(csv.DictReader((DATA/"intervals.csv").open()))
 summary=list(csv.DictReader((DATA/"moments-readout.csv").open()))
 grid=list(range(0,101,10))
@@ -48,4 +50,6 @@ for i,(ax,(title,data,cbar)) in enumerate(zip(axes.ravel(),labels)):
             ax.plot([10,10],[0,10],color="gold",lw=3)
 fig.suptitle("E4 g6 complete pilot • 8 histories, both paired roots\n+ / ×: descriptive max band wholly positive / negative; gold: frozen refinement edges",fontsize=14)
 fig.savefig(DATA/"phase-map.png",dpi=180)
-fig.savefig(DATA/"phase-map.svg")
+fig.savefig(DATA/"phase-map.svg",metadata={"Date":None})
+svg=DATA/"phase-map.svg"
+svg.write_text("\n".join(line.rstrip() for line in svg.read_text().splitlines())+"\n")
