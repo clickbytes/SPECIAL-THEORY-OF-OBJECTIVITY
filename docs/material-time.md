@@ -447,3 +447,13 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-NEXT96-SIZE-TRANSFER](material-time/mg-rel-05/deduction/size-transfer/README.md) matches the 128 published paired histories across g5 and g6. Ten change strict-order status. A prospective predictor now has a same-history persistence benchmark and a separate adverse-case diagnostic. This reanalysis uses the existing A4r2 evidence.
 
 [MG5-WINDOW-pilot-1797798998803157709](material-time/mg-rel-05/window-evidence/pilot-1797798998803157709.json) pilot drained audit at 2026-12-20T20:39:55Z, 10,211 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797799473824219115](material-time/mg-rel-05/window-evidence/history-1797799473824219115.json) history drained audit at 2026-12-20T20:45:13Z, 251 pending. Next stage history.
+
+[MG5-WINDOW-history-1797800498520460167](material-time/mg-rel-05/window-evidence/history-1797800498520460167.json) history drained audit at 2026-12-20T21:02:13Z, 223 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797800387504463003](material-time/mg-rel-05/window-evidence/pilot-1797800387504463003.json) pilot drained audit at 2026-12-20T21:03:13Z, 9,889 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797801666319111061](material-time/mg-rel-05/window-evidence/history-1797801666319111061.json) history drained audit at 2026-12-20T21:21:40Z, 193 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797801687347921628](material-time/mg-rel-05/window-evidence/pilot-1797801687347921628.json) pilot drained audit at 2026-12-20T21:25:09Z, 9,581 pending. Next stage mixed.
