@@ -102,3 +102,7 @@ python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed
 ```
 
 Repeat admissions to completion, with full audits at each drain. The remaining E2/E3 growth tasks precede E4 grid growth in mixed mode. Retain the frozen release; do not activate the proposed trace or cache optimization without separate reviewed parity/calibration. [Analytical review](ITERATION-ANALYSIS-20261220.md).
+
+## Handoff after PR 87
+
+Use the [remaining work graph](REMAINING-FLOW-839.md) for the current queue split. The preceding mixed command covers E1 depth and E2/E3/E4 growth only. Switch to separate standard E5 growth and probe windows as shown in the graph document after mixed work drains. Both queues remain paused at this checkpoint.
