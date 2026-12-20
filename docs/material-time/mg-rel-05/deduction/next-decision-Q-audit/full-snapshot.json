@@ -1,0 +1,51 @@
+{
+  "source_commit": "33696364c384d68cfc35598301498e87afdd8a5c",
+  "revision": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+  "catalog_sha256": "0e828b6b58adc5aba657493cf77703b210de35e982e6d3da9301bd7a281dafc5",
+  "verified_native_states": 8268,
+  "artifact_entries": 320602,
+  "artifact_bytes": 10173604000,
+  "audit": {
+    "checked": 8268,
+    "errors": []
+  },
+  "report": {
+    "pilot_tasks": 17680,
+    "counts": {
+      "COMPUTED": 8268,
+      "PENDING": 9412
+    },
+    "by_experiment": {
+      "E1": {
+        "COMPUTED": 799,
+        "PENDING": 33
+      },
+      "E2": {
+        "COMPUTED": 512
+      },
+      "E3": {
+        "COMPUTED": 144
+      },
+      "E4": {
+        "COMPUTED": 7005,
+        "PENDING": 995
+      },
+      "E5": {
+        "COMPUTED": 64,
+        "PENDING": 8384
+      },
+      "E6": {
+        "PENDING": 7680
+      },
+      "E7": {
+        "PENDING": 7680
+      }
+    },
+    "confirm": "NOT_RELEASED",
+    "blind": "NOT_RELEASED",
+    "plan_sha256": "aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed"
+  },
+  "exact_report_parity": true,
+  "seconds": 86.31822446302976,
+  "process_peak_kib": 935840
+}

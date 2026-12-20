@@ -57,3 +57,34 @@ parity and preserve the release validation, audit/report atomicity,
 scheduler lock, fatal-state detection and independent E1 depth audit.
 Do not reuse the status map across a mutable window. No existing manager
 or production release was changed.
+
+## Complete pinned native snapshot verification
+
+The [full extension](FULL-ADDENDUM.md) at a44994e07f uses the immutable
+closed-window catalog at 33696364c384d68cfc35598301498e87afdd8a5c.
+The proposed [single-pass reader](full_snapshot.py) reproduced the
+full archived audit and report objects exactly. It independently
+rechecked all 8,268 canonical state blobs against the archived catalog
+and validated 320,602 artifact entries (10,173,604,000 bytes counted
+with multiplicity). All 9,412 absent canonical rows are PENDING at
+that pinned historical snapshot, regardless of subsequent live
+writer activity. Audit checked 8,268 with zero errors; all experiment
+counts exactly equal the published native report. Total one-pass work
+86.318 seconds under one BLAS thread and 3 GiB VM cap. This is measured
+full-snapshot parity, without a new full legacy timing comparison.
+The [complete receipt](full-snapshot.json) preserves coverage, hash,
+runtime and the machine-dependent process peak.
+
+Coordinator-only source replay (read-only native snapshot):
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+nice -n 10 python full_snapshot.py --production /home/ppotepa/git/labs/physics/STO-MGREL05-worktree --output /tmp/full-audit-replay.json
+```
+
+This prototype now has whole-window parity for one closed source
+checkpoint. A manager update must still integrate the independent
+E1-depth and gap screens, retain fatal-state handling/atomic reporting
+and be introduced only with an operational handoff. Current supervisor
+remains active and unchanged.
