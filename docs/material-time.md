@@ -369,3 +369,17 @@ and its interpretation restrictions remain unchanged.
 [REC04 and REC05](material-time/mg-rel-05/SHORTCUTS-REPORT.md) found larger g5 normalized gaps with long links even when both branches replaced the same original edges. Passive growth replay preserved the contrast. The role of intermediate distances, cycles and bottlenecks remains open. The checkpoint covers 4,513 MG5 pilot tasks and 1,381 MG4 depth tasks. Universal geometry and physical calibration remain unresolved.
 
 The [three-agent graph](material-time/mg-rel-05/SHORTCUTS-FLOW.md) assigns the next feasibility, independent calibration and queue audit steps after PR 93. The proposed intermediate-distance challenge remains unrun.
+
+[MG5-WINDOW-pilot-1797787508671953811](material-time/mg-rel-05/window-evidence/pilot-1797787508671953811.json) pilot drained audit at 2026-12-20T17:27:29Z, 12,843 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797787762960736783](material-time/mg-rel-05/window-evidence/history-1797787762960736783.json) history drained audit at 2026-12-20T17:29:53Z, 573 pending. Next stage history.
+
+[MG5-WINDOW-history-1797788875321540388](material-time/mg-rel-05/window-evidence/history-1797788875321540388.json) history drained audit at 2026-12-20T17:48:24Z, 543 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797788814682466442](material-time/mg-rel-05/window-evidence/pilot-1797788814682466442.json) pilot drained audit at 2026-12-20T17:49:16Z, 12,498 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797790011082279053](material-time/mg-rel-05/window-evidence/history-1797790011082279053.json) history drained audit at 2026-12-20T18:07:20Z, 513 pending. Next stage history.
+
+### 2026-12-20 · MG-REL retrospective
+
+The [evidence review and decision table](material-time/mg-rel-05/RETROSPECTIVE-5182.md) separates reproducible shortcut effects from unresolved active repair and universal geometry. It records the coupling sensitivity, two corrections, engineering limits and 17:49 UTC audit snapshot. The [next test](material-time/mg-rel-05/SHORTCUTS-FLOW.md) remains at design stage.
