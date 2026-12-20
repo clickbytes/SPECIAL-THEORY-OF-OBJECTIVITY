@@ -126,3 +126,7 @@ automatically. Inspect existing units before manual admission. The disjoint
 pilot remainder at that snapshot was 8,227 mixed, 704 E5-only growth and
 7,680 shared probes. Historical depth had 933 pending. See [supervisor
 commands](WINDOWS-839.md) and [checkpoint hashes](MIXED-1069.sha256).
+
+At 2,551 recorded pilot states the remaining split is 6,745 mixed,
+704 E5-only growth and 7,680 shared probes. MG4 has 813 remaining.
+Inspect both [existing supervisors](WINDOWS-839.md) before resuming.

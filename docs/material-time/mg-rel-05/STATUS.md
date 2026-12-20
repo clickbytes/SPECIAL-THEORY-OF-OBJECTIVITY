@@ -190,3 +190,12 @@ Published checkpoint 1,069 / 17,680 pilot and 1,051 / 1,984 historical.
 All staged pilot state files passed audit in an isolated index export.
 E1 depth 230/752, E2/E3 growth 656/656, E4 growth 295/8,000. Shared
 experiments overlap. Local supervisors continue past publication.
+
+## 2026-12-20 · 2,551 pilot states audited
+
+Independent windows continued beyond the last published 1,069 states.
+[MG5](campaign-status.json) now has 2,551 recorded successes and 15,129
+pending. E1 depth 323/752, 260 verified projector ranks. E4 covers 1,684
+of 8,000 growth IDs including shared work. MG4 covers 1,171/1,984 with
+676 verified extension ranks. [Window evidence](window-evidence/SHA256SUMS)
+and [restart](WINDOWS-839.md) retain the separate denominators.
