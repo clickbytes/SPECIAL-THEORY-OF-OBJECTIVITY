@@ -278,3 +278,5 @@ Four-worker mixed trial: 585/17,680 pilot, 165/752 E1 depth; historical 971/1,98
 [Partial E2/E3 checkpoint 585](material-time/mg-rel-05/e2-e3-readout/PARTIAL-CHECKPOINT-585-REVIEW.md) increases primary H3 complete paired histories from three to four, preserving small descriptive evolving active-share differences and missingness. Exact identity expectation checks match for all 340 observed history slots.
 
 Second four-worker mixed checkpoint: 706/17,680 pilot, 185/752 E1 depth; historical 994/1,984. Independent [scratch g7 full probe benchmark](material-time/mg-rel-05/scratch-probe-benchmark/manifest.json) completed in 717.438 s with 663,024 KiB peak RSS, verified metadata, and blocked event-level E7. [Resource envelope](material-time/mg-rel-05/E4-E7-RESOURCE-ENVELOPE.md) records assumptions and exact evidence.
+
+[Partial E2/E3 checkpoint 706](material-time/mg-rel-05/e2-e3-readout/PARTIAL-CHECKPOINT-706-REVIEW.md) increases primary H3 complete paired histories to six, with small descriptive active-share differences, simultaneous interval and missingness retained. Exact identity expectation checks match for all 416 observed slots.
