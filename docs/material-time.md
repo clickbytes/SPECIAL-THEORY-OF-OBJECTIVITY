@@ -441,3 +441,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 ## NEXT-96 cross-programme handoff (2026-12-20)
 
 [Coordinator evidence and routing](https://github.com/clickbytes/clickbytes/blob/92f674c7be9fea52a368b2acd6425d1c0e6a8433/physics/MIDDLEGROUND_NEXT96_HANDOFF.md) links the native intake records, verification, limitations and next proposed discriminating tests. [Machine-readable evidence receipt](https://github.com/clickbytes/clickbytes/blob/92f674c7be9fea52a368b2acd6425d1c0e6a8433/physics/MIDDLEGROUND_NEXT96_SOURCE.json) pins the source files.
+
+[MG5-WINDOW-pilot-1797798998803157709](material-time/mg-rel-05/window-evidence/pilot-1797798998803157709.json) pilot drained audit at 2026-12-20T20:39:55Z, 10,211 pending. Next stage mixed.
