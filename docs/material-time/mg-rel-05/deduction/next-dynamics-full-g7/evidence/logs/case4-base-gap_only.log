@@ -1,0 +1,17 @@
+stage_start _ball_counts 1
+stage_end _ball_counts 1 63.609219
+stage_start _walk 1
+stage_end _walk 1 42.097378
+stage_start _walk 2
+stage_end _walk 2 42.181917
+stage_start _sampled_distance_scale 1
+stage_end _sampled_distance_scale 1 45.352658
+stage_start propagation 1
+stage_end propagation 1 62.37239
+stage_start growing_generation_probe 1
+stage_end growing_generation_probe 1 6.570653
+stage_start _ancestry_summary 1
+stage_end _ancestry_summary 1 11.920761
+stage_start _relaxation 1
+stage_end _relaxation 1 1.564042
+{"case": 4, "tag": "base", "mode": "gap_only", "status": "FAILED", "overall_seconds": 521.3676799029927, "peak_kib": 1930560, "reason": "RuntimeError('SUPERLU_MALLOC fails for buf in intCalloc() at line 173 in file ../scipy/sparse/linalg/_dsolve/SuperLU/SRC/memory.c\\n')"}
