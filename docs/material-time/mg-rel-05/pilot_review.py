@@ -1,0 +1,312 @@
+"""Result-blind E1 pilot aggregation; no scheduling or task execution.
+
+Run only against a drained pilot checkpoint. Missing/blocked outputs stay in
+the frozen history denominator. This module is deliberately outside runtime
+stale detection and release-pinned inputs.
+"""
+from __future__ import annotations
+
+from collections import Counter
+from itertools import product
+from pathlib import Path
+import argparse
+import json
+
+import numpy as np
+from scipy.stats import beta
+
+import diagnostics
+import mechanisms as m
+import mg5_stats as stats
+import runner
+
+HISTORIES=tuple(range(201,209))
+ROOTS=(0,1)
+BRANCHES=('candidate','balanced','identity','shuffle')
+REFERENCES=('pure_t','pure_d')
+GENERATIONS=(6,7)
+TAGS=('base','10')
+
+
+def _read(path):
+    try:
+        return json.loads(path.read_text()),'COMPUTED'
+    except FileNotFoundError:
+        return None,'PENDING'
+    except (OSError,ValueError,TypeError):
+        return None,'CORRUPT'
+
+
+def _metric(row, path, key):
+    value,status=_read(path)
+    if status!='COMPUTED':return None,status
+    try:
+        x=float(key(value))
+        if not np.isfinite(x):return None,'UNVERIFIED'
+        return x,'COMPUTED'
+    except (KeyError,TypeError,ValueError,ZeroDivisionError):
+        return None,'UNVERIFIED'
+
+
+def _growth_metrics(task,g,authorized_status):
+    if authorized_status!='COMPUTED':return dict(status=authorized_status,active_D_share=None,cumulative_D_fraction=None)
+    path=runner.growth_row_path(task,g)
+    row,status=_read(path)
+    if status!='COMPUTED':return dict(status=status,active_D_share=None,cumulative_D_fraction=None)
+    try:
+        if row.get('status')!='COMPUTED':return dict(status=row.get('status','UNVERIFIED'),active_D_share=None,cumulative_D_fraction=None)
+        active=float(row['local']['active_D_share'])
+        cumulative=float(row['D_count'])/float(row['total_substitutions'])
+        if not np.isfinite(active+cumulative):raise ValueError('nonfinite composition')
+        return dict(status='COMPUTED',active_D_share=active,cumulative_D_fraction=cumulative,
+                    growth_row_sha256=__import__('hashlib').sha256(path.read_bytes()).hexdigest())
+    except (KeyError,TypeError,ValueError,ZeroDivisionError):
+        return dict(status='UNVERIFIED',active_D_share=None,cumulative_D_fraction=None)
+
+
+def _cheap_f64(task,g,tag,authorized_status):
+    if authorized_status!='COMPUTED':return dict(status=authorized_status,F64=None)
+    path=runner.cheap_path(task,g,tag)
+    row,status=_read(path)
+    if status!='COMPUTED':return dict(status=status,F64=None)
+    if row.get('status')!='COMPUTED':return dict(status=row.get('status','UNVERIFIED'),F64=None)
+    try:
+        value=float(row['bridges']['F64'])
+        if not np.isfinite(value):raise ValueError('nonfinite F64')
+        return dict(status='COMPUTED',F64=value,
+                    snapshot_sha256=row.get('snapshot_sha256'),
+                    graph_sha256=row.get('graph_sha256'))
+    except (KeyError,TypeError,ValueError):
+        return dict(status='UNVERIFIED',F64=None)
+
+
+def _g1_inputs(task,pure_t,row_states):
+    missing=[];blocked=[];unverified=[]
+    for arm in (task,pure_t):
+        growth_id='grow:'+arm.key
+        growth_status=row_states.get(growth_id,{}).get('status','PENDING')
+        if growth_status!='COMPUTED':
+            target=missing if growth_status=='PENDING' else blocked if growth_status in ('BLOCKED','FAILED') else unverified
+            target.append(growth_id+':'+growth_status)
+            continue
+        for g in GENERATIONS:
+            tags=('base',) if arm.kernel=='pure_t' else ('base','10','random')
+            modes=('base',) if arm.kernel=='pure_t' else ('base','10')
+            for tag in tags:
+                ident=f'depth:{arm.key}:g{g}:{tag}:spectrum';status=row_states.get(ident,{}).get('status','PENDING')
+                if status=='PENDING':missing.append(ident)
+                elif status in ('BLOCKED','FAILED'):blocked.append(ident+':'+status)
+                elif status!='COMPUTED':unverified.append(ident+':'+status)
+            for tag in modes:
+                ident=f'depth:{arm.key}:g{g}:{tag}:modes';status=row_states.get(ident,{}).get('status','PENDING')
+                if status=='PENDING':missing.append(ident)
+                elif status in ('BLOCKED','FAILED'):blocked.append(ident+':'+status)
+                elif status!='COMPUTED':unverified.append(ident+':'+status)
+    return dict(missing=missing,blocked=blocked,unverified=unverified)
+
+
+def _collect_history(history: int,row_states) -> list[dict]:
+    out=[]
+    arms=[(root,kernel) for root in ROOTS for kernel in BRANCHES]+[(0,'pure_t'),(1,'pure_d')]
+    for root,kernel in arms:
+            pure= m.Task(50,history,root=0,kernel='pure_t')
+            task=m.Task(50,history,root=root,kernel=kernel,match_kernel=('candidate' if kernel=='shuffle' else None))
+            row=dict(history=history,root=root,kernel=kernel,task_id=task.key,
+                     g1_status='REFERENCE' if kernel in REFERENCES else 'PENDING',
+                     g1={},composition={},f64={})
+            for g in GENERATIONS:
+                task_state=row_states.get('grow:'+task.key,{}).get('status','PENDING')
+                row['composition'][str(g)]=_growth_metrics(task,g,task_state)
+                row['f64'][str(g)]={tag:_cheap_f64(task,g,tag,task_state) for tag in TAGS}
+            if kernel in BRANCHES:
+                prereq=_g1_inputs(task,pure,row_states)
+                if prereq['missing']:
+                    row['g1_status']='PENDING';row['g1']={'prerequisites':prereq}
+                elif prereq['blocked']:
+                    row['g1_status']='BLOCKED';row['g1']={'prerequisites':prereq}
+                elif prereq['unverified']:
+                    row['g1_status']='UNVERIFIED';row['g1']={'prerequisites':prereq}
+                else:
+                    try:
+                        gate=diagnostics.full_gate(task,pure_t=pure)
+                        row['g1_status']=gate.get('status','UNVERIFIED')
+                        row['g1']=gate
+                    except (OSError,ValueError,KeyError,AssertionError) as exc:
+                        row['g1_status']='UNVERIFIED';row['g1']={'reason':repr(exc)}
+            out.append(row)
+    return out
+
+
+def collect_history(data_root: Path, history: int, row_states) -> list[dict]:
+    """Collect one history and restore runner state even on parse errors."""
+    previous=runner.DATA
+    runner.DATA=Path(data_root)
+    try:return _collect_history(history,row_states)
+    finally:runner.DATA=previous
+
+
+def authorize_e1(data_root: Path, release_manifest: Path, revision: str|None=None):
+    """Authorize reads only for E1 rows whose campaign state is COMPUTED."""
+    import campaign
+    rows,manifest=campaign.validate_release(release_manifest,campaign.load_plan())
+    frozen=manifest['code_sha256']
+    if revision is not None and revision!=frozen:raise ValueError('requested revision differs from frozen release code hash')
+    e1=[r for r in rows if 'E1' in r.get('experiments',[])]
+    growth=[r for r in e1 if r['kind']=='growth']
+    depth=[r for r in e1 if r['kind']=='depth']
+    if len(growth)!=80 or len(depth)!=752 or len(e1)!=832:
+        raise ValueError(f'wrong frozen E1 ledger coverage: growth={len(growth)} depth={len(depth)} total={len(e1)}')
+    if len({r['id'] for r in e1})!=832:raise ValueError('duplicate E1 task IDs in release union')
+    previous=runner.DATA;runner.DATA=Path(data_root)
+    try:states={r['id']:campaign.state(r,frozen) for r in e1}
+    finally:runner.DATA=previous
+    return e1,states,dict(revision=frozen,growth_tasks=80,depth_tasks=752,total_tasks=832,
+                          status_counts={k:sum(v['status']==k for v in states.values()) for k in sorted({v['status'] for v in states.values()})})
+
+
+def _paired_signflip_p(values):
+    x=np.asarray(values,dtype=float);x=x[np.isfinite(x)]
+    n=len(x)
+    if n<2:return None
+    observed=abs(float(np.mean(x)))
+    if n<=20:
+        means=[abs(float(np.mean(x*np.asarray(s)))) for s in product((-1.,1.),repeat=n)]
+        return float(sum(v>=observed-1e-14 for v in means)/len(means))
+    rng=np.random.default_rng(814)
+    signs=rng.choice((-1.,1.),size=(100_000,n))
+    return float((1+np.sum(np.abs((signs*x).mean(axis=1))>=observed))/(1+len(signs)))
+
+
+def _history_lookup(rows):
+    result={}
+    for row in rows:
+        key=(int(row['history']),int(row['root']),row['kernel'])
+        if key in result:raise ValueError(f'duplicate E1 history arm {key}')
+        result[key]=row
+    return result
+
+
+def build_contrast_vectors(rows, histories=HISTORIES):
+    """Return fixed E1 paired contrast columns (history remains row unit)."""
+    lookup=_history_lookup(rows)
+    names=[]; columns=[]
+    def add(name,fn):
+        names.append(name);columns.append([fn(h) for h in histories])
+    def cell(h,r,k,section,g,key):
+        arm=lookup.get((h,r,k))
+        if arm is None:return np.nan
+        value=arm[section].get(str(g),{}).get(key,np.nan)
+        try:return float(value)
+        except (TypeError,ValueError):return np.nan
+    def subtract(a,b):
+        try:return float(a)-float(b)
+        except (TypeError,ValueError):return np.nan
+    for kernel in BRANCHES:
+        add(f'active_root_gap_g7:{kernel}',lambda h: subtract(cell(h,1,kernel,'composition',7,'active_D_share'),cell(h,0,kernel,'composition',7,'active_D_share')))
+        add(f'cumulative_root_gap_g7:{kernel}',lambda h: subtract(cell(h,1,kernel,'composition',7,'cumulative_D_fraction'),cell(h,0,kernel,'composition',7,'cumulative_D_fraction')))
+        for root in ROOTS:
+            add(f'f64_disturbance_reduction_g7:{kernel}:r{root}',
+                lambda h: subtract(lookup.get((h,root,kernel),{}).get('f64',{}).get('7',{}).get('base',{}).get('F64'),lookup.get((h,root,kernel),{}).get('f64',{}).get('7',{}).get('10',{}).get('F64')))
+    for root in ROOTS:
+        for tag in TAGS:
+            add(f'f64_candidate_minus_shuffle_{tag}_g7:r{root}',
+                lambda h,tag=tag: subtract(lookup.get((h,root,'candidate'),{}).get('f64',{}).get('7',{}).get(tag,{}).get('F64'),lookup.get((h,root,'shuffle'),{}).get('f64',{}).get('7',{}).get(tag,{}).get('F64')))
+    return names,np.asarray(columns,dtype=float).T
+
+
+def summarize(rows, *, histories=HISTORIES, bootstrap_replicates=10_000, seed=815):
+    """Aggregate G1, root composition and F64 with missingness preserved."""
+    if len(set(histories))!=len(histories):raise ValueError('history denominator contains duplicates')
+    lookup=_history_lookup(rows)
+    statuses={}
+    exact={}
+    for kernel in BRANCHES:
+        for root in ROOTS:
+            values=[lookup.get((h,root,kernel),{}).get('g1_status','PENDING') for h in histories]
+            successes=sum(x=='PASS' for x in values)
+            exact[f'{kernel}:r{root}']=dict(successes=successes,trials=len(histories),
+                statuses=values,missing=sum(x not in ('PASS','FAIL') for x in values),
+                missing_as_failure=True,cp_lower=stats.clopper_pearson_lower(successes,len(histories)))
+            statuses[f'{kernel}:r{root}']=dict(Counter(values))
+    names,matrix=build_contrast_vectors(rows,histories)
+    valid_p={};missing={}
+    for i,name in enumerate(names):
+        x=matrix[:,i];missing[name]=int((~np.isfinite(x)).sum())
+        valid_p[name]=_paired_signflip_p(x)
+    adjusted=stats.holm_adjust([valid_p[n] if valid_p[n] is not None else 1. for n in names]) if names else np.asarray([])
+    holm={n:float(v) for n,v in zip(names,adjusted)}
+    # Whole-history rows stay intact; incomplete rows are counted explicitly by
+    # the primitive and excluded only from continuous complete-case intervals.
+    available=[i for i in range(matrix.shape[1]) if np.isfinite(matrix[:,i]).sum()>=2]
+    bootstrap={name:dict(estimate=None,lower=None,upper=None,sample_sd=None,
+                         missing_blocks=int((~np.isfinite(matrix[:,i])).sum()),
+                         complete_blocks=int(np.isfinite(matrix[:,i]).sum()),status='UNAVAILABLE_INSUFFICIENT_BLOCKS')
+               for i,name in enumerate(names)}
+    if available:
+        reduced=matrix[:,available]
+        if np.isfinite(reduced).all(axis=1).sum()>=2:
+            result=stats.paired_block_bootstrap(reduced,replicates=bootstrap_replicates,seed=seed)
+            for j,i in enumerate(available):
+                bootstrap[names[i]]=dict(estimate=float(result.estimate[j]),lower=float(result.lower[j]),upper=float(result.upper[j]),
+                    sample_sd=float(np.std(matrix[np.isfinite(matrix[:,i]),i],ddof=1)),
+                    missing_blocks=int((~np.isfinite(matrix[:,i])).sum()),complete_blocks=int(np.isfinite(matrix[:,i]).sum()),status='COMPUTED')
+    return dict(schema='mgrel05.e1-pilot-review',schema_version=1,
+        denominator=dict(histories=list(histories),n=len(histories),branches=list(BRANCHES),roots=list(ROOTS)),
+        g1=dict(status_counts=statuses,exact_binomial=exact),
+        continuous=dict(contrast_names=names,contrasts=bootstrap,missing_by_contrast=missing,
+                        p_values=valid_p,holm_adjusted=holm,holm_missing_as_p1=True,
+                        holm_family='all fixed E1 continuous contrast columns jointly',
+                        interval_method='whole-history paired max-|t| bootstrap'),
+        records=rows)
+
+
+def power_plan(summary, *, target_effects, equivalence_name, equivalence_margin,
+               success_probability, success_lower_bound, target_power=.90,
+               alpha_family=.05, max_n=4096, simulations=20_000):
+    """Use pilot SDs only; fixed effect/margin inputs define the planned tests."""
+    contrasts=summary.get('continuous',{}).get('contrasts') or {}
+    expected=summary.get('denominator',{}).get('n')
+    incomplete=[]
+    if expected!=len(HISTORIES):incomplete.append('history denominator is not the frozen eight')
+    for arm,result in summary.get('g1',{}).get('exact_binomial',{}).items():
+        if result.get('trials')!=len(HISTORIES) or result.get('missing',len(HISTORIES)):
+            incomplete.append(f'G1 {arm} has missing/blocked histories')
+    for name,value in contrasts.items():
+        if value.get('status')!='COMPUTED' or value.get('missing_blocks')!=0:
+            incomplete.append(f'contrast {name} has missing/blocked histories')
+    if incomplete:
+        return dict(status='POWER_UNAVAILABLE_INCOMPLETE_PILOT',reasons=incomplete,
+                    confirm_n=None,blind_n=None,estimated_family_power=None)
+    if not target_effects:raise ValueError('fixed target effects are required')
+    missing=[name for name in target_effects if name not in contrasts or contrasts[name].get('sample_sd') is None]
+    if missing:raise ValueError(f'pilot variance unavailable for contrasts: {missing}')
+    if equivalence_name not in contrasts or contrasts[equivalence_name].get('sample_sd') is None:
+        raise ValueError(f'pilot equivalence variance unavailable for {equivalence_name}')
+    result=stats.combined_family_power_plan(
+        pilot_sd=[contrasts[name]['sample_sd'] for name in target_effects],target_effect=list(target_effects.values()),
+        equivalence_sd=contrasts[equivalence_name]['sample_sd'],equivalence_margin=equivalence_margin,equivalence_effect=0.,
+        success_probability=success_probability,success_lower_bound=success_lower_bound,
+        target_power=target_power,alpha_family=alpha_family,max_n=max_n,simulations=simulations)
+    return dict(status='COMPUTED',plan_status=result.status,**{k:v for k,v in result.__dict__.items() if k!='status'})
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--data-root',type=Path,required=True)
+    p.add_argument('--release-manifest',type=Path,required=True)
+    p.add_argument('--revision',help='optional exact frozen code hash; otherwise taken from release manifest')
+    p.add_argument('--output',type=Path,required=True)
+    p.add_argument('--bootstrap-replicates',type=int,default=10_000)
+    a=p.parse_args()
+    e1,states,authorization=authorize_e1(a.data_root,a.release_manifest,a.revision)
+    rows=[]
+    for history in HISTORIES:rows.extend(collect_history(a.data_root,history,states))
+    report=summarize(rows,bootstrap_replicates=a.bootstrap_replicates)
+    report['authorization']=authorization
+    a.output.parent.mkdir(parents=True,exist_ok=True)
+    a.output.write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')
+    print(json.dumps(dict(output=str(a.output),histories=len(HISTORIES),coverage=authorization,g1=report['g1']['exact_binomial'],
+                          contrast_columns=len(report['continuous']['contrast_names'])),indent=2))
+
+
+if __name__=='__main__':main()

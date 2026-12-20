@@ -236,3 +236,5 @@ Third three-agent historical checkpoint: 672/1,984 computed, 1,312 pending; inde
 Second scientific pilot checkpoint: 47 E1 growth tasks completed and artifact-audited, 17,633 remaining pilot tasks. Independent replication conclusions await complete growth/depth history blocks.
 
 Fourth historical checkpoint: 702/1,984 computed, 1,282 pending; 378 historical-extension cells independently audited, including 300 projector ranks.
+
+All 80 independently seeded E1 growth tasks completed and passed artifact audit. The 752 full E1 depth cells and other pilot scopes are pending; the coordinator adopted a reviewed cached scheduling wrapper preserving the frozen scientific worker and ledger. [Operational amendment](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-02.md).
