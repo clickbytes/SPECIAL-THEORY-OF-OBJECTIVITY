@@ -1,0 +1,9 @@
+# Two archive-only revisions of fixed-cut matching
+
+20 December 2026. Earlier strict [search](../cut-matching/README.md) found zero paired complete histories. Compare two prespecified revisions separately on the same 64 untreated REC05 g3 roots. No new histories, treated gaps or responses.
+
+R2a preserves the untreated Fiedler sweep cut and all switch, orientation, connectivity and common-deletion rules. It permits sorted inserted lengths to differ by at most one hop coordinatewise, requires equal integer sum of the four lengths and requires every length to remain in its original band. The relaxed coordinate rule can confound nonlinear length effects, so record the actual lengths and keep the exact condition as a diagnostic.
+
+R2b preserves exact length multiset matching and uses a bank of up to three cuts derived from the first three nonconstant normalized eigenvectors of the untreated graph. Each eigenvector must be separated from adjacent eigenvalues by relative 1e-6 and 100 residuals. Use the same degree-weighted sweep for each cut, retain only distinct partitions up to complement and conductance ≤ twice the first-mode sweep conductance. Always consider the first-mode partition first. A candidate may differ in crossing count for any admissible fixed cut. Record which cut and its conductance. This changes the estimand and is an archival feasibility check.
+
+Each variant and band uses 50,000 candidate blocks per root, with the exact same predeclared candidate stream as the previous search. For R2b apply that shared proposal set to the admissible cut bank in deterministic modal order. Stop at first legal witness for the selected cut, or continue to the next admissible cut if no witness exists. Record all root outcomes, mode availability, attempts and full witness details. Check all switch prefixes independently. Report paired support separately from roots. No claim of exhaustive feasibility. No outcome-based changes.
