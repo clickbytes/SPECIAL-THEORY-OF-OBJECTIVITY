@@ -7,7 +7,7 @@ released family50 candidate history, both roots and base/10%
 disturbance, at g6 and g7. This is a workload benchmark on selected
 native pilot graphs. No native computation has been replaced.
 
-[Protocol](PROTOCOL.md), frozen at commit `798455ef4f).
+[Protocol](PROTOCOL.md), frozen at commit `798455ef4f`.
 [Benchmark source](bigbench.py), recorded in commit `946d734de9`.
 [Full matched receipts](benchmark-large.json). Native archive root:
 `STO-MGREL05-worktree/docs/material-time/mg-rel-05`.

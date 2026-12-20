@@ -6,7 +6,7 @@ family50 development snapshots used in [D01-R2](BENCHMARK.md) were
 reverified and read without native writes. No frozen E6 gap was read,
 changed or substituted. This is a separate numerical reference.
 
-[Protocol](GAP-PROTOCOL.md) frozen at `5daff67382);
+[Protocol](GAP-PROTOCOL.md) frozen at `5daff67382`.
 [code](gap_index.py) committed at `61ff5fd0fd` before the large
 readout. [Complete results](gap-large.json) include exact small
 control counts, both orderings, both endpoint checks and input
