@@ -494,3 +494,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [N03-R2 exact index certificates](material-time/mg-rel-05/deduction/next-decision-N-supplement/CERT-R2-READOUT.md). Complete eight-fixture finite dyadic bracket verification.
 - [Extended interval calibration and known-model identity rank test](material-time/mg-rel-05/deduction/next-decision-Q-urn/README.md). Independent regime-transfer limits and calibrated model-null diagnostic.
 - [Whole-window archived audit parity](material-time/mg-rel-05/deduction/next-decision-Q-audit/README.md). Full verified 8,268-task native snapshot and later archive receipt.
+
+[MG5-WINDOW-history-1797804940734722300](material-time/mg-rel-05/window-evidence/history-1797804940734722300.json) history drained audit at 2026-12-20T22:16:25Z, 103 pending. Next stage history.
