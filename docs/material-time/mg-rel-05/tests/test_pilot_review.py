@@ -137,6 +137,7 @@ def test_release_adapter_resolves_relative_data_root_before_state_validation(tmp
     assert seen and all(path==tmp_path.resolve() for path in seen)
     assert review.runner.DATA==review.runner.HERE/'data'
     assert coverage['status_counts']=={'PENDING':832}
+    assert sum(sum(x.values()) for x in coverage['status_counts_by_history'].values())==832
 
 
 def test_stale_artifact_hash_state_blocks_native_row_read(tmp_path):
