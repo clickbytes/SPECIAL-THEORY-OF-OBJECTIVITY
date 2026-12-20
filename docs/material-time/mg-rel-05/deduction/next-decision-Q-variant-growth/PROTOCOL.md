@@ -34,3 +34,35 @@ until native workers drain, locks are held and failure evidence is
 archived. The original task identities and frozen runtime inputs
 remain intact. Preserve fatal conditions and explicit unresolved
 legacy metrics. No confirmation/blind admission.
+
+## Second live variant validator defect (00:41 CET)
+
+The triangle exact shuffle exposed a separate original assertion in
+TrackedGraph.verify: motif-birth checks tested shared >=2 although
+path_2/triangle have initial_n=3. Shared vertex index 2 is initial,
+has vertex_tags=-1 and lacks a motif birth event. The requirement
+therefore does not apply to it. Independently validate the same
+native star reconstruction with shared >= self.initial_n, retaining
+all other checks and returned native fields. Do not repair initial
+vertex tags or modify the growth rule. Also record that the old
+degree_weighted_total field is 16t, omitting the initial line-graph
+degree sum (2 or 6 for path_2/triangle). This legacy field is
+retained for exact replay and is not interpreted as the total for
+these variants; all actual graph checks and normalized interface
+masses use the native exact counts. Full native source and runtime
+hash remain unchanged. Preserve all second-failure states before
+restarting with the separate validator wrapper version.
+
+## Recovery restart closure
+
+An independent reviewer confirmed that a crash between a computed
+parent's native state write and recover_children could leave eligible
+BLOCKED descendants at restart. The versioned second growth worker
+uses the existing StateCache.recover_children method once for already
+computed parents inside the scheduler lock, before admission. This
+retains native blocked-state archival and respects true blocked
+snapshot guards. This is an operational replay safeguard. Archive
+all newly identified failures separately. A real BLOCKED perturbation
+cannot be made COMPUTED by manufacturing a trap file; if original
+output_manifest demands an impossible artifact for it, preserve
+the failure and review separately.

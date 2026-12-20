@@ -1,0 +1,272 @@
+{
+  "order": [
+    [
+      0,
+      "base"
+    ],
+    [
+      1,
+      "base"
+    ],
+    [
+      0,
+      "10"
+    ],
+    [
+      1,
+      "10"
+    ],
+    [
+      2,
+      "base"
+    ],
+    [
+      3,
+      "base"
+    ],
+    [
+      4,
+      "base"
+    ],
+    [
+      5,
+      "base"
+    ]
+  ],
+  "fixtures": [
+    {
+      "case": 0,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 1,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    },
+    {
+      "case": 0,
+      "tag": "10",
+      "methods": [],
+      "disturbance_attempt": {
+        "status": "FAILED_PROCESS",
+        "returncode": 1,
+        "process_wall_seconds": 5.8264959959778935,
+        "headroom": {
+          "mem_available": 20948828160,
+          "load": 5.65,
+          "cpus": 16,
+          "disk_free": 244784586752,
+          "ok": true
+        },
+        "log": "fixture-case0-10.log",
+        "log_sha256": "f1d01e0b101b97c465f900705dfbd70aacb32c52af5ec069df6b103cef92fbe9"
+      },
+      "status": "HELD_FIXTURE"
+    },
+    {
+      "case": 1,
+      "tag": "10",
+      "methods": [],
+      "disturbance_attempt": {
+        "status": "FAILED_PROCESS",
+        "returncode": 1,
+        "process_wall_seconds": 4.675075823965017,
+        "headroom": {
+          "mem_available": 20884647936,
+          "load": 5.84,
+          "cpus": 16,
+          "disk_free": 244783243264,
+          "ok": true
+        },
+        "log": "fixture-case1-10.log",
+        "log_sha256": "0ebb4a26c5c3b075e124697e7fea7e06ac745e8a5240821105a309d5dbf8d579"
+      },
+      "status": "HELD_FIXTURE"
+    },
+    {
+      "case": 2,
+      "tag": "base",
+      "methods": [
+        {
+          "mode": "gap_only",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 258.5181737639941,
+            "headroom": {
+              "mem_available": 20924903424,
+              "load": 6.24,
+              "cpus": 16,
+              "disk_free": 244773240832,
+              "ok": true
+            },
+            "log": "case2-base-gap_only.log",
+            "log_sha256": "9a7b166594f01c45beb93d47368d4769168a9714867f66608b5bd255047621a6"
+          }
+        },
+        {
+          "mode": "cached",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 104.06265096802963,
+            "headroom": {
+              "mem_available": 22140198912,
+              "load": 7.0,
+              "cpus": 16,
+              "disk_free": 244525998080,
+              "ok": true
+            },
+            "log": "case2-base-cached.log",
+            "log_sha256": "e3e325c1eabc14db0d39adabe4b472e47271cee306ec18d054cd5b43216a47d6"
+          }
+        }
+      ],
+      "generation_attempt": {
+        "status": "EXITED",
+        "returncode": 0,
+        "process_wall_seconds": 12.786139433039352,
+        "headroom": {
+          "mem_available": 20973502464,
+          "load": 6.01,
+          "cpus": 16,
+          "disk_free": 244782112768,
+          "ok": true
+        },
+        "log": "fixture-case2-base.log",
+        "log_sha256": "703aa62973550268aca7673823436c582f920e92086c8530a1f7d5af72d08854"
+      },
+      "unmodified_native_reference_status": "NOT_RUN_REPLACEMENT_CONTROL",
+      "status": "PASS"
+    },
+    {
+      "case": 3,
+      "tag": "base",
+      "methods": [
+        {
+          "mode": "cached",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 118.50168595300056,
+            "headroom": {
+              "mem_available": 22107193344,
+              "load": 5.69,
+              "cpus": 16,
+              "disk_free": 244497952768,
+              "ok": true
+            },
+            "log": "case3-base-cached.log",
+            "log_sha256": "ffb82ef92bdd29ce1e34988773113665914d41805b9f645af3b77defa0c1f0a3"
+          }
+        },
+        {
+          "mode": "gap_only",
+          "status": "COMPUTED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 273.64694000198506,
+            "headroom": {
+              "mem_available": 22120144896,
+              "load": 5.75,
+              "cpus": 16,
+              "disk_free": 244485054464,
+              "ok": true
+            },
+            "log": "case3-base-gap_only.log",
+            "log_sha256": "7d48a2426a1258daf5638b6eda6c4880cceb59586c87ed6029e27d27b0d4cb13"
+          }
+        }
+      ],
+      "generation_attempt": {
+        "status": "EXITED",
+        "returncode": 0,
+        "process_wall_seconds": 12.046892751997802,
+        "headroom": {
+          "mem_available": 22100291584,
+          "load": 5.72,
+          "cpus": 16,
+          "disk_free": 244505821184,
+          "ok": true
+        },
+        "log": "fixture-case3-base.log",
+        "log_sha256": "14043c096134b82c5cd085cdb0a14ca8fe8ec2f4e5402da4cc71b4020c1df678"
+      },
+      "unmodified_native_reference_status": "NOT_RUN_REPLACEMENT_CONTROL",
+      "status": "PASS"
+    },
+    {
+      "case": 4,
+      "tag": "base",
+      "methods": [
+        {
+          "mode": "gap_only",
+          "status": "FAILED",
+          "attempt": {
+            "status": "EXITED",
+            "returncode": 0,
+            "process_wall_seconds": 521.7444040089613,
+            "headroom": {
+              "mem_available": 20858408960,
+              "load": 8.29,
+              "cpus": 16,
+              "disk_free": 244264202240,
+              "ok": true
+            },
+            "log": "case4-base-gap_only.log",
+            "log_sha256": "afdcc91a2fd3c15dc25d2b4ca61a36ed5ceca61b1f62fe718ad1d470179ba218"
+          }
+        },
+        {
+          "mode": "cached",
+          "status": "TIMEOUT",
+          "attempt": {
+            "status": "TIMEOUT",
+            "timeout": 159.81762126798276,
+            "process_wall_seconds": 159.83715233800467,
+            "headroom": {
+              "mem_available": 20316352512,
+              "load": 9.1,
+              "cpus": 16,
+              "disk_free": 242964684800,
+              "ok": true
+            },
+            "log": "case4-base-cached.log",
+            "log_sha256": "0795d14950518a41eb9646834f76b51bce2d8f5977593144ded349b81a69d4c8"
+          }
+        }
+      ],
+      "generation_attempt": {
+        "status": "EXITED",
+        "returncode": 0,
+        "process_wall_seconds": 27.643895918969065,
+        "headroom": {
+          "mem_available": 20763205632,
+          "load": 8.32,
+          "cpus": 16,
+          "disk_free": 244293648384,
+          "ok": true
+        },
+        "log": "fixture-case4-base.log",
+        "log_sha256": "4cfedfe274b330bb64e0e440a42691654534259a62681b0eabfb981a11f63778"
+      },
+      "unmodified_native_reference_status": "NOT_RUN_REPLACEMENT_CONTROL",
+      "status": "INCOMPLETE_PAIR"
+    },
+    {
+      "case": 5,
+      "tag": "base",
+      "methods": [],
+      "status": "NOT_RUN_BUDGET"
+    }
+  ],
+  "reference_mode": "gap_only",
+  "candidate_mode": "cached"
+}

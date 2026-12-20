@@ -50,18 +50,25 @@ def main():
                 logcopy=out/(path.stem+'.log')
                 shutil.copyfile(log,logcopy)
                 row=value['task'];variant=row['task'].get('initial_graph','single_edge')
-                known=(row['kind']=='growth' and variant in ('path_2','triangle') and value.get('error')=='AssertionError()'
-                       and 'assert check_output(row)' in log.read_text())
+                log_text=log.read_text()
+                known_scope=row['kind']=='growth' and variant in ('path_2','triangle') and value.get('error')=='AssertionError()'
+                if known_scope and 'assert check_output(row)' in log_text:
+                    diagnosis='VARIANT_LEGACY_TRAP_ARTIFACT_MISSING'
+                elif known_scope and 'assert self.vertex_tags[shared]' in log_text and 'in verify' in log_text:
+                    diagnosis='VARIANT_INITIAL_VERTEX_GUARD'
+                else:
+                    diagnosis='UNRESOLVED'
+                known=diagnosis!='UNRESOLVED'
                 folder=site/'data'/ident.removeprefix('grow:')
                 artifacts=[]
                 for p in sorted(folder.glob('*')):
                     if p.is_file():artifacts.append(dict(path=str(p.relative_to(site)),size=p.stat().st_size,sha256=sha(p)))
-                record.update(known_variant_missing_trap=known,log=logcopy.name,log_sha256=sha(logcopy),
+                record.update(known_variant_failure=known,diagnosis=diagnosis,log=logcopy.name,log_sha256=sha(logcopy),
                               partial_artifacts=artifacts)
             records.append(record)
         output=dict(native_release_sha256=sha(site/'PILOT-RELEASE.json'),failures=len(failures),
                     blocked_dependents=sum(x['status']=='BLOCKED' for x in records),
-                    all_failures_known=all(x.get('known_variant_missing_trap') for x in records if x['status']=='FAILED'),
+                    all_failures_known=all(x.get('known_variant_failure') for x in records if x['status']=='FAILED'),
                     records=records)
         (out/'receipt.json').write_text(json.dumps(output,indent=2,allow_nan=False)+'\n')
         print(json.dumps({k:v for k,v in output.items() if k!='records'},indent=2))

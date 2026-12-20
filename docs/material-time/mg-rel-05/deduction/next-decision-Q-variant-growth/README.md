@@ -95,3 +95,36 @@ The first-live checksum scan actually caught five recovered tasks
 by 00:39:42; the earlier three-event journal checkpoint was the
 first reported subset. All five retained their 50 previous artifact
 hashes and four new measured trap files.
+
+## Second independent validator fault
+
+The first live recovery exposed a triangle shuffle failure before
+graph completion. The native motif-birth assertion checks shared
+vertex index >=2; initial vertex 2 for a three-vertex starting graph
+has no motif-birth label. The [variant-only corrected validator](variant_verify.py)
+replaces exactly two native guards with shared >= self.initial_n.
+The independent reviewer checked every ordered slot/type path
+through three replacements for both roots: 1,110 single-edge,
+2,810 path_2 and 5,198 triangle states. All native-successful
+outputs identical, and 1,700 previously failing triangle fixture
+states now pass with all invariants. The exact weighted-degree sum
+is 16t plus the initial total (0,2,6); the original field retains
+16t for exact replay. The native delta bound still holds in
+those controls and in the variant star bound proof. Single-edge
+verification is unchanged. No graph update rule is altered.
+
+[Actual isolated triangle matched-shuffle replay](initial-vertex-replay.json)
+reproduced the exact h201/r0 original failure and then ran the
+original complete native g7 worker using the variant-only validator
+and actual independent trap augmentation, with COMPUTED state,
+full output manifest and the exact offset checked at each g3–g7
+vertex snapshot. The [test code](initial_vertex_check.py)
+also checks 96 tiny sequences. [Startup dependency recovery test](test_recovery.py)
+demonstrates that the existing native recovery method safely reopens
+a previously blocked child when its parent is already computed after
+a crash, preserving the previous blocked-state JSON. The new
+[growth worker](growth_worker_v2.py) invokes that method under the
+existing scheduler lock and adds validator provenance. The first
+direct recovery unit still runs the earlier trap-only wrapper; after
+its drain all newly failed states will be captured again before
+the corrected second wrapper is used.

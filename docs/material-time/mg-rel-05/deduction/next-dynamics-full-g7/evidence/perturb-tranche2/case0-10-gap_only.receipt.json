@@ -1,0 +1,253 @@
+{
+  "case": 0,
+  "schedule": "uniform_edge",
+  "initial_graph": "single_edge",
+  "tag": "10",
+  "mode": "gap_only",
+  "generation": 7,
+  "id": "MG5-D01-R3-X-9a5ae91f96d13da1024c3718b91e9636599ead9457b867fbe37ff26c2e987e46",
+  "identity": {
+    "schema": "D01-R3-FULL-EXPLORATORY",
+    "mode": "gap_only",
+    "task_key": "D01-R3-EXPLORATORY-f50-h208-r0-q05000-a02500-b02500-B-candidate",
+    "source": {
+      "base_manifest_sha256": "96caf83baac16cc0be7902cfa85654b7381b0e460b0b33527a1b6124dff3bb7a",
+      "disturbance_manifest_sha256": "ffa70edb513966f2ed76bd469eec02c9376847d8accc1a9defd8c174562d4d43",
+      "g": 7,
+      "tag": "10",
+      "n": 223950,
+      "m": 279936,
+      "graph_sha256": "c8091ff0fe745d5b061d2c464de45a31f24e000cf2d5023d392ddb8056a3baed",
+      "snapshot_sha256": "6d19db913a1dc05049339228c3b8e9476c0254edab02d7d00f40f2adfab17b9e",
+      "event_index": 55987,
+      "metadata_status": "BLOCKED_TRANSFER",
+      "perturbation": {
+        "intermediate": {
+          "target": 0.02,
+          "achieved": 0.020001000228623684,
+          "changed": 5599,
+          "attempts": 3465,
+          "accepted": 2857,
+          "rejected": 608,
+          "reached": true
+        },
+        "final": {
+          "target": 0.1,
+          "achieved": 0.10000142889803383,
+          "changed": 27994,
+          "attempts": 16048,
+          "accepted": 12894,
+          "rejected": 3154,
+          "reached": true
+        }
+      }
+    },
+    "seed_words": [
+      1311982151,
+      0,
+      100,
+      7,
+      1
+    ],
+    "code_sha256": "95dbef4d95d172639ffcb366c611644938308ea690c7aeebc9dcf9ec60b63ced",
+    "source_policy": "legacy same-source engineering parity"
+  },
+  "code": {
+    "files": {
+      "deduction/next-dynamics-full-g7/fixture.py": "c07ac2ceab733fbf90e34a80e865756608a0fcb293a700caac2500f76272437b",
+      "deduction/next-dynamics-full-g7/full_probe.py": "b172a56ddb34c8f6a5ad3a9572b1c1d3d6b32a72e56a9f139cbd69bc363d5e46",
+      "scaling.py": "aacf161eb1c44f1cf2a88f0f2799c82d5bbb2e6850b1130f4d95203ebae12020",
+      "runner.py": "dc64e76097a226a1e396a1f84413b798c307fb5f98522f60d7573ae60a99898e",
+      "mechanisms.py": "9bb077bbb9914af26d0d7cc372b7bb3cd8db42775244d7ee2ac8833849222c96",
+      "models.json": "2c4e3946cfc7fc096132c8747f8b354443f90bbd2ce09070217c27b84633a822",
+      "deduction/next-decision-N-supplement/native.py": "c014d0248beb3aae13eb65566aff58c20df370513135ad36638c98bc31624de9",
+      "deduction/next-dynamics-full-g7/verified_relaxation.py": "4bfea0ca1c10d76d0d2dd4d9de7d4284d63bafcc9548d9be71bbb2ce5d1beafb",
+      "deduction/next-decision-N-correction/corrected.py": "be0b7fb7246fba0320ec9b7222086b7169a965cbe7944e7d63ed6d09cc7e6306",
+      "deduction/next-decision-N/admissibility.py": "c19336df6cecb581cc33664d3a409c824ef2ebc934758ace618d75be8b0be5b1",
+      "deduction/next-decision-N-supplement/gap_index.py": "9e26aee061612ffc356f8f5ee2cb0b8f514d8175680794bf377cf6c927cd44ba"
+    },
+    "python": [
+      3,
+      13,
+      5
+    ],
+    "numpy": "2.2.4",
+    "scipy": "1.15.3"
+  },
+  "input_bytes": 4918133,
+  "status": "COMPUTED",
+  "record_sha256": "d4dc9778bcd00497920a1f33837eba24c32088675d2beeae377b1cc0b16edbca",
+  "raw_bytes": 2707263,
+  "compressed_bytes": 442119,
+  "n": 223950,
+  "m": 279936,
+  "relaxation": {
+    "status": "NUMERIC_INDEX_BRACKET",
+    "gap": 2.100712028246299e-07,
+    "relaxation_time": 4760290.732637032,
+    "estimate": {
+      "status": "NUMERICALLY_RESOLVED",
+      "gap": 2.100712028246299e-07,
+      "dense_gap": null,
+      "max_gap_rel_error": 1.4979883999899357e-10,
+      "max_residual": 2.1135945496609334e-14,
+      "null_value_error": 8.816956530383144e-17,
+      "null_residual": 1.0086980606549172e-15,
+      "null_overlap_error": 2.4200641490779162e-12,
+      "positive_null_overlap": 2.961338568433598e-15,
+      "gap_multiplicity": null,
+      "projector_min_singular": null,
+      "projector_status": "NOT_DENSE_CHECKED",
+      "exact_lower": null,
+      "exact_upper": null
+    },
+    "brackets": [
+      {
+        "relative_halfwidth": 0.0001,
+        "lower": 2.1005019570434744e-07,
+        "upper": 2.1009220994491236e-07,
+        "lower_counts": [
+          {
+            "status": "RESOLVED",
+            "count": 1,
+            "ordering": "MMD_AT_PLUS_A",
+            "congruent": true,
+            "min_scaled_pivot": 1.5953445765919898e-06,
+            "max_scaled_pivot": 1.0,
+            "relative_symmetry_error": 3.3241347435287444e-17,
+            "max_relative_action_error": 1.3433935551579352e-16,
+            "lower_nnz": 621515,
+            "upper_nnz": 621515,
+            "matrix_nnz": 783822,
+            "seconds": 0.2878775169956498
+          },
+          {
+            "status": "RESOLVED",
+            "count": 1,
+            "ordering": "MMD_ATA",
+            "congruent": true,
+            "min_scaled_pivot": 1.6034175208540045e-05,
+            "max_scaled_pivot": 1.0,
+            "relative_symmetry_error": 3.4191918062610834e-17,
+            "max_relative_action_error": 1.3279291253048748e-16,
+            "lower_nnz": 620264,
+            "upper_nnz": 620264,
+            "matrix_nnz": 783822,
+            "seconds": 0.29661770700477064
+          }
+        ],
+        "upper_counts": [
+          {
+            "status": "RESOLVED",
+            "count": 2,
+            "ordering": "MMD_AT_PLUS_A",
+            "congruent": true,
+            "min_scaled_pivot": 1.595472391814721e-06,
+            "max_scaled_pivot": 1.0,
+            "relative_symmetry_error": 4.994074086125464e-17,
+            "max_relative_action_error": 1.315711795870606e-16,
+            "lower_nnz": 621515,
+            "upper_nnz": 621515,
+            "matrix_nnz": 783822,
+            "seconds": 0.3137462030281313
+          },
+          {
+            "status": "RESOLVED",
+            "count": 2,
+            "ordering": "MMD_ATA",
+            "congruent": true,
+            "min_scaled_pivot": 1.6103135605181016e-05,
+            "max_scaled_pivot": 1.0,
+            "relative_symmetry_error": 4.6180906038157785e-17,
+            "max_relative_action_error": 1.3038319605846738e-16,
+            "lower_nnz": 620264,
+            "upper_nnz": 620264,
+            "matrix_nnz": 783822,
+            "seconds": 0.31006976298522204
+          }
+        ],
+        "success": true
+      }
+    ],
+    "seconds": 13.95831914502196
+  },
+  "metadata": "BLOCKED_TRANSFER",
+  "growing": "BLOCKED_UNVERIFIED_CONSECUTIVE_METADATA",
+  "event": "BLOCKED_COST_NOT_RELEASED",
+  "timing": {
+    "input_verify_seconds": 0.013792744954116642,
+    "input_copy_verify_seconds": 0.009958404989447445,
+    "full_native_job_interface_seconds": 116.77215337398229,
+    "native_json_read_seconds": 0.02782009303336963,
+    "archive_write_seconds": 0.12723406398436055,
+    "archive_verify_seconds": 0.03326018695952371
+  },
+  "stages": {
+    "_graph": {
+      "seconds": 0.6567736759898253,
+      "calls": 2
+    },
+    "_snapshot_metadata": {
+      "seconds": 0.6358234860235825,
+      "calls": 2
+    },
+    "_walk": {
+      "seconds": 15.344001223042142,
+      "calls": 2
+    },
+    "_ball_counts": {
+      "seconds": 12.663844769005664,
+      "calls": 1
+    },
+    "_sampled_distance_scale": {
+      "seconds": 6.836023271956947,
+      "calls": 1
+    },
+    "_contract": {
+      "seconds": 0.9460979330469854,
+      "calls": 2
+    },
+    "_maximal_matching_map": {
+      "seconds": 0.6215205010375939,
+      "calls": 1
+    },
+    "propagation": {
+      "seconds": 10.375306656991597,
+      "calls": 1
+    },
+    "_energy_density": {
+      "seconds": 21.72607462084852,
+      "calls": 72
+    },
+    "_radius_summary": {
+      "seconds": 16.95821954519488,
+      "calls": 84
+    },
+    "_energy_radius_summary": {
+      "seconds": 15.525491375068668,
+      "calls": 72
+    },
+    "_relaxation": {
+      "seconds": 13.961170292051975,
+      "calls": 1
+    },
+    "_ancestry_summary": {
+      "seconds": 0.0,
+      "calls": 0
+    },
+    "growing_generation_probe": {
+      "seconds": 0.0,
+      "calls": 0
+    },
+    "_tag_geometry_correlation": {
+      "seconds": 0.0,
+      "calls": 0
+    },
+    "_atomic": {
+      "seconds": 0.02461407898226753,
+      "calls": 1
+    }
+  },
+  "overall_seconds": 116.98912640998606,
+  "peak_kib": 671468
+}

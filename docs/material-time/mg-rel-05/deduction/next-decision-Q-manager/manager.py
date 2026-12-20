@@ -97,6 +97,9 @@ def main():
         if variant_worker:
             provenance.update(variant_growth_worker_sha256=digest(variant_worker),
                               variant_trap_sha256=digest(variant_worker.parent/'variant_trap.py'))
+            verifier=variant_worker.parent/'variant_verify.py'
+            if verifier.is_file():
+                provenance['variant_verify_sha256']=digest(verifier)
         original_archive(dict(summary,manager=provenance),paths,directory,stamp)
 
     window_evidence.archive=archive

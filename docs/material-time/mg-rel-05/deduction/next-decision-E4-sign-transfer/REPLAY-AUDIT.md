@@ -1,0 +1,3 @@
+# Independent complete replay, 21 December 2026
+
+Ran `bash replay.sh` with the frozen one-thread BLAS and 3 GiB VM cap. Completed in 6m16s under concurrent native production. All 32 g6 and fixed first eight g7 histories, raw graph-mask and packed sequence evidence, both chronological reports and the independent sequence audit matched the original files byte-for-byte. The audit repeated 240 paired root/condition rows, 1008 exact block-count checks, 960 graph masks, 120 native mask comparisons and 48 g7 prefix pairs. The original source and evidence remain immutable. No fresh seeds or sample replacement.

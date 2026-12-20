@@ -1,0 +1,160 @@
+{
+  "choice_eligible": true,
+  "h": 27,
+  "namespace": 1196573010,
+  "roots": [
+    {
+      "choice": {
+        "Z0": 301984,
+        "attempts": 202,
+        "checks": {
+          "prefixes": 60,
+          "witnesses": 6
+        },
+        "edges_sha256": "ca7111c723d65a6e9401342d150bb9263d4d85a4426ca8c8814dda409c2fdda1",
+        "far_Z": 98680,
+        "far_alt_Z": 98680,
+        "far_alt_switches": "30-67 5-34 13-126 0-1 85-91 215-173 3-64 26-43 28-163 89-208",
+        "far_distinct_Z": 1,
+        "far_max_Z": 98680,
+        "far_min_Z": 98680,
+        "far_range_Z0": 0.0,
+        "far_switches": "30-67 5-34 13-126 0-1 85-91 215-173 3-64 26-43 28-163 89-208",
+        "feasible": 71,
+        "history": 27,
+        "incomplete_group": 0,
+        "initial_span": 0,
+        "isolated_far": 38,
+        "middle_Z": 98680,
+        "middle_alt_Z": 132544,
+        "middle_alt_switches": "67-43 126-30 91-13 34-0 64-215 89-3 1-5 163-85 26-173 28-208",
+        "middle_disconnected": 2,
+        "middle_distinct_Z": 2,
+        "middle_max_Z": 132544,
+        "middle_min_Z": 98680,
+        "middle_range_Z0": 0.11213839143795698,
+        "middle_switches": "64-215 126-30 91-13 163-5 34-0 67-43 173-28 208-1 3-89 26-85",
+        "no_far_matching": 68,
+        "no_far_witness": 3,
+        "passed": true,
+        "root": 0,
+        "short_Z": 98680,
+        "short_alt_Z": 120656,
+        "short_alt_switches": "34-67 43-0 89-85 173-208 215-30 1-26 28-3 5-13 64-163 91-126",
+        "short_disconnected": 20,
+        "short_distinct_Z": 2,
+        "short_max_Z": 120656,
+        "short_min_Z": 98680,
+        "short_range_Z0": 0.07277206739429903,
+        "short_switches": "64-126 215-30 91-163 13-5 34-67 0-43 173-208 28-1 3-26 89-85",
+        "slots": "0 1 3 5 13 26 28 30 34 43 64 67 85 89 91 126 163 173 208 215",
+        "span": 0,
+        "span_Z0": 0.0,
+        "tags_sha256": "f0d63cc448575bc55094874759aba8a69fa90ac989922dc4d3c30f99a4073685"
+      },
+      "prediction": {
+        "arms": [
+          {
+            "arm": "short",
+            "edges3_sha256": "89306ad4fccdd299114ef92725c0d52ac88294b0442d6b460ba9f43d9ed57d8f",
+            "gap3": 0.0026375224703370573,
+            "harmonic5": 2.977219819116171e-05,
+            "quadratic5": 2.8880373096616964e-05
+          },
+          {
+            "arm": "far",
+            "edges3_sha256": "da549e0a12a7cb92c14337c18d6974789266c8382e84cf2b48100ec7e16f2979",
+            "gap3": 0.005446082235916346,
+            "harmonic5": 6.023495906331629e-05,
+            "quadratic5": 5.6423165063761594e-05
+          }
+        ],
+        "births5_sha256": "1565332d5ab088ffe8dc7129379f8bea767f25a0119bb4029a350c17037c7e84",
+        "control5_sha256": "f30cd13d5140d4ea7e985c536b7379544d7a4d299eb851807cdf33b6703e5c0e",
+        "slots5_sha256": "bf899fd97da2b1091e4d5fda53c8680f86b7916fac34773e2eedbf7557991f15"
+      },
+      "root": 0,
+      "status": "SELECTED"
+    },
+    {
+      "choice": {
+        "Z0": 481800,
+        "attempts": 147,
+        "checks": {
+          "prefixes": 60,
+          "witnesses": 6
+        },
+        "edges_sha256": "22e811927b70041aa86a91591fe53acb48784be29ec9fbfa8abf5efc785729af",
+        "far_Z": 182992,
+        "far_alt_Z": 195112,
+        "far_alt_switches": "7-61 16-65 87-32 86-176 12-28 31-119 95-111 2-211 3-213 5-212",
+        "far_distinct_Z": 2,
+        "far_max_Z": 195112,
+        "far_min_Z": 182992,
+        "far_range_Z0": 0.02515566625155666,
+        "far_switches": "7-61 16-65 87-32 86-176 12-2 31-28 95-111 3-211 5-212 119-213",
+        "feasible": 90,
+        "history": 27,
+        "incomplete_group": 0,
+        "initial_span": 0,
+        "isolated_far": 3,
+        "middle_Z": 182992,
+        "middle_alt_Z": 182992,
+        "middle_alt_switches": "86-7 211-87 3-28 16-176 111-12 212-95 31-65 213-61 2-119 32-5",
+        "middle_disconnected": 7,
+        "middle_distinct_Z": 1,
+        "middle_max_Z": 182992,
+        "middle_min_Z": 182992,
+        "middle_range_Z0": 0.0,
+        "middle_switches": "86-7 211-87 3-28 16-176 111-12 212-95 31-65 213-61 2-119 32-5",
+        "no_far_matching": 29,
+        "no_far_witness": 1,
+        "passed": true,
+        "root": 1,
+        "short_Z": 182992,
+        "short_alt_Z": 230056,
+        "short_alt_switches": "28-176 32-2 61-65 3-16 5-119 7-87 12-211 86-95 31-212 111-213",
+        "short_disconnected": 17,
+        "short_distinct_Z": 2,
+        "short_max_Z": 230056,
+        "short_min_Z": 182992,
+        "short_range_Z0": 0.09768368617683686,
+        "short_switches": "86-211 7-87 3-16 28-176 111-212 12-95 31-213 65-61 2-32 119-5",
+        "slots": "2 3 5 7 12 16 28 31 32 61 65 86 87 95 111 119 176 211 212 213",
+        "span": 0,
+        "span_Z0": 0.0,
+        "tags_sha256": "fe39215fe65e5c0a375caeedc9f06a1829a973981ac2b2ed2febbbee5fbc667a"
+      },
+      "prediction": {
+        "arms": [
+          {
+            "arm": "short",
+            "edges3_sha256": "d4cd4693ed1cc7c2df624bae8039c73532caf57bb5fd0de93218399b04c8d71a",
+            "gap3": 0.002047281161009649,
+            "harmonic5": 2.0910406616081027e-05,
+            "quadratic5": 2.0472385257531826e-05
+          },
+          {
+            "arm": "far",
+            "edges3_sha256": "988e2f85e75aaa7525301c44c2606d97dc186522283835a43e9af5ebd20e2776",
+            "gap3": 0.0033213142011478828,
+            "harmonic5": 2.600626395734148e-05,
+            "quadratic5": 2.5305226125418604e-05
+          }
+        ],
+        "births5_sha256": "6c8752219acc9b0184f813e6c316ca89692efebf33e4571259f3aba2e3a3fbfa",
+        "control5_sha256": "15732ab0af73f75eb175e60138fef6a5a383fd63a5c86253d07b96656bacf657",
+        "slots5_sha256": "bf899fd97da2b1091e4d5fda53c8680f86b7916fac34773e2eedbf7557991f15"
+      },
+      "root": 1,
+      "status": "SELECTED"
+    }
+  ],
+  "scores": {
+    "gap3": 0.604452187206677,
+    "harmonic5": 0.4613841794202992,
+    "quadratic5": 0.4408257963246864
+  },
+  "status": "PREDICTED",
+  "stratum": "strong"
+}
