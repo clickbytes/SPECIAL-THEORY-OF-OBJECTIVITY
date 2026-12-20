@@ -118,3 +118,7 @@ Sixth historical window drained at 752/1,984 (+18, 1,232 pending); independent a
 ## Second E1 depth and seventh historical checkpoints
 
 Pilot: 110/17,680 total computed (80 growth, 30/752 depth; 722 E1 depth pending, 17,570 total pending). State/artifact audit checks 110, zero errors. Independent native depth audit passes 18 spectra, 31 stages, 12 mode records and 24 ranks. Historical: 772/1,984 (+20, 1,212 pending), 448 extension checks, 270 spectra, 356 ranks, zero blocked/unverified. Exact g7 prefix parity verified but slower on concurrent host; no activation. [Operational addendum 03](OPERATIONAL-ADDENDUM-03.md) defines a two-worker-per-queue trial at the same frozen criteria. Exploratory growth [summary figure](e1-growth-readout/e1-growth-summary.svg) plots previously audited paired contrasts.
+
+## Lower-contention trial checkpoint
+
+Historical 791/1,984 (+19, 1,193 pending), audit 467 extension cells, 281 spectra/372 ranks. Pilot 121/17,680 (80 growth +41/752 depth; +11 depth, 711 E1 depth pending, 17,559 total pending), native stored audit 25 spectra/32 ranks, state audit 121 without errors. [Trial readout](OPERATIONAL-ADDENDUM-03.md): two workers per queue produce comparable aggregate throughput with reduced g7 service time on this small nonpaired sample; retain two workers and use 900 s admissions. [Independent universality literature review](UNIVERSALITY-LITERATURE-REVIEW.md) documents nearby models and scope differences; novelty unknown.
