@@ -1,0 +1,43 @@
+{
+  "topology": {
+    "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity",
+    "state_sha256": "50d75c89d03e9207ba7314c0be0d1ec3fe5712e91ad25f5871d4288c1237d5ad",
+    "manifest_files": 54,
+    "unchanged_original_files": 50,
+    "N": 74651,
+    "M": 93312,
+    "base": {
+      "bridges": 12276,
+      "counts": {
+        "16": 31480,
+        "64": 42119,
+        "256": 49869,
+        "746": 54116,
+        "1024": 56100,
+        "3732": 60533,
+        "37325": 74650
+      }
+    },
+    "disturbed": {
+      "bridges": 12066,
+      "counts": {
+        "16": 30530,
+        "64": 41344,
+        "256": 49175,
+        "746": 53773,
+        "1024": 55784,
+        "3732": 60293,
+        "37325": 74650
+      },
+      "changed": 9333
+    },
+    "status": "PASS independent C++ all cutoffs"
+  },
+  "closure": {
+    "failure_artifact_scopes": 44,
+    "each_real_pre_failure_files": 50,
+    "blocked_closure": 605,
+    "archive_hash_checks": 693,
+    "status": "PASS"
+  }
+}
