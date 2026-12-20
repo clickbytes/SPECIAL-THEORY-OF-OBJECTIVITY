@@ -1,0 +1,71 @@
+{
+  "schema": "mgrel05.e7-supplement.D01-R2",
+  "stage": "DEVELOPMENT_ONLY",
+  "native_root": "/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05",
+  "native_release_sha256": "c89a1a3d837d939e0d92014b94b54a8238c4d356b25fc4e854bf96aae491ee70",
+  "config": {
+    "times": [
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "kappas": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "dts": [
+      0.125,
+      0.0625
+    ],
+    "source_policy": "baseline deterministic central/peripheral; independently seeded uniform, paired IDs",
+    "purpose": "development fixed graph D01-R2; no event or ancestry metrics"
+  },
+  "code": {
+    "files": [
+      {
+        "path": "deduction/next-decision-N-supplement/supplement.py",
+        "sha256": "d627869d285ab34558bd9be7afbdeb1c4336b769b241fdc57d2894dfac03ff2f"
+      },
+      {
+        "path": "deduction/next-decision-N-supplement/native.py",
+        "sha256": "c014d0248beb3aae13eb65566aff58c20df370513135ad36638c98bc31624de9"
+      },
+      {
+        "path": "deduction/next-decision-N-correction/corrected.py",
+        "sha256": "be0b7fb7246fba0320ec9b7222086b7169a965cbe7944e7d63ed6d09cc7e6306"
+      },
+      {
+        "path": "scaling.py",
+        "sha256": "aacf161eb1c44f1cf2a88f0f2799c82d5bbb2e6850b1130f4d95203ebae12020"
+      },
+      {
+        "path": "campaign.py",
+        "sha256": "5d2149b02e721215bd60bbf8a32d876d111f7e635e56197d17b226bf527d74aa"
+      },
+      {
+        "path": "mechanisms.py",
+        "sha256": "9bb077bbb9914af26d0d7cc372b7bb3cd8db42775244d7ee2ac8833849222c96"
+      },
+      {
+        "path": "runner.py",
+        "sha256": "dc64e76097a226a1e396a1f84413b798c307fb5f98522f60d7573ae60a99898e"
+      }
+    ],
+    "python": [
+      3,
+      13,
+      5
+    ],
+    "numpy": "2.2.4",
+    "scipy": "1.15.3"
+  },
+  "code_sha256": "d3df1db06421abb33865662cffbf8c893963a21f803c12131713872d417b926c",
+  "seed": 20261220,
+  "task_count": 1,
+  "task_sha256": "ceff0242a4789e5d048bd9818d0abe9d3b2efc671238ad61a98f702aee292c00",
+  "ids": [
+    "MG5-E7-D01-R2-aa0dde73d01647d531e002d0600d78f929409f788200da202609cd85ace9f842"
+  ]
+}
