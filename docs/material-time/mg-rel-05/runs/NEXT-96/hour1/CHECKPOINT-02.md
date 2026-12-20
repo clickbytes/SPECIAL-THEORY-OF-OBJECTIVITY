@@ -1,0 +1,20 @@
+# NEXT-96 execution · checkpoint 2
+
+20 December 2026, 20:38 CET. Continuation of [checkpoint 1](CHECKPOINT-01.md). New confirmations and numerical investigations started with immutable protocols. The two production queue supervisors remain independent.
+
+| Result | Evidence and scope |
+|---|---|
+| Revised geometry support | [A3r2](A/A3r2/RESULTS.md) passed 8/8 new paired feasibility histories, maximum span 4.691% of untreated Z. No measured gaps in that sample. |
+| Matched distance pilot | [A4](A/A4/RESULTS.md) passed 480 observations. g5 passive ratios middle/short 1.194, far/middle 1.365, far/short 1.629. Nine-contrast Holm family does not resolve the effects with eight histories. Six root cases have identical complete bridge partitions across all three passive graphs at each size. h2 D still has a 4.545 far/short ratio. h6 T reverses the order. |
+| Conditional variance | [Analytical urn](B/variance/README.md) shows that the bridge-fraction difference goes to zero while its scaled amplitude M^(4/5) times the fraction has a nondegenerate limit when initial disagreement slots exist. B3 confirms the finite variance and covariance formulas on the same initial histories. |
+| g6 clock transfer | [ARC-C2](C/continuation/README.md) generated 128 g6 graphs. The frozen unity short-return score meets loss .10 for heat, walk and wave, but their slow rates differ. [ARC-C3](C/modes/README.md) finds no common factor for the first eight modes. The g6 first-mode heat ratio is 2.8009 and eighth 1.2144. R8/R1=.4336 [.3646,.5203]. |
+| Old-cohort transport | [Exact two-terminal reduction](Q/ancestral-transport/README.md) reproduces direct distances and electrical resistance. In the prospective g6 check all 64 root pairs show reduced mean old-cohort distance and resistance. Ratios .70607 [.67149,.74025] and .53905 [.50958,.57017]. The original terminal distance interval crosses one. |
+| Bottleneck migration | [Cross-evaluated Fiedler cuts](Q/cheeger/README.md) explain why bridges alone are insufficient. REC05 far rewirings increase the original short-arm sweep conductance in all root pairs. In h12 D, the old cut goes from 3 to 17 crossings while the far-selected cut goes from 6 to 2, yielding a lower candidate conductance. This is retrospective structural evidence and does not identify a causal predictor. |
+| Equal-length controlled cut search | [Strict search](Q/cut-matching/README.md) found 16 individual witnesses but zero complete paired histories across all three bands. No new gap responses were computed. Retain the failed feasibility result. |
+| Compressed gap computation | [Prototype](Q/spectral-reduction/PROTOCOL.md) reduces the generalized spectral matrix to 174 vertices while tracking interior inertia; 128 g6 long-double brackets agreed with sparse references. An assisted numerical variant on 8 selected g7 graphs used median .870 s versus 2.096 s for the sparse two-shift baseline. Independent exact arithmetic found two incorrect non-ambiguous counts near interior poles in the first version. This prevents a rigorous numerical certificate or production release. The v2 guard is being assessed separately. |
+
+The fixed [128-history distance replication](A/A4r2/PROTOCOL.md) is in progress under Q1-r2. It freezes g6 predictions and conditional completeness criteria and reserves a separate blind namespace. The [80-repeat conditional g8 test](B/g8/PROTOCOL.md) is independently running with a fixed precision and clock limit. Its prospective prediction is −15.6942 for the mean separating-bridge difference. Neither outcome is open during this checkpoint.
+
+MG5 coverage is 6,703 recorded tasks with zero audit errors, MG4 covers 1,593 tasks. Raw output from the 6,703-task audit is included at 3b25e222. Subsequent windows may have more local data. No held-out grammar or physical claim is released.
+
+The [intervention geometry](A/A4r2/PROTOCOL.md) and [conditional growth memory](B/g8/PROTOCOL.md) have distinct stochastic units. Do not combine their counts. The proposed common physical clock remains unsupported by the short and low-mode comparisons.

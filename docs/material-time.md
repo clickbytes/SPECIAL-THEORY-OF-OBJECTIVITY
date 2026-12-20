@@ -413,3 +413,9 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [Integrated execution checkpoint](material-time/mg-rel-05/runs/NEXT-96/hour1/CHECKPOINT-01.md) records independent geometry diagnostics, conditional validation of the bridge recurrence, exact short-return locality and the negative g3 shared-clock prediction. Original three-band admission remains held after the failed feasibility check. New continuation and feasibility work uses separately frozen designs.
 
 [MG5-WINDOW-pilot-1797795092299552541](material-time/mg-rel-05/window-evidence/pilot-1797795092299552541.json) pilot drained audit at 2026-12-20T19:34:46Z, 10,977 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797795353341151118](material-time/mg-rel-05/window-evidence/history-1797795353341151118.json) history drained audit at 2026-12-20T19:36:34Z, 363 pending. Next stage history.
+
+### 2026-12-20 · NEXT-96 intermediate checkpoint
+
+[Checkpoint 2](material-time/mg-rel-05/runs/NEXT-96/hour1/CHECKPOINT-02.md) adds the matched three-band pilot, exact urn variance, prospective old-cohort transport and mode-dependent relaxation. The cut-crossing search fails to match complete paired histories under its original exact-length condition. A compressed gap solver remains scratch after adverse near-pole checks. Larger conditional g8 and fresh distance replications continue separately.
