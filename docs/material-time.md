@@ -435,3 +435,9 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-WINDOW-history-1797797437295720560](material-time/mg-rel-05/window-evidence/history-1797797437295720560.json) history drained audit at 2026-12-20T20:11:15Z, 313 pending. Next stage history.
 
 [MG5-WINDOW-pilot-1797797737187734880](material-time/mg-rel-05/window-evidence/pilot-1797797737187734880.json) pilot drained audit at 2026-12-20T20:18:58Z, 10,510 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797798434918000476](material-time/mg-rel-05/window-evidence/history-1797798434918000476.json) history drained audit at 2026-12-20T20:27:53Z, 283 pending. Next stage history.
+
+## NEXT-96 cross-programme handoff (2026-12-20)
+
+[Coordinator evidence and routing](https://github.com/clickbytes/clickbytes/blob/92f674c7be9fea52a368b2acd6425d1c0e6a8433/physics/MIDDLEGROUND_NEXT96_HANDOFF.md) links the native intake records, verification, limitations and next proposed discriminating tests. [Machine-readable evidence receipt](https://github.com/clickbytes/clickbytes/blob/92f674c7be9fea52a368b2acd6425d1c0e6a8433/physics/MIDDLEGROUND_NEXT96_SOURCE.json) pins the source files.
