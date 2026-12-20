@@ -240,3 +240,5 @@ Fourth historical checkpoint: 702/1,984 computed, 1,282 pending; 378 historical-
 All 80 independently seeded E1 growth tasks completed and passed artifact audit. The 752 full E1 depth cells and other pilot scopes are pending; the coordinator adopted a reviewed cached scheduling wrapper preserving the frozen scientific worker and ledger. [Operational amendment](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-02.md).
 
 Fifth historical checkpoint: 734/1,984 computed, 1,250 pending. Audit passes 410 extension cells and 328 projector ranks. At q=.75 ε=.10 T-root shuffle has 5/6 native G1 successes; D-root coverage remains pending.
+
+Fresh independent E1 pilot growth reproduces the historical cheap-effect direction and magnitude on eight whole-history blocks: disturbed F64 benefit .12497 [.12082,.12912] and .13230 [.12418,.14043] (T and D roots, simultaneous 95% intervals); active/cumulative root-gap intervals fit within ±.10. [Exploratory growth readout](material-time/mg-rel-05/E1-GROWTH-READOUT.md). Full G1 and independent confirmation remain necessary before promoting H1/H2/U1.

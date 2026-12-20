@@ -104,3 +104,7 @@ Fourth historical window drained at 702/1,984 (+30, 1,282 pending); independent 
 80/80 independently seeded E1 growth tasks completed (all eight histories and ten arms/history); 752 E1 depth tasks pending, 17,600 total pilot tasks pending. All 80 state/artifact manifests independently audited without errors. Across admissions, median growth task walltime 32.73 s (18.43–43.28), peak RSS 562,760 KiB; actual data 518 MiB. Growth-only exploratory readout assigned to independent reviewer; full G1 remains pending. [Operational addendum 02](OPERATIONAL-ADDENDUM-02.md) adopts the reviewed cached scheduler with unchanged native scientific worker for depth and later admissions.
 
 Fifth historical window drained at 734/1,984 (+32, 1,250 pending); independent audit passes all 410 extension results (246 spectra, 328 projector ranks). q=.75 ε=.10 shuffle T root full gate 5 PASS/1 FAIL; D root unavailable. E1 growth complete, depth admission active under unchanged worker.
+
+## E1 fresh growth exploratory result
+
+[Growth readout](E1-GROWTH-READOUT.md) independently analyzed the eight family50 blocks, verified 832 source artifacts, retained all per-history values and 83 simultaneous contrasts. g7 10%-disturbed F64 paired benefit .12497 [.12082,.12912] T root and .13230 [.12418,.14043] D root; candidate active/cumulative root gaps −.03244 [−.07573,.01086] and −.03485 [−.08139,.01169], with intervals wholly within the registered ±.10 band. The pilot reproduces the historical cheap-effect magnitude; full G1/confirmation/holdout remain pending. No thresholds changed.
