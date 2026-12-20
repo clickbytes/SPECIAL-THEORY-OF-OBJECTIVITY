@@ -35,7 +35,7 @@ def test_synthetic_proposal_separates_families_grammars_and_controls():
     extensions=[r for r in confirm['tasks']+holdout['tasks'] if r['kind']=='growth_extension']
     assert extensions
     assert all((r['start_generation'],r['end_generation'],r['metrics'],r['include_cheap'])==(8,9,'growth',False) for r in extensions)
-    assert all('E1' in r['experiments'] or 'E4' in r['experiments'] or 'E5' in r['experiments'] for r in extensions)
+    assert all(any(e in r['experiments'] for e in ('E1','E2','E3','E4','E5')) for r in extensions)
     assert all(r['id']==_canonical_id(r) for r in confirm['tasks']+holdout['tasks'])
     assert all(set(r['dependencies'])<=set(confirm['task_ids']) for r in confirm['tasks'])
     assert all(set(r['dependencies'])<=set(holdout['task_ids']) for r in holdout['tasks'])
@@ -68,6 +68,16 @@ def test_n_over_99_requires_explicit_addendum_and_then_blocks_unimplemented_sche
     assert out['confirm'] is None and out['holdout'] is None
     assert out['namespace_addendum']['confirm_extension']==dict(family=53,first_history=501,count=1)
     assert 'versioned Task schema' in out['execution_notice']
+
+
+def test_namespace_addendum_only_allocates_the_family_that_exceeds_99():
+    values=plan.synthetic_inputs();values['blind_n']=100
+    values['namespace_addendum']=dict(status='APPROVED',sha256='4'*64,entropy=20261222,
+        blind_family=54,blind_first_history=601)
+    out=plan.build_proposal(values)
+    assert out['status']=='BLOCKED_NAMESPACE_SCHEMA_EXTENSION'
+    assert out['namespace_addendum']['confirm_extension']==dict(family=None,first_history=None,count=0)
+    assert out['namespace_addendum']['blind_extension']==dict(family=54,first_history=601,count=1)
 
 
 def test_power_and_densification_must_be_frozen_and_hash_pinned():
@@ -116,7 +126,7 @@ def test_family52_has_independent_td_baselines_complete_controls_and_size_checks
     e4=[r['task'] for r in growth if 'E4' in r['experiments']]
     assert {(round(t['q']*100),round(t['a']*100)) for t in e4} >= set(plan.E4_FIXED_POINTS_BP)
     ext=[r for r in out['tasks'] if r['kind']=='growth_extension']
-    assert {'E1','E4','E5'} <= {e for row in ext for e in row['experiments']}
+    assert {'E1','E2','E3','E4','E5'} <= {e for row in ext for e in row['experiments']}
     assert all(row['metrics']=='growth' and row['include_cheap'] is False for row in ext)
     e5=[r['task'] for r in growth if 'E5' in r['experiments']]
     e5_c=[t for t in e5 if t['grammar']=='C']

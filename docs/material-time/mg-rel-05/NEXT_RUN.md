@@ -68,3 +68,5 @@ First native E1 depth window drained: 12/752 depth, 92/17,680 total. Run the sam
 Current drained baseline 772/1,984 historical and 110/17,680 pilot (80 growth +30/752 E1 depth). Next admission trial uses **two** historical and **two** MG5 depth workers (existing caps/540s); see [operational addendum 03](OPERATIONAL-ADDENDUM-03.md). Prefix g7 was exact but slower; native worker remains selected.
 
 Latest drained trial checkpoint: historical 791/1,984; E1 depth 41/752, new pilot 121/17,680 overall. Keep two capped workers in each queue and use `--budget 900` for next admissions. Actual task mix/timing remains part of resource review. No prefix activation.
+
+Current drained baseline 821/1,984 historical, 141/17,680 pilot (80 growth, 61/752 depth). Use two historical capped workers/900s. For new aggregate queue use `python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 3 --budget 900` with BLAS1 and 3 GiB VM cap, two E1 depth lanes and one E2/E3→E4 growth lane as headroom permits. See [operational addendum 04](OPERATIONAL-ADDENDUM-04.md). Keep full audits at drain.

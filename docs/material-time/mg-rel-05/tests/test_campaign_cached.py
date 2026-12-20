@@ -5,6 +5,7 @@ import fcntl
 from concurrent.futures import Future
 from pathlib import Path
 from unittest.mock import patch
+import pytest
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import campaign
@@ -144,7 +145,111 @@ def test_cli_all_selectors_map_to_unfiltered_dispatch(tmp_path):
     with patch.object(cached,'load_released_rows',return_value=([],dict(code_sha256='rev'))), \
          patch.object(cached,'run') as run_call,patch('sys.argv',argv):
         cached.main()
-    run_call.assert_called_once_with(Path(tmp_path/'release.json'),1,540.,None,None)
+    run_call.assert_called_once_with(Path(tmp_path/'release.json'),1,540.,None,None,'standard')
+
+
+def mixed_rows(depth_count=3):
+    root=dict(id='e1-growth',kind='growth',experiments=['E1'],task={},dependencies=[])
+    depth=[dict(id=f'e1-depth-{i}',kind='depth',experiments=['E1'],task={},generation=6,
+                tag='base',diagnostic='spectrum',dependencies=['e1-growth']) for i in range(depth_count)]
+    growth=[dict(id='e2-growth',kind='growth',experiments=['E2'],task={},dependencies=[]),
+            dict(id='e3-growth',kind='growth',experiments=['E3'],task={},dependencies=[]),
+            dict(id='e4-growth',kind='growth',experiments=['E4'],task={},dependencies=[])]
+    rows=[root]+depth+growth
+    states={r['id']:dict(status='COMPUTED' if r['id']=='e1-growth' else 'PENDING') for r in rows}
+    return rows,states
+
+
+class ImmediatePool:
+    def __init__(self,max_workers):self.max_workers=max_workers
+    def __enter__(self):return self
+    def __exit__(self,*args):pass
+    def submit(self,fn,*args):
+        future=Future();future.set_result(fn(*args));return future
+
+
+def _mixed_run(rows,states,resource,*,budget=30,run_delay=0):
+    submitted=[]
+    def fake_run(row,revision):
+        if run_delay:time.sleep(run_delay)
+        states[row['id']]={'status':'COMPUTED'}
+        submitted.append(row['id'])
+        return dict(id=row['id'],status='COMPUTED')
+    def get_state(row,revision):return dict(states[row['id']])
+    with patch.object(campaign,'state',side_effect=get_state),patch.object(campaign,'run_one',side_effect=fake_run):
+        cache=cached.schedule_mixed(rows,3,budget,'rev',pool_factory=ImmediatePool,emit=lambda _:None,
+            resource_provider=lambda:resource)
+    return submitted,cache
+
+
+def test_mixed_lanes_reserve_two_e1_depth_and_prioritize_e2_e3_before_e4():
+    rows,states=mixed_rows()
+    runtime_before=campaign.code_hash()
+    resource=dict(mem_available_bytes=15*1024**3,load1=7.,logical_cpus=16)
+    submitted,cache=_mixed_run(rows,states,resource)
+    assert len(submitted)==len(set(submitted))
+    assert set(submitted)=={r['id'] for r in rows if r['id']!='e1-growth'}
+    assert sum(x.startswith('e1-depth-') for x in submitted[:3])==2
+    assert any(x in ('e2-growth','e3-growth') for x in submitted[:3])
+    e4_index=submitted.index('e4-growth')
+    assert all(submitted.index(x)<e4_index for x in ('e2-growth','e3-growth'))
+    assert cache.mixed_summary['lane_capacity']=={'e1_depth':2,'e23_e4_growth':1}
+    assert cache.mixed_summary['admitted']=={'E1_depth':3,'E2_E3_growth':2,'E4_growth':1}
+    assert cache.mixed_summary['lane_status_counts']=={'E1_depth':{'COMPUTED':3},
+        'E2_E3_growth':{'COMPUTED':2},'E4_growth':{'COMPUTED':1}}
+    assert cache.mixed_summary['lane_final_state_counts']=={'E1_depth':{'COMPUTED':3},
+        'E2_E3_growth':{'COMPUTED':2},'E4_growth':{'COMPUTED':1}}
+    assert campaign.code_hash()==runtime_before
+
+
+@pytest.mark.parametrize(('ram_workers','expected_depth_before_growth'),((1,3),(2,3)))
+def test_mixed_low_headroom_preserves_depth_capacity_without_growth_starvation(ram_workers,expected_depth_before_growth):
+    rows,states=mixed_rows(depth_count=expected_depth_before_growth)
+    resource=dict(mem_available_bytes=5*1024**3+ram_workers*768*1024**2,load1=0.,logical_cpus=16)
+    assert cached.resource_worker_limit(3,'mixed',resource)==ram_workers
+    submitted,cache=_mixed_run(rows,states,resource)
+    growth_position=min(submitted.index(x) for x in ('e2-growth','e3-growth','e4-growth'))
+    assert sum(x.startswith('e1-depth-') for x in submitted[:growth_position])==expected_depth_before_growth
+    assert set(submitted)=={r['id'] for r in rows if r['id']!='e1-growth'}
+    assert cache.mixed_summary['admitted']['E1_depth']==expected_depth_before_growth
+    assert cache.mixed_summary['completed']==cache.mixed_summary['admitted']
+
+
+def test_mixed_drains_admitted_jobs_after_checkpoint_and_does_not_duplicate_ids():
+    rows,states=mixed_rows(depth_count=3)
+    resource=dict(mem_available_bytes=15*1024**3,load1=7.,logical_cpus=16)
+    submitted,cache=_mixed_run(rows,states,resource,budget=.001,run_delay=.01)
+    assert len(submitted)==3 and len(submitted)==len(set(submitted))
+    assert sum(cache.mixed_summary['completed'].values())==3
+    duplicate=rows+[rows[1]]
+    with pytest.raises(ValueError,match='duplicate task IDs'):
+        cached.StateCache(duplicate,'rev',initial={r['id']:dict(status='PENDING') for r in rows})
+
+
+def test_mixed_blocks_depth_until_dependency_computes_and_uses_same_lock(tmp_path):
+    rows,states=mixed_rows(depth_count=1)
+    states['e1-growth']={'status':'BLOCKED','reason':'synthetic terminal'}
+    state_dir=tmp_path/'state';old_state=campaign.STATE;campaign.STATE=state_dir
+    def get_state(row,revision):
+        path=campaign.state_path(row)
+        return json.loads(path.read_text()) if path.exists() else dict(states[row['id']])
+    try:
+        with patch.object(campaign,'state',side_effect=get_state),patch.object(campaign,'run_one') as run_one:
+            cache=cached.schedule_mixed(rows[:2],3,1,'rev',pool_factory=ImmediatePool,emit=lambda _:None,
+                resource_provider=lambda:dict(mem_available_bytes=15*1024**3,load1=7.,logical_cpus=16))
+            run_one.assert_not_called()
+            assert cache.state(rows[1])['status']=='BLOCKED'
+            assert cache.mixed_summary['lane_final_state_counts']=={'E1_depth':{'BLOCKED':1}}
+    finally:campaign.STATE=old_state
+    lock=tmp_path/'campaign.scheduler.lock'
+    with lock.open('w') as stream:
+        fcntl.flock(stream,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        with patch.object(campaign,'HERE',tmp_path), \
+             patch.object(cached,'load_released_rows',return_value=([],dict(code_sha256='rev'))), \
+             patch.object(cached,'schedule_mixed') as mixed_call:
+            with pytest.raises(RuntimeError,match='another campaign scheduler'):
+                cached.run(tmp_path/'release.json',workers=3,mode='mixed')
+            mixed_call.assert_not_called()
 
 
 def test_resource_gate_uses_system_reserves_and_task_kind_caps():

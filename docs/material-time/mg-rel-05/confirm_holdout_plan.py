@@ -33,7 +33,7 @@ HOLDOUT_SCOPES=(
     'E3 holdout: plus/minus/zero and chronological/age-stratified matched controls in both roots',
     'E4 holdout: frozen densified points and fixed controls in both roots, g6/g7 plus explicit growth-only g8/g9',
     'E5 blind transfer: grammar C only across all fixed schedules, initial graphs, roots and branches; E5/E6/E7 probes',
-    'E1/E5 size extensions: g8/g9 growth-only rows; no cheap-field or probe-field dependency is assumed',
+    'E1-E5 size extensions: g8/g9 growth-only rows; no cheap-field, depth or probe-field dependency is assumed',
 )
 
 
@@ -67,16 +67,21 @@ def _namespace_addendum(inputs,confirm_n,blind_n):
     if not isinstance(addon,dict) or addon.get('status')!='APPROVED':
         raise FamilyRangeBlocked('n>99 requires an explicit approved new namespace addendum')
     digest=_sha(addon.get('sha256'),'namespace_addendum.sha256')
-    families=(addon.get('confirm_family'),addon.get('blind_family'))
-    if (any(isinstance(f,bool) or not isinstance(f,int) or f in (50,51,52) for f in families)
-            or families[0]==families[1]):
-        raise FamilyRangeBlocked('namespace addendum must allocate two distinct new family IDs')
-    firsts=(addon.get('confirm_first_history'),addon.get('blind_first_history'))
-    if any(isinstance(x,bool) or not isinstance(x,int) or x<500 for x in firsts):
-        raise FamilyRangeBlocked('new namespace history ranges must start at 500 or later')
     counts=(max(0,confirm_n-MAX_RESERVED_FAMILY_N),max(0,blind_n-MAX_RESERVED_FAMILY_N))
     if any(count>MAX_RESERVED_FAMILY_N for count in counts):
         raise FamilyRangeBlocked('one namespace addendum family cannot hold more than 99 extension histories')
+    families=[];firsts=[]
+    for role,count in zip(('confirm','blind'),counts):
+        family=addon.get(f'{role}_family') if count else None
+        first=addon.get(f'{role}_first_history') if count else None
+        if count and (isinstance(family,bool) or not isinstance(family,int) or family in (50,51,52)):
+            raise FamilyRangeBlocked(f'namespace addendum must allocate a new {role} family ID')
+        if count and (isinstance(first,bool) or not isinstance(first,int) or first<500):
+            raise FamilyRangeBlocked('new namespace history ranges must start at 500 or later')
+        families.append(family);firsts.append(first)
+    allocated=[family for family in families if family is not None]
+    if len(allocated)!=len(set(allocated)):
+        raise FamilyRangeBlocked('namespace addendum must allocate distinct new family IDs')
     if any(count and first+count-1>first+MAX_RESERVED_FAMILY_N-1 for first,count in zip(firsts,counts)):
         raise FamilyRangeBlocked('namespace extension range exceeds its 99-history allocation')
     if addon.get('entropy')!=20261222:
@@ -177,20 +182,26 @@ def _add_e1(b,family,history,*,include_extension=False):
             b.e1_growth(_task(family,history,root,kernel=kernel,match=match),include_extension=include_extension)
 
 
-def _add_e2(b,family,history):
+def _add_e2(b,family,history,*,include_extension=False):
     e2=((5,45),(12.5,37.5),(25,25),(37.5,12.5),(45,5),(0,0),(0,50),(50,0))
     for root in (0,1):
         for a,beta in e2:
             for kernel,match in (('candidate',None),('balanced',None),('identity',None),('shuffle','candidate')):
-                b.growth('E2',_task(family,history,root,a=a,b=beta,kernel=kernel,match=match),6)
+                task=_task(family,history,root,a=a,b=beta,kernel=kernel,match=match)
+                growth_id='grow:'+task.key;b.growth('E2',task,6)
+                if include_extension:b.growth_extension('E2',task,growth_id)
 
 
-def _add_e3(b,family,history):
+def _add_e3(b,family,history,*,include_extension=False):
     for root in (0,1):
         for source in ('plus','minus','zero'):
-            b.growth('E3',_task(family,history,root,kernel=source),7)
+            task=_task(family,history,root,kernel=source)
+            growth_id='grow:'+task.key;b.growth('E3',task,7)
+            if include_extension:b.growth_extension('E3',task,growth_id)
             for control in ('shuffle','age_shuffle'):
-                b.growth('E3',_task(family,history,root,kernel=control,match=source),7)
+                task=_task(family,history,root,kernel=control,match=source)
+                growth_id='grow:'+task.key;b.growth('E3',task,7)
+                if include_extension:b.growth_extension('E3',task,growth_id)
 
 
 def _add_e4(b,family,history,e4_points,*,gmax,include_extension=False):
@@ -227,7 +238,7 @@ def _holdout_rows(family,history,e4_points):
     b=_Builder(family,history)
     # Fresh independent TD baselines replicate E1-E3 in family 52.
     _add_e1(b,family,history,include_extension=True)
-    _add_e2(b,family,history);_add_e3(b,family,history)
+    _add_e2(b,family,history,include_extension=True);_add_e3(b,family,history,include_extension=True)
     # Held-out E4 points include g6/g7 checked growth and explicit g8/g9
     # growth-only extensions, with no cheap-field promise for g8/g9.
     _add_e4(b,family,history,e4_points,gmax=7,include_extension=True)
