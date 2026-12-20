@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-20T19:08:43.684153+00:00",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "windows": [
+    {
+      "path": "window-evidence/history-1797793147973037372.json",
+      "sha256": "a8a4cb79166c519ef5737786e828182cb1d5509077bb4ed2b44ed2ba673ce505",
+      "summary": {
+        "code": {
+          "continue_pilot.py": "8e638dd04c80dd378440074ef17103a0242ff7eaa19315034217a2218968b083",
+          "gap_screen.py": "56010e90c81bcb5d38adb9013d10f7fcb43ca421d6f20e80b4afb453527217bd",
+          "window_evidence.py": "bc7a16339e7dbaa179c5bfba998356b40f56568dd1fe7494f79806c8d2f2a8e4"
+        },
+        "counts": {
+          "exact_prefix_spectra": 742,
+          "mode_records": 494,
+          "nested_stages": 1235,
+          "pending": 423,
+          "recorded_graph_checks": 1237,
+          "spectra": 743,
+          "verified_projector_ranks": 988
+        },
+        "hashes": {
+          "depth-historical-audit.json": "e16c3b86bf5b88c44d44bacab163e47db48cd52fdff3863a937784dbc428158a"
+        },
+        "lane": "history",
+        "log": "history-1797793147973037372.log",
+        "pending": 423,
+        "release_sha256": "c89a1a3d837d939e0d92014b94b54a8238c4d356b25fc4e854bf96aae491ee70",
+        "stage": "history",
+        "summaries": {
+          "depth-historical-audit.json": {
+            "code_sha256": "a6691e72f339adc007ba0ae2217aa1d1cb047788a53df740d5b7c043dbc33e31",
+            "counts": {
+              "exact_prefix_spectra": 742,
+              "mode_records": 494,
+              "nested_stages": 1235,
+              "pending": 423,
+              "recorded_graph_checks": 1237,
+              "spectra": 743,
+              "verified_projector_ranks": 988
+            },
+            "excluded_focused_tasks": 324,
+            "full_tasks": 1984,
+            "historical_tasks": 1660
+          }
+        },
+        "timestamp_utc": "2026-12-20T18:59:41Z"
+      }
+    },
+    {
+      "path": "window-evidence/pilot-1797792355395131456.json",
+      "sha256": "29a883a288f57da60fa497829788cb57a18e6ba49c012b0fc3c916994259433f",
+      "summary": {
+        "code": {
+          "continue_pilot.py": "8e638dd04c80dd378440074ef17103a0242ff7eaa19315034217a2218968b083",
+          "gap_screen.py": "56010e90c81bcb5d38adb9013d10f7fcb43ca421d6f20e80b4afb453527217bd",
+          "window_evidence.py": "bc7a16339e7dbaa179c5bfba998356b40f56568dd1fe7494f79806c8d2f2a8e4"
+        },
+        "counts": {
+          "growth": 704,
+          "mixed": 3158,
+          "probe": 7680
+        },
+        "hashes": {
+          "campaign-audit.json": "76c8e9b73f22b3f5c1ae63d1db600f9a11dd378fb6de5d81bcbd4e169d3fe667",
+          "campaign-status.json": "41b8315daafef7ebdc887645187595d0fa77c8b2f3fe480d4e4d80c941fa5c7a",
+          "e1-depth-audit.json": "cd3fe92edd68997457a15a7afa102596d78f0979172ae13d6af8d52864ddddc9",
+          "e6-gap-screen.json": "446b226b1ef8d3f283e4fa4727ed87f71a5397d09537d76a1da226ea4ade4ba0"
+        },
+        "lane": "pilot",
+        "log": "pilot-1797792355395131456.log",
+        "pending": 11542,
+        "release_sha256": "c89a1a3d837d939e0d92014b94b54a8238c4d356b25fc4e854bf96aae491ee70",
+        "stage": "mixed",
+        "summaries": {
+          "campaign-audit.json": {
+            "checked": 6138,
+            "errors": []
+          },
+          "campaign-status.json": {
+            "blind": "NOT_RELEASED",
+            "by_experiment": {
+              "E1": {
+                "COMPUTED": 631,
+                "PENDING": 201
+              },
+              "E2": {
+                "COMPUTED": 512
+              },
+              "E3": {
+                "COMPUTED": 144
+              },
+              "E4": {
+                "COMPUTED": 5043,
+                "PENDING": 2957
+              },
+              "E5": {
+                "COMPUTED": 64,
+                "PENDING": 8384
+              },
+              "E6": {
+                "PENDING": 7680
+              },
+              "E7": {
+                "PENDING": 7680
+              }
+            },
+            "confirm": "NOT_RELEASED",
+            "counts": {
+              "COMPUTED": 6138,
+              "PENDING": 11542
+            },
+            "pilot_tasks": 17680,
+            "plan_sha256": "aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed"
+          },
+          "e1-depth-audit.json": {
+            "audit_source_sha256": "aaad4446916c64b33f5be0cf2945517d4e6bb18403746da587efbba2bd46c26f",
+            "counts": {
+              "CHECKED": 551,
+              "PENDING": 201,
+              "mode_records": 222,
+              "nested_stages": 550,
+              "spectra": 329,
+              "verified_projector_ranks": 444
+            },
+            "expected": 752,
+            "runtime_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766"
+          },
+          "e6-gap-screen.json": {
+            "counts": {},
+            "scope": "All frozen E6 gaps withheld from inference until independent verification"
+          }
+        },
+        "timestamp_utc": "2026-12-20T18:48:49Z"
+      }
+    }
+  ],
+  "resources": {
+    "single_thread": true,
+    "vm_kib": 3145728,
+    "scratch_workers_max": 3,
+    "available_ram_mib": 19847,
+    "disk_free_gib": 244
+  },
+  "supervisors": "both active",
+  "release": "archive and synthetic work only"
+}

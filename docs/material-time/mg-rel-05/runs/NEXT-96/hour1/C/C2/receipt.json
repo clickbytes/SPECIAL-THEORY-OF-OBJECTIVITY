@@ -1,0 +1,58 @@
+{
+  "id": "C2",
+  "owner": "C",
+  "revision": "hour1",
+  "status": "SUBMITTED",
+  "requires": [
+    "C1"
+  ],
+  "input_sha256": {
+    "runs/NEXT-96/hour1/C/C1/receipt.json": "81930340d4550d0229780cef99e050dd96d974f2aa87d82f4422566c9d914cae",
+    "runs/NEXT-96/hour1/C/C1/fixtures.json": "960d72124304033b17ada14a19762ac2f175455222a0a4287ca497543e756239",
+    "flow-next/C.md": "3b0a80000bac5c277d9c2113bd2e52836f2f83ef915514c10dfbeb9041598116",
+    "flow-next/plan.json": "c71b37ae65fa2950944ee9a6e84c173888b2975859125fee02d3fa44c89a3202"
+  },
+  "code_sha256": {
+    "handoff.py": "07877077d96dfc83c429a60e2367ba1c22e084808c17f12351b1f27170671ab4",
+    "capacity.py": "d4798e535a6f5de9fe267482b49b474edbb04f8b3c04e5967dc3781be5475889"
+  },
+  "protocol": "NEXT-96 flow-next/C.md at cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "command": "export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 && ulimit -v 3145728 && python capacity.py --publish",
+  "cwd": "runs/NEXT-96/hour1/C",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.2.4",
+    "scipy": "1.15.3"
+  },
+  "seed": [
+    1312372291,
+    1211188018
+  ],
+  "observed": {
+    "sizes": 2,
+    "graphs": 2,
+    "independent_streams": 2,
+    "killed_writers": 2,
+    "recovered_snapshots": 2,
+    "shift_solves": 4
+  },
+  "tests": [
+    "partial never promoted after SIGKILL",
+    "corruption detected, edges rebuilt from RAM",
+    "connected graph",
+    "two shift residuals and agreement",
+    "mass and energy bounds"
+  ],
+  "uncertainty": "One timing per size, shared host. HWM cumulative over both fixtures.",
+  "limitations": "Synthetic TD prescribed births, one source clock through 8, BFS traversal only",
+  "next": "Q review for cost planning and C3 design only",
+  "missing": [],
+  "output_sha256": "593ccf5bcd4f123072055d02a88cea3e787072e4821ced835eedac0aab329e6c",
+  "resources": {
+    "wall_s": 9.637234317022376,
+    "peak_rss_kib": 935840,
+    "output_bytes": 917,
+    "blas_threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "C1",
+  "owner": "C",
+  "revision": "hour1",
+  "status": "SUBMITTED",
+  "requires": [
+    "Q0"
+  ],
+  "input_sha256": {
+    "runs/NEXT-96/hour1/Q/Q0/receipt.json": "e9a2626165940e6a21111d69ff35591b96baf875124feec43d5ab3d27ee15645",
+    "runs/NEXT-96/hour1/Q/Q0/intake.json": "a9a16dfa64425373bcfc405e648b625f62c8c3aba8a5bf82c59a55ec502d3977",
+    "flow-next/C.md": "3b0a80000bac5c277d9c2113bd2e52836f2f83ef915514c10dfbeb9041598116",
+    "flow-next/plan.json": "c71b37ae65fa2950944ee9a6e84c173888b2975859125fee02d3fa44c89a3202"
+  },
+  "code_sha256": {
+    "handoff.py": "07877077d96dfc83c429a60e2367ba1c22e084808c17f12351b1f27170671ab4",
+    "controls.py": "70691910a68c74d53b9d77ec420c07acd8e03d89c9aeb35cdaa5d32d797ab9d3"
+  },
+  "protocol": "NEXT-96 flow-next/C.md at cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "command": "export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 && ulimit -v 3145728 && python controls.py --publish",
+  "cwd": "runs/NEXT-96/hour1/C",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.2.4",
+    "scipy": "1.15.3"
+  },
+  "seed": "deterministic, fixed eigsh start",
+  "observed": {
+    "graphs": 4,
+    "walk_heat_checks": 16,
+    "wave_paths": 24,
+    "matched_clocks": 4,
+    "incompatible_clocks": 4
+  },
+  "tests": [
+    "sparse vs dense references",
+    "same-time Verlet energy and step halving",
+    "slow eigenspace and residual",
+    "synthetic heat fit and wrong wave scale"
+  ],
+  "uncertainty": "FP64 numerical residuals per fixture, no statistical sample",
+  "limitations": "Static synthetic cases, return curves from spectral controls",
+  "next": "Q review and C2 scratch costs",
+  "missing": [],
+  "output_sha256": "960d72124304033b17ada14a19762ac2f175455222a0a4287ca497543e756239",
+  "resources": {
+    "wall_s": 0.1695545879774727,
+    "peak_rss_kib": 935840,
+    "output_bytes": 14778,
+    "blas_threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}
