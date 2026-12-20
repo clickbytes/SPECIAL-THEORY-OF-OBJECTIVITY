@@ -522,3 +522,6 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [First full grammar B corrected probe](material-time/mg-rel-05/deduction/next-dynamics-full-g7/FIRST-READOUT.md) · [cache and certified gap](material-time/mg-rel-05/deduction/next-dynamics-full-g7/CACHE-GAP-READOUT.md). g7 original failed-gap workload 400s, corrected 106s, bounded-cache 33s. Exact legacy compatible core/summary fields on one fresh fixture. Broader release mapping and benchmark underway.
 
 [MG5-WINDOW-pilot-1797808039884267402](material-time/mg-rel-05/window-evidence/pilot-1797808039884267402.json) pilot drained audit at 2026-12-20T23:11:00Z, 8,348 pending. Next stage growth.
+
+- [Verified native growth manager handoff](material-time/mg-rel-05/deduction/next-decision-Q-manager/README.md) · 9332 checked and four byte-identical report objects, three growth workers, held before legacy probes pending corrected release.
+- [Independent E4 sign-reversal transfer](material-time/mg-rel-05/deduction/next-decision-E4-sign-transfer/README.md). 32 new g6 pairs and fixed first-eight g7 transfer, both selected extrema and reference retain direction. General always-positive ordering effect contradicted in tested range.
