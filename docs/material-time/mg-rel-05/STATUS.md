@@ -166,3 +166,5 @@ Partial E2/E3 checkpoint 706 readout now recorded: E2 416/640 history slots comp
 Final drained analytical handoff: 839/17,680 pilot (630 growth, 209/752 E1 depth), 16,841 pending, all 839 audited, 168 verified ranks. E2/E3 growth union 614/656, 42 pending. Historical 1,021/1,984, 963 pending, 556 verified ranks. Both numerical queues stopped at audited boundaries; no new window started. Full repository tests 216 passed/2 skipped; expanded MG5 154 passed with one expected flat-fit warning. [Iteration analysis](ITERATION-ANALYSIS-20261220.md).
 
 Final partial E1 [G1 readout](e1-growth-readout/E1-PARTIAL-CHECKPOINT-839.md): h201/h202 complete, all eight arms 2/8 PASS and 6 pending, exact marginal lower confidence bound 0.0463893. No power or confirmation.
+
+[Operational addendum 06](OPERATIONAL-ADDENDUM-06.md) enables incremental scheduling on resume. The zero-admission audit confirmed 839 computed pilot tasks. Sparse walk acceleration remains an analysis prototype.

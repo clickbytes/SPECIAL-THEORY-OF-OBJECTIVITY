@@ -71,3 +71,22 @@ def test_invalid_event_slot_rejected_by_both_implementations():
         scaling._event_parent_tree(arrays, 11)
     with pytest.raises(ValueError):
         opt.event_parent_tree_swap_delete(arrays, 11)
+
+
+def test_sparse_distance_cache_disconnected_and_repeated_sources(monkeypatch):
+    with pytest.raises(ValueError, match='connected'):
+        opt.build_distance_cache([[1], [0], [3], [2]], [0])
+    graph = opt._distance_graph([[1], [0, 2], [1]])
+    calls = []
+    original = opt.dijkstra
+
+    def counted(*args, **kwargs):
+        calls.append(kwargs['indices'])
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(opt, 'dijkstra', counted)
+    cache = {}
+    opt._extend_cache(graph, [0, 0, 1], cache)
+    opt._extend_cache(graph, [1, 0, 2], cache)
+    assert calls == [0, 1, 2]
+    np.testing.assert_array_equal(cache[0], [0, 1, 2])

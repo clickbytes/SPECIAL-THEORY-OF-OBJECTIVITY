@@ -284,3 +284,5 @@ Second four-worker mixed checkpoint: 706/17,680 pilot, 185/752 E1 depth; histori
 [MG5 analytical iteration summary](material-time/mg-rel-05/ITERATION-ANALYSIS-20261220.md) consolidates the latest numerical and analytic evidence, current H/U decisions and next critical path. [g7-size synthetic cache parity](material-time/mg-rel-05/SCALING-EXACT-G7-SCRATCH-REVIEW.md) improved timed BFS bundle from 191.817 to 81.065 s with exact measured-array/RNG parity. Full native scratch parity and reliable process RSS are still required before activation.
 
 Final paused analytical checkpoint: 839/17,680 pilot (209/752 E1 depth), 1,021/1,984 historical. E2/E3 growth union 614/656. Both queues drained and audited; [analytical report](material-time/mg-rel-05/ITERATION-ANALYSIS-20261220.md), [restart](material-time/mg-rel-05/NEXT_RUN.md).
+
+[MG5 performance checkpoint](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-06.md) records incremental dispatch, audit parity and a sparse distance prototype on the preserved TD g7 fixture. The real queue remains paused at 839 completed pilot tasks. End-to-end probe profiling is the next optimization priority.

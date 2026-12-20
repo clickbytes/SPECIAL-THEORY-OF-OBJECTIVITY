@@ -11,6 +11,7 @@ from collections import Counter
 from pathlib import Path
 import argparse
 import fcntl
+import heapq
 import json
 import math
 import os
@@ -72,6 +73,9 @@ class StateCache:
         self.children={r['id']:[] for r in self.rows}
         for r in self.rows:
             for dep in r.get('dependencies',[]):self.children[dep].append(r)
+        # Only a changed prerequisite can newly block a waiting dependent.
+        self.order = {row['id']: index for index, row in enumerate(self.rows)}
+        self.dirty = set(self.order)
         self.states={}
         if initial is None:
             self.full_audit('restart')
@@ -80,13 +84,21 @@ class StateCache:
             self.states={k:dict(v) for k,v in initial.items()}
 
     def full_audit(self, reason):
+        self.dirty.update(self.order)
         self.states={row['id']:campaign.state(row,self.revision) for row in self.rows}
         self.last_full_audit=dict(reason=reason,checked=len(self.rows),counts=dict(Counter(x['status'] for x in self.states.values())))
         return self.last_full_audit
 
+    def _record(self, row, value):
+        key = row['id']
+        if self.states[key]['status'] != value['status']:
+            self.dirty.add(key)
+            self.dirty.update(child['id'] for child in self.children[key])
+        self.states[key] = value
+
     def refresh(self,row):
         value=campaign.state(row,self.revision)
-        self.states[row['id']]=value
+        self._record(row, value)
         return value
 
     def state(self,row):return self.states[row['id']]
@@ -98,7 +110,7 @@ class StateCache:
         for target in targets:
             previous=self.states[target['id']]
             current=campaign.state(target,self.revision)
-            self.states[target['id']]=current
+            self._record(target, current)
             changed=changed or current!=previous
         if changed:return False
         return (self.state(row)['status'] not in TERMINAL
@@ -124,7 +136,7 @@ class StateCache:
             campaign.atomic(archive,old)
             path=campaign.state_path(child)
             if path.exists():path.unlink()
-            self.states[child['id']]={'status':'PENDING','reason':'prerequisites recomputed; prior BLOCKED state archived'}
+            self._record(child, dict(status='PENDING', reason='prerequisites recomputed; prior BLOCKED state archived'))
             recovered.append(child['id'])
         return recovered
 
@@ -133,12 +145,19 @@ class StateCache:
         task=m.Task(**row['task']);path=runner.cheap_path(task,row['generation'],row['tag'])
         value=runner.load_row(path)
         if value is not None and value.get('status')=='BLOCKED':
+            # A blocked sidecar may first be observed during pre-submit validation.
+            self.dirty.add(row['id'])
             return dict(id=str(path.relative_to(campaign.HERE)),status='BLOCKED')
         return None
 
     def persist_dependency_blocks(self):
         changed=0
-        for row in self.rows:
+        # Process in ledger order, including descendants blocked in this wave.
+        queue = [self.order[key] for key in self.dirty]
+        heapq.heapify(queue)
+        while queue:
+            row = self.rows[heapq.heappop(queue)]
+            self.dirty.remove(row['id'])
             if self.state(row)['status'] in TERMINAL:continue
             failures=[dict(id=dep,status=self.states[dep]['status']) for dep in row.get('dependencies',[])
                       if self.states[dep]['status'] in FATAL_DEPENDENCY]
@@ -149,16 +168,31 @@ class StateCache:
                 value=dict(id=row['id'],task=row,status='BLOCKED',reason='terminal non-COMPUTED prerequisite',
                            dependencies=failures,code_sha256=self.revision)
                 campaign.atomic(campaign.state_path(row),value)
-                self.states[row['id']]=value;changed+=1
+                self.dirty.discard(row['id'])
+                self.states[row['id']] = value
+                changed += 1
+                for child in self.children[row['id']]:
+                    if child['id'] not in self.dirty:
+                        self.dirty.add(child['id'])
+                        heapq.heappush(queue, self.order[child['id']])
         return changed
 
-    def eligible(self,experiment=None,kind=None):
-        return [r for r in self.rows
-                if (not experiment or experiment in r.get('experiments',[]))
-                and (not kind or kind==r.get('kind'))
-                and self.state(r)['status'] not in TERMINAL
-                and all(self.states[d]['status']=='COMPUTED' for d in r.get('dependencies',[]))
-                and self._cheap_probe_failure(r) is None]
+    def eligible(self, experiment=None, kind=None, *, candidates=None, attempted=(), limit=None):
+        ready = []
+        for row in self.rows if candidates is None else candidates:
+            if kind and row['kind'] != kind:
+                continue
+            if experiment and experiment not in row.get('experiments', []):
+                continue
+            if row['id'] in attempted or self.state(row)['status'] in TERMINAL:
+                continue
+            if any(self.states[d]['status'] != 'COMPUTED' for d in row.get('dependencies', [])):
+                continue
+            if self._cheap_probe_failure(row) is None:
+                ready.append(row)
+                if len(ready) == limit:
+                    break
+        return ready
 
 
 def load_released_rows(release_manifest):
@@ -179,7 +213,7 @@ def schedule(rows,workers,budget,experiment,kind,revision,*,pool_factory=Process
             cache.persist_dependency_blocks()
             accepting=time.monotonic()<deadline
             allowed=resource_worker_limit(workers,kind,resource_provider()) if accepting else 0
-            pending=[r for r in cache.eligible(experiment,kind) if r['id'] not in attempted] if accepting else []
+            pending = cache.eligible(experiment, kind, attempted=attempted, limit=workers) if accepting else []
             deferred=False
             for row in pending[:max(0,allowed-len(active))]:
                 if not cache.revalidate_for_dispatch(row):deferred=True;continue
@@ -219,6 +253,16 @@ def schedule_mixed(rows,workers,budget,revision,*,pool_factory=ProcessPoolExecut
     deadline=time.monotonic()+budget;attempted=set();active={};lane_by_future={}
     admitted=Counter();completed=Counter();lane_status={}
     lane_capacity={'e1_depth':MIXED_DEPTH_LANES,'e23_e4_growth':workers-MIXED_DEPTH_LANES}
+    depth, early_growth, grid_growth = [], [], []
+    for row in rows:
+        experiments = set(row.get('experiments', []))
+        if row['kind'] == 'depth' and 'E1' in experiments:
+            depth.append(row)
+        elif row['kind'] == 'growth':
+            if experiments & {'E2', 'E3'}:
+                early_growth.append(row)
+            elif 'E4' in experiments:
+                grid_growth.append(row)
     with pool_factory(max_workers=workers) as pool:
         while True:
             cache.persist_dependency_blocks()
@@ -226,14 +270,10 @@ def schedule_mixed(rows,workers,budget,revision,*,pool_factory=ProcessPoolExecut
             allowed=resource_worker_limit(workers,'mixed',resource_provider()) if accepting else 0
             depth_active=sum(lane_by_future[f]=='e1_depth' for f in active)
             growth_active=sum(lane_by_future[f]=='e23_e4_growth' for f in active)
-            growth_ready=[r for r in cache.eligible(None,'growth')
-                          if r['id'] not in attempted and
-                          (set(r.get('experiments',[])) & {'E2','E3','E4'})]
-            early_growth=[r for r in growth_ready if set(r.get('experiments',[])) & {'E2','E3'}]
-            e4_growth=[r for r in growth_ready if 'E4' in r.get('experiments',[])
-                       and not (set(r.get('experiments',[])) & {'E2','E3'})]
-            growth_pending=early_growth or e4_growth
-            depth_ready=[r for r in cache.eligible('E1','depth') if r['id'] not in attempted]
+            growth_pending = cache.eligible(candidates=early_growth, attempted=attempted, limit=workers)
+            if not growth_pending:
+                growth_pending = cache.eligible(candidates=grid_growth, attempted=attempted, limit=workers)
+            depth_ready = cache.eligible(candidates=depth, attempted=attempted, limit=workers)
             total_slots=max(0,allowed-len(active)) if accepting else 0
             selected=[]
             # Depth is filled first under reduced headroom so short growth
