@@ -60,3 +60,17 @@ export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 ulimit -v 3145728
 nice -n 10 python STO-NEXT96-analysis/docs/material-time/mg-rel-05/deduction/next-decision-Q-archive/stage_window.py --repo STO-MGREL05-worktree --receipt /tmp/mg-window-new-receipt.json
 ```
+
+## Second closed-window use
+
+The same helper captured subsequent closed windows at 22:39 and 22:47
+CET: 1,821/1,984 historical and 8,268/17,680 MG5 checked tasks. The
+[second receipt](receipt-8268.json) selected 6,498 paths (6,497 changed),
+187,864,942 source bytes and verified 4,409 unique staged blobs.
+Disposable direct-update time 4.735 seconds. Native snapshot commit
+33696364c384d68cfc35598301498e87afdd8a5c was merged into the research
+checkpoint at 536448c47d5002805d2beae76f130d721e247824.
+[History summary](../../window-evidence/history-1797802741905048925.json)
+and [pilot summary](../../window-evidence/pilot-1797803049290626296.json)
+retain the source hashes. The integration preserved all preceding
+research findings, including the native append-only window entries.
