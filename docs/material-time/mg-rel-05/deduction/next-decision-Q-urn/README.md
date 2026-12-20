@@ -264,3 +264,40 @@ nice -n 10 python calibrate.py "$scratch"
 cmp synthetic-counts.csv "$scratch/synthetic-counts.csv"
 cmp calibration.json "$scratch/calibration.json"
 ```
+
+## Independent synthetic comparison of interval candidates
+
+A separate 32,000-trajectory population (new seed namespace) and fixed
+[interval comparison](INTERVAL-ADDENDUM.md) at b3102c113e evaluate four
+candidate simultaneous intervals at g7, f=1/8. All groups use 10,000
+bootstrap resamples where applicable. The two grouping designs again
+share a population and are descriptive comparisons. [Raw counts](interval-counts.csv),
+[algorithm](interval_candidates.py), [coverage and width receipt](interval-comparison.json).
+
+| Method | n=32 joint coverage (95% MC interval) | n=64 joint coverage (95% MC interval) |
+|---|---:|---:|
+| Fixed-SE max-deviation | .858 [.835,.879] | .904 [.875,.928] |
+| Studentized max-deviation | .931 [.913,.946] | .948 [.925,.966] |
+| Bonferroni BCa | .923 [.905,.939] | .952 [.929,.969] |
+| Bonferroni Hoeffding | 1.000 [.996,1] | 1.000 [.993,1] |
+
+No invalid or infinite intervals occurred in these fixtures. Studentized
+max-deviation and Bonferroni BCa materially improve coverage on this
+synthetic case. At n=64 both Monte Carlo intervals include .95. The
+distribution-free Hoeffding intervals have much larger widths, about
+.387 for m² and m⁴ at n=64, compared with BCa median widths .00274
+and .0000465. Even the latter fourth-moment width is substantial
+relative to the exact g7 moment .00003988. Coverage and resolution
+remain distinct requirements. This synthetic comparison is
+development evidence for alternative estimators, not an actual
+campaign method adoption; independently test transfer across other
+flip regimes and sample distributions before any formal release.
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+scratch=$(mktemp -d)
+nice -n 10 python interval_candidates.py "$scratch"
+cmp interval-counts.csv "$scratch/interval-counts.csv"
+cmp interval-comparison.json "$scratch/interval-comparison.json"
+```
