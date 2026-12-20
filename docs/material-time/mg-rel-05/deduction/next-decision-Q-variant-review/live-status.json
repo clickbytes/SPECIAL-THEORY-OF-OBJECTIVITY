@@ -1,0 +1,13 @@
+{
+  "scope": "raw state status snapshot during live recovery, not drained manifest audit",
+  "transitions": {
+    "BLOCKED->BLOCKED": 358,
+    "BLOCKED->PENDING": 241,
+    "FAILED->FAILED": 24,
+    "FAILED->COMPUTED": 20,
+    "BLOCKED->COMPUTED": 4,
+    "BLOCKED->FAILED": 2
+  },
+  "currently_stranded_raw_status": 0,
+  "examples": []
+}
