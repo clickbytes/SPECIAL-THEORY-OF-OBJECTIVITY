@@ -29,3 +29,15 @@ snapshot identities. Do not equate this operational hold with completed
 native tasks or skip a released task silently. Original scientific
 protocol and historical task ledger remain frozen; corrected results
 may only use distinct IDs and explicit source provenance.
+
+## 21 December variant growth operational recovery
+
+Support an explicit versioned growth-worker path for the real
+[variant trap augmentation](../next-decision-Q-variant-growth/PROTOCOL.md).
+The native ledger, worker computation, release validation, audit and
+scheduler lock remain authoritative. The manager's archived provenance
+also binds the wrapper and variant trap auditor SHA256. Use only after
+actual failed-state capture and isolated validation. A normal native
+audit will still reject a failure, so an explicit recovery window
+using the same native scheduler and the augmentation wrapper precedes
+the new manager admission.
