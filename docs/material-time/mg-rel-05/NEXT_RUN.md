@@ -74,3 +74,5 @@ Current drained baseline 821/1,984 historical, 141/17,680 pilot (80 growth, 61/7
 First mixed checkpoint 229/17,680, 148 growth, 81/752 E1 depth. Repeat `python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 3 --budget 900` under capped threads/VM. Independent historical two-worker queue continues. Use full state and depth audits at drain; retain E2/E3 growth labels and planned gmax denominators.
 
 Second mixed checkpoint 310/17,680, 206 growth and 104/752 depth; historical 881/1,984. Repeat `python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 3 --budget 900` with the same caps and historical two-worker 900s admission. E5 analysis-only improved estimator calibration proceeds independently; original frozen runtime remains in use.
+
+Third mixed checkpoint 386/17,680, 261 growth and 125/752 depth; historical 911/1,984. Repeat `python campaign_cached.py run --release-manifest PILOT-RELEASE.json --mode mixed --workers 3 --budget 900` with same caps and historical two-worker 900s admission. Analysis-only synthetic improvements are proposed, not enabled in frozen runtime.

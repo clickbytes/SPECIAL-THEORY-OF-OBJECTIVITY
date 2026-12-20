@@ -39,3 +39,5 @@ Ninth historical window: 821/1,984 computed (+30, 1,163 pending), two workers, 9
 Tenth historical window, two capped workers concurrent with mixed MG5: 851/1,984 (+30; 1,133 pending). 900 s admission, 1059.542 s elapsed including drain, 2084.215 s user and 3.683 s system. Independent stored audit passed all 527 historical-extension cells: 317 spectra, 316 exact-prefix, 529 stages, 210 mode records and 420 verified ranks; no blocked/unverified. Continue original queue; new q=.75 ε=.25 candidate T-root records retain all pending D/control arms.
 
 Eleventh historical window: 881/1,984 (+30, 1,103 pending), two capped workers/900s admission, 1011.027s elapsed. Independent audit verified 557 extension cells, 335 spectra, 334 exact-prefix spectra, 557 nested stages, 222 mode records and 444 ranks. Continue original queue.
+
+Twelfth historical window: 911/1,984 (+30, 1,073 pending), two capped workers/900s admission, 1125.638 s elapsed. Independent audit verified 587 extension cells, 353 spectra, 352 exact-prefix spectra, 587 nested stages, 234 mode records and 468 ranks. Continue original queue.

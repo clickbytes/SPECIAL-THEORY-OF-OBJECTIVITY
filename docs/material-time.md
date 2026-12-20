@@ -266,3 +266,5 @@ First mixed pilot admission added 20 E1 depth and 68 independent E2/E3 growth ce
 Tenth historical checkpoint: 851/1,984 completed, 1,133 pending; independently verified 527 extension cells and 420 ranks.
 
 Second mixed pilot checkpoint: 310/17,680, 104/752 E1 depth; history 201 complete with all eight G1 rows passing, seven histories pending. Historical 881/1,984. Independent [E5 synthetic resolution calibration](material-time/mg-rel-05/E5-STOCHASTIC-RESOLUTION.md) identifies inadequate ds and return-curve precision at the fixed 32×32 walker budget. Preserve tolerances and investigate a separate calibrated estimator.
+
+Third mixed checkpoint: 386/17,680 pilot, 125/752 E1 depth; historical 911/1,984. [E5 trace calibration](material-time/mg-rel-05/E5-IRREGULAR-TRACE-EXTENSION.md), [independent trace audit](material-time/mg-rel-05/E5-TRACE-ESTIMATOR-INDEPENDENT-REVIEW.md), [E6 scale fixtures](material-time/mg-rel-05/E6-SCALE-CANDIDATE-SYNTHETIC-REVIEW.md) and [E7 diagnostics](material-time/mg-rel-05/E7-SYNTHETIC-DIAGNOSTIC-ADDENDUM.md) record synthetic method checks while frozen pilot work continues.

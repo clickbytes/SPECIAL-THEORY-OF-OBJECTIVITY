@@ -1,0 +1,327 @@
+{
+  "schema": "mgrel05.e5-cross-rule-synthetic-review",
+  "schema_version": 1,
+  "scope": "synthetic only; no campaign rows or live data read",
+  "train_generations": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "holdout_generations": [
+    7,
+    8
+  ],
+  "cases": {
+    "shared_power": {
+      "status": "COMPUTED",
+      "models": [
+        {
+          "shape": "power",
+          "exponents_shared_across_rules": true,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.199999999999999,
+            "B": 0.7
+          },
+          "training_slopes_by_rule": {
+            "A": 1.500000000000001,
+            "B": 1.500000000000001
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 1.4455177770427897e-15,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "power",
+          "exponents_shared_across_rules": false,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.1999999999999995,
+            "B": 0.6999999999999995
+          },
+          "training_slopes_by_rule": {
+            "A": 1.5000000000000013,
+            "B": 1.5000000000000013
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 1.5578705400063175e-15,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "exponential",
+          "exponents_shared_across_rules": true,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.0282225353320933,
+            "B": 0.5997964789437208
+          },
+          "training_slopes_by_rule": {
+            "A": 0.514086497752051,
+            "B": 0.514086497752051
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 0.21155318912993795,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "exponential",
+          "exponents_shared_across_rules": false,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.0282225353320928,
+            "B": 0.5997964789437212
+          },
+          "training_slopes_by_rule": {
+            "A": 0.5140864977520506,
+            "B": 0.5140864977520507
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 0.21155318912993684,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        }
+      ],
+      "descriptive_winner": {
+        "shape": "power",
+        "exponents_shared_across_rules": true,
+        "training_prefactor_count": 2,
+        "training_prefactors_by_rule": {
+          "A": 1.199999999999999,
+          "B": 0.7
+        },
+        "training_slopes_by_rule": {
+          "A": 1.500000000000001,
+          "B": 1.500000000000001
+        },
+        "heldout_relative_rmse_after_training_rule_normalization": 1.4455177770427897e-15,
+        "heldout_generations": [
+          7,
+          8
+        ],
+        "heldout_graph_specific_parameters": 0
+      },
+      "interpretation": "point prediction comparison only; no uncertainty or equivalence claim"
+    },
+    "separate_power": {
+      "status": "COMPUTED",
+      "models": [
+        {
+          "shape": "power",
+          "exponents_shared_across_rules": true,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 0.7739134830282772,
+            "B": 1.0853926419696567
+          },
+          "training_slopes_by_rule": {
+            "A": 1.8000000000000007,
+            "B": 1.8000000000000007
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 0.23694855061818557,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "power",
+          "exponents_shared_across_rules": false,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.2000000000000002,
+            "B": 0.6999999999999984
+          },
+          "training_slopes_by_rule": {
+            "A": 1.4000000000000008,
+            "B": 2.200000000000003
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 1.9483109701082303e-15,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "exponential",
+          "exponents_shared_across_rules": true,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 0.642953343758075,
+            "B": 0.9017246032646047
+          },
+          "training_slopes_by_rule": {
+            "A": 0.6169037973024608,
+            "B": 0.6169037973024608
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 0.40004773063082877,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "exponential",
+          "exponents_shared_across_rules": false,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.0388672604605262,
+            "B": 0.5580759649321239
+          },
+          "training_slopes_by_rule": {
+            "A": 0.47981406456858056,
+            "B": 0.7539935300363408
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 0.2788650028061529,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        }
+      ],
+      "descriptive_winner": {
+        "shape": "power",
+        "exponents_shared_across_rules": false,
+        "training_prefactor_count": 2,
+        "training_prefactors_by_rule": {
+          "A": 1.2000000000000002,
+          "B": 0.6999999999999984
+        },
+        "training_slopes_by_rule": {
+          "A": 1.4000000000000008,
+          "B": 2.200000000000003
+        },
+        "heldout_relative_rmse_after_training_rule_normalization": 1.9483109701082303e-15,
+        "heldout_generations": [
+          7,
+          8
+        ],
+        "heldout_graph_specific_parameters": 0
+      },
+      "interpretation": "point prediction comparison only; no uncertainty or equivalence claim"
+    },
+    "small_world_exponential": {
+      "status": "COMPUTED",
+      "models": [
+        {
+          "shape": "power",
+          "exponents_shared_across_rules": true,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.4831756255595496,
+            "B": 0.8651857815764042
+          },
+          "training_slopes_by_rule": {
+            "A": 1.1473671099414178,
+            "B": 1.1473671099414178
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 0.1849382788752378,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "power",
+          "exponents_shared_across_rules": false,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.483175625559549,
+            "B": 0.8651857815764028
+          },
+          "training_slopes_by_rule": {
+            "A": 1.1473671099414184,
+            "B": 1.1473671099414184
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 0.18493827887523775,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "exponential",
+          "exponents_shared_across_rules": true,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.2000000000000008,
+            "B": 0.6999999999999996
+          },
+          "training_slopes_by_rule": {
+            "A": 0.4199999999999999,
+            "B": 0.4199999999999999
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 8.748144730368118e-16,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        },
+        {
+          "shape": "exponential",
+          "exponents_shared_across_rules": false,
+          "training_prefactor_count": 2,
+          "training_prefactors_by_rule": {
+            "A": 1.1999999999999995,
+            "B": 0.7000000000000001
+          },
+          "training_slopes_by_rule": {
+            "A": 0.42,
+            "B": 0.4199999999999997
+          },
+          "heldout_relative_rmse_after_training_rule_normalization": 1.0728466490746126e-15,
+          "heldout_generations": [
+            7,
+            8
+          ],
+          "heldout_graph_specific_parameters": 0
+        }
+      ],
+      "descriptive_winner": {
+        "shape": "exponential",
+        "exponents_shared_across_rules": true,
+        "training_prefactor_count": 2,
+        "training_prefactors_by_rule": {
+          "A": 1.2000000000000008,
+          "B": 0.6999999999999996
+        },
+        "training_slopes_by_rule": {
+          "A": 0.4199999999999999,
+          "B": 0.4199999999999999
+        },
+        "heldout_relative_rmse_after_training_rule_normalization": 8.748144730368118e-16,
+        "heldout_generations": [
+          7,
+          8
+        ],
+        "heldout_graph_specific_parameters": 0
+      },
+      "interpretation": "point prediction comparison only; no uncertainty or equivalence claim"
+    }
+  },
+  "checks": {
+    "shared_power_selected_shared_power": true,
+    "rule_specific_power_selected_separate_power": true,
+    "exponential_control_selected_exponential": true,
+    "one_prefactor_per_rule_only": true,
+    "heldout_graph_prefactors_absent": true
+  }
+}
