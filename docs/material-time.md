@@ -445,3 +445,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 ### 2026-12-20 · Which histories retain the distance ordering?
 
 [MG5-NEXT96-SIZE-TRANSFER](material-time/mg-rel-05/deduction/size-transfer/README.md) matches the 128 published paired histories across g5 and g6. Ten change strict-order status. A prospective predictor now has a same-history persistence benchmark and a separate adverse-case diagnostic. This reanalysis uses the existing A4r2 evidence.
+
+[MG5-WINDOW-pilot-1797798998803157709](material-time/mg-rel-05/window-evidence/pilot-1797798998803157709.json) pilot drained audit at 2026-12-20T20:39:55Z, 10,211 pending. Next stage mixed.
