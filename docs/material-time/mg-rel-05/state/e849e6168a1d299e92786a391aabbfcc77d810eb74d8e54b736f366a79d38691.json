@@ -1,0 +1,57 @@
+{
+  "status": "COMPUTED",
+  "output": {
+    "task": {
+      "family": 50,
+      "history": 202,
+      "root": 1,
+      "q": 50,
+      "a": 25,
+      "b": 25,
+      "kernel": "identity",
+      "match_kernel": null,
+      "grammar": "TD"
+    },
+    "generation": 7,
+    "tag": "10",
+    "kind": "modes",
+    "status": "COMPUTED",
+    "seconds": 37.90666389698163
+  },
+  "output_manifest": [
+    {
+      "path": "data/f50-h202-r1-q05000-a02500-b02500-TD-identity/g7-10-modes.json",
+      "size": 4618,
+      "sha256": "7e14f6af95f0fcbe5de5466b6c752cf765a29c0c1a121a00f7e899a08de32672"
+    }
+  ],
+  "id": "depth:f50-h202-r1-q05000-a02500-b02500-TD-identity:g7:10:modes",
+  "task": {
+    "dependencies": [
+      "grow:f50-h202-r1-q05000-a02500-b02500-TD-identity"
+    ],
+    "diagnostic": "modes",
+    "experiments": [
+      "E1"
+    ],
+    "generation": 7,
+    "id": "depth:f50-h202-r1-q05000-a02500-b02500-TD-identity:g7:10:modes",
+    "kind": "depth",
+    "tag": "10",
+    "task": {
+      "a": 25,
+      "b": 25,
+      "family": 50,
+      "grammar": "TD",
+      "history": 202,
+      "kernel": "identity",
+      "match_kernel": null,
+      "q": 50,
+      "root": 1
+    }
+  },
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+  "seconds": 39.01376934797736,
+  "maxrss_kib": 587716,
+  "log": "logs/e849e6168a1d299e92786a391aabbfcc77d810eb74d8e54b736f366a79d38691.log"
+}

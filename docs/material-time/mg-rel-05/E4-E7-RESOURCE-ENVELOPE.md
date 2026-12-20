@@ -34,7 +34,9 @@ For a transparent scenario only, assume a g7 probe costs 30, 60, or 150 seconds 
 | 60 | 30.72 | 7.68 h | 5.12 h |
 | 150 | 76.79 | 19.20 h | 12.80 h |
 
-These are not forecasts. A single disposable synthetic g7 probe and a separate measured peak-RSS check are needed before choosing an admission rate. Prior host inventory reported 8 physical / 16 logical CPUs; treat that as a recorded host fact, not a guarantee of current available capacity.
+These are not forecasts. A disposable synthetic g7 run has now completed: full-cheap growth took 22.314 seconds, followed by a g7 base probe taking 717.438 seconds wall time (the JSON record reports 717.281 seconds). It ran with one BLAS thread and the 3 GiB virtual-memory cap while two historical workers were active. The probe returned `COMPUTED` at n=223,950 and M=279,936 with verified metadata; growing snapshot dynamics was `COMPUTED`, while event-level dynamics was `BLOCKED_COST_NOT_RELEASED`. Peak RSS was 663,024 KiB (about 647.5 MiB), and the scratch fixture wrote 13,929,340 bytes across its files. The raw fixture and hashes are preserved in [scratch-probe-benchmark/manifest.json](scratch-probe-benchmark/manifest.json) and `scratch-probe-benchmark/artifacts/`.
+
+If the measured 717.438-second g7 time is extrapolated linearly in n across the 7,680 scheduled probes, the estimate becomes about 367.2 CPU-hours, or 91.8 hours at four ideal workers / 61.2 hours at six. This is a rough planning scenario: it includes concurrent-load effects from two historical workers, comes from one standard single-edge graph, and assumes linear scaling despite mixed BFS, walk, sparse propagation, eigensolve, and serialization costs. It is not a forecast of the full campaign. The earlier 30–150-second rows remain sensitivity scenarios and are optimistic relative to this measured run. Prior host inventory reported 8 physical / 16 logical CPUs; treat that as a recorded host fact, not a guarantee of current available capacity.
 
 ## Output size and exact serialization option
 
@@ -42,52 +44,18 @@ These are not forecasts. A single disposable synthetic g7 probe and a separate m
 
 An exact reproducible serialization optimization, if separately approved and frozen, is to preserve each current mapping rule, write the integer map in a compact int32/int64 NPZ sidecar, and put the map length, dtype, rule identifier, and SHA-256 in the JSON record. Consumers can verify the sidecar or reconstruct the map from the graph and rule. This changes output serialization and requires manifest/consumer validation; no runtime change is made by this estimate.
 
-## Disposable benchmark recipe (prepared, not launched)
+## Disposable benchmark recipe
 
-Run only after current numerical workers drain and resource headroom is checked. The fixture key below is absent from both ledger files. It also overrides the runner, probe, and tag-correlation RNG entry points with an independent scratch namespace, so no campaign family/history stream is used. All runner outputs are redirected to a fresh temporary directory. `run_task` creates a synthetic g7 graph and its verified base metadata; then `scaling.job` times one base probe. Preserve its printed key, graph hash, source hash, elapsed wall time, peak RSS, and scratch output size.
+The recorded invocation used a fresh `/tmp` directory, the 3 GiB cap, and BLAS threads set to one. The reusable harness in [run_scratch_probe.py](scratch-probe-benchmark/run_scratch_probe.py) fails closed unless the root is an empty direct child of `/tmp`, the exact Task is absent from both ledgers, and all emitted files remain under the scratch root. It overrides runner/core, diagnostic perturbation, probe, and tag-correlation RNG entry points with a dedicated scratch namespace. The ancestry summary has a separate fixed `default_rng(0)`, documented in the manifest; this does not reuse any campaign stream. The probe runner creates the graph and metadata before calling `scaling.job`.
+
+Run only after current numerical workers drain and resource headroom is checked:
 
 ```bash
 cd /home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05
 SCRATCH=$(mktemp -d /tmp/mgrel05-e7-bench.XXXXXX)
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
 ulimit -v 3145728
-/usr/bin/time -v python - "$SCRATCH" <<'PY'
-import sys, time
-from pathlib import Path
-import numpy as np
-import mechanisms as m
-import runner, scaling
-
-scratch=Path(sys.argv[1])
-task=m.Task(family=50, history=208, root=0, q=12.34, a=17.89, b=31.23,
-            kernel='candidate', grammar='TD', schedule='uniform_edge',
-            initial_graph='single_edge')
-namespace=0xE705A11
-def scratch_rng(*words):
-    return np.random.default_rng(np.random.SeedSequence([namespace, *map(int, words)]))
-def configure_scratch(task):
-    m.mg4.run.core.rng=lambda model,history,stream: scratch_rng(1,model,history,stream)
-    m.mg4.run.model_number=lambda family,model:model
-    m.mg4.trap_audit.HERE=runner.HERE
-runner.configure=configure_scratch
-m.rng=lambda task,stream,diagnostic=False: scratch_rng(2,stream,int(diagnostic),m.grammar_word(task.grammar))
-scaling._seed_words=lambda task,g,tag:[namespace,3,int(g),0 if tag=='base' else 1]
-scaling._rng=lambda task,g,tag: scratch_rng(*scaling._seed_words(task,g,tag))
-_tag_correlation=scaling._tag_geometry_correlation
-scaling._tag_geometry_correlation=lambda n,edges,tags,seed=0,**kw: _tag_correlation(n,edges,tags,seed=namespace+int(seed),**kw)
-runner.DATA=scratch
-print('fixture_task_key', task.key, flush=True)
-started=time.monotonic()
-runner.run_task(task, gmax=7, metrics='cheap')
-growth_seconds=time.monotonic()-started
-started=time.monotonic()
-record=scaling.job(task, 7, 'base')
-probe_seconds=time.monotonic()-started
-print('growth_seconds', growth_seconds, flush=True)
-print('probe_seconds', probe_seconds, flush=True)
-print('probe_status', record.get('status'), 'n', record.get('n'), 'm', record.get('m'), flush=True)
-print('scratch_bytes', sum(p.stat().st_size for p in scratch.rglob('*') if p.is_file()), flush=True)
-PY
+python scratch-probe-benchmark/run_scratch_probe.py "$SCRATCH"
 ```
 
-Before launch, verify `task.key` is absent from `tasks.jsonl` and `tasks-addendum.jsonl`; if it appears, change only the fixture parameter tuple and recheck. This benchmark uses the actual runner and probe code but writes only beneath the scratch directory. The in-process RNG overrides are local to this one disposable interpreter. Do not copy fixture artifacts into campaign data.
+The first attempt exited before Python because `/usr/bin/time` was not installed. The second stopped in the harness because `trap_audit.HERE` pointed at the code directory instead of the scratch root. The successful run set it to the scratch root; these attempts wrote no campaign files. Do not copy fixture artifacts into campaign data.

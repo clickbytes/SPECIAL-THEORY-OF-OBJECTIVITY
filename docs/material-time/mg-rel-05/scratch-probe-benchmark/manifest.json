@@ -1,0 +1,345 @@
+{
+  "artifact_directory": "artifacts/",
+  "attempts": [
+    {
+      "outcome": "FAILED_BEFORE_PYTHON",
+      "reason": "/usr/bin/time not installed; no fixture process ran"
+    },
+    {
+      "outcome": "FAILED_HARNESS_BEFORE_PROBE",
+      "reason": "trap_audit.HERE pointed at code directory rather than the scratch root; corrected in-process with no campaign writes"
+    },
+    {
+      "outcome": "COMPUTED",
+      "reason": "corrected harness completed growth and base probe under the cap"
+    }
+  ],
+  "files": [
+    {
+      "bytes": 6845,
+      "path": "artifacts/g3-10.json",
+      "sha256": "0234d6e68faef4e39cf63fa55094da8323ae2573c573834d674fcd0eaf97d811"
+    },
+    {
+      "bytes": 680,
+      "path": "artifacts/g3-10.meta-v1.json",
+      "sha256": "d101edce6684299daa872ed214c6c258abcb8ecc1f1ca090b1435d7314e76a85"
+    },
+    {
+      "bytes": 951,
+      "path": "artifacts/g3-10.npz",
+      "sha256": "27230f1e96d5d3ca40af89dba1266aa2d1847cb1b1a5122df0fb510e3a6d96ea"
+    },
+    {
+      "bytes": 6754,
+      "path": "artifacts/g3-base.json",
+      "sha256": "d9493daf4017617bdc6e7e03930d1558e600a204eb3730c2c5164177d849f770"
+    },
+    {
+      "bytes": 1726,
+      "path": "artifacts/g3-base.meta-v1.json",
+      "sha256": "48afff4da754e686b15d822eb9d6b76efa155091354fe5af4de4ce9a991b613d"
+    },
+    {
+      "bytes": 3326,
+      "path": "artifacts/g3-base.meta-v1.npz",
+      "sha256": "787238ae30acc3e554c3d73c65d720363379c2c7515cbaeedce48e3a860464a4"
+    },
+    {
+      "bytes": 939,
+      "path": "artifacts/g3-base.npz",
+      "sha256": "a2d97c120195bcd9edccc87e55bae24534d0deb294c61c0d6617c2eaec58fb3d"
+    },
+    {
+      "bytes": 3210,
+      "path": "artifacts/g3-growth.json",
+      "sha256": "b8064c0e7f5cb8f0ac7d89d68ec829896006013b570f1d667cedf4ff0e842256"
+    },
+    {
+      "bytes": 11964,
+      "path": "artifacts/g4-10.json",
+      "sha256": "500d81313b65d329a842954714c252dd280d0c5721f075cf264108a31795dd2b"
+    },
+    {
+      "bytes": 683,
+      "path": "artifacts/g4-10.meta-v1.json",
+      "sha256": "3b9cf00b1619cd11b0e99562f14313c09de71ebf5ce139be4ac3e60b3f754088"
+    },
+    {
+      "bytes": 4284,
+      "path": "artifacts/g4-10.npz",
+      "sha256": "34a42f2a023b7d9898abac7750dd9efd656bd8e38bb604d1cc62dced45a33688"
+    },
+    {
+      "bytes": 11840,
+      "path": "artifacts/g4-base.json",
+      "sha256": "3ac94b347166e35a5e13a618e63ee461b78e9a8db756e51ca1103f987ec3a07e"
+    },
+    {
+      "bytes": 1729,
+      "path": "artifacts/g4-base.meta-v1.json",
+      "sha256": "f57e83df652e3f5685c337943443087743d0f98a6176cfae6c89a745bf638c67"
+    },
+    {
+      "bytes": 10115,
+      "path": "artifacts/g4-base.meta-v1.npz",
+      "sha256": "30fca61357daa9d25e7fbdcd02c4c894a664baf0207811189afac925f65ff095"
+    },
+    {
+      "bytes": 4234,
+      "path": "artifacts/g4-base.npz",
+      "sha256": "202a9e1e77d4ec7b2792d9413bc2559ab36b978501137430ee6463c7b7376879"
+    },
+    {
+      "bytes": 3958,
+      "path": "artifacts/g4-growth.json",
+      "sha256": "9171a9f5fd51184e96566369ebadd2feaa1c2af7630362b7ac2f807e10c9f6f5"
+    },
+    {
+      "bytes": 35034,
+      "path": "artifacts/g5-10.json",
+      "sha256": "934ec1b2de0078b04147346cd3eeb3a000a7ad35f45589d0b85959719f8e8d82"
+    },
+    {
+      "bytes": 684,
+      "path": "artifacts/g5-10.meta-v1.json",
+      "sha256": "0401bb65d73c6a302d849fe77db537ecf014ef6a4e22480799cbe20e9029823f"
+    },
+    {
+      "bytes": 25812,
+      "path": "artifacts/g5-10.npz",
+      "sha256": "67fec971c78e97822b32eadfb04b799cec1377a1095f854e4f234693fdbee9d7"
+    },
+    {
+      "bytes": 34811,
+      "path": "artifacts/g5-base.json",
+      "sha256": "ad8ad290b7e4f920de2658d56f567cbbb0dd2e1b1eeb534548ef08d83e240cce"
+    },
+    {
+      "bytes": 1730,
+      "path": "artifacts/g5-base.meta-v1.json",
+      "sha256": "1dacbbbcf428484c814d7282b8849bab63d0e28dfe12f336827bc1c4475beaf4"
+    },
+    {
+      "bytes": 53737,
+      "path": "artifacts/g5-base.meta-v1.npz",
+      "sha256": "6ec6f6231a10216cd4f175acd06a8824589835dbd96cc75921e6ddd698ed1502"
+    },
+    {
+      "bytes": 25239,
+      "path": "artifacts/g5-base.npz",
+      "sha256": "0f456bf252cf7392c1164f0ff63bcd4f535011903e73393ba7928ae9abf34947"
+    },
+    {
+      "bytes": 4549,
+      "path": "artifacts/g5-growth.json",
+      "sha256": "b70550fff6d35f1e45830b3f56e74ff1b1de0e122dd7f9978549dc876286bf66"
+    },
+    {
+      "bytes": 455,
+      "path": "artifacts/g6-10-trap.json",
+      "sha256": "84644eb237c25695ebc741e755b4a763bf79a87601fa1704ea870431d8ad19f5"
+    },
+    {
+      "bytes": 164445,
+      "path": "artifacts/g6-10.json",
+      "sha256": "d23c2659c8d8710a8e4aaaeb89ad7634671470644a49bdc3ad6b1107e7816d15"
+    },
+    {
+      "bytes": 686,
+      "path": "artifacts/g6-10.meta-v1.json",
+      "sha256": "88d2faae87be08a5c139c0aa66223466ecf962c6f0fc33a95d4d384ec1a067b5"
+    },
+    {
+      "bytes": 156408,
+      "path": "artifacts/g6-10.npz",
+      "sha256": "6e6a69eac0b39b98497389b907f4723978ce30ffcd73e9fd4e34539d8321845e"
+    },
+    {
+      "bytes": 456,
+      "path": "artifacts/g6-base-trap.json",
+      "sha256": "738fe4e4c21c92cffb2c96ec589645065584f9d5d210b5813241628d2c577f67"
+    },
+    {
+      "bytes": 167501,
+      "path": "artifacts/g6-base.json",
+      "sha256": "56c694c6ab06c67d7a85729987a6230b30aefaa0827830292f04f5230b9382da"
+    },
+    {
+      "bytes": 1732,
+      "path": "artifacts/g6-base.meta-v1.json",
+      "sha256": "c570713076303953189e39db8fe73c6b7d1365b98295059e885207334224fedf"
+    },
+    {
+      "bytes": 330857,
+      "path": "artifacts/g6-base.meta-v1.npz",
+      "sha256": "3e10dd83e0ad78e6197115b0eae3b3b397e01ea536ac9c2372dc176cb5df2a22"
+    },
+    {
+      "bytes": 152528,
+      "path": "artifacts/g6-base.npz",
+      "sha256": "66320f881aed0ea1f6f518a60fbf4b96639725a77833f45d615151b930973021"
+    },
+    {
+      "bytes": 5621,
+      "path": "artifacts/g6-growth.json",
+      "sha256": "2686482d45dae46471cf3d2ad99abcac9aa87ea7ec1ca7d6110230727aee4f9e"
+    },
+    {
+      "bytes": 461,
+      "path": "artifacts/g7-10-trap.json",
+      "sha256": "43f5c23fe367161de3b1c8835722375955d4d4ebddaacd95d57e8192f8a0f818"
+    },
+    {
+      "bytes": 915186,
+      "path": "artifacts/g7-10.json",
+      "sha256": "86d2af5f2e982a47aae2138222160807d9c24dbbb5fd2231edf358e8a83f8285"
+    },
+    {
+      "bytes": 689,
+      "path": "artifacts/g7-10.meta-v1.json",
+      "sha256": "d217ba6fa5c4d3afe8eb347ed444c4b119c8742ce4cbecf0891624f61f8a7082"
+    },
+    {
+      "bytes": 957236,
+      "path": "artifacts/g7-10.npz",
+      "sha256": "8a2080fdf91ebcd369a8476a3de36f60bbea7a1a4d346451ba83672ad175e34f"
+    },
+    {
+      "bytes": 462,
+      "path": "artifacts/g7-base-trap.json",
+      "sha256": "9c80bafb127c3a13e13d183ca048bb2614f9f843b264a5ed62aed37976ffc7f5"
+    },
+    {
+      "bytes": 935652,
+      "path": "artifacts/g7-base.json",
+      "sha256": "936f3915fc9862dc9937d2572217080cd9a818231b1a683b2f885b832f2028e5"
+    },
+    {
+      "bytes": 1735,
+      "path": "artifacts/g7-base.meta-v1.json",
+      "sha256": "5a457ad878c5acf13ce23a83ee18bd228e0e32f79962ebaf6f2c2ca7c4ff3fb4"
+    },
+    {
+      "bytes": 2074609,
+      "path": "artifacts/g7-base.meta-v1.npz",
+      "sha256": "b5d11ab7895773da2786c94b22b79a41b25afbf7713300478886e2edecf96588"
+    },
+    {
+      "bytes": 932740,
+      "path": "artifacts/g7-base.npz",
+      "sha256": "4acf4225eb5510e4c62e8950846a81fbd09be26d215e490344cb8852b6420bc8"
+    },
+    {
+      "bytes": 6660,
+      "path": "artifacts/g7-growth.json",
+      "sha256": "d659dd8008b8931b6d9f04bce5d4a5272bd1789bb92fba714a0bcf8ccaf746b2"
+    },
+    {
+      "bytes": 6799538,
+      "path": "artifacts/g7-probe-base.json",
+      "sha256": "818e714a516ccdd9451ab0539a3434c656e27d12ab951554468e9b8bd2290bb2"
+    },
+    {
+      "bytes": 204,
+      "path": "artifacts/sequence-g3.json",
+      "sha256": "450a720a4f783b0cf5f93926889e368b016a759f5fb7f867ccb288db2f55b15f"
+    },
+    {
+      "bytes": 171,
+      "path": "artifacts/sequence-g3.npy",
+      "sha256": "8d52f4c61cd8b1b5c300ddb18a796777947b1551526d3fd3fa5269eb0f49a854"
+    },
+    {
+      "bytes": 205,
+      "path": "artifacts/sequence-g4.json",
+      "sha256": "e57b1073412ed981c3991e9a67b3b4e60b8c7418fae5d595797dcce5598bf104"
+    },
+    {
+      "bytes": 387,
+      "path": "artifacts/sequence-g4.npy",
+      "sha256": "03d14a3b9addf72c7fe2fcbaccdf7b919d942d5aeaaf7af3a35636ccd070b55d"
+    },
+    {
+      "bytes": 207,
+      "path": "artifacts/sequence-g5.json",
+      "sha256": "d3094e6b83cc35cc24c9372a324c3069eed47458ea28f615025e6369c88e626c"
+    },
+    {
+      "bytes": 1683,
+      "path": "artifacts/sequence-g5.npy",
+      "sha256": "db4f9e9280c223e28078a403e22709a655ef77f135151f835b9ab6d371502c45"
+    },
+    {
+      "bytes": 208,
+      "path": "artifacts/sequence-g6.json",
+      "sha256": "0f66380f73e04e2ee4beacad4fb8ee1915530697f890833b31d5bcb0ec7ded1f"
+    },
+    {
+      "bytes": 9459,
+      "path": "artifacts/sequence-g6.npy",
+      "sha256": "ebb1ed41fcd8570d921fbff5c8e191ac0ad363eca7ed807e2f94ffc64b428a37"
+    },
+    {
+      "bytes": 210,
+      "path": "artifacts/sequence-g7.json",
+      "sha256": "23347f0342936c044c82f949e4597fc536035701a6134f321c9b56d7bea381f2"
+    },
+    {
+      "bytes": 56115,
+      "path": "artifacts/sequence-g7.npy",
+      "sha256": "ae2b4a5b2b0abc45e337845f50412c5d6316fd21496160d6e0e4743ea8cf9b42"
+    }
+  ],
+  "limitations": [
+    "one standard single-edge synthetic graph only",
+    "runtime measured while two historical workers were active; not an uncontended per-job forecast",
+    "the fixed-RNG ancestry summary is deterministic but not in the dedicated scratch namespace",
+    "event-level dynamics remains BLOCKED_COST_NOT_RELEASED"
+  ],
+  "metadata": {
+    "json_sha256": "5a457ad878c5acf13ce23a83ee18bd228e0e32f79962ebaf6f2c2ca7c4ff3fb4",
+    "npz_sha256": "b5d11ab7895773da2786c94b22b79a41b25afbf7713300478886e2edecf96588",
+    "payload_sha256": "b5d11ab7895773da2786c94b22b79a41b25afbf7713300478886e2edecf96588"
+  },
+  "original_scratch_root": "/tmp/mgrel05-e7-bench.R8B6SV",
+  "peak_rss_kib": 663024,
+  "probe": {
+    "event_level_dynamics_status": "BLOCKED_COST_NOT_RELEASED",
+    "generation": 7,
+    "graph_sha256": "c58beb9d8022b2b0d65e47d75166c47e1b80568c3c33912ce2098178f8467527",
+    "growing_dynamics_status": "COMPUTED",
+    "m": 279936,
+    "metadata_status": "VERIFIED",
+    "n": 223950,
+    "native_snapshot_sha256": "4acf4225eb5510e4c62e8950846a81fbd09be26d215e490344cb8852b6420bc8",
+    "probe_json_sha256": "818e714a516ccdd9451ab0539a3434c656e27d12ab951554468e9b8bd2290bb2",
+    "status": "COMPUTED",
+    "tag": "base"
+  },
+  "purpose": "analysis-only synthetic feasibility control; no campaign files read as measurements or written",
+  "reproduction_harness": "run_scratch_probe.py",
+  "reproduction_harness_sha256": "d719b17acf2b19340fc1bfa143ca064734eccf03ed59201332a03c849d63bfe8",
+  "rng_namespace": "SeedSequence prefix 0xE705A11 for runner/core, diagnostic perturbation, probe walk and tag correlation; ancestry summary retains scaling._ancestry_summary fixed default_rng(0)",
+  "runtime_limits": {
+    "MKL_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "concurrent_load": "two historical numerical workers; one benchmark process",
+    "virtual_memory_cap_bytes": 3221225472
+  },
+  "schema": "mgrel05.scratch-probe-benchmark.v1",
+  "scratch_output_bytes": 13929340,
+  "software_sha256": {
+    "mechanisms.py": "9bb077bbb9914af26d0d7cc372b7bb3cd8db42775244d7ee2ac8833849222c96",
+    "runner.py": "dc64e76097a226a1e396a1f84413b798c307fb5f98522f60d7573ae60a99898e",
+    "scaling.py": "aacf161eb1c44f1cf2a88f0f2799c82d5bbb2e6850b1130f4d95203ebae12020"
+  },
+  "task_key": "f50-h208-r0-q01234-a01789-b03123-TD-candidate",
+  "timings_seconds": {
+    "combined_measured_sections": 739.751738349034,
+    "runner_growth_g7_cheap": 22.313701951992698,
+    "scaling_job_g7_base_wall": 717.4380363970413,
+    "scaling_job_json_elapsed_seconds": 717.2809117159923
+  }
+}
