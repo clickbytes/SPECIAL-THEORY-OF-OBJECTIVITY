@@ -26,6 +26,11 @@ def run_stage(stage,output):
         assert (output/"training-models.json").exists() and (output/"TRAINING.sha256").exists()
         import hashlib
         assert (output/"TRAINING.sha256").read_text().split()[0]==hashlib.sha256((output/"training-models.json").read_bytes()).hexdigest()
+        manifest=output/"TRAIN-ROWS.sha256"
+        assert manifest.exists()
+        for line in manifest.read_text().splitlines():
+            expected,name=line.split(None,1)
+            assert hashlib.sha256((output/name).read_bytes()).hexdigest()==expected
     for h in HISTORIES:
         for root in (0,1):
             for rule in RULES:
@@ -116,12 +121,57 @@ def fit_models(output):
     atomic(output/"training-models.json",result)
 
 
+def grouped_nrmse(values,required):
+    by={}
+    for row in values:by.setdefault(row["h"],[]).append(row)
+    blocks=[]
+    for h in HISTORIES:
+        rows=by.get(h,[])
+        if len(rows)==required:
+            blocks.append([sum(x["mse"] for x in rows),sum(x["rms"] for x in rows)])
+    if not blocks:
+        return dict(complete_histories=0,ci95=None)
+    blocks=np.asarray(blocks)
+    draw=np.random.default_rng(20261222).integers(len(blocks),size=(10000,len(blocks)))
+    sums=blocks[draw].sum(axis=1)
+    ci=np.quantile(np.sqrt(sums[:,0]/sums[:,1]),[.025,.975]).tolist()
+    return dict(complete_histories=len(blocks),paired_nrmse=float(np.sqrt(blocks[:,0].sum()/blocks[:,1].sum())),ci95=ci)
+
+
+def direct_curves(selected,obs,prefactors,domain):
+    by={(r["h"],r["root"],r["rule"]):r for r in selected}
+    values=[]
+    for h in HISTORIES:
+        for root in (0,1):
+            if (h,root,"A") not in by or (h,root,"B") not in by:continue
+            a=by[h,root,"A"]["probe"]["uniform"][obs]
+            b=by[h,root,"B"]["probe"]["uniform"][obs]
+            x=np.asarray(a["x"])
+            assert a["x"]==b["x"]
+            mask=np.asarray(a["mask"])&np.asarray(b["mask"])
+            lo=max(domain["A"][0],domain["B"][0]);hi=min(domain["A"][1],domain["B"][1])
+            mask &= (x>=lo)&(x<=hi)
+            if mask.sum()<4:continue
+            u=np.asarray(a["curve"])[mask]/prefactors["A"]
+            v=np.asarray(b["curve"])[mask]/prefactors["B"]
+            values.append(dict(h=h,root=root,points=int(mask.sum()),mse=float(np.mean((u-v)**2)),rms=float(np.mean(u*u))))
+    return dict(rows=values,comparison=grouped_nrmse(values,2))
+
+
+def relation_summary(rows,kernel,rule):
+    index={(r["h"],r["root"]):r["probe"]["ds_minus_2dh_over_dw"] for r in rows if r["kernel"]==kernel and r["rule"]==rule}
+    x=[np.mean([index[h,root] for root in (0,1)]) for h in HISTORIES if all(index.get((h,root)) is not None for root in (0,1))]
+    if not x:return dict(histories=0,status="UNRESOLVED")
+    draw=np.random.default_rng(20261222).integers(len(x),size=(10000,len(x)))
+    return dict(histories=len(x),mean=float(np.mean(x)),ci95=np.quantile(np.asarray(x)[draw].mean(axis=1),[.025,.975]).tolist())
+
+
 def evaluate(output):
     models=json.loads((output/"training-models.json").read_text())
     rows=collect(output,"holdout")
     result={}
     for kernel in KERNELS:
-        result[kernel]={}
+        result[kernel]={"dimension_relation":{rule:relation_summary(rows,kernel,rule) for rule in RULES}}
         for obs in OBS:
             train=models[kernel][obs]
             selected=[r for r in rows if r["kernel"]==kernel]
@@ -159,8 +209,10 @@ def evaluate(output):
                     score=float(np.sqrt(sum(x["mse"] for x in values)/sum(x["rms"] for x in values)))
                 else:score=None
                 scored.append(dict(shape=model["shape"],shared=model["shared"],beta=model["beta"],
-                                   holdout_nrmse=score,curves=len(values),expected=len(selected),rows=values))
-            out.update(status="COMPUTED_DESCRIPTIVE",models=scored)
+                                   holdout_nrmse=score,curves=len(values),expected=len(selected),rows=values,paired=grouped_nrmse(values,4)))
+            shared_power=next(m for m in train["models"] if m["shape"]=="power" and m["shared"])
+            out.update(status="COMPUTED_DESCRIPTIVE",models=scored,
+                       direct_shared_power_normalized_curves=direct_curves(selected,obs,shared_power["prefactors"],train["domain"]))
             result[kernel][obs]=out
     atomic(output/"holdout-report.json",result)
 
