@@ -47,3 +47,5 @@ Thirteenth historical window: 941/1,984 (+30, 1,043 pending), two capped workers
 Fourteenth historical window: 971/1,984 (+30, 1,013 pending), two capped workers/900s admission concurrent with four-worker MG5 trial. Independent stored audit verified 647 extension cells, 389 spectra, 388 exact-prefix spectra, 647 nested stages, 258 mode records and 516 ranks. Continue original queue.
 
 Fifteenth historical window: 994/1,984 (+23, 990 pending), two capped workers/900s admission, 1003.985 s elapsed concurrent with four-worker MG5 and independent scratch probe. Independent audit verified 670 extension cells, 402 spectra, 401 exact-prefix spectra, 667 nested stages, 268 mode records and 536 ranks. Continue original queue.
+
+Sixteenth historical window: 1,021/1,984 (+27, 963 pending), two capped workers/900s admission, 1048.750 s elapsed. Independent audit verified 697 extension cells, 419 spectra, 418 exact-prefix spectra, 696 nested stages, 278 mode records and 556 ranks. The window drained normally and no next admission was started at the author's requested analytical handoff.

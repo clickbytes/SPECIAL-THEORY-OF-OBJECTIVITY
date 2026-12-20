@@ -58,3 +58,16 @@ A separate g7-size cycle-plus-shortcuts synthetic fixture gave byte-exact source
 For MIDDLEGROUND, a local rule can produce finite-scale order and convergence even from opposing starting tags, suggesting a testable generative mechanism. For SEED, the exact identity recurrence identifies which portion of apparent root forgetting can arise from local update probabilities alone, providing a baseline rather than evidence for a new physical theory. No dimensionful calibration or empirical quantum prediction has been established. The strongest next discriminatory test is transfer of exponents and scaling curves to a topologically distinct predeclared grammar at matched local conditions, after return-estimator calibration and complete E1/E3 controls.
 
 The permanent source of findings is [FINDINGS.md](../../../FINDINGS.md); current decision history [DECISIONS.md](DECISIONS.md), task/restart [NEXT_RUN.md](NEXT_RUN.md), data and manifest status [STATUS.md](STATUS.md). Prior historical results and the frozen family50 release remain reproducible; independent confirmation and blind families have not been opened.
+
+## Final drained checkpoint at handoff
+
+| Queue | Computed | Pending | Scope |
+| --- | ---: | ---: | --- |
+| Historical MG4 depth | 1,021 | 963 | 1,984 total; 697 extension records independently checked, 556 ranks verified |
+| Frozen MG5 pilot | 839 | 16,841 | 17,680 distinct tasks; all computed states audited |
+| E1 depth (subset) | 209 | 543 | 752 native depth cells; 125 spectra and 168 ranks verified |
+| E2/E3 growth union (subset) | 614 | 42 | 656 distinct tasks; E2 484/512 and E3 130/144 |
+
+Both queues drained and are paused at the author's request. The most recent full independent E2/E3 readout uses checkpoint 706 (six complete primary histories); the extra computed cells in checkpoint 839 are preserved and audited but the mechanism readout is not yet refreshed. Full repository tests: 216 passed, 2 skipped. Expanded MG5 checks: 154 passed with one expected flat-fit covariance warning. [Current status](campaign-status.json), [audit](campaign-audit.json), [native depth audit](e1-depth-audit.json), [historical audit](../mg-rel-04/depth-historical-audit.json), [restart commands](NEXT_RUN.md).
+
+The final [state-gated E1 partial readout](e1-growth-readout/E1-PARTIAL-CHECKPOINT-839.md) has both h201/h202 complete; all eight branch/root G1 arms have two PASS and six PENDING, missing-as-failure marginal exact lower confidence bound 0.0463893. H203 is partial. This remains incomplete pilot evidence and confirmation stays unavailable.

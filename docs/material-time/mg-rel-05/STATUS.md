@@ -162,3 +162,7 @@ Second four-worker mixed checkpoint: 706/17,680 pilot (521 growth, 185/752 E1 de
 Partial E2/E3 checkpoint 706 readout now recorded: E2 416/640 history slots computed; H3 6/8 complete primary history blocks, small descriptive active-share differences and 175/175 available frozen intervention checks passing. [Full partial review](e2-e3-readout/PARTIAL-CHECKPOINT-706-REVIEW.md). No confirmation or power decision.
 
 [Analytical iteration summary](ITERATION-ANALYSIS-20261220.md) consolidates the current evidence and scientific decisions, including the exact g7-size synthetic BFS cache benchmark and trace worker validation gaps.
+
+Final drained analytical handoff: 839/17,680 pilot (630 growth, 209/752 E1 depth), 16,841 pending, all 839 audited, 168 verified ranks. E2/E3 growth union 614/656, 42 pending. Historical 1,021/1,984, 963 pending, 556 verified ranks. Both numerical queues stopped at audited boundaries; no new window started. Full repository tests 216 passed/2 skipped; expanded MG5 154 passed with one expected flat-fit warning. [Iteration analysis](ITERATION-ANALYSIS-20261220.md).
+
+Final partial E1 [G1 readout](e1-growth-readout/E1-PARTIAL-CHECKPOINT-839.md): h201/h202 complete, all eight arms 2/8 PASS and 6 pending, exact marginal lower confidence bound 0.0463893. No power or confirmation.

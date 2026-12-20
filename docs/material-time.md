@@ -282,3 +282,5 @@ Second four-worker mixed checkpoint: 706/17,680 pilot, 185/752 E1 depth; histori
 [Partial E2/E3 checkpoint 706](material-time/mg-rel-05/e2-e3-readout/PARTIAL-CHECKPOINT-706-REVIEW.md) increases primary H3 complete paired histories to six, with small descriptive active-share differences, simultaneous interval and missingness retained. Exact identity expectation checks match for all 416 observed slots.
 
 [MG5 analytical iteration summary](material-time/mg-rel-05/ITERATION-ANALYSIS-20261220.md) consolidates the latest numerical and analytic evidence, current H/U decisions and next critical path. [g7-size synthetic cache parity](material-time/mg-rel-05/SCALING-EXACT-G7-SCRATCH-REVIEW.md) improved timed BFS bundle from 191.817 to 81.065 s with exact measured-array/RNG parity. Full native scratch parity and reliable process RSS are still required before activation.
+
+Final paused analytical checkpoint: 839/17,680 pilot (209/752 E1 depth), 1,021/1,984 historical. E2/E3 growth union 614/656. Both queues drained and audited; [analytical report](material-time/mg-rel-05/ITERATION-ANALYSIS-20261220.md), [restart](material-time/mg-rel-05/NEXT_RUN.md).
