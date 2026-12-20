@@ -1,5 +1,7 @@
 # MG-REL-05 campaign handoff and documentation map
 
+[Analytical deductions and counterexamples](deduction/README.md) extend the 20 December review with finite composition bounds, bridge dynamics and conditional terminal scaling.
+
 [20 December retrospective](RETROSPECTIVE-5182.md) covers successes, failed criteria, corrections, evidence limits and the 5,182-task pilot checkpoint.
 
 The universality question remains open. MG4 provides a positive focused finite-window geometry and common-composition result, and MG5 has begun historical verification and preparation of a wider, independently seeded campaign. This checkpoint is a status and evidence handoff following the author's request for a full summary. It is not a completed universality experiment.
