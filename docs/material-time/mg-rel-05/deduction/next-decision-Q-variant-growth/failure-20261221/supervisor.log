@@ -1,0 +1,22 @@
+Dec 21 00:15:29 devhost systemd[59334]: Started mgrel839-pilot-v2.service - [systemd-run] /usr/bin/python -u /home/ppotepa/git/labs/physics/.mgrel-manager-20261221-9e63cc4095e75f5f3af71933d394d74b511e3ab3/next-decision-Q-manager/manager.py --repo /home/ppotepa/git/labs/physics/STO-MGREL05-worktree --growth-workers 3 --probe-workers 1 --stop-before-probe.
+Dec 21 00:17:30 devhost python[4001169]: {"event": "one_pass_audit", "seconds": 120.55219519301318, "checked": 9332}
+Dec 21 00:17:30 devhost python[4001169]: {"lane": "pilot", "stage": "growth", "pending": 8348, "counts": {"probe": 7680, "growth": 668}, "hashes": {"campaign-audit.json": "e245f70273471b57a5269550d4a5ae007354d8c78080f49455a386bb1e76f989", "campaign-status.json": "b0e92059ad7e80e1075b64a004f94831cc15b5fb5faf60e6feff4a974a41effb", "e1-depth-audit.json": "e9807f364561280a6ba6997304260a39b1b520010af95063a91a2c6df1d17215", "e6-gap-screen.json": "446b226b1ef8d3f283e4fa4727ed87f71a5397d09537d76a1da226ea4ade4ba0"}, "log": "pilot-1797808529513432316.log"}
+Dec 21 00:36:35 devhost python[4001169]: Traceback (most recent call last):
+Dec 21 00:36:35 devhost python[4001169]:   File "/home/ppotepa/git/labs/physics/.mgrel-manager-20261221-9e63cc4095e75f5f3af71933d394d74b511e3ab3/next-decision-Q-manager/manager.py", line 98, in <module>
+Dec 21 00:36:35 devhost python[4001169]:     main()
+Dec 21 00:36:35 devhost python[4001169]:     ~~~~^^
+Dec 21 00:36:35 devhost python[4001169]:   File "/home/ppotepa/git/labs/physics/.mgrel-manager-20261221-9e63cc4095e75f5f3af71933d394d74b511e3ab3/next-decision-Q-manager/manager.py", line 95, in main
+Dec 21 00:36:35 devhost python[4001169]:     native.main()
+Dec 21 00:36:35 devhost python[4001169]:     ~~~~~~~~~~~^^
+Dec 21 00:36:35 devhost python[4001169]:   File "/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05/continue_pilot.py", line 123, in main
+Dec 21 00:36:35 devhost python[4001169]:     stage, pending, counts, paths = audit(history, run)
+Dec 21 00:36:35 devhost python[4001169]:                                     ~~~~~^^^^^^^^^^^^^^
+Dec 21 00:36:35 devhost python[4001169]:   File "/home/ppotepa/git/labs/physics/.mgrel-manager-20261221-9e63cc4095e75f5f3af71933d394d74b511e3ab3/next-decision-Q-manager/manager.py", line 86, in <lambda>
+Dec 21 00:36:35 devhost python[4001169]:     native.audit=lambda history,run: original_audit(history,run) if history else pilot_audit(native,campaign,run)
+Dec 21 00:36:35 devhost python[4001169]:                                                                                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+Dec 21 00:36:35 devhost python[4001169]:   File "/home/ppotepa/git/labs/physics/.mgrel-manager-20261221-9e63cc4095e75f5f3af71933d394d74b511e3ab3/next-decision-Q-manager/manager.py", line 53, in pilot_audit
+Dec 21 00:36:35 devhost python[4001169]:     raise RuntimeError(f"review {row['id']} before further admissions")
+Dec 21 00:36:35 devhost python[4001169]: RuntimeError: review grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate before further admissions
+Dec 21 00:36:35 devhost systemd[59334]: mgrel839-pilot-v2.service: Main process exited, code=exited, status=1/FAILURE
+Dec 21 00:36:35 devhost systemd[59334]: mgrel839-pilot-v2.service: Failed with result 'exit-code'.
+Dec 21 00:36:35 devhost systemd[59334]: mgrel839-pilot-v2.service: Consumed 48min 27.328s CPU time, 8.4G memory peak.
