@@ -1,0 +1,144 @@
+{
+  "unique_f": 52,
+  "grid_pairs": 125,
+  "moment_rows": 468,
+  "rational_count_checks": 70,
+  "max_scalar_second_difference": 1.1102230246251565e-16,
+  "max_analytic_mean_abs_difference": 1.4335674314303049e-09,
+  "max_analytic_second_abs_difference": 9.83703785095713e-10,
+  "max_probability_violation": 2.168404344971009e-19,
+  "graph_controls": {
+    "graph_state_kernel_checks": 174,
+    "maximum_native_offdiag_difference": 0.0
+  },
+  "examples": [
+    {
+      "f": "0",
+      "g9_m1": 0.999999999999985,
+      "g9_m2": 1.0,
+      "g9_variance": 3.003261701828297e-14,
+      "g9_binder": 0.6666666666666669,
+      "effective_g8_g9_second_exponent": -0.0,
+      "asymptotic_exponent": 0.0
+    },
+    {
+      "f": "1/40",
+      "g9_m1": 0.4103837604473418,
+      "g9_m2": 0.2116032906385276,
+      "g9_variance": 0.043188459799626336,
+      "g9_binder": 0.6090496271288507,
+      "effective_g8_g9_second_exponent": 0.11999529918656301,
+      "asymptotic_exponent": 0.12
+    },
+    {
+      "f": "1/8",
+      "g9_m1": 0.01103515078607993,
+      "g9_m2": 0.0005071296386255902,
+      "g9_variance": 0.00038535508575406963,
+      "g9_binder": 0.2814402979603475,
+      "effective_g8_g9_second_exponent": 0.5983963410463239,
+      "asymptotic_exponent": 0.6
+    },
+    {
+      "f": "1/5",
+      "g9_m1": 0.0006821438251243145,
+      "g9_m2": 1.2098829878639986e-05,
+      "g9_variance": 1.1633509680484756e-05,
+      "g9_binder": 0.0324890218873899,
+      "effective_g8_g9_second_exponent": 0.9068745105038614,
+      "asymptotic_exponent": 0.96
+    },
+    {
+      "f": "5/24",
+      "g9_m1": 0.0004982343277972432,
+      "g9_m2": 8.91400422593605e-06,
+      "g9_variance": 8.66576678054048e-06,
+      "g9_binder": 0.02068847190284612,
+      "effective_g8_g9_second_exponent": 0.9288621189745697,
+      "asymptotic_exponent": 1.0,
+      "g9_M_m2_over_logM": 5.570726941527945,
+      "asymptotic_M_m2_over_logM": 6.0
+    },
+    {
+      "f": "1/4",
+      "g9_m1": 0.00010170374882554637,
+      "g9_m2": 2.9261990347559864e-06,
+      "g9_variance": 2.9158553822308165e-06,
+      "g9_binder": 0.0010276817105074952,
+      "effective_g8_g9_second_exponent": 0.9875403680115115,
+      "asymptotic_exponent": 1.0,
+      "g9_M_m2": 29.489344307764263,
+      "asymptotic_M_m2": 31.0
+    },
+    {
+      "f": "3/10",
+      "g9_m1": 1.4377796995393372e-05,
+      "g9_m2": 1.4506275027511907e-06,
+      "g9_variance": 1.45042078170475e-06,
+      "g9_binder": 1.5024681902477772e-05,
+      "effective_g8_g9_second_exponent": 0.999203301581501,
+      "asymptotic_exponent": 1.0,
+      "g9_M_m2": 14.618982981965663,
+      "asymptotic_M_m2": 14.636363636363637
+    },
+    {
+      "f": "1/2",
+      "g9_m1": 0.0,
+      "g9_m2": 5.244963022027107e-07,
+      "g9_variance": 5.244963022027107e-07,
+      "g9_binder": 3.797618444704347e-07,
+      "effective_g8_g9_second_exponent": 1.0000000012021195,
+      "asymptotic_exponent": 1.0,
+      "g9_M_m2": 5.285714286723048,
+      "asymptotic_M_m2": 5.285714285714286
+    },
+    {
+      "f": "1",
+      "g9_m1": 1.4013816627268427e-16,
+      "g9_m2": 2.5590644611834415e-07,
+      "g9_variance": 2.5590644611834415e-07,
+      "g9_binder": 2.4656910515197163e-07,
+      "effective_g8_g9_second_exponent": 1.0,
+      "asymptotic_exponent": 1.0,
+      "g9_M_m2": 2.578947368421052,
+      "asymptotic_M_m2": 2.5789473684210527
+    }
+  ],
+  "variance_maxima": [
+    {
+      "g": 3,
+      "f": "7/100",
+      "variance": 0.2163261388943586
+    },
+    {
+      "g": 4,
+      "f": "1/20",
+      "variance": 0.14290662977013371
+    },
+    {
+      "g": 5,
+      "f": "3/100",
+      "variance": 0.10462186144240376
+    },
+    {
+      "g": 6,
+      "f": "1/40",
+      "variance": 0.0822333109784677
+    },
+    {
+      "g": 7,
+      "f": "1/50",
+      "variance": 0.06743521486666193
+    },
+    {
+      "g": 8,
+      "f": "1/50",
+      "variance": 0.05678755596775038
+    },
+    {
+      "g": 9,
+      "f": "1/50",
+      "variance": 0.04781513672459054
+    }
+  ]
+}

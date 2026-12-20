@@ -1,0 +1,435 @@
+{
+  "seed": 1363362125,
+  "trajectories": 32000,
+  "truth": [
+    0.03233465489912999,
+    0.004316058263982306,
+    3.9879349879524986e-05
+  ],
+  "g": 7,
+  "bootstrap": 10000,
+  "tests": [
+    {
+      "n": 32,
+      "groups": 1000,
+      "infinite_studentized_replicate_components": 0,
+      "methods": {
+        "fixed_se_max": {
+          "joint": {
+            "covered": 858,
+            "available": 1000,
+            "missing": 0,
+            "coverage": 0.858,
+            "pointwise_mc95": [
+              0.8348129616464028,
+              0.8790551042902569
+            ]
+          },
+          "component": [
+            {
+              "covered": 971,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.971,
+              "pointwise_mc95": [
+                0.958615280883598,
+                0.9804940626756153
+              ]
+            },
+            {
+              "covered": 944,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.944,
+              "pointwise_mc95": [
+                0.9278922537167473,
+                0.9574244503133829
+              ]
+            },
+            {
+              "covered": 890,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.89,
+              "pointwise_mc95": [
+                0.8689475363625123,
+                0.9087222255405338
+              ]
+            }
+          ],
+          "unresolved": 0,
+          "infinite_intervals": 0,
+          "median_finite_width": [
+            0.045299132669181855,
+            0.0035280940919904602,
+            5.335924351355678e-05
+          ]
+        },
+        "studentized_max": {
+          "joint": {
+            "covered": 931,
+            "available": 1000,
+            "missing": 0,
+            "coverage": 0.931,
+            "pointwise_mc95": [
+              0.9134848906542885,
+              0.9459206642067437
+            ]
+          },
+          "component": [
+            {
+              "covered": 993,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.993,
+              "pointwise_mc95": [
+                0.9856308050210814,
+                0.9971811412403795
+              ]
+            },
+            {
+              "covered": 984,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.984,
+              "pointwise_mc95": [
+                0.9741467509186266,
+                0.9908276807307779
+              ]
+            },
+            {
+              "covered": 936,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.936,
+              "pointwise_mc95": [
+                0.919004925632949,
+                0.950366910708151
+              ]
+            }
+          ],
+          "unresolved": 0,
+          "infinite_intervals": 0,
+          "median_finite_width": [
+            0.06134642516833222,
+            0.004815949826523411,
+            7.275052405658579e-05
+          ]
+        },
+        "bonferroni_bca": {
+          "joint": {
+            "covered": 923,
+            "available": 1000,
+            "missing": 0,
+            "coverage": 0.923,
+            "pointwise_mc95": [
+              0.9047006190217404,
+              0.938757972216451
+            ]
+          },
+          "component": [
+            {
+              "covered": 983,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.983,
+              "pointwise_mc95": [
+                0.9729205031351487,
+                0.9900664874072834
+              ]
+            },
+            {
+              "covered": 968,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.968,
+              "pointwise_mc95": [
+                0.9551240971649907,
+                0.9780111503943576
+              ]
+            },
+            {
+              "covered": 944,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 0.944,
+              "pointwise_mc95": [
+                0.9278922537167473,
+                0.9574244503133829
+              ]
+            }
+          ],
+          "unresolved": 0,
+          "infinite_intervals": 0,
+          "median_finite_width": [
+            0.04811815702717705,
+            0.0038355186088173355,
+            6.275620094685252e-05
+          ]
+        },
+        "hoeffding": {
+          "joint": {
+            "covered": 1000,
+            "available": 1000,
+            "missing": 0,
+            "coverage": 1.0,
+            "pointwise_mc95": [
+              0.9963179161031344,
+              1.0
+            ]
+          },
+          "component": [
+            {
+              "covered": 1000,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 1.0,
+              "pointwise_mc95": [
+                0.9963179161031344,
+                1.0
+              ]
+            },
+            {
+              "covered": 1000,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 1.0,
+              "pointwise_mc95": [
+                0.9963179161031344,
+                1.0
+              ]
+            },
+            {
+              "covered": 1000,
+              "available": 1000,
+              "missing": 0,
+              "coverage": 1.0,
+              "pointwise_mc95": [
+                0.9963179161031344,
+                1.0
+              ]
+            }
+          ],
+          "unresolved": 0,
+          "infinite_intervals": 0,
+          "median_finite_width": [
+            1.0940168809006154,
+            0.5470084404503077,
+            0.5470084404503077
+          ]
+        }
+      }
+    },
+    {
+      "n": 64,
+      "groups": 500,
+      "infinite_studentized_replicate_components": 0,
+      "methods": {
+        "fixed_se_max": {
+          "joint": {
+            "covered": 452,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.904,
+            "pointwise_mc95": [
+              0.8747352534366691,
+              0.9283673060246592
+            ]
+          },
+          "component": [
+            {
+              "covered": 487,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.974,
+              "pointwise_mc95": [
+                0.9559495631431262,
+                0.9860850699371403
+              ]
+            },
+            {
+              "covered": 487,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.974,
+              "pointwise_mc95": [
+                0.9559495631431262,
+                0.9860850699371403
+              ]
+            },
+            {
+              "covered": 465,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.93,
+              "pointwise_mc95": [
+                0.9039889084073668,
+                0.9507613552796212
+              ]
+            }
+          ],
+          "unresolved": 0,
+          "infinite_intervals": 0,
+          "median_finite_width": [
+            0.03237852323921697,
+            0.0025697299522533176,
+            4.0990921825492606e-05
+          ]
+        },
+        "studentized_max": {
+          "joint": {
+            "covered": 474,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.948,
+            "pointwise_mc95": [
+              0.9247336289693778,
+              0.9657543019172321
+            ]
+          },
+          "component": [
+            {
+              "covered": 496,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.992,
+              "pointwise_mc95": [
+                0.979644367406256,
+                0.9978160918916578
+              ]
+            },
+            {
+              "covered": 495,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.99,
+              "pointwise_mc95": [
+                0.9768186119303404,
+                0.9967452785929758
+              ]
+            },
+            {
+              "covered": 478,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.956,
+              "pointwise_mc95": [
+                0.9341389996764051,
+                0.9722232327144282
+              ]
+            }
+          ],
+          "unresolved": 0,
+          "infinite_intervals": 0,
+          "median_finite_width": [
+            0.03872167742763647,
+            0.0030612940131729176,
+            4.8843308436598425e-05
+          ]
+        },
+        "bonferroni_bca": {
+          "joint": {
+            "covered": 476,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.952,
+            "pointwise_mc95": [
+              0.9294192037426702,
+              0.9690068312064946
+            ]
+          },
+          "component": [
+            {
+              "covered": 489,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.978,
+              "pointwise_mc95": [
+                0.9609774491551912,
+                0.9889677236387425
+              ]
+            },
+            {
+              "covered": 491,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.982,
+              "pointwise_mc95": [
+                0.966106303891462,
+                0.9917370455652369
+              ]
+            },
+            {
+              "covered": 486,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.972,
+              "pointwise_mc95": [
+                0.9534666730085158,
+                0.9846093993261619
+              ]
+            }
+          ],
+          "unresolved": 0,
+          "infinite_intervals": 0,
+          "median_finite_width": [
+            0.034146850545943616,
+            0.002735713823137275,
+            4.6519347650451226e-05
+          ]
+        },
+        "hoeffding": {
+          "joint": {
+            "covered": 500,
+            "available": 500,
+            "missing": 0,
+            "coverage": 1.0,
+            "pointwise_mc95": [
+              0.9926493899480923,
+              1.0
+            ]
+          },
+          "component": [
+            {
+              "covered": 500,
+              "available": 500,
+              "missing": 0,
+              "coverage": 1.0,
+              "pointwise_mc95": [
+                0.9926493899480923,
+                1.0
+              ]
+            },
+            {
+              "covered": 500,
+              "available": 500,
+              "missing": 0,
+              "coverage": 1.0,
+              "pointwise_mc95": [
+                0.9926493899480923,
+                1.0
+              ]
+            },
+            {
+              "covered": 500,
+              "available": 500,
+              "missing": 0,
+              "coverage": 1.0,
+              "pointwise_mc95": [
+                0.9926493899480923,
+                1.0
+              ]
+            }
+          ],
+          "unresolved": 0,
+          "infinite_intervals": 0,
+          "median_finite_width": [
+            0.7735867552173807,
+            0.38679337760869037,
+            0.38679337760869037
+          ]
+        }
+      }
+    }
+  ]
+}
