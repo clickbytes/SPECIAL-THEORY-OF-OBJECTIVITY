@@ -120,3 +120,9 @@ The publication subset at 896 includes the three remaining E3 tasks.
 Do not rerun them. E2/E3 growth is complete. Continue E1 depth and E4
 through the existing supervisor. [Readout replay](e2-e3-readout/COMPLETE-PILOT-656-REVIEW.md)
 needs no new admissions.
+
+At the 1,069 publication, the independent queues both restarted
+automatically. Inspect existing units before manual admission. The disjoint
+pilot remainder at that snapshot was 8,227 mixed, 704 E5-only growth and
+7,680 shared probes. Historical depth had 933 pending. See [supervisor
+commands](WINDOWS-839.md) and [checkpoint hashes](MIXED-1069.sha256).

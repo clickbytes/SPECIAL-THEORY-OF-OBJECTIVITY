@@ -185,3 +185,8 @@ only the three remaining E3 tasks added passed the independent full-state
 audit. The corrected incremental reader reproduced all three JSON hashes.
 215 expanded tests passed with one expected flat-curve covariance warning.
 Pilot scope only. The live supervisor continues beyond this subset.
+
+Published checkpoint 1,069 / 17,680 pilot and 1,051 / 1,984 historical.
+All staged pilot state files passed audit in an isolated index export.
+E1 depth 230/752, E2/E3 growth 656/656, E4 growth 295/8,000. Shared
+experiments overlap. Local supervisors continue past publication.
