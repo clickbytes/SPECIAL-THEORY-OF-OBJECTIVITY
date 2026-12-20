@@ -1,0 +1,31 @@
+{
+  "status": "FAILED",
+  "error": "AssertionError()",
+  "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate",
+  "task": {
+    "dependencies": [],
+    "experiments": [
+      "E5"
+    ],
+    "gmax": 7,
+    "id": "grow:f50-h201-r0-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-candidate",
+    "kind": "growth",
+    "metrics": "cheap",
+    "task": {
+      "a": 25,
+      "b": 25,
+      "family": 50,
+      "grammar": "TD",
+      "history": 201,
+      "initial_graph": "path_2",
+      "kernel": "candidate",
+      "match_kernel": null,
+      "q": 50,
+      "root": 0
+    }
+  },
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+  "seconds": 26.962539244967047,
+  "maxrss_kib": 965368,
+  "log": "logs/2c02c90b4e33481f2b1712c62224b30ce570f6e88ab2e204a1cdb237e10aafa7.log"
+}

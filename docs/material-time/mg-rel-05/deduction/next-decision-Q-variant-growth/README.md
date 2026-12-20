@@ -66,3 +66,32 @@ python isolated_check.py --repo /path/to/verified/native/STO --output /tmp/varia
 The source fixture must retain the original failed state and partial
 artifacts for these two task IDs. Live recovery follows only after
 the previous manager drains. [Manifest](SHA256SUMS).
+
+## Actual drained failure and first live recovery
+
+At 00:36 CET the original growth manager failed closed. The
+[complete failure receipt](failure-20261221/receipt.json) preserves
+44 FAILED native states (all the known missing-trap assertion),
+605 direct/transitive BLOCKED states, failed logs and partial
+artifact hashes. The corresponding raw aggregate audit/report and
+the supervisor log are retained with their own manifest. 9376 native
+computed states were reported with 7655 pending, 44 failed, 605 blocked.
+No status was overwritten until that evidence was captured.
+
+At 00:37 CET a separate transient native growth recovery unit
+mgrel839-growth-recovery started with the validated external wrapper
+and three original scheduler workers, 3 GiB VM per process and one
+BLAS thread. The first three actual recovered paths completed at
+00:38–00:39. [First live recovery check](first-live-recovery.json)
+verifies all 50 pre-failure artifact hashes per recovered task, plus
+four actual new trap artifacts and stable native state hashes. The
+native scheduler had already reopened 31 dependency-blocked rows.
+This is meaningful live recovery progress; the full recovery and
+remaining native growth are still ongoing. The old supervisor
+was inactive, the original ledger and runtime file hashes were
+retained.
+
+The first-live checksum scan actually caught five recovered tasks
+by 00:39:42; the earlier three-event journal checkpoint was the
+first reported subset. All five retained their 50 previous artifact
+hashes and four new measured trap files.
