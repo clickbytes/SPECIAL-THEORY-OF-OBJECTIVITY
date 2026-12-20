@@ -168,3 +168,5 @@ Final drained analytical handoff: 839/17,680 pilot (630 growth, 209/752 E1 depth
 Final partial E1 [G1 readout](e1-growth-readout/E1-PARTIAL-CHECKPOINT-839.md): h201/h202 complete, all eight arms 2/8 PASS and 6 pending, exact marginal lower confidence bound 0.0463893. No power or confirmation.
 
 [Operational addendum 06](OPERATIONAL-ADDENDUM-06.md) enables incremental scheduling on resume. The zero-admission audit confirmed 839 computed pilot tasks. Sparse walk acceleration remains an analysis prototype.
+
+[Operational addendum 07](OPERATIONAL-ADDENDUM-07.md) records full scratch parity outside E6 relaxation. The frozen solver failed on g5–g7. A checked shift-invert prototype succeeded on one TD history. Further topology and memory validation precede release. Pilot and historical counts are unchanged.

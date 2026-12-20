@@ -1,0 +1,507 @@
+{
+  "archived_g7": "e0b097db6efe623f51bcc851058a69a6579f331bedccc7f54ff787b01be5c01f",
+  "archived_relaxation": {
+    "status": "FAILED",
+    "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+  },
+  "python": "3.13.5",
+  "numpy": "2.2.4",
+  "scipy": "1.15.3",
+  "pairs": [
+    {
+      "reference": {
+        "mode": "reference",
+        "generation": 5,
+        "seconds": 7.662579837022349,
+        "peak_kib": 80116,
+        "stages": {
+          "_walk": {
+            "seconds": 1.9483465289813466,
+            "calls": 2
+          },
+          "_ball_counts": {
+            "seconds": 0.24621030397247523,
+            "calls": 1
+          },
+          "_sampled_distance_scale": {
+            "seconds": 0.10531070496654138,
+            "calls": 1
+          },
+          "_contract": {
+            "seconds": 0.02565017098095268,
+            "calls": 3
+          },
+          "_maximal_matching_map": {
+            "seconds": 0.011489024036563933,
+            "calls": 1
+          },
+          "propagation": {
+            "seconds": 0.1660248750122264,
+            "calls": 1
+          },
+          "_energy_density": {
+            "seconds": 0.5145641618873924,
+            "calls": 72
+          },
+          "_radius_summary": {
+            "seconds": 0.19352954911300912,
+            "calls": 84
+          },
+          "_energy_radius_summary": {
+            "seconds": 0.25466421706369147,
+            "calls": 72
+          },
+          "_relaxation": {
+            "seconds": 4.005782555032056,
+            "calls": 1
+          },
+          "_ancestry_summary": {
+            "seconds": 0.06765218602959067,
+            "calls": 1
+          },
+          "growing_generation_probe": {
+            "seconds": 0.037084137031342834,
+            "calls": 1
+          },
+          "_tag_geometry_correlation": {
+            "seconds": 0.00955811602761969,
+            "calls": 1
+          }
+        },
+        "relaxation": {
+          "status": "FAILED",
+          "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+        },
+        "other_fields_sha256": "e7aa44769228d4540f89faa3ece93c7d67521c2b93f80a99d092233d302718ef",
+        "metadata": "VERIFIED",
+        "event_status": "BLOCKED_COST_NOT_RELEASED"
+      },
+      "fast": {
+        "mode": "fast",
+        "generation": 5,
+        "seconds": 2.0512972429860383,
+        "peak_kib": 85364,
+        "stages": {
+          "_walk": {
+            "seconds": 1.660265068989247,
+            "calls": 2
+          },
+          "_ball_counts": {
+            "seconds": 0.03230312297819182,
+            "calls": 1
+          },
+          "_sampled_distance_scale": {
+            "seconds": 0.001953347004018724,
+            "calls": 1
+          },
+          "_contract": {
+            "seconds": 0.023389774025417864,
+            "calls": 3
+          },
+          "_maximal_matching_map": {
+            "seconds": 0.010410984978079796,
+            "calls": 1
+          },
+          "propagation": {
+            "seconds": 0.07724440103629604,
+            "calls": 1
+          },
+          "_energy_density": {
+            "seconds": 0.007964317977894098,
+            "calls": 72
+          },
+          "_radius_summary": {
+            "seconds": 0.011895885807462037,
+            "calls": 84
+          },
+          "_energy_radius_summary": {
+            "seconds": 0.003134222177322954,
+            "calls": 72
+          },
+          "_relaxation": {
+            "seconds": 0.037684209004510194,
+            "calls": 1
+          },
+          "_ancestry_summary": {
+            "seconds": 0.06646215898217633,
+            "calls": 1
+          },
+          "growing_generation_probe": {
+            "seconds": 0.035637967055663466,
+            "calls": 1
+          },
+          "_tag_geometry_correlation": {
+            "seconds": 0.009601083002053201,
+            "calls": 1
+          }
+        },
+        "relaxation": {
+          "status": "COMPUTED",
+          "sigma": -1e-09,
+          "gap": 2.1448299737307123e-05,
+          "eigenvalues": [
+            4.2113761385483036e-17,
+            2.1448299737307123e-05
+          ],
+          "residuals": [
+            2.042557828396645e-16,
+            3.205779946189585e-16
+          ],
+          "crosscheck": {
+            "status": "COMPUTED",
+            "sigma": -1e-07,
+            "gap": 2.1448299737254712e-05,
+            "eigenvalues": [
+              -8.648444619482822e-18,
+              2.1448299737254712e-05
+            ],
+            "residuals": [
+              1.8805115227052084e-16,
+              2.9022520487668414e-16
+            ]
+          },
+          "relaxation_time": 46623.74231280451,
+          "residual": 3.205779946189585e-16,
+          "operator": "symmetric normalized Laplacian",
+          "maxiter": 500,
+          "tolerance": 1e-10
+        },
+        "other_fields_sha256": "e7aa44769228d4540f89faa3ece93c7d67521c2b93f80a99d092233d302718ef",
+        "metadata": "VERIFIED",
+        "event_status": "BLOCKED_COST_NOT_RELEASED"
+      },
+      "speedup": 3.735480005748978,
+      "speedup_excluding_relaxation": 1.8160377491993525
+    },
+    {
+      "reference": {
+        "mode": "reference",
+        "generation": 6,
+        "seconds": 32.106108198000584,
+        "peak_kib": 167800,
+        "stages": {
+          "_walk": {
+            "seconds": 3.068886469001882,
+            "calls": 2
+          },
+          "_ball_counts": {
+            "seconds": 1.6622637870023027,
+            "calls": 1
+          },
+          "_sampled_distance_scale": {
+            "seconds": 0.6842232320341282,
+            "calls": 1
+          },
+          "_contract": {
+            "seconds": 0.1712350239395164,
+            "calls": 3
+          },
+          "_maximal_matching_map": {
+            "seconds": 0.06793840101454407,
+            "calls": 1
+          },
+          "propagation": {
+            "seconds": 0.9668515480007045,
+            "calls": 1
+          },
+          "_energy_density": {
+            "seconds": 2.8662038110778667,
+            "calls": 72
+          },
+          "_radius_summary": {
+            "seconds": 1.3583750164252706,
+            "calls": 84
+          },
+          "_energy_radius_summary": {
+            "seconds": 1.5693256357917562,
+            "calls": 72
+          },
+          "_relaxation": {
+            "seconds": 18.75610429997323,
+            "calls": 1
+          },
+          "_ancestry_summary": {
+            "seconds": 0.3780453230137937,
+            "calls": 1
+          },
+          "growing_generation_probe": {
+            "seconds": 0.17061918700346723,
+            "calls": 1
+          },
+          "_tag_geometry_correlation": {
+            "seconds": 0.03301455295877531,
+            "calls": 1
+          }
+        },
+        "relaxation": {
+          "status": "FAILED",
+          "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+        },
+        "other_fields_sha256": "e8a2fef2c02b67ba175b3908a7d896472d94e963e33d60aef4715dd89510deee",
+        "metadata": "VERIFIED",
+        "event_status": "BLOCKED_COST_NOT_RELEASED"
+      },
+      "fast": {
+        "mode": "fast",
+        "generation": 6,
+        "seconds": 4.328977307013702,
+        "peak_kib": 187696,
+        "stages": {
+          "_walk": {
+            "seconds": 1.8111113329650834,
+            "calls": 2
+          },
+          "_ball_counts": {
+            "seconds": 0.23325546801788732,
+            "calls": 1
+          },
+          "_sampled_distance_scale": {
+            "seconds": 0.0087068309658207,
+            "calls": 1
+          },
+          "_contract": {
+            "seconds": 0.18683438503649086,
+            "calls": 3
+          },
+          "_maximal_matching_map": {
+            "seconds": 0.08662361901951954,
+            "calls": 1
+          },
+          "propagation": {
+            "seconds": 0.4707399859908037,
+            "calls": 1
+          },
+          "_energy_density": {
+            "seconds": 0.043315010028891265,
+            "calls": 72
+          },
+          "_radius_summary": {
+            "seconds": 0.05711331282509491,
+            "calls": 84
+          },
+          "_energy_radius_summary": {
+            "seconds": 0.01428272289922461,
+            "calls": 72
+          },
+          "_relaxation": {
+            "seconds": 0.2506089310045354,
+            "calls": 1
+          },
+          "_ancestry_summary": {
+            "seconds": 0.4690345069975592,
+            "calls": 1
+          },
+          "growing_generation_probe": {
+            "seconds": 0.23629914002958685,
+            "calls": 1
+          },
+          "_tag_geometry_correlation": {
+            "seconds": 0.060686593991704285,
+            "calls": 1
+          }
+        },
+        "relaxation": {
+          "status": "COMPUTED",
+          "sigma": -1e-09,
+          "gap": 2.2879341834409448e-06,
+          "eigenvalues": [
+            4.1311046707497795e-17,
+            2.2879341834409448e-06
+          ],
+          "residuals": [
+            2.2564844275088386e-16,
+            2.9011406450705586e-16
+          ],
+          "crosscheck": {
+            "status": "COMPUTED",
+            "sigma": -1e-07,
+            "gap": 2.287934183390991e-06,
+            "eigenvalues": [
+              -8.91625261460299e-18,
+              2.287934183390991e-06
+            ],
+            "residuals": [
+              2.0344524620765575e-16,
+              2.858293985167319e-16
+            ]
+          },
+          "relaxation_time": 437075.5099677069,
+          "residual": 2.9011406450705586e-16,
+          "operator": "symmetric normalized Laplacian",
+          "maxiter": 500,
+          "tolerance": 1e-10
+        },
+        "other_fields_sha256": "e8a2fef2c02b67ba175b3908a7d896472d94e963e33d60aef4715dd89510deee",
+        "metadata": "VERIFIED",
+        "event_status": "BLOCKED_COST_NOT_RELEASED"
+      },
+      "speedup": 7.4165572884808295,
+      "speedup_excluding_relaxation": 3.273368824787432
+    },
+    {
+      "reference": {
+        "mode": "reference",
+        "generation": 7,
+        "seconds": 253.63596538995625,
+        "peak_kib": 662112,
+        "stages": {
+          "_walk": {
+            "seconds": 11.179603384924121,
+            "calls": 2
+          },
+          "_ball_counts": {
+            "seconds": 9.422410354018211,
+            "calls": 1
+          },
+          "_sampled_distance_scale": {
+            "seconds": 4.772082476993091,
+            "calls": 1
+          },
+          "_contract": {
+            "seconds": 0.9762843549251556,
+            "calls": 3
+          },
+          "_maximal_matching_map": {
+            "seconds": 0.4786492710118182,
+            "calls": 1
+          },
+          "propagation": {
+            "seconds": 7.795093538996298,
+            "calls": 1
+          },
+          "_energy_density": {
+            "seconds": 18.919788839353714,
+            "calls": 72
+          },
+          "_radius_summary": {
+            "seconds": 12.975067915918771,
+            "calls": 84
+          },
+          "_energy_radius_summary": {
+            "seconds": 12.712113891902845,
+            "calls": 72
+          },
+          "_relaxation": {
+            "seconds": 168.27057571802288,
+            "calls": 1
+          },
+          "_ancestry_summary": {
+            "seconds": 2.4635225409874693,
+            "calls": 1
+          },
+          "growing_generation_probe": {
+            "seconds": 1.1783816239912994,
+            "calls": 1
+          },
+          "_tag_geometry_correlation": {
+            "seconds": 0.2517392640002072,
+            "calls": 1
+          }
+        },
+        "relaxation": {
+          "status": "FAILED",
+          "error": "ArpackNoConvergence('ARPACK error -1: No convergence (501 iterations, 0/2 eigenvectors converged)')"
+        },
+        "other_fields_sha256": "e0b097db6efe623f51bcc851058a69a6579f331bedccc7f54ff787b01be5c01f",
+        "metadata": "VERIFIED",
+        "event_status": "BLOCKED_COST_NOT_RELEASED"
+      },
+      "fast": {
+        "mode": "fast",
+        "generation": 7,
+        "seconds": 22.400012266996782,
+        "peak_kib": 781832,
+        "stages": {
+          "_walk": {
+            "seconds": 3.7318263899651356,
+            "calls": 2
+          },
+          "_ball_counts": {
+            "seconds": 2.238616587012075,
+            "calls": 1
+          },
+          "_sampled_distance_scale": {
+            "seconds": 0.04962420603260398,
+            "calls": 1
+          },
+          "_contract": {
+            "seconds": 1.2606261980254203,
+            "calls": 3
+          },
+          "_maximal_matching_map": {
+            "seconds": 0.4805384229985066,
+            "calls": 1
+          },
+          "propagation": {
+            "seconds": 4.02062411402585,
+            "calls": 1
+          },
+          "_energy_density": {
+            "seconds": 0.36220477789174765,
+            "calls": 72
+          },
+          "_radius_summary": {
+            "seconds": 0.44878788251662627,
+            "calls": 84
+          },
+          "_energy_radius_summary": {
+            "seconds": 0.11221240012673661,
+            "calls": 72
+          },
+          "_relaxation": {
+            "seconds": 1.6548512959852815,
+            "calls": 1
+          },
+          "_ancestry_summary": {
+            "seconds": 3.4064346780069172,
+            "calls": 1
+          },
+          "growing_generation_probe": {
+            "seconds": 1.493850136990659,
+            "calls": 1
+          },
+          "_tag_geometry_correlation": {
+            "seconds": 0.3404393959790468,
+            "calls": 1
+          }
+        },
+        "relaxation": {
+          "status": "COMPUTED",
+          "sigma": -1e-09,
+          "gap": 2.3884109662670903e-07,
+          "eigenvalues": [
+            4.1539921379136624e-17,
+            2.3884109662670903e-07
+          ],
+          "residuals": [
+            2.203208229650254e-16,
+            3.7344372486127534e-16
+          ],
+          "crosscheck": {
+            "status": "COMPUTED",
+            "sigma": -1e-07,
+            "gap": 2.3884109657625186e-07,
+            "eigenvalues": [
+              -9.075494808686798e-18,
+              2.3884109657625186e-07
+            ],
+            "residuals": [
+              2.1859831677143748e-16,
+              2.8977914155037916e-16
+            ]
+          },
+          "relaxation_time": 4186884.142317124,
+          "residual": 3.7344372486127534e-16,
+          "operator": "symmetric normalized Laplacian",
+          "maxiter": 500,
+          "tolerance": 1e-10
+        },
+        "other_fields_sha256": "e0b097db6efe623f51bcc851058a69a6579f331bedccc7f54ff787b01be5c01f",
+        "metadata": "VERIFIED",
+        "event_status": "BLOCKED_COST_NOT_RELEASED"
+      },
+      "speedup": 11.323027968321812,
+      "speedup_excluding_relaxation": 4.114954315911056
+    }
+  ]
+}
