@@ -1,0 +1,57 @@
+{
+  "status": "COMPUTED",
+  "output": {
+    "task": {
+      "family": 50,
+      "history": 204,
+      "root": 0,
+      "q": 50,
+      "a": 25,
+      "b": 25,
+      "kernel": "shuffle",
+      "match_kernel": "candidate",
+      "grammar": "TD"
+    },
+    "generation": 7,
+    "tag": "10",
+    "kind": "spectrum",
+    "status": "COMPUTED",
+    "seconds": 384.6806368629914
+  },
+  "output_manifest": [
+    {
+      "path": "data/f50-h204-r0-q05000-a02500-b02500-TD-shuffle-candidate/g7-10-spectrum.json",
+      "size": 219126,
+      "sha256": "82c8275f2fa1f9f22035f12e1de6b785199cfc547844c4904a23c8f58d617959"
+    }
+  ],
+  "id": "depth:f50-h204-r0-q05000-a02500-b02500-TD-shuffle-candidate:g7:10:spectrum",
+  "task": {
+    "dependencies": [
+      "grow:f50-h204-r0-q05000-a02500-b02500-TD-shuffle-candidate"
+    ],
+    "diagnostic": "spectrum",
+    "experiments": [
+      "E1"
+    ],
+    "generation": 7,
+    "id": "depth:f50-h204-r0-q05000-a02500-b02500-TD-shuffle-candidate:g7:10:spectrum",
+    "kind": "depth",
+    "tag": "10",
+    "task": {
+      "a": 25,
+      "b": 25,
+      "family": 50,
+      "grammar": "TD",
+      "history": 204,
+      "kernel": "shuffle",
+      "match_kernel": "candidate",
+      "q": 50,
+      "root": 0
+    }
+  },
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+  "seconds": 385.8826418290264,
+  "maxrss_kib": 330768,
+  "log": "logs/f499d57f5a029cfdf855f24cc5b95757beaff6f8f53a6a7b1c18c20e349ac342.log"
+}

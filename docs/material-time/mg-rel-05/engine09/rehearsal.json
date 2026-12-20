@@ -1,0 +1,329 @@
+{
+  "events": [
+    {
+      "action": "kill_after_second_start",
+      "rows": [
+        {
+          "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+          "status": "STARTED",
+          "tag": "base"
+        },
+        {
+          "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+          "status": "COMPUTED",
+          "tag": "base"
+        },
+        {
+          "id": "scratch09-3232ac0f91c15e9ef1395c753d10512d0696cd00f5de0d89827231dae364777f",
+          "status": "STARTED",
+          "tag": "10"
+        }
+      ]
+    },
+    {
+      "action": "audit",
+      "status": "REJECTED"
+    },
+    {
+      "action": "run",
+      "elapsed": 3.6766549100284465,
+      "rows": [
+        {
+          "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+          "status": "VERIFIED",
+          "tag": "base"
+        },
+        {
+          "id": "scratch09-3232ac0f91c15e9ef1395c753d10512d0696cd00f5de0d89827231dae364777f",
+          "status": "STARTED",
+          "tag": "10"
+        },
+        {
+          "id": "scratch09-3232ac0f91c15e9ef1395c753d10512d0696cd00f5de0d89827231dae364777f",
+          "status": "COMPUTED",
+          "tag": "10"
+        }
+      ]
+    },
+    {
+      "action": "run",
+      "elapsed": 0.6903073900029995,
+      "rows": [
+        {
+          "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+          "status": "VERIFIED",
+          "tag": "base"
+        },
+        {
+          "id": "scratch09-3232ac0f91c15e9ef1395c753d10512d0696cd00f5de0d89827231dae364777f",
+          "status": "VERIFIED",
+          "tag": "10"
+        }
+      ]
+    },
+    {
+      "action": "audit",
+      "status": "REJECTED"
+    },
+    {
+      "action": "run",
+      "elapsed": 3.680683217011392,
+      "rows": [
+        {
+          "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+          "status": "QUARANTINED",
+          "tag": "base"
+        },
+        {
+          "id": "scratch09-3232ac0f91c15e9ef1395c753d10512d0696cd00f5de0d89827231dae364777f",
+          "status": "VERIFIED",
+          "tag": "10"
+        },
+        {
+          "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+          "status": "STARTED",
+          "tag": "base"
+        },
+        {
+          "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+          "status": "COMPUTED",
+          "tag": "base"
+        }
+      ]
+    },
+    {
+      "action": "audit",
+      "elapsed": 0.653895638009999,
+      "rows": [
+        {
+          "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+          "status": "VERIFIED",
+          "tag": "base"
+        },
+        {
+          "id": "scratch09-3232ac0f91c15e9ef1395c753d10512d0696cd00f5de0d89827231dae364777f",
+          "status": "VERIFIED",
+          "tag": "10"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "scratch09-3232ac0f91c15e9ef1395c753d10512d0696cd00f5de0d89827231dae364777f",
+      "descriptor": {
+        "anchor": "0e904d7eed3a7b8a90da8f38f9cf179c2f83e41e2b5f19af8741bc0c5d554b46",
+        "code": {
+          "docs/material-time/grammar_spectral.py": "d8b65d6cd9e2cf1a05e5f5d17d08b41585583fcb6c479ed68564402915d650f9",
+          "docs/material-time/grammar_transport.py": "19d4c041e4d04fd26ef5a6ba4f0fb0d42f06c23e696c2dc52e0b977fd1e3cc36",
+          "docs/material-time/mg-next/MG2-01/analyze.py": "e5f150c56c30581cb2ad0b8e1e7b0c1b85551dac8d4541ad4d81197b82dad422",
+          "docs/material-time/mg-next/MG2-01/run.py": "8d3918e20c19b2e6c66289d2eae83c2647b4ad6b373419e45f234c037ee5eefa",
+          "docs/material-time/mg-rel-03/run.py": "b381be15e7055e86ed8c034306ba7e75b4016158d306e7686bf9a72b9e496686",
+          "docs/material-time/mg-rel-03/trap_audit.py": "e81cafc0b8b7b371dc07adcd52ac9c6879d8c352df7adb2e03a58badcf578fff",
+          "docs/material-time/mg-rel-04/SOURCE-MANIFEST.sha256": "bbfae5b3b58b7c5eb9a07c538371c58ca8aa4a3bc97f59d243611a9ddf0d51f5",
+          "docs/material-time/mg-rel-04/depth.py": "2db7e1d7d549be5dd4c331154e2cd8b142d6fc26fd89e40486a829b64bae7ae6",
+          "docs/material-time/mg-rel-04/depth_audit.py": "6f235bd5f95bcaeb9c63fdeccbe18905c165b53e35d61dbdcebef8990382419b",
+          "docs/material-time/mg-rel-04/depth_prefix.py": "8ab5992bfe8fbef64ab2f08b035c6b4b5f00b6828803390562be2608ec4fd411",
+          "docs/material-time/mg-rel-04/successor.py": "1d64a67a30945f0aa218e09bdbb25f8a796aebde4ff536f45876473056643b5b",
+          "docs/material-time/mg-rel-05/b0_transfer.py": "026659292545535e97c21eb0af42beda448ea4af1b43ed3a5f0e770dcd96cb4e",
+          "docs/material-time/mg-rel-05/benchmark_full_probe.py": "1f577e2a752f17d2df045b41afd18612d43859b57b4bfbf9f3a167b8ffa3d5ae",
+          "docs/material-time/mg-rel-05/campaign.py": "5d2149b02e721215bd60bbf8a32d876d111f7e635e56197d17b226bf527d74aa",
+          "docs/material-time/mg-rel-05/engine08/pair.py": "5295e8c76a701bdb36e8e1fa6838679dba8b9f6e18ddc0b44266e626bc639ef8",
+          "docs/material-time/mg-rel-05/engine08/sidecar.py": "23691f49850016375457f642400ceca9bc710f979ee6e2cf1c1c46338f12da76",
+          "docs/material-time/mg-rel-05/engine08/verified.py": "1a7229978190b7be22388723d4fed3d45c1a1a60ad9b34b4f0d300016f6a19ce",
+          "docs/material-time/mg-rel-05/engine09/isolated.py": "c684f2be42dd1e939a60dc7728645c175978d041bda6a9376678685c327c7c15",
+          "docs/material-time/mg-rel-05/mechanisms.py": "9bb077bbb9914af26d0d7cc372b7bb3cd8db42775244d7ee2ac8833849222c96",
+          "docs/material-time/mg-rel-05/probe_acceleration.py": "f72a1dd526e732405f04b967c428ca66d915583caadd29665fb42868265a64f0",
+          "docs/material-time/mg-rel-05/runner.py": "dc64e76097a226a1e396a1f84413b798c307fb5f98522f60d7573ae60a99898e",
+          "docs/material-time/mg-rel-05/scaling.py": "aacf161eb1c44f1cf2a88f0f2799c82d5bbb2e6850b1130f4d95203ebae12020",
+          "docs/material-time/mg-rel-05/scaling_exact_optimizations.py": "6533736677b1407cf075ceee19e67c0d642e701fc3459950412fa0c090bf4b84",
+          "docs/material-time/mg-rel-05/tasks-addendum.jsonl": "3f93ab3e5e3e0b4e9bbfa3883fbd05b6fe93b0b9f3d5077cd2755bb45f3324cd",
+          "docs/material-time/mg-rel-05/tasks.jsonl": "aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed",
+          "docs/material-time/relational_growth_grammar.py": "bc6b0bc5070db2e608357ef6bd8a0902a950c9904dea02e69c7d081cf3d900a1"
+        },
+        "fixture": {
+          "edge_sha256": "8f039136e001b989cc4ddb60b5b64857f7cbb4812ced08b7b1ffad198d9d444b",
+          "fast_gap": 2.016595758770779e-05,
+          "key": [
+            "TD",
+            0,
+            5,
+            "10"
+          ],
+          "non_gap_sha256": "26ea7b60397297fca93051c6ba7f90c3feed25cb1fae8389240875d0fdd35ecf",
+          "probe_speedup": 4.410844739167538,
+          "reference": "FAILED",
+          "snapshot": "082edf7164f30971d8e6d10a8edece27d5c7ecf176938fafbff13670d475334d"
+        },
+        "namespace": 185088417,
+        "schema": "mg5.engine09.scratch.1",
+        "scope": "scratch_only",
+        "solver": "mg5-gap-08.1",
+        "versions": [
+          "3.13.5",
+          "2.2.4",
+          "1.15.3"
+        ]
+      },
+      "metadata": "BLOCKED_TRANSFER",
+      "gap": {
+        "analytic_null_residual": 7.110779437165113e-17,
+        "edge_sha256": "8f039136e001b989cc4ddb60b5b64857f7cbb4812ced08b7b1ffad198d9d444b",
+        "gap": 2.016595758770779e-05,
+        "m": 7776,
+        "maxiter": 500,
+        "n": 6222,
+        "operator": "symmetric normalized Laplacian",
+        "relaxation_time": 49588.5204385014,
+        "solves": [
+          {
+            "eigenvalues": [
+              4.333293523890428e-17,
+              2.016595758770779e-05
+            ],
+            "gap": 2.016595758770779e-05,
+            "leakage": 2.4454196941069498e-14,
+            "null_alignment": 1.0000000000000029,
+            "orthogonality_error": 7.64761046315475e-15,
+            "residuals": [
+              2.0663284311911667e-16,
+              3.0535315494809517e-16
+            ],
+            "seed": 42,
+            "sigma": -1e-09,
+            "status": "COMPUTED"
+          },
+          {
+            "eigenvalues": [
+              -7.570026093840288e-18,
+              2.016595758765679e-05
+            ],
+            "gap": 2.016595758765679e-05,
+            "leakage": 3.345916344552405e-14,
+            "null_alignment": 1.000000000000005,
+            "orthogonality_error": 4.530203086962456e-15,
+            "residuals": [
+              1.868432855386947e-16,
+              3.0561033217358843e-16
+            ],
+            "seed": 43,
+            "sigma": -1e-07,
+            "status": "COMPUTED"
+          }
+        ],
+        "status": "COMPUTED",
+        "tolerance": 1e-10,
+        "version": "mg5-gap-08.1"
+      },
+      "seconds": 2.3035611580125988
+    },
+    {
+      "id": "scratch09-672bf87aa7dee0c3fc5ebaa6b8ccaea5b5d13258b4afee43e80e7e0b3707f126",
+      "descriptor": {
+        "anchor": "0e904d7eed3a7b8a90da8f38f9cf179c2f83e41e2b5f19af8741bc0c5d554b46",
+        "code": {
+          "docs/material-time/grammar_spectral.py": "d8b65d6cd9e2cf1a05e5f5d17d08b41585583fcb6c479ed68564402915d650f9",
+          "docs/material-time/grammar_transport.py": "19d4c041e4d04fd26ef5a6ba4f0fb0d42f06c23e696c2dc52e0b977fd1e3cc36",
+          "docs/material-time/mg-next/MG2-01/analyze.py": "e5f150c56c30581cb2ad0b8e1e7b0c1b85551dac8d4541ad4d81197b82dad422",
+          "docs/material-time/mg-next/MG2-01/run.py": "8d3918e20c19b2e6c66289d2eae83c2647b4ad6b373419e45f234c037ee5eefa",
+          "docs/material-time/mg-rel-03/run.py": "b381be15e7055e86ed8c034306ba7e75b4016158d306e7686bf9a72b9e496686",
+          "docs/material-time/mg-rel-03/trap_audit.py": "e81cafc0b8b7b371dc07adcd52ac9c6879d8c352df7adb2e03a58badcf578fff",
+          "docs/material-time/mg-rel-04/SOURCE-MANIFEST.sha256": "bbfae5b3b58b7c5eb9a07c538371c58ca8aa4a3bc97f59d243611a9ddf0d51f5",
+          "docs/material-time/mg-rel-04/depth.py": "2db7e1d7d549be5dd4c331154e2cd8b142d6fc26fd89e40486a829b64bae7ae6",
+          "docs/material-time/mg-rel-04/depth_audit.py": "6f235bd5f95bcaeb9c63fdeccbe18905c165b53e35d61dbdcebef8990382419b",
+          "docs/material-time/mg-rel-04/depth_prefix.py": "8ab5992bfe8fbef64ab2f08b035c6b4b5f00b6828803390562be2608ec4fd411",
+          "docs/material-time/mg-rel-04/successor.py": "1d64a67a30945f0aa218e09bdbb25f8a796aebde4ff536f45876473056643b5b",
+          "docs/material-time/mg-rel-05/b0_transfer.py": "026659292545535e97c21eb0af42beda448ea4af1b43ed3a5f0e770dcd96cb4e",
+          "docs/material-time/mg-rel-05/benchmark_full_probe.py": "1f577e2a752f17d2df045b41afd18612d43859b57b4bfbf9f3a167b8ffa3d5ae",
+          "docs/material-time/mg-rel-05/campaign.py": "5d2149b02e721215bd60bbf8a32d876d111f7e635e56197d17b226bf527d74aa",
+          "docs/material-time/mg-rel-05/engine08/pair.py": "5295e8c76a701bdb36e8e1fa6838679dba8b9f6e18ddc0b44266e626bc639ef8",
+          "docs/material-time/mg-rel-05/engine08/sidecar.py": "23691f49850016375457f642400ceca9bc710f979ee6e2cf1c1c46338f12da76",
+          "docs/material-time/mg-rel-05/engine08/verified.py": "1a7229978190b7be22388723d4fed3d45c1a1a60ad9b34b4f0d300016f6a19ce",
+          "docs/material-time/mg-rel-05/engine09/isolated.py": "c684f2be42dd1e939a60dc7728645c175978d041bda6a9376678685c327c7c15",
+          "docs/material-time/mg-rel-05/mechanisms.py": "9bb077bbb9914af26d0d7cc372b7bb3cd8db42775244d7ee2ac8833849222c96",
+          "docs/material-time/mg-rel-05/probe_acceleration.py": "f72a1dd526e732405f04b967c428ca66d915583caadd29665fb42868265a64f0",
+          "docs/material-time/mg-rel-05/runner.py": "dc64e76097a226a1e396a1f84413b798c307fb5f98522f60d7573ae60a99898e",
+          "docs/material-time/mg-rel-05/scaling.py": "aacf161eb1c44f1cf2a88f0f2799c82d5bbb2e6850b1130f4d95203ebae12020",
+          "docs/material-time/mg-rel-05/scaling_exact_optimizations.py": "6533736677b1407cf075ceee19e67c0d642e701fc3459950412fa0c090bf4b84",
+          "docs/material-time/mg-rel-05/tasks-addendum.jsonl": "3f93ab3e5e3e0b4e9bbfa3883fbd05b6fe93b0b9f3d5077cd2755bb45f3324cd",
+          "docs/material-time/mg-rel-05/tasks.jsonl": "aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed",
+          "docs/material-time/relational_growth_grammar.py": "bc6b0bc5070db2e608357ef6bd8a0902a950c9904dea02e69c7d081cf3d900a1"
+        },
+        "fixture": {
+          "edge_sha256": "a3f0d427f6c3bd901ec4c7dc89b34912c55281fca53eadc62e0ee1942c9fafb2",
+          "fast_gap": 2.276042499333026e-05,
+          "key": [
+            "TD",
+            0,
+            5,
+            "base"
+          ],
+          "non_gap_sha256": "e7c3b92c99828ccb4a3d349f5b1d0cbbe674b3d7e4ff7448f0d05dc9aa782d15",
+          "probe_speedup": 4.328976765183664,
+          "reference": "FAILED",
+          "snapshot": "1ebce3513d959f225e5e1f7475cd0e3d9f54513ef152fe9a7a9d173c562e98d5"
+        },
+        "namespace": 185088417,
+        "schema": "mg5.engine09.scratch.1",
+        "scope": "scratch_only",
+        "solver": "mg5-gap-08.1",
+        "versions": [
+          "3.13.5",
+          "2.2.4",
+          "1.15.3"
+        ]
+      },
+      "metadata": "VERIFIED",
+      "gap": {
+        "analytic_null_residual": 6.85545071759368e-17,
+        "edge_sha256": "a3f0d427f6c3bd901ec4c7dc89b34912c55281fca53eadc62e0ee1942c9fafb2",
+        "gap": 2.276042499333026e-05,
+        "m": 7776,
+        "maxiter": 500,
+        "n": 6222,
+        "operator": "symmetric normalized Laplacian",
+        "relaxation_time": 43935.910699955784,
+        "solves": [
+          {
+            "eigenvalues": [
+              4.2389551880309494e-17,
+              2.276042499333026e-05
+            ],
+            "gap": 2.276042499333026e-05,
+            "leakage": 8.86932773047893e-15,
+            "null_alignment": 0.9999999999999958,
+            "orthogonality_error": 6.3622658870499465e-15,
+            "residuals": [
+              2.0311885479847912e-16,
+              3.1148546674852142e-16
+            ],
+            "seed": 42,
+            "sigma": -1e-09,
+            "status": "COMPUTED"
+          },
+          {
+            "eigenvalues": [
+              -8.883152155211068e-18,
+              2.2760424993278463e-05
+            ],
+            "gap": 2.2760424993278463e-05,
+            "leakage": 4.500014998218976e-15,
+            "null_alignment": 1.000000000000004,
+            "orthogonality_error": 6.064934552889659e-15,
+            "residuals": [
+              1.860832677856893e-16,
+              2.985485416023315e-16
+            ],
+            "seed": 43,
+            "sigma": -1e-07,
+            "status": "COMPUTED"
+          }
+        ],
+        "status": "COMPUTED",
+        "tolerance": 1e-10,
+        "version": "mg5-gap-08.1"
+      },
+      "seconds": 2.3078606769558974
+    }
+  ]
+}

@@ -206,3 +206,7 @@ REC03 found marginal shifts in the gap after rewiring and F64 after tag
 permutation. [Engine 08](engine08/README.md) remains outside production.
 Historical coverage advanced to 1,201/1,984 with 700 verified extension
 ranks. Confirmation and blind sets remain unopened.
+
+## 20 December 2026 · Audited snapshot at 4,513 pilot tasks
+
+[Shortcut report and replay](SHORTCUTS-REPORT.md) covers REC04–05 and the Engine 09 sandbox. MG4 has 603 outstanding and MG5 has 13,167 outstanding at this cutoff. Check `systemctl --user status mgrel839-{history,pilot}.service --no-pager` before using the [drained restart commands](WINDOWS-839.md). Both supervisors were active at capture. Avoid duplicate writers. Finish E1 and evaluate power before confirmation. Next check common-slot feasibility across 2–4, 5–9 and ≥10 hops without reading gaps. Reserve new histories for a preregistered g6 challenge.

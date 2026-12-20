@@ -1,0 +1,83 @@
+{
+  "code": {
+    "continue_pilot.py": "8e638dd04c80dd378440074ef17103a0242ff7eaa19315034217a2218968b083",
+    "gap_screen.py": "56010e90c81bcb5d38adb9013d10f7fcb43ca421d6f20e80b4afb453527217bd",
+    "window_evidence.py": "bc7a16339e7dbaa179c5bfba998356b40f56568dd1fe7494f79806c8d2f2a8e4"
+  },
+  "counts": {
+    "growth": 704,
+    "mixed": 5465,
+    "probe": 7680
+  },
+  "hashes": {
+    "campaign-audit.json": "2a1342c7f07880db6c0fce77a553fa4dc8ff41780389b53a3081b53e950f55f7",
+    "campaign-status.json": "ed47ad913ebef153b0d43e18e0aa478b4dd1382a3d2a4ff0d986ea570570e76d",
+    "e1-depth-audit.json": "7a4a751d424cf2238a9a2455818f1f61f50faf9a230d31f8de16e0b9c845eaff",
+    "e6-gap-screen.json": "446b226b1ef8d3f283e4fa4727ed87f71a5397d09537d76a1da226ea4ade4ba0"
+  },
+  "lane": "pilot",
+  "log": "pilot-1797784197649417116.log",
+  "pending": 13849,
+  "release_sha256": "c89a1a3d837d939e0d92014b94b54a8238c4d356b25fc4e854bf96aae491ee70",
+  "stage": "mixed",
+  "summaries": {
+    "campaign-audit.json": {
+      "checked": 3831,
+      "errors": []
+    },
+    "campaign-status.json": {
+      "blind": "NOT_RELEASED",
+      "by_experiment": {
+        "E1": {
+          "COMPUTED": 487,
+          "PENDING": 345
+        },
+        "E2": {
+          "COMPUTED": 512
+        },
+        "E3": {
+          "COMPUTED": 144
+        },
+        "E4": {
+          "COMPUTED": 2880,
+          "PENDING": 5120
+        },
+        "E5": {
+          "COMPUTED": 64,
+          "PENDING": 8384
+        },
+        "E6": {
+          "PENDING": 7680
+        },
+        "E7": {
+          "PENDING": 7680
+        }
+      },
+      "confirm": "NOT_RELEASED",
+      "counts": {
+        "COMPUTED": 3831,
+        "PENDING": 13849
+      },
+      "pilot_tasks": 17680,
+      "plan_sha256": "aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed"
+    },
+    "e1-depth-audit.json": {
+      "audit_source_sha256": "aaad4446916c64b33f5be0cf2945517d4e6bb18403746da587efbba2bd46c26f",
+      "counts": {
+        "CHECKED": 407,
+        "PENDING": 345,
+        "mode_records": 164,
+        "nested_stages": 406,
+        "spectra": 243,
+        "verified_projector_ranks": 328
+      },
+      "expected": 752,
+      "runtime_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766"
+    },
+    "e6-gap-screen.json": {
+      "counts": {},
+      "scope": "All frozen E6 gaps withheld from inference until independent verification"
+    }
+  },
+  "timestamp_utc": "2026-12-20T16:31:55Z"
+}
