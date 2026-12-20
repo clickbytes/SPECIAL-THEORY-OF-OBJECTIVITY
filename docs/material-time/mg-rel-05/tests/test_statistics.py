@@ -3,7 +3,7 @@ import pytest
 import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-import statistics as stats
+import mg5_stats as stats
 
 def test_exact_one_sided_cp_known_values_and_edges():
     assert stats.clopper_pearson_lower(0, 10) == 0
@@ -35,3 +35,21 @@ def test_power_interface_keeps_minimums_and_unknown_until_variance():
     pv=stats.power_sample_size(pilot_sd=None,pilot_vectors=v,target_effect=[.4,.8],
                                simulations=1000,max_n=128,seed=8)
     assert pv.numeric_power_status == 'SIMULATED_FROM_FROZEN_PAIRED_VECTORS'
+
+def test_equivalence_containment_and_exact_binomial_power():
+    assert 0 <= stats.equivalence_power(n=32,sd=.2,margin=.2,true_effect=0,
+                                         family_size=3,simulations=2000) <= 1
+    assert stats.equivalence_power(n=32,sd=.2,margin=.2,true_effect=.5,
+                                   simulations=2000) < .01
+    weak=stats.exact_binomial_success_power(n=32,success_probability=.8,target_lower_bound=.8)
+    strong=stats.exact_binomial_success_power(n=32,success_probability=.99,target_lower_bound=.8)
+    assert 0 <= weak < strong <= 1
+    with pytest.raises(ValueError): stats.exact_binomial_success_power(n=31,success_probability=.9,target_lower_bound=.8)
+
+def test_combined_family_plan_sizes_rejection_equivalence_and_g1():
+    plan=stats.combined_family_power_plan(pilot_sd=[.2],target_effect=[1.0],
+        equivalence_sd=.05,equivalence_margin=.4,equivalence_effect=0,
+        success_probability=.99,success_lower_bound=.8,target_power=.80,
+        max_n=128,simulations=1200,seed=3)
+    assert plan.confirm_n>=32 and plan.blind_n>=32
+    assert min(plan.rejection_power,plan.equivalence_power,plan.binomial_power)>=.80

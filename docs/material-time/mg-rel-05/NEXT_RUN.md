@@ -42,3 +42,17 @@ For the revised concurrent allocation, dispatch three Luna High agents using [TH
 Three-agent historical checkpoint: 601/1,984 computed, 1,383 pending. Resume 3 capped workers as above. The E5 addendum draft union is 17,680 tasks; do not activate the new ledger until coordinator release. Archive mechanism summary is complete and can be regenerated read-only with `python archive_analysis.py`.
 
 Latest historical drain: 634/1,984, 1,350 pending; repeat the capped historical admission. Pilot runner now accepts a hash-pinned `--release-manifest` containing the original and E5 addendum ledgers; no production release is created until the coordinator records the readiness decision.
+
+## C-02 pilot release commands
+
+The coordinator has frozen [PILOT-RELEASE.json](PILOT-RELEASE.json) with the union of original and addendum ledgers. In this directory:
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+python campaign.py validate --release-manifest PILOT-RELEASE.json
+python campaign.py run --release-manifest PILOT-RELEASE.json --experiment E1 --kind growth --workers 1 --budget 540
+python campaign.py status --release-manifest PILOT-RELEASE.json
+```
+
+Subsequent admissions: `python campaign.py resume --release-manifest PILOT-RELEASE.json --experiment E1 --workers 3 --budget 540` once measured capacity allows, then `python campaign.py resume --release-manifest PILOT-RELEASE.json --workers 3 --budget 540` for remaining ready tasks. The exclusive queue lock prevents concurrent MG5 schedulers. Independent MG4 queue remains capped; adjust workers to keep system reserve. Run `python campaign.py audit --release-manifest PILOT-RELEASE.json` on drained checkpoints. Do not open confirmation or blind from this manifest.

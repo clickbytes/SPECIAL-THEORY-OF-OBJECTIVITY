@@ -1,0 +1,97 @@
+{
+  "status": "COMPUTED",
+  "output": {
+    "task": {
+      "family": 50,
+      "history": 208,
+      "root": 0,
+      "q": 50,
+      "a": 25,
+      "b": 25,
+      "kernel": "candidate",
+      "match_kernel": null,
+      "grammar": "TD"
+    },
+    "gmax": 3,
+    "metrics": "cheap",
+    "seconds": 0.02476534096058458
+  },
+  "output_manifest": [
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/g3-10.json",
+      "size": 6270,
+      "sha256": "1b8d2e285076cd42ff8bb126a72a7398a9871319f4404f61b4c4e5198d9ae838"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/g3-10.meta-v1.json",
+      "size": 671,
+      "sha256": "c90477927ad7ea204550d3c676e56343980addad4186205d37bd7a8ab4b1fc7b"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/g3-10.npz",
+      "size": 920,
+      "sha256": "a3da0162237dcd8e3aba6a5cdede485df795988d2f59578235fef15deee14497"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/g3-base.json",
+      "size": 6117,
+      "sha256": "12154245b1bc11fb2b8a78305d224850523baad37b542fbfb90868b1521da81b"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/g3-base.meta-v1.json",
+      "size": 1717,
+      "sha256": "868d31e69ede5d689c0d90f31ed065d95b8325dac8d43c2a9ae579aee9be958e"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/g3-base.meta-v1.npz",
+      "size": 3224,
+      "sha256": "c20ab31dd6ca37f2ea89510f2801fd895d6f028e14c98d85bd2b64938a82e792"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/g3-base.npz",
+      "size": 909,
+      "sha256": "e4f37b3161c85e7039cadcde03c634fdf241e9b897424ac1948074df29cfd211"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/g3-growth.json",
+      "size": 2895,
+      "sha256": "8a20f4223506c72fe30de3d6585a4f09f3dac123a944af34f4c2d83dc8923291"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/sequence-g3.json",
+      "size": 204,
+      "sha256": "44fbf4dda337188c28dd864b7c7090ab5b6577bcad4dee794bff1a7e0e5a9b0e"
+    },
+    {
+      "path": "data/f50-h208-r0-q05000-a02500-b02500-TD-candidate/sequence-g3.npy",
+      "size": 171,
+      "sha256": "677b1a0ca0157721baee32c01c21e28556d345257ad88ebf62dc495e0ae8f453"
+    }
+  ],
+  "id": "grow:f50-h208-r0-q05000-a02500-b02500-TD-candidate",
+  "task": {
+    "id": "grow:f50-h208-r0-q05000-a02500-b02500-TD-candidate",
+    "kind": "growth",
+    "experiments": [
+      "D03"
+    ],
+    "task": {
+      "family": 50,
+      "history": 208,
+      "root": 0,
+      "q": 50,
+      "a": 25,
+      "b": 25,
+      "kernel": "candidate",
+      "match_kernel": null,
+      "grammar": "TD"
+    },
+    "gmax": 3,
+    "metrics": "cheap",
+    "dependencies": []
+  },
+  "code_sha256": "x",
+  "seconds": 0.026090231956914067,
+  "maxrss_kib": 58176,
+  "log": "logs/ab3c10bf2725996f1cba325e89c82de92ee8077440a77e39ac5e74d9fc23e149.log"
+}

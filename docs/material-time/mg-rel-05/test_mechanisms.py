@@ -154,3 +154,70 @@ def test_grammar_alternative_and_structural_identities():
         assert np.isclose(frozen["plus"]["delta"],.25*graph.delta)
         assert np.isclose(frozen["minus"]["delta"],-.25*graph.delta)
         assert frozen["zero"]["delta"]==0
+
+
+def test_snapshot_metadata_and_schedule_variant_sizes():
+    import runner as r
+    baseline=m.Task(50,201,0)
+    assert baseline.key=="f50-h201-r0-q05000-a02500-b02500-TD-candidate"
+    assert "schedule" not in baseline.as_dict() and "initial_graph" not in baseline.as_dict()
+    for initial in ("single_edge","path_2","triangle"):
+        for schedule in ("uniform_edge","synchronous_generation"):
+            task=m.Task(50,201,0,initial_graph=initial,schedule=schedule)
+            pairs=r.targets_for_initial(3,initial)
+            result=list(r.growth(task,tuple(n for _,n in pairs)))
+            n,edges,events,ages,local=result[-1]
+            n0,m0={"single_edge":(2,1),"path_2":(3,2),"triangle":(3,3)}[initial]
+            assert n==n0+4*m0*(6**3-1)//5
+            arrays=local["_snapshot_arrays"]
+            assert arrays["edges"].shape==(len(edges),2)
+            assert arrays["event_parent_edges"].shape==(len(events),2)
+            assert len(arrays["events"])==len(ages)==len(events)
+            if schedule=="synchronous_generation":
+                # Each frozen pass replaces each starting edge exactly once.
+                sizes=[m0,6*m0,36*m0]
+                offset=0
+                for size in sizes:
+                    parents=[tuple(e) for e in arrays["event_parent_edges"][offset:offset+size]]
+                    assert len(parents)==len(set(parents))==size
+                    offset+=size
+                assert offset==len(events)
+
+
+def test_synchronous_first_two_passes_match_independent_reference():
+    import runner as r
+    task=m.Task(50,201,0,kernel="pure_t",schedule="synchronous_generation")
+    graph=m.TrackedGraph(task.root,initial_graph=task.initial_graph)
+    for _pass in range(2):
+        parents=sorted(graph.edges)
+        births=[0 for _ in parents]  # independent pure-T rule
+        index={edge:i for i,edge in enumerate(graph.edges)}
+        for edge,birth in zip(parents,births):
+            i=index[edge]; last=graph.edges[-1]
+            if last!=edge: index[last]=i
+            del index[edge]
+            graph.replace(i,birth)
+    target=2+4*(1+6)
+    n,edges,events,ages,local=list(r.growth(task,(target,)))[-1]
+    assert m.mg4.run.hash_edges(edges)==m.mg4.run.hash_edges(graph.edges)
+    assert len(events)==7 and np.all(events==0)
+    assert np.all(local["_snapshot_arrays"]["event_ages"]==1)
+
+
+def test_matched_shuffle_preserves_exact_initial_graph_blocks():
+    import runner as r
+    task=m.Task(50,202,0,kernel="shuffle",match_kernel="candidate",initial_graph="path_2")
+    events=np.asarray([0,1,1,0,1,0,0,1,1,0,1,0,1],dtype=np.uint8)
+    shuffled,blocks=r.make_matched_sequence(task,events,(3+4*len(events),))
+    assert len(shuffled)==len(events) and int(shuffled.sum())==int(events.sum())
+    assert [(b["start"],b["stop"],b["D_count"]) for b in blocks]==[(0,13,int(events.sum()))]
+    age_events=np.resize(events,14)
+    for schedule in ("uniform_edge","synchronous_generation"):
+        age_task=m.Task(50,202,0,kernel="age_shuffle",match_kernel="candidate",
+                        initial_graph="path_2",schedule=schedule)
+        ages=r.schedule_ages(age_task,len(age_events))
+        aged,age_blocks=r.make_matched_sequence(age_task,age_events,(3+4*len(age_events),))
+        assert int(aged.sum())==int(age_events.sum())
+        assert sum(b["count"] for b in age_blocks)==len(age_events)
+        if schedule=="synchronous_generation":
+            assert np.all(ages==1) and len(age_blocks)==1

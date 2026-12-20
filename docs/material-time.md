@@ -226,3 +226,5 @@ An analysis of all 204 deterministic archive replays finds decreasing net interf
 At the first three-agent execution checkpoint, historical depth coverage is 601/1,984, with native q=.75 ε=.10 candidate and balanced G1 passing 6/6 in each root. The remaining 1,383 historical cells and independently seeded pilot remain open.
 
 Second three-agent historical checkpoint: 634/1,984 computed; 1,350 pending. The independent audit verifies all 310 measurements added after the original focused baseline.
+
+The three-agent integration has passed the final synthetic readiness checks (58 tests) and frozen the 17,680-task pilot union, retaining the original task ledger. [Pilot readiness review](material-time/mg-rel-05/PILOT-READINESS.md). The first production admission begins with E1 growth; independent confirmation and blind validation remain unreleased.

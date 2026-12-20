@@ -1,6 +1,6 @@
 # MG5 protocol addendum 01 — proposed variant task allocation
 
-Status: prerelease draft, no fresh outcomes inspected. The original 10,640-row pilot ledger is retained byte-for-byte (`aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed`). This allocation implements the already registered E5 schedule and initial-condition contrasts. It requires the generator and schema controls and independent review before release. It does not change hypotheses, acceptance margins, or seed families.
+Status: frozen pilot task extension, no fresh outcomes inspected. The original 10,640-row pilot ledger is retained byte-for-byte (`aca6f9acd4a9feafdcea9ebe8d82260dc10b698a6f5d649ebc384b038f3022ed`). This allocation implements the already registered E5 schedule and initial-condition contrasts. It requires the generator and schema controls and independent review before release. It does not change hypotheses, acceptance margins, or seed families.
 
 ## Fixed factorial allocation
 
@@ -13,3 +13,9 @@ Grammar C remains sealed to the independent family 52 with at least 32 blocks an
 ## Admission and verification
 
 A defines and validates the additive Task schema and graph metadata. B validates localized sparse probes on exact synthetic graph controls, including each new variant's snapshot schema. D verifies the union of original and addendum IDs/dependencies, physical and statistical criteria and source/release hash checks. Coordinator finalizes this document, the append-only addendum task ledger, and the source/release manifest before any pilot computation. If the measured resource cost blocks a part of the planned allocation, preserve its full denominator and report the specific limitation.
+
+### Implementation clarification before release
+
+For path_2 and triangle, the historical cheap estimator's fixed-size assumptions are inapplicable. Variant growth tasks still produce verified base and degree-preserving 10% snapshots using their actual n/M; the legacy diagnostic fields are explicitly `BLOCKED` where inapplicable. E5–E7 static probes run on valid snapshots independently. The 10% treatment carries an explicit `BLOCKED_TRANSFER` tag/genealogy status absent a defined edge correspondence; static topology/transport observables remain available. Schedule-synchronous drift identities derived for asynchronous one-edge updates are not applied to batch-frozen decisions. Variant IDs use the suffix `-sched-<schedule>-init-<initial_graph>-<kernel>`; legacy defaults remain omitted in serialized original task rows. [Draft ledger validation](addendum-01-validation.json) records final candidate ID hash `3f93ab3e5e3e0b4e9bbfa3883fbd05b6fe93b0b9f3d5077cd2755bb45f3324cd`, still subject to the release audit.
+
+The [pilot readiness review](PILOT-READINESS.md) records synthetic resource benchmarks and independent controls. Generation-level E7 probes use one fixed probe-time unit between consecutive snapshots, with old-ID field/velocity transfer, zero newborn state and separate operator jump accounting. Full event-level propagation remains cost-gated and explicitly reported, rather than silently substituted for the generation-level result. Snapshot semantics are specified in [SNAPSHOT-SCHEMA-V1.md](SNAPSHOT-SCHEMA-V1.md).

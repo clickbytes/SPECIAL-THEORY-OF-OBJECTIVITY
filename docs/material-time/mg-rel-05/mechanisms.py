@@ -51,6 +51,8 @@ class Task:
     kernel: str = "candidate"
     match_kernel: str | None = None
     grammar: str = "TD"
+    schedule: str = "uniform_edge"
+    initial_graph: str = "single_edge"
 
     def __post_init__(self):
         if self.family not in (50, 51, 52):
@@ -73,13 +75,20 @@ class Task:
             raise ValueError("Pure reference uses corresponding root tag")
         if not self.grammar or any(not (ch.isalnum() or ch in "_-") for ch in self.grammar):
             raise ValueError("Grammar ID must be a nonempty safe identifier")
+        if self.schedule not in ("uniform_edge", "synchronous_generation"):
+            raise ValueError("Unknown parent schedule")
+        if self.initial_graph not in ("single_edge", "path_2", "triangle"):
+            raise ValueError("Unknown initial graph")
 
     @property
     def key(self):
         suffix = f"-{self.match_kernel}" if self.match_kernel else ""
-        return (f"f{self.family}-h{self.history}-r{self.root}-q{basis_points(self.q):05}-"
+        base=(f"f{self.family}-h{self.history}-r{self.root}-q{basis_points(self.q):05}-"
                 f"a{basis_points(self.a):05}-b{basis_points(self.b):05}-"
-                f"{self.grammar}-{self.kernel}{suffix}")
+                f"{self.grammar}")
+        if self.schedule != "uniform_edge" or self.initial_graph != "single_edge":
+            base += f"-sched-{self.schedule}-init-{self.initial_graph}"
+        return base+f"-{self.kernel}{suffix}"
 
     @property
     def source(self):
@@ -94,15 +103,18 @@ class Task:
         return 10_000_000 + 2*((10001*q+a)*10001+b)+self.root
 
     def as_dict(self):
-        return asdict(self)
+        data=asdict(self)
+        if self.schedule == "uniform_edge": data.pop("schedule")
+        if self.initial_graph == "single_edge": data.pop("initial_graph")
+        return data
 
 
 # Stable words, no Python hash randomization. Pairing is deliberately shared across
 # grammar alternatives in the growth streams. Diagnostic grammar codes are explicit.
 def grammar_word(name):
-    if name == "TD":
+    if name in ("TD", "A"):
         return 0
-    if name in ("A", "B", "C"):
+    if name in ("B", "C"):
         return {"A": 1, "B": 2, "C": 3}[name]
     raise ValueError("Reserve an explicit grammar RNG word before running a new ID")
 
@@ -197,11 +209,11 @@ def drift_terms(q, a, b, x, u, v, M):
                 normalized_copy=factor*normalized, asymmetric_copy_gate=factor*gate)
 
 
-def identity_expected(root, q, a, b, t):
+def identity_expected(root, q, a, b, t, initial_m=1):
     if a+b == 0:
         return float(root)
     fixed = a/(a+b)
-    gap = math.prod(1-6*(1-q)*(a+b)/(6+5*j) for j in range(t))
+    gap = math.prod(1-6*(1-q)*(a+b)/(6+5*j+initial_m-1) for j in range(t))
     return fixed+(root-fixed)*gap
 
 
@@ -214,19 +226,31 @@ def age_bin(age):
 class TrackedGraph:
     """MG4 oriented-list grammar with integer directional interface accounting."""
 
-    def __init__(self, root, grammar=TD):
+    def __init__(self, root, grammar=TD, initial_graph="single_edge"):
         self.grammar = grammar
-        self.edges = [(0, 1)]
-        self.tags = {(0, 1): root}
-        self.edge_birth = {(0, 1): 0}
-        self.vertex_birth = [0, 0]
-        self.vertex_tags = [-1, -1]
-        self.incident = [{(0, 1)}, {(0, 1)}]
-        self.n = 2
+        if initial_graph == "single_edge":
+            self.edges = [(0,1)]; self.n=2; self.initial_n=2; self.initial_m=1
+        elif initial_graph == "path_2":
+            self.edges = [(0,1),(1,2)]; self.n=3; self.initial_n=3; self.initial_m=2
+        elif initial_graph == "triangle":
+            self.edges = [(0,1),(1,2),(0,2)]; self.n=3; self.initial_n=3; self.initial_m=3
+        else: raise ValueError("Unknown initial graph")
+        self.tags = {e:root for e in self.edges}
+        self.edge_birth = {e:0 for e in self.edges}
+        self.vertex_birth = [0]*self.n
+        self.vertex_tags = [-1]*self.n
+        self.incident = [set() for _ in range(self.n)]
+        for edge in self.edges:
+            for v in edge: self.incident[v].add(edge)
         self.t = 0
-        self.d_count = root
-        self.degree_weighted_D = 0
+        self.d_count = root*len(self.edges)
+        self.degree_weighted_D = sum((len(self.incident[u])+len(self.incident[v])-2)*root for u,v in self.edges)
         self.counts = Counter()  # integer units for fluxes; pair counts unscaled
+        initial_edges=set(self.edges)
+        for edge in self.edges:
+            for other in self.neighbors(edge):
+                if other in initial_edges and edge < other:
+                    self._update_pair(edge,other,1)
 
     def neighbors(self, edge):
         u, v = edge
@@ -249,7 +273,7 @@ class TrackedGraph:
         opposite_t = te[1] if te[0] == shared else te[0]
         opposite_d = de[1] if de[0] == shared else de[0]
         h = wt-wd
-        if opposite_t < 2 or opposite_d < 2:
+        if opposite_t < self.initial_n or opposite_d < self.initial_n:
             out["boundary"] = h
         elif self.vertex_tags[shared] == 0:
             assert h > 0
@@ -273,6 +297,23 @@ class TrackedGraph:
 
     def parent_age(self, index):
         return self.t+1-self.edge_birth[self.edges[index]]
+
+    def snapshot_arrays(self, events=(), event_edges=(), event_ages=(), event_parent_tags=(), event_parent_edges=()):
+        """Return version-1 ordered graph arrays and aligned event history."""
+        edges = np.asarray(self.edges, dtype="<i8").reshape((-1, 2))
+        tags = np.asarray([self.tags[e] for e in self.edges], dtype="u1")
+        edge_birth = np.asarray([self.edge_birth[e] for e in self.edges], dtype="<i8")
+        arrays = dict(edges=edges, tags=tags, edge_birth=edge_birth,
+                      vertex_birth=np.asarray(self.vertex_birth, dtype="<i8"),
+                      vertex_tags=np.asarray(self.vertex_tags, dtype="i1"),
+                      events=np.asarray(events, dtype="u1"),
+                      event_edges=np.asarray(event_edges, dtype="<i8"),
+                      event_ages=np.asarray(event_ages, dtype="<i8"),
+                      event_parent_tags=np.asarray(event_parent_tags, dtype="i1"),
+                      event_parent_edges=np.asarray(event_parent_edges, dtype="<i8").reshape((-1,2)))
+        if not (len(arrays["events"]) == len(arrays["event_edges"]) == len(arrays["event_ages"]) == len(arrays["event_parent_tags"]) == len(arrays["event_parent_edges"]) == self.t):
+            raise ValueError("Event metadata must cover every completed replacement")
+        return arrays
 
     def replace(self, index, birth):
         e = self.edges[index]
@@ -325,10 +366,10 @@ class TrackedGraph:
 
     def verify(self, detailed=True):
         """Independent star-based reconstruction of exact flux and age masses."""
-        assert len(self.edges) == len(self.tags) == len(self.edge_birth) == 1+5*self.t
-        assert self.n == 2+4*self.t and self.d_count == sum(self.tags.values())
+        n0=self.initial_n; m0=self.initial_m
+        assert len(self.edges) == len(self.tags) == len(self.edge_birth) == m0+5*self.t
+        assert self.n == n0+4*self.t and self.d_count == sum(self.tags.values())
         assert all(1 <= len(s) <= 3 for s in self.incident)
-        assert sum(self.line_degree(e) for e in self.edges) == 16*self.t
         assert sum(self.line_degree(e)*self.tags[e] for e in self.edges) == self.degree_weighted_D
         totals = Counter()
         by_degree = Counter()
@@ -354,7 +395,7 @@ class TrackedGraph:
                 if h == 0:
                     continue
                 totals["qualifying"] += 1
-                group = "boundary" if min(dt, dd) == 1 else ("positive" if self.vertex_tags[shared] == 0 else "negative")
+                group = "boundary" if ot < self.initial_n or od < self.initial_n else ("positive" if self.vertex_tags[shared] == 0 else "negative")
                 if group == "positive":
                     assert h > 0
                 if group == "negative":
