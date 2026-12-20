@@ -66,3 +66,5 @@ E1 growth phase is complete (80/80); start the 752 depth tasks using the reviewe
 First native E1 depth window drained: 12/752 depth, 92/17,680 total. Run the same cached E1 depth command; independently audit stored depth records with `python audit_e1_depth.py` after drain. Exact-prefix acceleration and larger-worker admission remain proposals pending review; do not silently change numerical method.
 
 Current drained baseline 772/1,984 historical and 110/17,680 pilot (80 growth +30/752 E1 depth). Next admission trial uses **two** historical and **two** MG5 depth workers (existing caps/540s); see [operational addendum 03](OPERATIONAL-ADDENDUM-03.md). Prefix g7 was exact but slower; native worker remains selected.
+
+Latest drained trial checkpoint: historical 791/1,984; E1 depth 41/752, new pilot 121/17,680 overall. Keep two capped workers in each queue and use `--budget 900` for next admissions. Actual task mix/timing remains part of resource review. No prefix activation.

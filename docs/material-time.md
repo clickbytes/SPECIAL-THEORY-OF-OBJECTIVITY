@@ -248,3 +248,5 @@ First native E1 depth window completed 12/752 cells and independently verified e
 Sixth historical checkpoint: 752/1,984 computed, 1,232 pending; independent stored audit of 428 extension records passes, including 340 projector ranks.
 
 Pilot depth progressed to 30/752 cells, all independently audited, while historical coverage reached 772/1,984. Exact prefix parity transferred to one verified g7 pilot spectrum, but its runtime was slower on the concurrent host; the native solver remains selected. [Operational trial](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-03.md).
+
+Lower-contention trial: historical 791/1,984 and pilot 121/17,680 (41/752 E1 depth), all audited. [Operational trial](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-03.md) retains two workers per queue with longer admissions. [Independent universality literature review](material-time/mg-rel-05/UNIVERSALITY-LITERATURE-REVIEW.md) records related hierarchical, voter and wave models without asserting priority.
