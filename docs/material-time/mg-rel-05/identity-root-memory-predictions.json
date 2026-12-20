@@ -1,0 +1,895 @@
+{
+  "asymptotic": "lambda=(6/5)(1-q)(a+b), product ~ C*t^-lambda; C=Gamma(alpha)/Gamma(alpha-lambda), alpha=(M0+5)/5, where alpha-lambda>0",
+  "caveats": [
+    "Exact finite product is used for reported generations; power law is an asymptotic statement.",
+    "Root-memory decay is a topology-free identity-kernel expectation, not a phase or transition claim.",
+    "No stochastic E2 pilot rows were read; deterministic values are not estimates from histories."
+  ],
+  "fixed_point": "a/(a+b) when a+b>0; when a+b=0 the root composition is absorbing",
+  "profiles": [
+    {
+      "a": 0.25,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.8592027713450288,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.3,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.25,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.27694696928089657,
+          "expected_share_root0": 0.3615265153595517,
+          "expected_share_root1": 0.6384734846404483,
+          "fixed_point": 0.5,
+          "generation": 3,
+          "product_root_gap": 0.2769469692808965,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.16211727153512512,
+          "expected_share_root0": 0.41894136423243744,
+          "expected_share_root1": 0.5810586357675626,
+          "fixed_point": 0.5,
+          "generation": 4,
+          "product_root_gap": 0.1621172715351251,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.09473936610622419,
+          "expected_share_root0": 0.4526303169468879,
+          "expected_share_root1": 0.5473696830531121,
+          "fixed_point": 0.5,
+          "generation": 5,
+          "product_root_gap": 0.09473936610622422,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.05534896865742489,
+          "expected_share_root0": 0.47232551567128755,
+          "expected_share_root1": 0.5276744843287124,
+          "fixed_point": 0.5,
+          "generation": 6,
+          "product_root_gap": 0.05534896865742493,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.032334654899129456,
+          "expected_share_root0": 0.48383267255043527,
+          "expected_share_root1": 0.5161673274495647,
+          "fixed_point": 0.5,
+          "generation": 7,
+          "product_root_gap": 0.0323346548991295,
+          "regime": "TWO_SIDED_INNOVATION"
+        }
+      ],
+      "label": "historical_q050_eps025",
+      "q": 0.5
+    },
+    {
+      "a": 0.1,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.9805136584655784,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.06,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.1,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.7817035585351415,
+          "expected_share_root0": 0.10914822073242925,
+          "expected_share_root1": 0.8908517792675708,
+          "fixed_point": 0.5,
+          "generation": 3,
+          "product_root_gap": 0.7817035585351415,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.7024061816619711,
+          "expected_share_root0": 0.1487969091690144,
+          "expected_share_root1": 0.8512030908309856,
+          "fixed_point": 0.5,
+          "generation": 4,
+          "product_root_gap": 0.7024061816619712,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.6308681449199882,
+          "expected_share_root0": 0.1845659275400059,
+          "expected_share_root1": 0.8154340724599941,
+          "fixed_point": 0.5,
+          "generation": 5,
+          "product_root_gap": 0.6308681449199882,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.5665732752401449,
+          "expected_share_root0": 0.21671336237992755,
+          "expected_share_root1": 0.7832866376200724,
+          "fixed_point": 0.5,
+          "generation": 6,
+          "product_root_gap": 0.5665732752401449,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.5088246049423286,
+          "expected_share_root0": 0.2455876975288357,
+          "expected_share_root1": 0.7544123024711643,
+          "fixed_point": 0.5,
+          "generation": 7,
+          "product_root_gap": 0.5088246049423286,
+          "regime": "TWO_SIDED_INNOVATION"
+        }
+      ],
+      "label": "historical_q075_eps010",
+      "q": 0.75
+    },
+    {
+      "a": 0.0,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 1.0,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.0,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.0,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 1.0,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 1.0,
+          "fixed_point": null,
+          "generation": 3,
+          "product_root_gap": 1.0,
+          "regime": "NO_INNOVATION_ROOTS_ABSORBING"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 1.0,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 1.0,
+          "fixed_point": null,
+          "generation": 4,
+          "product_root_gap": 1.0,
+          "regime": "NO_INNOVATION_ROOTS_ABSORBING"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 1.0,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 1.0,
+          "fixed_point": null,
+          "generation": 5,
+          "product_root_gap": 1.0,
+          "regime": "NO_INNOVATION_ROOTS_ABSORBING"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 1.0,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 1.0,
+          "fixed_point": null,
+          "generation": 6,
+          "product_root_gap": 1.0,
+          "regime": "NO_INNOVATION_ROOTS_ABSORBING"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 1.0,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 1.0,
+          "fixed_point": null,
+          "generation": 7,
+          "product_root_gap": 1.0,
+          "regime": "NO_INNOVATION_ROOTS_ABSORBING"
+        }
+      ],
+      "label": "e2_no_innovation",
+      "q": 0.5
+    },
+    {
+      "a": 0.05,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.8592027713450288,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.3,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.45,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.2769469692808965,
+          "expected_share_root0": 0.07230530307191034,
+          "expected_share_root1": 0.34925227235280687,
+          "fixed_point": 0.1,
+          "generation": 3,
+          "product_root_gap": 0.2769469692808965,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.1621172715351251,
+          "expected_share_root0": 0.08378827284648749,
+          "expected_share_root1": 0.24590554438161258,
+          "fixed_point": 0.1,
+          "generation": 4,
+          "product_root_gap": 0.1621172715351251,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.09473936610622424,
+          "expected_share_root0": 0.09052606338937758,
+          "expected_share_root1": 0.18526542949560182,
+          "fixed_point": 0.1,
+          "generation": 5,
+          "product_root_gap": 0.09473936610622422,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.05534896865742492,
+          "expected_share_root0": 0.09446510313425752,
+          "expected_share_root1": 0.14981407179168243,
+          "fixed_point": 0.1,
+          "generation": 6,
+          "product_root_gap": 0.05534896865742493,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.0323346548991295,
+          "expected_share_root0": 0.09676653451008706,
+          "expected_share_root1": 0.12910118940921655,
+          "fixed_point": 0.1,
+          "generation": 7,
+          "product_root_gap": 0.0323346548991295,
+          "regime": "TWO_SIDED_INNOVATION"
+        }
+      ],
+      "label": "e2_ratio_a05_b45",
+      "q": 0.5
+    },
+    {
+      "a": 0.125,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.8592027713450288,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.3,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.375,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.2769469692808965,
+          "expected_share_root0": 0.18076325767977586,
+          "expected_share_root1": 0.4577102269606724,
+          "fixed_point": 0.25,
+          "generation": 3,
+          "product_root_gap": 0.2769469692808965,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.16211727153512506,
+          "expected_share_root0": 0.20947068211621872,
+          "expected_share_root1": 0.3715879536513438,
+          "fixed_point": 0.25,
+          "generation": 4,
+          "product_root_gap": 0.1621172715351251,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.09473936610622422,
+          "expected_share_root0": 0.22631515847344394,
+          "expected_share_root1": 0.32105452457966815,
+          "fixed_point": 0.25,
+          "generation": 5,
+          "product_root_gap": 0.09473936610622422,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.05534896865742489,
+          "expected_share_root0": 0.23616275783564378,
+          "expected_share_root1": 0.29151172649306867,
+          "fixed_point": 0.25,
+          "generation": 6,
+          "product_root_gap": 0.05534896865742493,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.03233465489912951,
+          "expected_share_root0": 0.24191633627521764,
+          "expected_share_root1": 0.27425099117434715,
+          "fixed_point": 0.25,
+          "generation": 7,
+          "product_root_gap": 0.0323346548991295,
+          "regime": "TWO_SIDED_INNOVATION"
+        }
+      ],
+      "label": "e2_ratio_a125_b375",
+      "q": 0.5
+    },
+    {
+      "a": 0.25,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.8592027713450288,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.3,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.25,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.27694696928089657,
+          "expected_share_root0": 0.3615265153595517,
+          "expected_share_root1": 0.6384734846404483,
+          "fixed_point": 0.5,
+          "generation": 3,
+          "product_root_gap": 0.2769469692808965,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.16211727153512512,
+          "expected_share_root0": 0.41894136423243744,
+          "expected_share_root1": 0.5810586357675626,
+          "fixed_point": 0.5,
+          "generation": 4,
+          "product_root_gap": 0.1621172715351251,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.09473936610622419,
+          "expected_share_root0": 0.4526303169468879,
+          "expected_share_root1": 0.5473696830531121,
+          "fixed_point": 0.5,
+          "generation": 5,
+          "product_root_gap": 0.09473936610622422,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.05534896865742489,
+          "expected_share_root0": 0.47232551567128755,
+          "expected_share_root1": 0.5276744843287124,
+          "fixed_point": 0.5,
+          "generation": 6,
+          "product_root_gap": 0.05534896865742493,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.032334654899129456,
+          "expected_share_root0": 0.48383267255043527,
+          "expected_share_root1": 0.5161673274495647,
+          "fixed_point": 0.5,
+          "generation": 7,
+          "product_root_gap": 0.0323346548991295,
+          "regime": "TWO_SIDED_INNOVATION"
+        }
+      ],
+      "label": "e2_ratio_a25_b25",
+      "q": 0.5
+    },
+    {
+      "a": 0.375,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.8592027713450288,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.3,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.125,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.27694696928089657,
+          "expected_share_root0": 0.5422897730393276,
+          "expected_share_root1": 0.8192367423202241,
+          "fixed_point": 0.75,
+          "generation": 3,
+          "product_root_gap": 0.2769469692808965,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.162117271535125,
+          "expected_share_root0": 0.6284120463486562,
+          "expected_share_root1": 0.7905293178837812,
+          "fixed_point": 0.75,
+          "generation": 4,
+          "product_root_gap": 0.1621172715351251,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.09473936610622424,
+          "expected_share_root0": 0.6789454754203318,
+          "expected_share_root1": 0.773684841526556,
+          "fixed_point": 0.75,
+          "generation": 5,
+          "product_root_gap": 0.09473936610622422,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.05534896865742489,
+          "expected_share_root0": 0.7084882735069313,
+          "expected_share_root1": 0.7638372421643562,
+          "fixed_point": 0.75,
+          "generation": 6,
+          "product_root_gap": 0.05534896865742493,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.03233465489912957,
+          "expected_share_root0": 0.7257490088256529,
+          "expected_share_root1": 0.7580836637247824,
+          "fixed_point": 0.75,
+          "generation": 7,
+          "product_root_gap": 0.0323346548991295,
+          "regime": "TWO_SIDED_INNOVATION"
+        }
+      ],
+      "label": "e2_ratio_a375_b125",
+      "q": 0.5
+    },
+    {
+      "a": 0.45,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.8592027713450288,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.3,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.04999999999999999,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.27694696928089657,
+          "expected_share_root0": 0.6507477276471931,
+          "expected_share_root1": 0.9276946969280897,
+          "fixed_point": 0.9,
+          "generation": 3,
+          "product_root_gap": 0.2769469692808965,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.16211727153512512,
+          "expected_share_root0": 0.7540944556183874,
+          "expected_share_root1": 0.9162117271535125,
+          "fixed_point": 0.9,
+          "generation": 4,
+          "product_root_gap": 0.1621172715351251,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.09473936610622424,
+          "expected_share_root0": 0.8147345705043982,
+          "expected_share_root1": 0.9094739366106225,
+          "fixed_point": 0.9,
+          "generation": 5,
+          "product_root_gap": 0.09473936610622422,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.05534896865742489,
+          "expected_share_root0": 0.8501859282083176,
+          "expected_share_root1": 0.9055348968657425,
+          "fixed_point": 0.9,
+          "generation": 6,
+          "product_root_gap": 0.05534896865742493,
+          "regime": "TWO_SIDED_INNOVATION"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.032334654899129456,
+          "expected_share_root0": 0.8708988105907836,
+          "expected_share_root1": 0.903233465489913,
+          "fixed_point": 0.9,
+          "generation": 7,
+          "product_root_gap": 0.0323346548991295,
+          "regime": "TWO_SIDED_INNOVATION"
+        }
+      ],
+      "label": "e2_ratio_a45_b05",
+      "q": 0.5
+    },
+    {
+      "a": 0.0,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.8592027713450288,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.3,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.5,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.2769469692808965,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 0.2769469692808965,
+          "fixed_point": 0.0,
+          "generation": 3,
+          "product_root_gap": 0.2769469692808965,
+          "regime": "ONE_SIDED_D_TO_T_ABSORBING"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.1621172715351251,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 0.1621172715351251,
+          "fixed_point": 0.0,
+          "generation": 4,
+          "product_root_gap": 0.1621172715351251,
+          "regime": "ONE_SIDED_D_TO_T_ABSORBING"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.09473936610622422,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 0.09473936610622422,
+          "fixed_point": 0.0,
+          "generation": 5,
+          "product_root_gap": 0.09473936610622422,
+          "regime": "ONE_SIDED_D_TO_T_ABSORBING"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.05534896865742493,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 0.05534896865742493,
+          "fixed_point": 0.0,
+          "generation": 6,
+          "product_root_gap": 0.05534896865742493,
+          "regime": "ONE_SIDED_D_TO_T_ABSORBING"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.0323346548991295,
+          "expected_share_root0": 0.0,
+          "expected_share_root1": 0.0323346548991295,
+          "fixed_point": 0.0,
+          "generation": 7,
+          "product_root_gap": 0.0323346548991295,
+          "regime": "ONE_SIDED_D_TO_T_ABSORBING"
+        }
+      ],
+      "label": "e2_one_sided_a00_b50",
+      "q": 0.5
+    },
+    {
+      "a": 0.5,
+      "asymptotic": {
+        "alpha": 1.2,
+        "asymptotic_constant": 0.8592027713450288,
+        "gamma_ratio": "Gamma(t+alpha-lambda) Gamma(alpha) / [Gamma(alpha-lambda) Gamma(t+alpha)]",
+        "lambda_": 0.3,
+        "status": "GAMMA_RATIO_VALID"
+      },
+      "b": 0.0,
+      "generations": [
+        {
+          "edges": 216,
+          "events": 43,
+          "expected_root_gap": 0.27694696928089657,
+          "expected_share_root0": 0.7230530307191034,
+          "expected_share_root1": 1.0,
+          "fixed_point": 1.0,
+          "generation": 3,
+          "product_root_gap": 0.2769469692808965,
+          "regime": "ONE_SIDED_T_TO_D_ABSORBING"
+        },
+        {
+          "edges": 1296,
+          "events": 259,
+          "expected_root_gap": 0.16211727153512512,
+          "expected_share_root0": 0.8378827284648749,
+          "expected_share_root1": 1.0,
+          "fixed_point": 1.0,
+          "generation": 4,
+          "product_root_gap": 0.1621172715351251,
+          "regime": "ONE_SIDED_T_TO_D_ABSORBING"
+        },
+        {
+          "edges": 7776,
+          "events": 1555,
+          "expected_root_gap": 0.09473936610622424,
+          "expected_share_root0": 0.9052606338937758,
+          "expected_share_root1": 1.0,
+          "fixed_point": 1.0,
+          "generation": 5,
+          "product_root_gap": 0.09473936610622422,
+          "regime": "ONE_SIDED_T_TO_D_ABSORBING"
+        },
+        {
+          "edges": 46656,
+          "events": 9331,
+          "expected_root_gap": 0.05534896865742489,
+          "expected_share_root0": 0.9446510313425751,
+          "expected_share_root1": 1.0,
+          "fixed_point": 1.0,
+          "generation": 6,
+          "product_root_gap": 0.05534896865742493,
+          "regime": "ONE_SIDED_T_TO_D_ABSORBING"
+        },
+        {
+          "edges": 279936,
+          "events": 55987,
+          "expected_root_gap": 0.032334654899129456,
+          "expected_share_root0": 0.9676653451008705,
+          "expected_share_root1": 1.0,
+          "fixed_point": 1.0,
+          "generation": 7,
+          "product_root_gap": 0.0323346548991295,
+          "regime": "ONE_SIDED_T_TO_D_ABSORBING"
+        }
+      ],
+      "label": "e2_one_sided_a50_b00",
+      "q": 0.5
+    }
+  ],
+  "recurrence": "x[t+1] = x[t] + 6(1-q)/(M0+5+5t) * [a(1-x[t])-b*x[t]]; M[t]=M0+5t; x0=root",
+  "root_gap": "Delta[t]=Delta[0]*Product(j=0..t-1)[1-6(1-q)(a+b)/(M0+5+5j)]",
+  "schema": "mgrel05.identity-root-memory",
+  "schema_version": 1,
+  "small_exact_controls": [
+    {
+      "a": 0.25,
+      "b": 0.25,
+      "q": 1.0,
+      "root": 0,
+      "share": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "t": [
+        0,
+        1,
+        7,
+        43,
+        259,
+        55987
+      ]
+    },
+    {
+      "a": 0.0,
+      "b": 0.0,
+      "q": 0.5,
+      "root": 0,
+      "share": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "t": [
+        0,
+        1,
+        7,
+        43,
+        259,
+        55987
+      ]
+    },
+    {
+      "a": 0.0,
+      "b": 0.5,
+      "q": 0.5,
+      "root": 0,
+      "share": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "t": [
+        0,
+        1,
+        7,
+        43,
+        259,
+        55987
+      ]
+    },
+    {
+      "a": 0.5,
+      "b": 0.0,
+      "q": 0.5,
+      "root": 0,
+      "share": [
+        0.0,
+        0.25,
+        0.5315910630212151,
+        0.7230530307191034,
+        0.8378827284648749,
+        0.9676653451008705
+      ],
+      "t": [
+        0,
+        1,
+        7,
+        43,
+        259,
+        55987
+      ]
+    },
+    {
+      "a": 0.25,
+      "b": 0.25,
+      "q": 1.0,
+      "root": 1,
+      "share": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "t": [
+        0,
+        1,
+        7,
+        43,
+        259,
+        55987
+      ]
+    },
+    {
+      "a": 0.0,
+      "b": 0.0,
+      "q": 0.5,
+      "root": 1,
+      "share": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "t": [
+        0,
+        1,
+        7,
+        43,
+        259,
+        55987
+      ]
+    },
+    {
+      "a": 0.0,
+      "b": 0.5,
+      "q": 0.5,
+      "root": 1,
+      "share": [
+        1.0,
+        0.75,
+        0.4684089369787849,
+        0.2769469692808965,
+        0.1621172715351251,
+        0.0323346548991295
+      ],
+      "t": [
+        0,
+        1,
+        7,
+        43,
+        259,
+        55987
+      ]
+    },
+    {
+      "a": 0.5,
+      "b": 0.0,
+      "q": 0.5,
+      "root": 1,
+      "share": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "t": [
+        0,
+        1,
+        7,
+        43,
+        259,
+        55987
+      ]
+    }
+  ],
+  "status": "DETERMINISTIC_ANALYTIC_CONTROL_ONLY",
+  "uses_pilot_or_confirmation_data": false
+}
