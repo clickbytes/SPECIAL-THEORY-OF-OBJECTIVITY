@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05/campaign.py", line 262, in run_one
+    if row['kind']=='growth':out=runner.run_task(task,row['gmax'],row['metrics'],grammar(task))
+                                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/.mgrel-manager-20261221-51d4a569dde0df71e6ea390dc6b7f3ccdc41c9b2/next-decision-Q-variant-growth/growth_worker.py", line 22, in wrapped
+    result=original(task,gmax,metrics,grammar)
+  File "/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05/runner.py", line 386, in run_task
+    for (g,_),(n,edges,events,ages,local) in zip(target_pairs,growth(task,targets,sequence,grammar)):
+                                             ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05/runner.py", line 222, in growth
+    interface = graph.verify(detailed=detailed)
+  File "/home/ppotepa/git/labs/physics/STO-MGREL05-worktree/docs/material-time/mg-rel-05/mechanisms.py", line 393, in verify
+    assert self.vertex_tags[shared] == 1 and self.edge_birth[de] == self.vertex_birth[shared]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
