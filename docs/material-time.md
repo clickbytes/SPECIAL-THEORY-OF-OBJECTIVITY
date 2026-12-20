@@ -541,3 +541,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [Independent variant verifier review](material-time/mg-rel-05/deduction/next-decision-Q-variant-review/README.md). 9,118 exact tiny states, original actual triangle failure replay and retained all prior data; both corrections versioned.
 - [Rare-case prospective analysis](material-time/mg-rel-05/deduction/next-decision-G-rare/README.md). 128 prospective predictions, 17 targeted pairs, continuous g5 quadratic improvement; sign classification poor precision and wide sensitivity uncertainty.
 - [400 actual corrected native probes](material-time/mg-rel-05/deduction/next-dynamics-full-g7/NATIVE-400-READOUT.md). All g3/g4 numerical index brackets and corrected E7 computed, 200 paired source sets, no duplicates or original state changes. Further g5/g6 and large-domain qualification underway.
+
+- [Corrected g5/g6 safety sample](material-time/mg-rel-05/deduction/next-dynamics-full-g7/EXECUTOR-READOUT.md): 32/32 independently audited numerical gap and corrected dynamics outputs, 16 paired source contexts, original native probe state unchanged.
