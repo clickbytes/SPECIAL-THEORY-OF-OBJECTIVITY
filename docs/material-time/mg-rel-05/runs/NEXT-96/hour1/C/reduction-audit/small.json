@@ -1,0 +1,125 @@
+{
+  "cases": {
+    "graphs": 528,
+    "mixed": 396,
+    "thresholds": 8976,
+    "singular": 1464,
+    "repeated": 435
+  },
+  "grid": {
+    "singular_held": 4392,
+    "regular_answered": 21379,
+    "regular_held": 1157
+  },
+  "errors": [],
+  "answered_singular": [],
+  "max_gap_delta": 4.366191630467142e-08,
+  "near_poles": [
+    {
+      "bits": [
+        0
+      ],
+      "slots": [
+        0
+      ],
+      "counts": {
+        "ambiguous": 23,
+        "correct": 7
+      },
+      "mismatches": []
+    },
+    {
+      "bits": [
+        1
+      ],
+      "slots": [
+        0
+      ],
+      "counts": {
+        "ambiguous": 16,
+        "wrong": 2,
+        "correct": 10
+      },
+      "mismatches": [
+        {
+          "threshold": 0.4226497308103741,
+          "expect": 1,
+          "obtained": 2,
+          "pivot": 5.323432666903829e-16,
+          "nullity": 0
+        },
+        {
+          "threshold": 1.5773502691896257,
+          "expect": 4,
+          "obtained": 5,
+          "pivot": 1.3379054808471122e-16,
+          "nullity": 0
+        }
+      ]
+    },
+    {
+      "bits": [
+        0,
+        1
+      ],
+      "slots": [
+        0,
+        0
+      ],
+      "counts": {
+        "ambiguous": 52,
+        "correct": 8
+      },
+      "mismatches": []
+    },
+    {
+      "bits": [
+        1,
+        0
+      ],
+      "slots": [
+        0,
+        0
+      ],
+      "counts": {
+        "ambiguous": 48,
+        "correct": 12
+      },
+      "mismatches": []
+    },
+    {
+      "bits": [
+        1,
+        0,
+        1
+      ],
+      "slots": [
+        0,
+        0,
+        0
+      ],
+      "counts": {
+        "ambiguous": 62,
+        "correct": 19
+      },
+      "mismatches": []
+    },
+    {
+      "bits": [
+        0,
+        1,
+        0
+      ],
+      "slots": [
+        0,
+        0,
+        0
+      ],
+      "counts": {
+        "ambiguous": 64,
+        "correct": 23
+      },
+      "mismatches": []
+    }
+  ]
+}

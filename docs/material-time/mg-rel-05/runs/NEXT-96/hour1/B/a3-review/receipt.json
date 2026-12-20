@@ -1,0 +1,39 @@
+{
+  "id": "a3-review",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "audit.json",
+  "output_sha256": "f2e8bae286c5a6fa3cf4f890933def9c4974f4d682d925a4e278fb1e72b5e810",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/a3-review/check.py": "8dc70a50eba477045999d990f073a74b754efc7276762cd46a644c2c2a9b791e",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "runs/NEXT-96/hour1/B/a3-review/PROTOCOL.md": "20c1af06492d69eeabefc26448ad96eb5f23a0afed5bf665d6c237bb6ba79d23",
+    "runs/NEXT-96/hour1/B/B3/independent.py": "07c99c8d855ecad253e0fd4ef0967b6da34c87b31c7c218fd319c545793ea2ac",
+    "runs/NEXT-96/hour1/A/A3/eligibility.csv": "4b47300670bee3c8d656df5dfa2c309e8251087e6f5354be651c2119f27d1f23",
+    "runs/NEXT-96/hour1/A/A3/receipt.json": "dde20e17885af9510d82e67571be08f64d74f2d48888f14c8cb821fa68384840",
+    "runs/NEXT-96/hour1/A/A3/revision/revised.csv": "032f3cb0a16f5242e343c079316c3a4cd4b57a9481f742c69fa0df6e696bd82d",
+    "runs/NEXT-96/hour1/A/A3/revision/receipt.json": "da41cb6a12ddaee99e999bc09cbcb4eb1aee130f01eed05622b9f3fc7fe51ed2"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python a3-review/check.py",
+  "seeds": "deterministic",
+  "counts": {
+    "original_witnesses": 194,
+    "odd_component_obstructions": 126,
+    "revised_witnesses": 384,
+    "prefix_checks": 5780
+  },
+  "missing_ids": [],
+  "tests": "BFS for lengths and every switch prefix. Iterative low-link cut totals. Explicit odd-component certificates.",
+  "uncertainty": "Exact for listed witnesses and original matching obstructions. Bounded optimization not rerun.",
+  "limitations": "Revised controls used for search. No prospective yield or causal claim.",
+  "next_action": "Check joint support on independent inputs before any transfer release.",
+  "resources": {
+    "seconds": 5.711997798003722,
+    "peak_rss_kib": 935840,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}

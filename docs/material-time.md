@@ -419,3 +419,7 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 ### 2026-12-20 · NEXT-96 intermediate checkpoint
 
 [Checkpoint 2](material-time/mg-rel-05/runs/NEXT-96/hour1/CHECKPOINT-02.md) adds the matched three-band pilot, exact urn variance, prospective old-cohort transport and mode-dependent relaxation. The cut-crossing search fails to match complete paired histories under its original exact-length condition. A compressed gap solver remains scratch after adverse near-pole checks. Larger conditional g8 and fresh distance replications continue separately.
+
+### 2026-12-20 · NEXT-96 independent distance and g8 memory results
+
+[Checkpoint 3](material-time/mg-rel-05/runs/NEXT-96/hour1/CHECKPOINT-03.md) records independent 128-history graded normalized-gap results across g5/g6, including exact scalar bridge matching sensitivity, and successful conditional g8 predictions. Guarded spectral reduction and new cut-intervention designs remain research prototypes. The frozen blind evaluation has not opened.

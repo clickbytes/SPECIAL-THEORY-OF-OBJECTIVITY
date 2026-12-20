@@ -1,0 +1,38 @@
+{
+  "id": "g8",
+  "owner": "B",
+  "revision": "hour1",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "artifact": "continuations.csv",
+  "output_sha256": "d244a90a390d763346a4d0141c735c49ba3ea2e3711e8530c269dc75273dadaa",
+  "input_hashes": {
+    "runs/NEXT-96/hour1/B/g8/run.py": "194c0adcc015a664d51f94d73ee6e72c4963e54f74b2971f0a38655e29e80662",
+    "runs/NEXT-96/hour1/B/evidence.py": "50898430f4946a0fb9792271c051c4c1cb98b4f107062827fdaaaf9e8505fad5",
+    "flow-next/B.md": "fc0aadc21b0f7315c699c24d48a39ef8768abdfb39df18ca1aebcbe1c19f442d",
+    "runs/NEXT-96/hour1/B/g8/INPUTS.sha256": "02810db25be2362e71c9791d878d96d0a8fb5ac86c61bc6ad1afc220d6f3892c",
+    "runs/NEXT-96/hour1/Q/Q2-g8/memory-release.json": "1ec838e7772f5b8bd9b076fc91dc582cec1e5ce9aa544de779919515aba1b5f4",
+    "runs/NEXT-96/hour1/Q/Q2-g8/receipt.json": "afc56f589295bbcada04c61ff9af38809b0981ef78e0b2d330ab5431e3244710",
+    "runs/NEXT-96/hour1/B/g8/statistics.json": "ff3bec9ad3224d4bfc7fe56ebc4a36384ec580aece48b2e4d1eb85b22d1b2dd8",
+    "runs/NEXT-96/hour1/B/g8/resources.json": "91588f7e6cd4620269f0198b25500b158a364fdca88adc8bec42096614242df7"
+  },
+  "invocation": "cd runs/NEXT-96/hour1/B && python g8/run.py",
+  "seeds": "0x4e384249",
+  "counts": {
+    "repeats": 80,
+    "original_histories": 32,
+    "conditional_cells": 6,
+    "rows": 5120,
+    "direct_graph_checks": 16
+  },
+  "missing_ids": [],
+  "tests": "First and last repeats at h12 and h20 both roots and arms checked by independent direct low-link DFS.",
+  "uncertainty": "Six simultaneous Student intervals with Holm two-sided tests and 20000 whole-repeat resamples.",
+  "limitations": "No additional g3 starts or spectral forecasts. No pooling with B3.",
+  "next_action": "Review at Q.",
+  "resources": {
+    "seconds": 1355.1407522390364,
+    "peak_rss_kib": 935840,
+    "threads": 1,
+    "vm_limit_kib": 3145728
+  }
+}
