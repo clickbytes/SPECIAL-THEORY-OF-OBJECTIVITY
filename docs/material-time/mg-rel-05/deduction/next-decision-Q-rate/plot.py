@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
+matplotlib.rcParams['svg.hashsalt']='mg5-e4-rate-20261221'
 import matplotlib.pyplot as plt
 import numpy as np
 
@@ -22,3 +23,6 @@ ax.set(xlabel='Effective identity flip probability f = (1−q)ε',
 fig.colorbar(p,ax=ax,label='Copy opportunity r = (1−q)(1−ε)')
 fig.savefig(HERE/'flip-rate.png',dpi=180)
 fig.savefig(HERE/'flip-rate.svg',metadata={'Date':None})
+
+svg=HERE/'flip-rate.svg'
+svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
