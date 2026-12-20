@@ -423,3 +423,7 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 ### 2026-12-20 · NEXT-96 independent distance and g8 memory results
 
 [Checkpoint 3](material-time/mg-rel-05/runs/NEXT-96/hour1/CHECKPOINT-03.md) records independent 128-history graded normalized-gap results across g5/g6, including exact scalar bridge matching sensitivity, and successful conditional g8 predictions. Guarded spectral reduction and new cut-intervention designs remain research prototypes. The frozen blind evaluation has not opened.
+
+[MG5-WINDOW-history-1797796443758418432](material-time/mg-rel-05/window-evidence/history-1797796443758418432.json) history drained audit at 2026-12-20T19:54:44Z, 343 pending. Next stage history.
+
+[MG5-WINDOW-pilot-1797796523114811547](material-time/mg-rel-05/window-evidence/pilot-1797796523114811547.json) pilot drained audit at 2026-12-20T19:58:34Z, 10,789 pending. Next stage mixed.

@@ -66,3 +66,15 @@ A decreasing difference in the fraction of bridges coexists with an increasing a
 ```bash
 python -m pytest -q B3/test_tree.py B3/test_evidence.py
 ```
+
+## Related checks after B3
+
+- [Signed count variance](variance/README.md) explains why agreement in expectation can coexist with persistent relative randomness.
+- [A3 peer review](a3-review/README.md) gives explicit obstructions to the original fixed-slot design and verifies the redesigned witnesses.
+- [g8 planning](g8-plan/README.md) and [g8 conditional validation](g8/README.md) cover the direct continuation. The optional time extension was unused.
+- [g9 conventional benchmark](g9-plan/README.md) estimates cost for shared-root slot streams. The [independent-root genealogy proof and validation](canonical/README.md) establish a separate, faster route to signed marginal contrasts only.
+- [Expected traversal size and g10–g12 predictions](complexity/README.md) extend the conditional formulas without further simulation.
+
+## Archive integrity
+
+Run `sha256sum -c SHA256SUMS` from B to check this complete evidence bundle. Each receipt's source commit denotes the initial Q0 intake. Later approval commits and input manifests identify the corresponding releases. The combined local validation command is `python -m pytest -q B3 variance canonical g8 complexity`. It performs 17 checks without any new simulation.
