@@ -102,3 +102,5 @@ Fourth historical window drained at 702/1,984 (+30, 1,282 pending); independent 
 ## E1 growth complete
 
 80/80 independently seeded E1 growth tasks completed (all eight histories and ten arms/history); 752 E1 depth tasks pending, 17,600 total pilot tasks pending. All 80 state/artifact manifests independently audited without errors. Across admissions, median growth task walltime 32.73 s (18.43–43.28), peak RSS 562,760 KiB; actual data 518 MiB. Growth-only exploratory readout assigned to independent reviewer; full G1 remains pending. [Operational addendum 02](OPERATIONAL-ADDENDUM-02.md) adopts the reviewed cached scheduler with unchanged native scientific worker for depth and later admissions.
+
+Fifth historical window drained at 734/1,984 (+32, 1,250 pending); independent audit passes all 410 extension results (246 spectra, 328 projector ranks). q=.75 ε=.10 shuffle T root full gate 5 PASS/1 FAIL; D root unavailable. E1 growth complete, depth admission active under unchanged worker.

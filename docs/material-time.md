@@ -238,3 +238,5 @@ Second scientific pilot checkpoint: 47 E1 growth tasks completed and artifact-au
 Fourth historical checkpoint: 702/1,984 computed, 1,282 pending; 378 historical-extension cells independently audited, including 300 projector ranks.
 
 All 80 independently seeded E1 growth tasks completed and passed artifact audit. The 752 full E1 depth cells and other pilot scopes are pending; the coordinator adopted a reviewed cached scheduling wrapper preserving the frozen scientific worker and ledger. [Operational amendment](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-02.md).
+
+Fifth historical checkpoint: 734/1,984 computed, 1,250 pending. Audit passes 410 extension cells and 328 projector ranks. At q=.75 ε=.10 T-root shuffle has 5/6 native G1 successes; D-root coverage remains pending.
