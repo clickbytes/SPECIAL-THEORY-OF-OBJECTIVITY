@@ -48,3 +48,25 @@ The four h121 root/candidate/shuffle histories were fully recreated, and all 40/
 ## Five-agent dispatch graph
 
 [Five-agent flow](AGENT-FLOW.md), [machine-readable DAG](AGENT-FLOW.json), [agent briefs](AGENT-BRIEFS.md), [validation output](agent-flow-validation.json). Five `gpt-6-luna` high-reasoning roles are available; the current session has three concurrent child slots, so the five logical roles are rotated by dependency readiness. The graph contains 29 nodes and 43 edges, with separate pilot/confirmation/blind release gates, independent historical continuation, and a single new-campaign queue. Validated against the stored historical and pilot denominators. No agents were dispatched or results computed solely by this operational graph revision.
+
+## L2 release-blocker checkpoint — 2026-12-20
+
+The E3 archive replay now has a deterministic 204-row task manifest and per-task atomic state records. `python replay.py --plan` creates or verifies the frozen queue; `--queue-status` reports task states; `--resume` retries every non-computed task. Each record binds the task ID to the queue hash. Existing output completion checks tolerate malformed JSON as incomplete. No archive replay was executed in this checkpoint. The E1 ledger audit confirms exactly 752 depth tasks: 224 spectrum and 152 modes per generation (g6 and g7), with the frozen tag allocation base/10/random = 320/288/144. This is a task denominator only; none of those tasks are thereby measured or released.
+
+Unresolved blocker: campaign state still needs the coordinator's release manifest and broader execution admission review; replay queue preparation does not authorize E1/E3 numerical tasks. Full-depth task ledger verification command: `python -c 'import json; r=[json.loads(x) for x in open("tasks.jsonl")]; d=[x for x in r if x["kind"]=="depth" and "E1" in x["experiments"]]; print(len(d))'` from this directory.
+
+### E3 archive replay completion — 2026-12-20
+
+All 204/204 immutable archive jobs completed serially; each replay matched archived graph hashes and D counts at g3–g7 and checked interface decomposition and applicable candidate drift identities. Queue status is COMPUTED=204, with 1,020 checkpoint records. Sum of task-reported replay durations is 595.187 seconds; maximum task duration 3.410 seconds. Process/task RSS was not instrumented. Per-task state and replay outputs are hash-indexed in [audit manifest](historical-replay/audit-manifest.json), which records queue SHA-256 `17332661e3050f2ad154e3eb8d9867a8532b3c020023864ada4628c39c0c16bb`; audit manifest SHA-256 `e027d2fb4cf9ca550274bf409e69ce266475a0a5124b56859518251ad09289b6`. This is deterministic archive reconstruction, not an independent replication or new pilot result.
+
+### Campaign recovery test checkpoint
+
+`campaign.state` now rejects task identity/status corruption and marks computed state with a code-hash mismatch STALE, so it is admitted for a new run. Added focused tests for missing/corrupt states, mismatched task identity, dependency gating, computed-task idempotency and stale code hashes; all 5 pass. Remaining scheduler limitation: dependency failures are omitted from eligible tasks but do not yet create a child BLOCKED state; output verification checks existence/completion through runner APIs but does not persist and compare a canonical output-data hash in the state record. Full resume/recovery and end-to-end scheduler tests remain unperformed because pilot execution is gated and scaling is unavailable.
+
+### Scheduler integrity closeout — 2026-12-20
+
+The scheduler now writes BLOCKED child records with dependency IDs and terminal prerequisite status; it records canonical sorted output manifests (relative path, byte size, SHA-256) for completed tasks and compares them on state load/resume. Growth manifests include expected generation rows, cheap diagnostics/traps and the final sequence plus metadata; depth includes result and generated NPZ where present; probe includes the result record. State task identity and code hash remain checked. The pilot release gate is unchanged. Eight focused tests pass, including an inline synthetic parent/child plan where the first run loses the parent before state checkpoint, then restart computes parent and child exactly once; separate cases verify failed-dependency BLOCKED state and output tamper becomes STALE. No real pilot task ran. The task outputs from the 204 replay queue remain COMPUTED=204.
+
+## Five Luna High iteration checkpoint
+
+[Iteration review](ITERATION-REVIEW.md) records all five assignments, the current 562/1,984 historical measurements (171 added, 1,422 pending), 204/204 archive replays with 1,020 checkpoints, implementation controls and concrete prerelease blockers. New pilot remains 0/10,640, with confirmation and blind unopened. The coordinator found that TD and model A have equal literal motif edge sets, corrected endpoint MSD and identified unresolved snapshot, source-rank, phase-analysis and power issues. The review supersedes any premature claim of readiness in individual implementation reports.

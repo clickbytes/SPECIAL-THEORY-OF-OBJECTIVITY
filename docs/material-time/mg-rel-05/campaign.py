@@ -109,8 +109,21 @@ def state_path(row):return STATE/(hashlib.sha256(row['id'].encode()).hexdigest()
 def state(row):
     path=state_path(row)
     if not path.exists():return dict(status='PENDING')
-    try:return json.loads(path.read_text())
+    try:
+        value=json.loads(path.read_text())
     except (OSError,ValueError):return dict(status='CORRUPT')
+    if not isinstance(value,dict) or value.get('id')!=row['id'] or value.get('task')!=row:
+        return dict(status='CORRUPT')
+    if value.get('status') not in ('COMPUTED','FAILED','BLOCKED','UNVERIFIED_MODES','CORRUPT','STALE'):
+        return dict(status='CORRUPT')
+    if value.get('status')=='COMPUTED' and value.get('code_sha256')!=code_hash():
+        return dict(status='STALE',reason='code hash mismatch')
+    if value.get('status')=='COMPUTED':
+        try: current=artifact_manifest(row)
+        except Exception as exc:return dict(status='CORRUPT',reason='output validation failed: '+repr(exc))
+        if value.get('output_manifest')!=current:
+            return dict(status='STALE',reason='output hash mismatch')
+    return value
 
 
 def code_hash():
@@ -130,6 +143,33 @@ def check_output(row):
     raise ValueError(row['kind'])
 
 
+def output_paths(row):
+    task=m.Task(**row['task'])
+    if row['kind']=='growth':
+        paths=list(runner.expected_paths(task,row['gmax'],row['metrics']))
+        folder=runner.task_folder(task)
+        paths.append(folder/f"sequence-g{row['gmax']}.npy")
+        paths.append(folder/f"sequence-g{row['gmax']}.json")
+        if row['metrics']=='cheap':
+            paths.extend(p.with_name(p.stem+'-trap.json') for p in paths if p.stem.endswith(('-base','-10')) and int(p.stem.split('-')[0][1:])>=6)
+        return paths
+    if row['kind']=='depth':
+        import diagnostics
+        path=diagnostics.depth_path(task,row['generation'],row['tag'],row['diagnostic'])
+        return [path]+([path.with_suffix('.npz')] if path.with_suffix('.npz').exists() else [])
+    if row['kind']=='probe':
+        import scaling
+        return [scaling.result_path(task,row['generation'],row['tag'])]
+    raise ValueError(row['kind'])
+
+
+def artifact_manifest(row):
+    paths=output_paths(row)
+    if not paths or any(not p.is_file() for p in paths):
+        raise FileNotFoundError(f"Incomplete output set for {row['id']}")
+    return [dict(path=str(p.relative_to(HERE)),size=p.stat().st_size,sha256=sha(p)) for p in sorted(set(paths))]
+
+
 def run_one(row,revision):
     task=m.Task(**row['task']);start=time.monotonic()
     from contextlib import redirect_stdout,redirect_stderr
@@ -145,7 +185,9 @@ def run_one(row,revision):
                 out=scaling.job(task,row['generation'],row['tag'])
             else:raise ValueError(row['kind'])
         assert check_output(row)
-        result=dict(status=out.get('status','COMPUTED'),output=out)
+        status=out.get('status','COMPUTED')
+        result=dict(status=status,output=out)
+        if status=='COMPUTED':result['output_manifest']=artifact_manifest(row)
     except Exception as exc:
         import traceback
         with log.open('a') as f:f.write(traceback.format_exc())
@@ -160,11 +202,25 @@ def eligible(rows,experiment,kind):
     return [r for r in rows if (not experiment or experiment in r['experiments']) and (not kind or kind==r['kind']) and known[r['id']] not in ('COMPUTED','BLOCKED','UNVERIFIED_MODES') and all(known[d]=='COMPUTED' for d in r['dependencies'])]
 
 
+def persist_dependency_blocks(rows):
+    """Record terminal prerequisite failures on children, with exact causes."""
+    by_id={r['id']:r for r in rows};changed=0
+    for row in rows:
+        if state(row)['status'] in ('COMPUTED','BLOCKED','UNVERIFIED_MODES'):continue
+        failures=[dict(id=d,status=state(by_id[d])['status']) for d in row['dependencies']
+                  if state(by_id[d])['status'] in ('FAILED','BLOCKED','UNVERIFIED_MODES')]
+        if failures:
+            record=dict(id=row['id'],task=row,status='BLOCKED',reason='terminal non-COMPUTED prerequisite',dependencies=failures,code_sha256=code_hash())
+            atomic(state_path(row),record);changed+=1
+    return changed
+
+
 def schedule(rows,workers,budget,experiment,kind):
     deadline=time.monotonic()+budget;revision=code_hash();attempted=set()
     with ProcessPoolExecutor(max_workers=workers) as pool:
         active={}
         while True:
+            persist_dependency_blocks(rows)
             if time.monotonic()<deadline:
                 pending=[r for r in eligible(rows,experiment,kind) if r['id'] not in attempted]
                 for row in pending[:workers-len(active)]:
@@ -197,9 +253,12 @@ def main():
     elif a.stage=='audit':
         errors=[];n=0
         for row in rows:
-            if state(row)['status']=='COMPUTED':
+            current=state(row)
+            if current['status']=='COMPUTED':
                 try:assert check_output(row);n+=1
                 except Exception as exc:errors.append(dict(id=row['id'],error=repr(exc)))
+            elif current['status'] in ('STALE','CORRUPT'):
+                errors.append(dict(id=row['id'],status=current['status'],reason=current.get('reason')))
         atomic(HERE/'campaign-audit.json',dict(checked=n,errors=errors));assert not errors,errors
     elif a.stage=='validate':
         from graphlib import TopologicalSorter
