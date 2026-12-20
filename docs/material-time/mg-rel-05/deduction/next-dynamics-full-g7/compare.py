@@ -88,11 +88,18 @@ def compare_pair(directory,case,tag,reference_mode="reference",candidate_mode="c
                         and max(old_residuals[:2])<min(1e-10,1e-4*old_positive))
     verified=new_gap.get("status")=="NUMERIC_INDEX_BRACKET"
     gap_comparison=None
+    matched_gap=True
+    if reference_mode=="gap_only":
+        matched_gap=(old_gap.get("status")==new_gap.get("status")=="NUMERIC_INDEX_BRACKET"
+                     and abs(old_gap["gap"]/new_gap["gap"]-1)<=1e-7)
+        summary.update(reference_mode=reference_mode,candidate_mode=candidate_mode,
+                       matched_n02_gap=bool(matched_gap),
+                       matched_gap_relative_difference=abs(old_gap["gap"]/new_gap["gap"]-1) if matched_gap else None)
     if old_gap_admissible and verified:
         gap_comparison=abs(old_gap["gap"]/new_gap["gap"]-1)
     corrected=new["corrected_propagation"]
     checks=[row["mass_check"] for item in corrected["sources"].values() for row in item["heat"]]
-    return dict(summary,status="PASS" if core_exact and not e7["mismatches"] and verified else "HELD",
+    return dict(summary,status="PASS" if core_exact and not e7["mismatches"] and verified and matched_gap else "HELD",
                 core_exact=core_exact,old_core_sha256=digest(old_core),new_core_sha256=digest(new_core),
                 core_differences=None if core_exact else difference(old_core,new_core),
                 legacy_propagation=e7,old_gap_status=old_gap.get("status"),
@@ -129,10 +136,11 @@ if __name__=="__main__":
     p.add_argument("--tag",required=True)
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--candidate-mode",choices=("corrected","cached"),default="corrected")
+    p.add_argument("--reference-mode",choices=("reference","gap_only"),default="reference")
     p.add_argument("--cache-only",action="store_true")
     p.add_argument("--generation",type=int,choices=(3,4,5,6,7),default=7)
     args=p.parse_args()
-    result=compare_cache(args.directory,args.case,args.tag) if args.cache_only else compare_pair(args.directory,args.case,args.tag,candidate_mode=args.candidate_mode,generation=args.generation)
+    result=compare_cache(args.directory,args.case,args.tag) if args.cache_only else compare_pair(args.directory,args.case,args.tag,reference_mode=args.reference_mode,candidate_mode=args.candidate_mode,generation=args.generation)
     if args.output.exists():
         raise ValueError("comparison evidence already exists")
     args.output.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
