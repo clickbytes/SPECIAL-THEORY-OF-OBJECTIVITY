@@ -28,7 +28,7 @@ class OrderedEnergy:
 
 
 def stream_propagate(n,edges,seed_words,*,legacy_sources=False,
-                     times=(.25,.5,1.,2.),kappas=tuple(scaling.KAPPAS),dts=tuple(scaling.DT_STEPS)):
+                     times=(.25,.5,1.,2.),kappas=tuple(scaling.KAPPAS),dts=tuple(scaling.DT_STEPS),source_override=None):
     times=grid(times,kappas,dts)
     if len(dts)!=2 or not dts[0]>dts[1]:
         raise ValueError("two fixed steps coarse then fine required for native parity")
@@ -38,12 +38,17 @@ def stream_propagate(n,edges,seed_words,*,legacy_sources=False,
     uniform=uniform_vertex(n,seed_words)
     if not legacy_sources:
         indices["uniform"]=uniform
+    if source_override is not None:
+        if legacy_sources or set(source_override)!=set(indices) or source_override["uniform"]!=uniform or any(not isinstance(value,int) or not 0<=value<n for value in source_override.values()):
+            raise ValueError("invalid verified baseline source override")
+        indices=dict(source_override)
     energy_density=OrderedEnergy(edges,degree)
     sqrt_degree=np.sqrt(degree)
     legacy={}; output=dict(schema="D01-R3-fixed-propagation",seed_words=list(map(int,seed_words)),
                            uniform_namespace=NAMESPACE,seeded_uniform_vertex=uniform,
                            legacy_same_source_override=legacy_sources,
                            source_policy=("legacy engineering source override" if legacy_sources
+                                          else "verified baseline-paired sources" if source_override is not None
                                           else "seeded uniform draw, native deterministic rank"),
                            times=times.tolist(),sources={})
     for name,source in indices.items():

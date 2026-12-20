@@ -1,0 +1,237 @@
+{
+  "case": 0,
+  "status": "RECOVERED_COMPLETE_G3_G7",
+  "base_manifest_sha256": "96caf83baac16cc0be7902cfa85654b7381b0e460b0b33527a1b6124dff3bb7a",
+  "snapshots": [
+    {
+      "g": 3,
+      "tag": "10",
+      "n": 174,
+      "m": 216,
+      "graph_sha256": "25568b64278210baf98c925202adc021987e523216a57339393c4a186af10f4e",
+      "snapshot_sha256": "6de77ec24e6f7b421ef862850e8220d7b4e17d4b1674d0ef1b7134c850c794b6",
+      "event_index": 43,
+      "metadata_status": "BLOCKED_TRANSFER",
+      "perturbation": {
+        "intermediate": {
+          "target": 0.02,
+          "achieved": 0.023148148148148147,
+          "changed": 5,
+          "attempts": 5,
+          "accepted": 3,
+          "rejected": 2,
+          "reached": true
+        },
+        "final": {
+          "target": 0.1,
+          "achieved": 0.10648148148148148,
+          "changed": 23,
+          "attempts": 10,
+          "accepted": 9,
+          "rejected": 1,
+          "reached": true
+        }
+      }
+    },
+    {
+      "g": 4,
+      "tag": "10",
+      "n": 1038,
+      "m": 1296,
+      "graph_sha256": "1e710e5f7f2c0d68ce4b537136a848dfa030b047b803070f4765f24aee804a73",
+      "snapshot_sha256": "81169170f7bc14cdc43231805f20851955dfa9db9b40f66d36173cb5ddc5b86a",
+      "event_index": 259,
+      "metadata_status": "BLOCKED_TRANSFER",
+      "perturbation": {
+        "intermediate": {
+          "target": 0.02,
+          "achieved": 0.020061728395061727,
+          "changed": 26,
+          "attempts": 14,
+          "accepted": 13,
+          "rejected": 1,
+          "reached": true
+        },
+        "final": {
+          "target": 0.1,
+          "achieved": 0.10030864197530864,
+          "changed": 130,
+          "attempts": 71,
+          "accepted": 64,
+          "rejected": 7,
+          "reached": true
+        }
+      }
+    },
+    {
+      "g": 5,
+      "tag": "10",
+      "n": 6222,
+      "m": 7776,
+      "graph_sha256": "4004eeee73f53e2a1eeb7a83f1c22f25a23bf29c9b9a5352f5b4b1a750361c26",
+      "snapshot_sha256": "2421dfaef5a2ee924c34c11eaae162c640c87fc1f6cb101dd8b0a027813e75dc",
+      "event_index": 1555,
+      "metadata_status": "BLOCKED_TRANSFER",
+      "perturbation": {
+        "intermediate": {
+          "target": 0.02,
+          "achieved": 0.020190329218106994,
+          "changed": 157,
+          "attempts": 95,
+          "accepted": 79,
+          "rejected": 16,
+          "reached": true
+        },
+        "final": {
+          "target": 0.1,
+          "achieved": 0.10018004115226338,
+          "changed": 779,
+          "attempts": 425,
+          "accepted": 359,
+          "rejected": 66,
+          "reached": true
+        }
+      }
+    },
+    {
+      "g": 6,
+      "tag": "10",
+      "n": 37326,
+      "m": 46656,
+      "graph_sha256": "80ecce2e47651a9a0a6dfcb891e0173be2035c137527da544c6ddb69c060e63c",
+      "snapshot_sha256": "b6aedd21818d085b5fc2741a49b5082f46dd01b6ec1d3daec9a249225594794d",
+      "event_index": 9331,
+      "metadata_status": "BLOCKED_TRANSFER",
+      "perturbation": {
+        "intermediate": {
+          "target": 0.02,
+          "achieved": 0.02001886145404664,
+          "changed": 934,
+          "attempts": 582,
+          "accepted": 480,
+          "rejected": 102,
+          "reached": true
+        },
+        "final": {
+          "target": 0.1,
+          "achieved": 0.10000857338820301,
+          "changed": 4666,
+          "attempts": 2576,
+          "accepted": 2125,
+          "rejected": 451,
+          "reached": true
+        }
+      }
+    },
+    {
+      "g": 7,
+      "tag": "10",
+      "n": 223950,
+      "m": 279936,
+      "graph_sha256": "c8091ff0fe745d5b061d2c464de45a31f24e000cf2d5023d392ddb8056a3baed",
+      "snapshot_sha256": "6d19db913a1dc05049339228c3b8e9476c0254edab02d7d00f40f2adfab17b9e",
+      "event_index": 55987,
+      "metadata_status": "BLOCKED_TRANSFER",
+      "perturbation": {
+        "intermediate": {
+          "target": 0.02,
+          "achieved": 0.020001000228623684,
+          "changed": 5599,
+          "attempts": 3465,
+          "accepted": 2857,
+          "rejected": 608,
+          "reached": true
+        },
+        "final": {
+          "target": 0.1,
+          "achieved": 0.10000142889803383,
+          "changed": 27994,
+          "attempts": 16048,
+          "accepted": 12894,
+          "rejected": 3154,
+          "reached": true
+        }
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "g3-10.json",
+      "size": 877,
+      "sha256": "78a4d9f4d47a6e6370ff27397f5f11209afe5cd261cf3cd2f5e7de8b20924b08"
+    },
+    {
+      "path": "g3-10.meta-v1.json",
+      "size": 688,
+      "sha256": "8a5cd153852ac6c3c754d382da516e3cb4e588d48c44fb9ba505b8c47dd1c222"
+    },
+    {
+      "path": "g3-10.npz",
+      "size": 979,
+      "sha256": "6de77ec24e6f7b421ef862850e8220d7b4e17d4b1674d0ef1b7134c850c794b6"
+    },
+    {
+      "path": "g4-10.json",
+      "size": 883,
+      "sha256": "da8812cf11e792eb131d533452c2d5499860093bda37c314680043c57a69f569"
+    },
+    {
+      "path": "g4-10.meta-v1.json",
+      "size": 691,
+      "sha256": "298f5727ad0940ed5c587e9d14c57891d90ce10bea29135a69b171db7407a579"
+    },
+    {
+      "path": "g4-10.npz",
+      "size": 4550,
+      "sha256": "81169170f7bc14cdc43231805f20851955dfa9db9b40f66d36173cb5ddc5b86a"
+    },
+    {
+      "path": "g5-10.json",
+      "size": 888,
+      "sha256": "7ec45b2a76c9d8fece4a5d1db30196f8aeb639cc699fe0287a8a3394965ff1a6"
+    },
+    {
+      "path": "g5-10.meta-v1.json",
+      "size": 692,
+      "sha256": "acb72ed7599da6f06327e73e675f4f957f4a76cfd6db50c0aa713c3964c4b2f3"
+    },
+    {
+      "path": "g5-10.npz",
+      "size": 27495,
+      "sha256": "2421dfaef5a2ee924c34c11eaae162c640c87fc1f6cb101dd8b0a027813e75dc"
+    },
+    {
+      "path": "g6-10.json",
+      "size": 895,
+      "sha256": "a1182e71e43e6a251bdaa67bb902e286c07e565678c43f381992932af30497c7"
+    },
+    {
+      "path": "g6-10.meta-v1.json",
+      "size": 694,
+      "sha256": "ce8cd5817829f9f23275474dd1442fe0399c6c4fc8dcedd71e930f7126481cec"
+    },
+    {
+      "path": "g6-10.npz",
+      "size": 164805,
+      "sha256": "b6aedd21818d085b5fc2741a49b5082f46dd01b6ec1d3daec9a249225594794d"
+    },
+    {
+      "path": "g7-10.json",
+      "size": 904,
+      "sha256": "40a1a29be6714005530aebdd2e7407149819044c32eb19b93bef2b38d493012c"
+    },
+    {
+      "path": "g7-10.meta-v1.json",
+      "size": 697,
+      "sha256": "537964fcc239cf555acce10c3bcb052a91fd4b6ac79e8fe354e229ac11da929c"
+    },
+    {
+      "path": "g7-10.npz",
+      "size": 994509,
+      "sha256": "6d19db913a1dc05049339228c3b8e9476c0254edab02d7d00f40f2adfab17b9e"
+    }
+  ],
+  "original_failure_log_sha256": "f1d01e0b101b97c465f900705dfbd70aacb32c52af5ec069df6b103cef92fbe9",
+  "recovery_verify_seconds": 5.896155460970476,
+  "reason": "Original disturbance loop completed and verified g3\u2013g7, then erroneously attempted absent g8. No graph regenerated or overwritten."
+}
