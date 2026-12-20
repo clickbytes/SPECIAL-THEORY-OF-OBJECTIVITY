@@ -111,7 +111,8 @@ def perturb(graph,h,root,q,e,g,mask,check):
     disturbed=np.asarray(pert.edges,dtype="<i4")
     assert len(disturbed)==len(edges) and np.array_equal(degree,np.bincount(disturbed.ravel()))
     result=mask.run(disturbed,n,check);result.update(edges_sha256=sha(disturbed.tobytes()),perturbation=ten,intermediate=two)
-    return dict(base=base,disturbed=result,n=n,M=len(edges),active_D_count=sum(graph.tags),active_D_share=sum(graph.tags)/len(edges))
+    active_count=int(np.count_nonzero(graph.tags))
+    return dict(base=base,disturbed=result,n=n,M=len(edges),active_D_count=active_count,active_D_share=active_count/len(edges))
 
 
 def sequence_receipt(seq):
@@ -206,6 +207,7 @@ def holm(p):
 
 
 def analyze(output):
+    assert (output/"g6-index.json").exists(), "no completed g6 stage"
     reports={}
     arrays={}
     for g in (6,7):
@@ -241,7 +243,7 @@ def analyze(output):
         reports[str(g)]=dict(complete=n,missing=missing,status="EXPLORATORY" if not missing else "INCOMPLETE",contrasts=tests)
     if 6 in arrays and 7 in arrays and len(arrays[6])==32 and len(arrays[7])==8:
         reports["chronological_g7_minus_g6"]=dict(first_eight_root_averaged_disturbed=(arrays[7]-arrays[6][:8]).mean(axis=(0,2))[:,1].tolist())
-    atomic(output/"report.json",reports)
+    atomic(output/("report.json" if "7" in reports else "report-g6.json"),reports)
 
 
 def main():
