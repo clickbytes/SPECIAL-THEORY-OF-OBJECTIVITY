@@ -33,28 +33,38 @@ def main():
                     row=cheap.row(pair,root,h,branch,7,'10')
                     mode=depth.get(pair,root,h,branch,7,'10','modes')
                     spec=depth.get(pair,root,h,branch,7,'10','spectrum')
-                    assert all(cheap.measured(x) for x in (row,mode,spec))
-                    modes=mode['modes']['16']
-                    assert modes['status']=='COMPUTED'
+                    assert cheap.measured(row)
+                    if cheap.measured(mode):
+                        modes=mode['modes']['16']
+                        assert modes['status']=='COMPUTED'
+                        share,pr=modes['trap_share']['64'],modes['PR']
+                    else:
+                        share,pr=np.nan,np.nan
+                    octaves=spec['spectrum']['plateau']['octaves'] if cheap.measured(spec) else np.nan
                     if branch=='shuffle':
                         assert row['D_count']==cheap.row(pair,root,h,'candidate',7,'10')['D_count']
-                    return np.array([row['bridges']['F64'],modes['trap_share']['64'],modes['PR'],spec['spectrum']['plateau']['octaves']])
+                    return np.array([row['bridges']['F64'],share,pr,octaves])
                 base=get('candidate')
                 for branch in ('shuffle','balanced','identity'):
                     for name,v in zip(('F64','trap_rank16','PR16','octaves'),get(branch)-base):
-                        block[f'{pair[0]}/{pair[1]}/r{root}/{branch}-candidate/{name}']=float(v)
+                        block[f'{pair[0]}/{pair[1]}/r{root}/{branch}-candidate/{name}']=float(v) if np.isfinite(v) else None
         rows.append(dict(history=h,contrasts=block))
     names=list(rows[0]['contrasts'])
-    x=np.array([[r['contrasts'][n] for n in names] for r in rows])
-    assert x.shape==(6,96) and np.isfinite(x).all()
-    boot=x[np.random.default_rng(2026122072).integers(6,size=(10000,6))].mean(axis=1)
-    estimate=x.mean(axis=0)
+    x=np.array([[r['contrasts'][n] for n in names] for r in rows],dtype=float)
+    assert x.shape==(6,96)
+    complete=np.isfinite(x).all(axis=0)
+    y=x[:,complete]
+    boot=y[np.random.default_rng(2026122072).integers(6,size=(10000,6))].mean(axis=1)
+    estimate=y.mean(axis=0)
     se=boot.std(axis=0,ddof=1)
     critical=np.quantile(np.max(abs(boot-estimate)/np.where(se>0,se,1),axis=1),.95,method='higher')
-    contrasts={name:dict(mean=float(m),lower=float(m-critical*d),upper=float(m+critical*d),positive=int((x[:,i]>0).sum()))
-               for i,(name,m,d) in enumerate(zip(names,estimate,se))}
+    contrasts={name:dict(mean=float(np.nanmean(x[:,i])),lower=None,upper=None,
+                        observed=int(np.isfinite(x[:,i]).sum()),positive=int((x[:,i]>0).sum()))
+               for i,name in enumerate(names)}
+    for name,m,d in zip(np.array(names)[complete],estimate,se):
+        contrasts[name].update(lower=float(m-critical*d),upper=float(m+critical*d))
     output=dict(coverage=audit['counts'],native_screens=native['screens'],pairs=list(s.PAIRS),histories=list(s.HISTORIES),
-                family_columns=len(names),bootstrap_replicates=10000,rows=rows,contrasts=contrasts,
+                full_family_columns=len(names),full_family_status='COMPUTED' if complete.all() else 'UNAVAILABLE',exploratory_complete_columns=int(complete.sum()),bootstrap_replicates=10000,rows=rows,contrasts=contrasts,
                 source_sha256={f:hashlib.sha256((site/f).read_bytes()).hexdigest() for f in ('depth-historical-audit.json','depth-results.json','PROTOCOL.md','depth.py','summarize.py')})
     args.output.write_text(json.dumps(output,indent=2,allow_nan=False)+'\n')
 
