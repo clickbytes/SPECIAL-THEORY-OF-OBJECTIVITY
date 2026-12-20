@@ -145,3 +145,34 @@ def test_cli_all_selectors_map_to_unfiltered_dispatch(tmp_path):
          patch.object(cached,'run') as run_call,patch('sys.argv',argv):
         cached.main()
     run_call.assert_called_once_with(Path(tmp_path/'release.json'),1,540.,None,None)
+
+
+def test_resource_gate_uses_system_reserves_and_task_kind_caps():
+    snap=dict(mem_available_bytes=15*1024**3,load1=7.,logical_cpus=16)
+    assert cached.resource_worker_limit(4,'depth',snap)==4
+    assert cached.resource_worker_limit(6,'depth',snap)==5
+    assert cached.resource_worker_limit(3,'probe',snap)==3
+    assert cached.resource_worker_limit(4,'depth',dict(snap,mem_available_bytes=7*1024**3))==2
+    assert cached.resource_worker_limit(4,'depth',dict(snap,load1=12.))==0
+    for kind,requested in (('depth',7),('probe',4)):
+        try:cached.resource_worker_limit(requested,kind,snap)
+        except ValueError:pass
+        else:raise AssertionError('worker ceiling was not enforced')
+
+
+def test_schedule_caps_depth_wave_with_live_resource_snapshot():
+    rows=[dict(id=str(i),kind='depth',experiments=['E1'],task={},dependencies=[]) for i in range(6)]
+    states={r['id']:dict(status='PENDING') for r in rows};submitted=[]
+    class InlinePool:
+        def __init__(self,max_workers):self.max_workers=max_workers
+        def __enter__(self):return self
+        def __exit__(self,*args):pass
+        def submit(self,fn,*args):
+            submitted.append(args[0]['id'])
+            states[args[0]['id']]={'status':'COMPUTED'}
+            f=Future();f.set_result(dict(id=args[0]['id'],status='COMPUTED'));return f
+    with patch.object(campaign,'state',side_effect=lambda r,rev:dict(states[r['id']])), \
+         patch.object(campaign,'run_one',side_effect=lambda r,rev:dict(id=r['id'],status='COMPUTED')):
+        cached.schedule(rows,6,30,'E1','depth','rev',pool_factory=InlinePool,emit=lambda _:None,
+                        resource_provider=lambda:dict(mem_available_bytes=15*1024**3,load1=7.,logical_cpus=16))
+    assert submitted==[str(i) for i in range(6)]

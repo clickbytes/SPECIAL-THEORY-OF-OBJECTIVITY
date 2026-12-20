@@ -12,6 +12,8 @@ from pathlib import Path
 import argparse
 import fcntl
 import json
+import math
+import os
 import time
 
 import campaign
@@ -21,6 +23,43 @@ import runner
 
 TERMINAL=('COMPUTED','BLOCKED','UNVERIFIED_MODES')
 FATAL_DEPENDENCY=('FAILED','BLOCKED','UNVERIFIED_MODES')
+DEPTH_WORKER_LIMIT=6
+OTHER_WORKER_LIMIT=3
+SYSTEM_MEMORY_RESERVE=5*1024**3
+PER_WORKER_MEMORY_BUDGET=768*1024**2
+SYSTEM_CPU_RESERVE=4
+
+
+def resource_snapshot():
+    """Return host headroom, including unrelated and historical workers."""
+    available=None
+    for line in Path('/proc/meminfo').read_text().splitlines():
+        if line.startswith('MemAvailable:'):
+            available=int(line.split()[1])*1024
+            break
+    if available is None:
+        raise RuntimeError('MemAvailable is unavailable; refusing resource-scaled dispatch')
+    try:load1=float(Path('/proc/loadavg').read_text().split()[0])
+    except (OSError,ValueError,IndexError) as exc:
+        raise RuntimeError('one-minute load average is unavailable; refusing resource-scaled dispatch') from exc
+    cpus=os.cpu_count()
+    if not cpus:raise RuntimeError('logical CPU count is unavailable; refusing resource-scaled dispatch')
+    return dict(mem_available_bytes=available,load1=load1,logical_cpus=cpus)
+
+
+def resource_worker_limit(requested,kind,snapshot):
+    """Apply 5 GiB RAM and 4 CPU reserves before each dispatch wave.
+
+    The 768 MiB per-task budget is three times the measured ~250 MiB RSS.
+    MemAvailable and load average include current unrelated/historical load.
+    Depth can use six workers; all other kinds remain capped at three.
+    """
+    ceiling=DEPTH_WORKER_LIMIT if kind=='depth' else OTHER_WORKER_LIMIT
+    if requested<1 or requested>ceiling:
+        raise ValueError(f'{kind} worker request must be between 1 and {ceiling}')
+    ram=max(0,(int(snapshot['mem_available_bytes'])-SYSTEM_MEMORY_RESERVE)//PER_WORKER_MEMORY_BUDGET)
+    cpu=max(0,math.floor(int(snapshot['logical_cpus'])-float(snapshot['load1'])-SYSTEM_CPU_RESERVE))
+    return min(requested,ceiling,ram,cpu)
 
 
 class StateCache:
@@ -125,9 +164,11 @@ def load_released_rows(release_manifest):
     return campaign.validate_release(release_manifest,rows)
 
 
-def schedule(rows,workers,budget,experiment,kind,revision,*,pool_factory=ProcessPoolExecutor,emit=print):
+def schedule(rows,workers,budget,experiment,kind,revision,*,pool_factory=ProcessPoolExecutor,emit=print,
+             resource_provider=resource_snapshot):
     """Cached dispatch; complete state audit at restart and drained return."""
-    if not 1<=workers<=3:raise ValueError('new campaign starts at at most three workers')
+    ceiling=DEPTH_WORKER_LIMIT if kind=='depth' else OTHER_WORKER_LIMIT
+    if not 1<=workers<=ceiling:raise ValueError(f'{kind} worker request must be in [1, {ceiling}]')
     cache=StateCache(rows,revision)
     deadline=time.monotonic()+budget;attempted=set()
     with pool_factory(max_workers=workers) as pool:
@@ -135,13 +176,17 @@ def schedule(rows,workers,budget,experiment,kind,revision,*,pool_factory=Process
         while True:
             cache.persist_dependency_blocks()
             accepting=time.monotonic()<deadline
+            allowed=resource_worker_limit(workers,kind,resource_provider()) if accepting else 0
             pending=[r for r in cache.eligible(experiment,kind) if r['id'] not in attempted] if accepting else []
             deferred=False
-            for row in pending[:workers-len(active)]:
+            for row in pending[:max(0,allowed-len(active))]:
                 if not cache.revalidate_for_dispatch(row):deferred=True;continue
                 attempted.add(row['id']);active[pool.submit(campaign.run_one,row,revision)]=row
             if not active:
                 if deferred:continue
+                if accepting and pending and allowed==0:
+                    time.sleep(min(5.,max(0.,deadline-time.monotonic())))
+                    continue
                 break
             finished=next(as_completed(active));row=active.pop(finished)
             try:
