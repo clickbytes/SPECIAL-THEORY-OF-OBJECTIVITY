@@ -1,0 +1,406 @@
+{
+  "scope": "MG-REL / NEXT-96",
+  "revision": "6d83a3e6f2d2ddb59e49ba5a6b68670444be5b8d",
+  "date": "2026-12-20",
+  "history": "history-1797792170023306742.json",
+  "pilot": "pilot-1797792355395131456.json",
+  "owners": {
+    "Q": "Coordination and release",
+    "A": "Geometry and exceptions",
+    "B": "Memory and predictions",
+    "C": "Dynamics and computation"
+  },
+  "nodes": [
+    {
+      "id": "Q0",
+      "owner": "Q",
+      "requires": [],
+      "title": "Verify the starting point",
+      "artifact": "Q/Q0/intake.json",
+      "action": "Read the registry and latest drained audits. Verify source hashes, free resources and both supervisors. Allocate separate scratch paths. Unlock archived and synthetic inputs only.",
+      "if_blocked": "Mark missing inputs and keep the affected work closed."
+    },
+    {
+      "id": "A1",
+      "owner": "A",
+      "requires": [
+        "Q0"
+      ],
+      "title": "Reconstruct histories 12 and 20",
+      "artifact": "A/A1/pairs.csv",
+      "action": "Read REC05 for both roots at g3–g5. Verify the 20 deleted slots, endpoint roles, degrees and connectivity. Recover active and passive pairs with their hashes.",
+      "if_blocked": "Quarantine a mismatched graph. Never substitute another history."
+    },
+    {
+      "id": "A2",
+      "owner": "A",
+      "requires": [
+        "A1"
+      ],
+      "title": "Locate the exceptions",
+      "artifact": "A/A2/cuts.csv",
+      "action": "Check the six h12 D inequalities by rational inertia. Contrast h20 D and the two T roots. Map bridge sides, alternate paths, cycles and the support of the slowest mode. Compare eigenspaces near ties.",
+      "if_blocked": "If ordering fails, stop its interpretation and send the discrepancy to B."
+    },
+    {
+      "id": "A3",
+      "owner": "A",
+      "requires": [
+        "A2",
+        "B1"
+      ],
+      "title": "Test comparable rewiring",
+      "artifact": "A/A3/eligibility.csv",
+      "action": "On archived graphs or synthetic fixtures only, search the same 20 oriented slots for 2–4, 5–9 and ≥10 original hops. Keep degrees, tags and connected intermediate graphs. Tabulate overlap in Z without reading gaps.",
+      "if_blocked": "Report missing bands and failed attempts. Seek a revised block design before new runs."
+    },
+    {
+      "id": "A4",
+      "owner": "A",
+      "requires": [
+        "A3",
+        "Q1"
+      ],
+      "title": "Run the frozen comparison",
+      "artifact": "A/A4/training.jsonl",
+      "action": "Use fresh approved histories, both roots, untreated control and active/passive arms. Compare bands at similar Z and different Z within bands through g5. Retain all failures and log the shared quantile and neighbor-rank controls.",
+      "if_blocked": "Do not replace missing arms or inspect g6. Send a partial manifest to Q."
+    },
+    {
+      "id": "A5",
+      "owner": "A",
+      "requires": [
+        "A4",
+        "Q4"
+      ],
+      "title": "Test the distance prediction",
+      "artifact": "A/A5/transfer.csv",
+      "action": "Open only approved g6 geometry after the prediction freeze. Score graded, step and constant alternatives. Include within-band distances and both roots. Deliver graph IDs, residuals and adverse cases to B and C.",
+      "if_blocked": "If intervals overlap the decision boundary, report unresolved."
+    },
+    {
+      "id": "A6",
+      "owner": "A",
+      "requires": [
+        "A5",
+        "Q5"
+      ],
+      "title": "Test local self-organization",
+      "artifact": "A/A6/growth.jsonl",
+      "action": "Compare local history, congestion and alternate-route rules with matched random, identity and shuffled controls. Ban global shortest-path or gap targets in growth. Vary starts, grammars and schedules on training histories.",
+      "if_blocked": "Reject a rule that uses global information. Preserve failed rules in the comparison."
+    },
+    {
+      "id": "A7",
+      "owner": "A",
+      "requires": [
+        "A6",
+        "Q6"
+      ],
+      "title": "Generate sealed transfer graphs",
+      "artifact": "A/A7/blind-graphs.jsonl",
+      "action": "Generate only the assigned blind graph IDs for the reserved grammar, size, parameters and initial states. Hand immutable snapshots, event logs and missing cells to C without viewing scores.",
+      "if_blocked": "Stop on any seed overlap or graph contract change."
+    },
+    {
+      "id": "A8",
+      "owner": "A",
+      "requires": [
+        "A7",
+        "Q7"
+      ],
+      "title": "Prepare matched quantum inputs",
+      "artifact": "A/A8/operators.json",
+      "action": "Supply frozen graphs and matched classical baselines, vertex measures, adjacency conventions and source locations. Verify equal graph identities before handing operators to C.",
+      "if_blocked": "Withhold comparison if normalization or the graph set changes."
+    },
+    {
+      "id": "B1",
+      "owner": "B",
+      "requires": [
+        "Q0"
+      ],
+      "title": "Reproduce the memory laws",
+      "artifact": "B/B1/law-check.json",
+      "action": "Replay the composition envelope and weighted bridge recurrence. Independently check B, U and Z against direct deletion on small graphs. Verify the source records and the sign convention long minus short.",
+      "if_blocked": "Resolve any count or sign mismatch before releasing targets."
+    },
+    {
+      "id": "B2",
+      "owner": "B",
+      "requires": [
+        "B1"
+      ],
+      "title": "Seal bridge predictions",
+      "artifact": "B/B2/targets.json",
+      "action": "Condition on g3. Record predicted differences in B/M and U at g6 and g7, paired sampling plan, uncertainty and failure rule. Separate Monte Carlo error from variation across the original 32 histories.",
+      "if_blocked": "If desired precision is unaffordable, mark it underpowered before simulation."
+    },
+    {
+      "id": "B3",
+      "owner": "B",
+      "requires": [
+        "B2",
+        "Q2"
+      ],
+      "title": "Check fresh continuations",
+      "artifact": "B/B3/continuations.csv",
+      "action": "Use new continuation streams at archived g3. Pair uniform parent slots and untreated births across long and short arms. Compare g6 and g7 means to targets with intervals. Report both roots without counting replays as new histories.",
+      "if_blocked": "Report mismatches between common births or parent slots. Never silently omit a pair."
+    },
+    {
+      "id": "B4",
+      "owner": "B",
+      "requires": [
+        "A4",
+        "B2"
+      ],
+      "title": "Challenge the explanation",
+      "artifact": "B/B4/models.json",
+      "action": "Independently verify A’s topology contrasts. Fit constant, smooth and step alternatives on training sizes only. Compare distance with weighted cuts, test rank versus quantile coupling and submit numerical g6 predictions.",
+      "if_blocked": "If bands do not identify a threshold, predict uncertainty explicitly."
+    },
+    {
+      "id": "B5",
+      "owner": "B",
+      "requires": [
+        "A5",
+        "B4",
+        "C5"
+      ],
+      "title": "Audit the held-out scores",
+      "artifact": "B/B5/audit.json",
+      "action": "Recompute contrasts and uncertainty from graph-level data. Keep histories paired. Check correction families, raw p values, missingness and the adverse cases. Compare one clock against separate process times.",
+      "if_blocked": "Report a failed prediction with the original rule and score intact."
+    },
+    {
+      "id": "B6",
+      "owner": "B",
+      "requires": [
+        "B5",
+        "Q5",
+        "A6",
+        "C6"
+      ],
+      "title": "Freeze transfer predictions",
+      "artifact": "B/B6/blind-plan.json",
+      "action": "Compare shared versus separate exponents and functions on training data. Lock predictions for the omitted grammar, parameters and size, decision margins and analysis hash. Challenge age and composition effects.",
+      "if_blocked": "No blind access until Q checks power, calibration and the signed scope."
+    },
+    {
+      "id": "B7",
+      "owner": "B",
+      "requires": [
+        "B6",
+        "A7",
+        "C7"
+      ],
+      "title": "Judge transfer independently",
+      "artifact": "B/B7/verdict.csv",
+      "action": "Score the frozen forecasts with paired intervals and an independent implementation. Separate H1–H7, U0–U4, bridge and clock decisions. Preserve the full-class verdict if later restricting scope.",
+      "if_blocked": "Mark missing or unresolved decisions explicitly. Do not tune against blind data."
+    },
+    {
+      "id": "B8",
+      "owner": "B",
+      "requires": [
+        "B7",
+        "C8"
+      ],
+      "title": "Review the quantum comparison",
+      "artifact": "B/B8/review.md",
+      "action": "Check conservation, source matching, interference and localization against classical controls. Identify which result depends on the chosen operator and what independent observation could falsify the model.",
+      "if_blocked": "Keep physical claims open without a calibrated independent prediction."
+    },
+    {
+      "id": "C1",
+      "owner": "C",
+      "requires": [
+        "Q0"
+      ],
+      "title": "Build numerical controls",
+      "artifact": "C/C1/fixtures.json",
+      "action": "Use small paths, cycles, grids and branched graphs. Check diffusion mass, wave energy and slow modes against exact solutions. Keep probe time, integrator step and growth index distinct.",
+      "if_blocked": "Stop an inaccurate solver and retain residuals and the failing fixture."
+    },
+    {
+      "id": "C2",
+      "owner": "C",
+      "requires": [
+        "C1"
+      ],
+      "title": "Measure safe capacity",
+      "artifact": "C/C2/costs.csv",
+      "action": "Measure time, RSS, disk and solver error on scratch g6/g7 cases. Test interruption and recovery away from production. Estimate separate costs for passive continuation, distance and clock tests.",
+      "if_blocked": "Reduce concurrency or use sparse operators. Do not replace a frozen worker."
+    },
+    {
+      "id": "C3",
+      "owner": "C",
+      "requires": [
+        "C2"
+      ],
+      "title": "Design the common-clock test",
+      "artifact": "C/C3/clock-plan.json",
+      "action": "Specify random walk, heat diffusion and waves on the same graphs. Learn one time factor from one training process and predict the others. Freeze sources, radii, thresholds, losses and an independent distance measure.",
+      "if_blocked": "Reject a design that fits a new time factor to each test curve."
+    },
+    {
+      "id": "C4",
+      "owner": "C",
+      "requires": [
+        "C3",
+        "Q3"
+      ],
+      "title": "Calibrate independent probes",
+      "artifact": "C/C4/calibration.json",
+      "action": "Check step halving, wave stiffness and discretization with approved calibration cases. Measure arrival times, 50/90/99% radii and early tails. Save a reproducible negative control with incompatible timescales.",
+      "if_blocked": "If the test cannot detect its control, withhold clock conclusions."
+    },
+    {
+      "id": "C5",
+      "owner": "C",
+      "requires": [
+        "C4",
+        "A5",
+        "Q4"
+      ],
+      "title": "Test transfer across processes",
+      "artifact": "C/C5/clock-scores.csv",
+      "action": "On the same g6 graphs compare one frozen time factor against independent factors and a no-rescaling baseline. Report uncertainty, residuals and failures separately for each process.",
+      "if_blocked": "A repeated mismatch rejects that clock model only."
+    },
+    {
+      "id": "C6",
+      "owner": "C",
+      "requires": [
+        "C5",
+        "Q5",
+        "A6"
+      ],
+      "title": "Compare growth and probe time",
+      "artifact": "C/C6/dynamics.jsonl",
+      "action": "Check growing versus frozen propagation with a fixed event order and state transfer. Measure volume, return, displacement and fronts. Admit g8 then g9 only after separate cost and accuracy reviews.",
+      "if_blocked": "Record blocked sizes and isolate energy jumps caused by graph updates."
+    },
+    {
+      "id": "C7",
+      "owner": "C",
+      "requires": [
+        "C6",
+        "A7",
+        "Q6"
+      ],
+      "title": "Run sealed transfer probes",
+      "artifact": "C/C7/blind-probes.jsonl",
+      "action": "Apply the frozen transforms to A’s blind snapshots. Run the predeclared sources and controls without retuning. Send B immutable curves, errors and exit statuses.",
+      "if_blocked": "Stop if the forecast hash or solver contract differs."
+    },
+    {
+      "id": "C8",
+      "owner": "C",
+      "requires": [
+        "C7",
+        "A8",
+        "Q7"
+      ],
+      "title": "Compare unitary and classical motion",
+      "artifact": "C/C8/quantum.csv",
+      "action": "On Q-approved inputs compare quantum walks with classical propagation. Check Hermiticity, norm, time-step error, interference and localization against exact small cases. Record simulated observables only.",
+      "if_blocked": "A failed norm or reference check blocks interpretation."
+    },
+    {
+      "id": "Q1",
+      "owner": "Q",
+      "requires": [
+        "A3",
+        "B2",
+        "C2"
+      ],
+      "title": "Approve the geometry design",
+      "artifact": "Q/Q1/geometry-release.json",
+      "action": "Check common-slot feasibility, Z overlap, costs, power and disjoint seeds. Commit matching, model families and g6 failure rules before new comparisons.",
+      "if_blocked": "Hold the distance branch. B and C may continue independently."
+    },
+    {
+      "id": "Q2",
+      "owner": "Q",
+      "requires": [
+        "B2",
+        "C2"
+      ],
+      "title": "Approve passive validation",
+      "artifact": "Q/Q2/memory-release.json",
+      "action": "Commit conditional predictions, continuation streams, precision budget and resource caps separately from the mixed pilot.",
+      "if_blocked": "Hold B3 only. Report inadequate resources or precision."
+    },
+    {
+      "id": "Q3",
+      "owner": "Q",
+      "requires": [
+        "C3"
+      ],
+      "title": "Approve clock controls",
+      "artifact": "Q/Q3/clock-release.json",
+      "action": "Lock calibration inputs, source selection, training process, time normalization, alternative models and error limits.",
+      "if_blocked": "Continue geometry and memory while the clock design is revised."
+    },
+    {
+      "id": "Q4",
+      "owner": "Q",
+      "requires": [
+        "A4",
+        "B4"
+      ],
+      "title": "Seal the g6 forecasts",
+      "artifact": "Q/Q4/g6-seal.json",
+      "action": "Check prediction hashes, common support, missing data and software version before g6 access. Keep the clock calibration independent.",
+      "if_blocked": "No g6 scores until the released comparison is reproducible."
+    },
+    {
+      "id": "Q5",
+      "owner": "Q",
+      "requires": [
+        "B3",
+        "B5"
+      ],
+      "title": "Decide whether to extend",
+      "artifact": "Q/Q5/extension.json",
+      "action": "Publish separate outcomes for passive memory, shortcuts and clocks. Register any subsequent local-rule design and controls with new IDs and seeds.",
+      "if_blocked": "Preserve the negative verdict and report what can still be tested."
+    },
+    {
+      "id": "Q6",
+      "owner": "Q",
+      "requires": [
+        "B6"
+      ],
+      "title": "Authorize blind transfer",
+      "artifact": "Q/Q6/blind-seal.json",
+      "action": "Verify all relevant pilot, independent power, release and calibration requirements. Seal forecasts, grammar, sizes, sources and untouched validation pool before access.",
+      "if_blocked": "A missing external MG5 release cannot be inferred from this graph."
+    },
+    {
+      "id": "Q7",
+      "owner": "Q",
+      "requires": [
+        "B7"
+      ],
+      "title": "Review the quantum proposal",
+      "artifact": "Q/Q7/quantum-release.json",
+      "action": "Assess whether a defined operator, matched baseline and falsifiable test justify a separate simulation. Freeze inputs and fail conditions before release.",
+      "if_blocked": "End the classical report with quantum work marked NOT_RUN."
+    },
+    {
+      "id": "Q8",
+      "owner": "Q",
+      "requires": [
+        "B8"
+      ],
+      "title": "Publish the integrated review",
+      "artifact": "Q/Q8/publication.md",
+      "action": "Verify all reports and independent checks, append findings and project summary, reproduce cleanly and merge. Publish partial checkpoints independently even when downstream work is blocked.",
+      "if_blocked": "Retain the last verified state and record the precise resume command."
+    }
+  ]
+}
