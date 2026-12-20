@@ -101,11 +101,10 @@ digests through g6. [Two further waves](engine08/g7/repeatability.json)
 through g7 matched all 20 graph and non-gap digests and gave identical
 reported gaps. They used 164.04 and 170.64 seconds, with peak sampled
 combined worker RSS of 1,509,300 and 1,568,064 KiB. These waves test
-repeatability of the same solver on two training fixtures. They provide no
-independent g7 spectral reference. [Rechecking all 240 REC01 graphs](recovery01/engine-check.json)
+repeatability of the same solver on two training fixtures. A separate [generalized block iteration](engine08/g7/REVIEW.md)
+matched all four g7 gaps within 1.69e−10 relative difference. [Rechecking all 240 REC01 graphs](recovery01/engine-check.json)
 also matched the earlier two-shift gaps. Production remains unchanged.
-Before switching, benchmark an independent large-graph method, test
-admission and recovery against a versioned release and audit the applicable
+Before switching, test admission and recovery against a versioned release and audit the applicable
 memory reserve. Keep the existing frozen gap quarantine.
 
 The next discriminating experiment should match the rewiring distance

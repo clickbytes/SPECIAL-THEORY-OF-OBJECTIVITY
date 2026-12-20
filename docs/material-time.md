@@ -335,3 +335,7 @@ divergence. In separate histories, a rewiring shock changed the spectral gap
 and a tag permutation changed F64. Inherited shortcuts remain a simpler
 explanation for the gap shift. The latest published historical count is
 1,201/1,984. The accelerated engine remains experimental.
+
+[Engine 08 large-graph cross-check](material-time/mg-rel-05/engine08/g7/REVIEW.md)
+matched four g7 gaps by generalized block iteration. The production worker
+and its interpretation restrictions remain unchanged.
