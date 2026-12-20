@@ -8,7 +8,7 @@ import time
 import numpy as np
 
 from fixture import safe_root,write_json,HERE
-from full_probe import verify_fixture
+from full_probe import verify_fixture,code_manifest
 from gap_bench import fast_candidate,enforce_resources,headroom
 from native import sha,digest
 
@@ -38,7 +38,7 @@ def run(root,case,output):
     relative=abs(fast['gap']/n02['gap']-1) if fast.get('status')=='NUMERIC_INDEX_BRACKET' else None
     result=dict(case=case,n=n,m=len(edges),source=source,cached_receipt_sha256=sha(receipt),
         code_sha256={str(x.relative_to(HERE)):sha(x) for x in (HERE/'FAST-VARIANT-PROTOCOL.md',Path(__file__).resolve(),HERE/'gap_bench.py')},
-        n02_gap=n02['gap'],n02_seconds=n02['seconds'],n02_bracket_sha256=digest(n02['brackets']),
+        native_dependency_code=code_manifest('cached'),n02_gap=n02['gap'],n02_seconds=n02['seconds'],n02_bracket_sha256=digest(n02['brackets']),
         candidate=fast,relative_difference=relative,status='PARITY_PASS' if relative is not None and relative<=1e-7 else 'HELD',
         peak_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,total_seconds=time.perf_counter()-start)
     if sha(snapshot)!=source['snapshot_sha256']:
