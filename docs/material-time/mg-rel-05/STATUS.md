@@ -92,3 +92,7 @@ Second historical window drained at 634/1,984 (+33, 1,350 pending); independent 
 Four E1 growth histories completed under family 50, history 201: pure T, pure D, candidate T-root and balanced T-root, g3–g7. 4/17,680 total tasks COMPUTED, 17,676 pending, no failures or stale/corrupt states; [audit](campaign-audit.json), [status](campaign-status.json). One-worker capped admission of 120 s drained successfully. Task wall times 40.20, 32.90, 34.94 and 33.07 s, process peak RSS 562,760 KiB; 26 MiB data on disk. This is initial cost/operational evidence only; no complete history-block H1/H2 analysis yet. Admit subsequent E1 growth with up to three workers within measured system reserve.
 
 Third historical window drained at 672/1,984 (+38, 1,312 pending); independent audit passes all 348 historically added cells (210 spectra, 276 projector ranks). Fresh family50 E1 growth admissions proceed separately under the frozen pilot release.
+
+## Second scientific pilot admission
+
+Three-worker E1 growth admission added 43 tasks (47/17,680 total, 17,633 pending). First four history growth blocks complete; history 205 partial. All 47 artifact states independently checked with zero audit errors. Task wall times across admissions 19.75–43.28 s, median 32.95 s, maximum RSS 562,760 KiB; data 305 MiB. No native depth cells yet; no complete G1 or independent replication decision. Continue remaining E1 growth histories and then E1 depth. [Audit](campaign-audit.json), [status](campaign-status.json).
