@@ -256,3 +256,5 @@ An independent reviewer reproduced all 83 fresh exploratory E1 growth contrasts 
 Paired archive contrasts differentiate gross interface mass from cancellation: candidate has lower normalized gross interface mass in 40/40 strata but weaker relative cancellation than exact shuffle in 39/40. [Exploratory archive report](material-time/mg-rel-05/ARCHIVE-COMPENSATION-EXPLORATORY.md). This motivates prospective mechanism contrasts without identifying their causality.
 
 Historical q=.75 ε=.10 branch/root G1 coverage is complete; candidate, balanced and identity 6/6 in both roots, shuffle T 5/6 D 6/6. Historical total 821/1,984, pilot 141/17,680 (61/752 E1 depth). [Mixed admission](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-04.md) preserves the frozen solver and runs independent E2/E3→E4 growth alongside E1 depth.
+
+First partial E1 full G1 readout records candidate PASS in both roots for history 201 and balanced/identity/shuffle T-root PASS. All other required history/arm gates remain pending. [Partial checkpoint](material-time/mg-rel-05/e1-growth-readout/E1-CHECKPOINT-20261220.md).

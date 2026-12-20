@@ -1,0 +1,4416 @@
+{
+  "schema": "mgrel05.e1-pilot-review",
+  "schema_version": 1,
+  "denominator": {
+    "histories": [
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208
+    ],
+    "n": 8,
+    "branches": [
+      "candidate",
+      "balanced",
+      "identity",
+      "shuffle"
+    ],
+    "roots": [
+      0,
+      1
+    ]
+  },
+  "g1": {
+    "status_counts": {
+      "candidate:r0": {
+        "UNVERIFIED": 8
+      },
+      "candidate:r1": {
+        "UNVERIFIED": 8
+      },
+      "balanced:r0": {
+        "UNVERIFIED": 8
+      },
+      "balanced:r1": {
+        "UNVERIFIED": 8
+      },
+      "identity:r0": {
+        "UNVERIFIED": 8
+      },
+      "identity:r1": {
+        "UNVERIFIED": 8
+      },
+      "shuffle:r0": {
+        "UNVERIFIED": 8
+      },
+      "shuffle:r1": {
+        "UNVERIFIED": 8
+      }
+    },
+    "exact_binomial": {
+      "candidate:r0": {
+        "successes": 0,
+        "trials": 8,
+        "statuses": [
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED"
+        ],
+        "missing": 8,
+        "missing_as_failure": true,
+        "cp_lower": 0.0
+      },
+      "candidate:r1": {
+        "successes": 0,
+        "trials": 8,
+        "statuses": [
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED"
+        ],
+        "missing": 8,
+        "missing_as_failure": true,
+        "cp_lower": 0.0
+      },
+      "balanced:r0": {
+        "successes": 0,
+        "trials": 8,
+        "statuses": [
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED"
+        ],
+        "missing": 8,
+        "missing_as_failure": true,
+        "cp_lower": 0.0
+      },
+      "balanced:r1": {
+        "successes": 0,
+        "trials": 8,
+        "statuses": [
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED"
+        ],
+        "missing": 8,
+        "missing_as_failure": true,
+        "cp_lower": 0.0
+      },
+      "identity:r0": {
+        "successes": 0,
+        "trials": 8,
+        "statuses": [
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED"
+        ],
+        "missing": 8,
+        "missing_as_failure": true,
+        "cp_lower": 0.0
+      },
+      "identity:r1": {
+        "successes": 0,
+        "trials": 8,
+        "statuses": [
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED"
+        ],
+        "missing": 8,
+        "missing_as_failure": true,
+        "cp_lower": 0.0
+      },
+      "shuffle:r0": {
+        "successes": 0,
+        "trials": 8,
+        "statuses": [
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED"
+        ],
+        "missing": 8,
+        "missing_as_failure": true,
+        "cp_lower": 0.0
+      },
+      "shuffle:r1": {
+        "successes": 0,
+        "trials": 8,
+        "statuses": [
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED",
+          "UNVERIFIED"
+        ],
+        "missing": 8,
+        "missing_as_failure": true,
+        "cp_lower": 0.0
+      }
+    }
+  },
+  "continuous": {
+    "contrast_names": [
+      "active_root_gap_g7:candidate",
+      "cumulative_root_gap_g7:candidate",
+      "f64_disturbance_reduction_g7:candidate:r0",
+      "f64_disturbance_reduction_g7:candidate:r1",
+      "active_root_gap_g7:balanced",
+      "cumulative_root_gap_g7:balanced",
+      "f64_disturbance_reduction_g7:balanced:r0",
+      "f64_disturbance_reduction_g7:balanced:r1",
+      "active_root_gap_g7:identity",
+      "cumulative_root_gap_g7:identity",
+      "f64_disturbance_reduction_g7:identity:r0",
+      "f64_disturbance_reduction_g7:identity:r1",
+      "active_root_gap_g7:shuffle",
+      "cumulative_root_gap_g7:shuffle",
+      "f64_disturbance_reduction_g7:shuffle:r0",
+      "f64_disturbance_reduction_g7:shuffle:r1",
+      "f64_candidate_minus_shuffle_base_g7:r0",
+      "f64_candidate_minus_shuffle_10_g7:r0",
+      "f64_candidate_minus_shuffle_base_g7:r1",
+      "f64_candidate_minus_shuffle_10_g7:r1"
+    ],
+    "contrasts": {
+      "active_root_gap_g7:candidate": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "cumulative_root_gap_g7:candidate": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_disturbance_reduction_g7:candidate:r0": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_disturbance_reduction_g7:candidate:r1": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "active_root_gap_g7:balanced": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "cumulative_root_gap_g7:balanced": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_disturbance_reduction_g7:balanced:r0": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_disturbance_reduction_g7:balanced:r1": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "active_root_gap_g7:identity": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "cumulative_root_gap_g7:identity": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_disturbance_reduction_g7:identity:r0": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_disturbance_reduction_g7:identity:r1": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "active_root_gap_g7:shuffle": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "cumulative_root_gap_g7:shuffle": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_disturbance_reduction_g7:shuffle:r0": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_disturbance_reduction_g7:shuffle:r1": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_candidate_minus_shuffle_base_g7:r0": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_candidate_minus_shuffle_10_g7:r0": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_candidate_minus_shuffle_base_g7:r1": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      },
+      "f64_candidate_minus_shuffle_10_g7:r1": {
+        "estimate": null,
+        "lower": null,
+        "upper": null,
+        "sample_sd": null,
+        "missing_blocks": 8,
+        "complete_blocks": 0,
+        "status": "UNAVAILABLE_INSUFFICIENT_BLOCKS"
+      }
+    },
+    "missing_by_contrast": {
+      "active_root_gap_g7:candidate": 8,
+      "cumulative_root_gap_g7:candidate": 8,
+      "f64_disturbance_reduction_g7:candidate:r0": 8,
+      "f64_disturbance_reduction_g7:candidate:r1": 8,
+      "active_root_gap_g7:balanced": 8,
+      "cumulative_root_gap_g7:balanced": 8,
+      "f64_disturbance_reduction_g7:balanced:r0": 8,
+      "f64_disturbance_reduction_g7:balanced:r1": 8,
+      "active_root_gap_g7:identity": 8,
+      "cumulative_root_gap_g7:identity": 8,
+      "f64_disturbance_reduction_g7:identity:r0": 8,
+      "f64_disturbance_reduction_g7:identity:r1": 8,
+      "active_root_gap_g7:shuffle": 8,
+      "cumulative_root_gap_g7:shuffle": 8,
+      "f64_disturbance_reduction_g7:shuffle:r0": 8,
+      "f64_disturbance_reduction_g7:shuffle:r1": 8,
+      "f64_candidate_minus_shuffle_base_g7:r0": 8,
+      "f64_candidate_minus_shuffle_10_g7:r0": 8,
+      "f64_candidate_minus_shuffle_base_g7:r1": 8,
+      "f64_candidate_minus_shuffle_10_g7:r1": 8
+    },
+    "p_values": {
+      "active_root_gap_g7:candidate": null,
+      "cumulative_root_gap_g7:candidate": null,
+      "f64_disturbance_reduction_g7:candidate:r0": null,
+      "f64_disturbance_reduction_g7:candidate:r1": null,
+      "active_root_gap_g7:balanced": null,
+      "cumulative_root_gap_g7:balanced": null,
+      "f64_disturbance_reduction_g7:balanced:r0": null,
+      "f64_disturbance_reduction_g7:balanced:r1": null,
+      "active_root_gap_g7:identity": null,
+      "cumulative_root_gap_g7:identity": null,
+      "f64_disturbance_reduction_g7:identity:r0": null,
+      "f64_disturbance_reduction_g7:identity:r1": null,
+      "active_root_gap_g7:shuffle": null,
+      "cumulative_root_gap_g7:shuffle": null,
+      "f64_disturbance_reduction_g7:shuffle:r0": null,
+      "f64_disturbance_reduction_g7:shuffle:r1": null,
+      "f64_candidate_minus_shuffle_base_g7:r0": null,
+      "f64_candidate_minus_shuffle_10_g7:r0": null,
+      "f64_candidate_minus_shuffle_base_g7:r1": null,
+      "f64_candidate_minus_shuffle_10_g7:r1": null
+    },
+    "holm_adjusted": {
+      "active_root_gap_g7:candidate": 1.0,
+      "cumulative_root_gap_g7:candidate": 1.0,
+      "f64_disturbance_reduction_g7:candidate:r0": 1.0,
+      "f64_disturbance_reduction_g7:candidate:r1": 1.0,
+      "active_root_gap_g7:balanced": 1.0,
+      "cumulative_root_gap_g7:balanced": 1.0,
+      "f64_disturbance_reduction_g7:balanced:r0": 1.0,
+      "f64_disturbance_reduction_g7:balanced:r1": 1.0,
+      "active_root_gap_g7:identity": 1.0,
+      "cumulative_root_gap_g7:identity": 1.0,
+      "f64_disturbance_reduction_g7:identity:r0": 1.0,
+      "f64_disturbance_reduction_g7:identity:r1": 1.0,
+      "active_root_gap_g7:shuffle": 1.0,
+      "cumulative_root_gap_g7:shuffle": 1.0,
+      "f64_disturbance_reduction_g7:shuffle:r0": 1.0,
+      "f64_disturbance_reduction_g7:shuffle:r1": 1.0,
+      "f64_candidate_minus_shuffle_base_g7:r0": 1.0,
+      "f64_candidate_minus_shuffle_10_g7:r0": 1.0,
+      "f64_candidate_minus_shuffle_base_g7:r1": 1.0,
+      "f64_candidate_minus_shuffle_10_g7:r1": 1.0
+    },
+    "holm_missing_as_p1": true,
+    "holm_family": "all fixed E1 continuous contrast columns jointly",
+    "interval_method": "whole-history paired max-|t| bootstrap"
+  },
+  "records": [
+    {
+      "history": 201,
+      "root": 0,
+      "kernel": "candidate",
+      "task_id": "f50-h201-r0-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 0,
+      "kernel": "balanced",
+      "task_id": "f50-h201-r0-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 0,
+      "kernel": "identity",
+      "task_id": "f50-h201-r0-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 0,
+      "kernel": "shuffle",
+      "task_id": "f50-h201-r0-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 1,
+      "kernel": "candidate",
+      "task_id": "f50-h201-r1-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h201-r1-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 1,
+      "kernel": "balanced",
+      "task_id": "f50-h201-r1-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h201-r1-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 1,
+      "kernel": "identity",
+      "task_id": "f50-h201-r1-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h201-r1-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 1,
+      "kernel": "shuffle",
+      "task_id": "f50-h201-r1-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h201-r1-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h201-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 0,
+      "kernel": "pure_t",
+      "task_id": "f50-h201-r0-q05000-a02500-b02500-TD-pure_t",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 201,
+      "root": 1,
+      "kernel": "pure_d",
+      "task_id": "f50-h201-r1-q05000-a02500-b02500-TD-pure_d",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 0,
+      "kernel": "candidate",
+      "task_id": "f50-h202-r0-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 0,
+      "kernel": "balanced",
+      "task_id": "f50-h202-r0-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 0,
+      "kernel": "identity",
+      "task_id": "f50-h202-r0-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 0,
+      "kernel": "shuffle",
+      "task_id": "f50-h202-r0-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 1,
+      "kernel": "candidate",
+      "task_id": "f50-h202-r1-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h202-r1-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 1,
+      "kernel": "balanced",
+      "task_id": "f50-h202-r1-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h202-r1-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 1,
+      "kernel": "identity",
+      "task_id": "f50-h202-r1-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h202-r1-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 1,
+      "kernel": "shuffle",
+      "task_id": "f50-h202-r1-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h202-r1-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h202-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 0,
+      "kernel": "pure_t",
+      "task_id": "f50-h202-r0-q05000-a02500-b02500-TD-pure_t",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 202,
+      "root": 1,
+      "kernel": "pure_d",
+      "task_id": "f50-h202-r1-q05000-a02500-b02500-TD-pure_d",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 0,
+      "kernel": "candidate",
+      "task_id": "f50-h203-r0-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 0,
+      "kernel": "balanced",
+      "task_id": "f50-h203-r0-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 0,
+      "kernel": "identity",
+      "task_id": "f50-h203-r0-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 0,
+      "kernel": "shuffle",
+      "task_id": "f50-h203-r0-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 1,
+      "kernel": "candidate",
+      "task_id": "f50-h203-r1-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h203-r1-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 1,
+      "kernel": "balanced",
+      "task_id": "f50-h203-r1-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h203-r1-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 1,
+      "kernel": "identity",
+      "task_id": "f50-h203-r1-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h203-r1-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 1,
+      "kernel": "shuffle",
+      "task_id": "f50-h203-r1-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h203-r1-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h203-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 0,
+      "kernel": "pure_t",
+      "task_id": "f50-h203-r0-q05000-a02500-b02500-TD-pure_t",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 203,
+      "root": 1,
+      "kernel": "pure_d",
+      "task_id": "f50-h203-r1-q05000-a02500-b02500-TD-pure_d",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 0,
+      "kernel": "candidate",
+      "task_id": "f50-h204-r0-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 0,
+      "kernel": "balanced",
+      "task_id": "f50-h204-r0-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 0,
+      "kernel": "identity",
+      "task_id": "f50-h204-r0-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 0,
+      "kernel": "shuffle",
+      "task_id": "f50-h204-r0-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 1,
+      "kernel": "candidate",
+      "task_id": "f50-h204-r1-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h204-r1-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 1,
+      "kernel": "balanced",
+      "task_id": "f50-h204-r1-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h204-r1-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 1,
+      "kernel": "identity",
+      "task_id": "f50-h204-r1-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h204-r1-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 1,
+      "kernel": "shuffle",
+      "task_id": "f50-h204-r1-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h204-r1-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h204-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 0,
+      "kernel": "pure_t",
+      "task_id": "f50-h204-r0-q05000-a02500-b02500-TD-pure_t",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 204,
+      "root": 1,
+      "kernel": "pure_d",
+      "task_id": "f50-h204-r1-q05000-a02500-b02500-TD-pure_d",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 0,
+      "kernel": "candidate",
+      "task_id": "f50-h205-r0-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 0,
+      "kernel": "balanced",
+      "task_id": "f50-h205-r0-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 0,
+      "kernel": "identity",
+      "task_id": "f50-h205-r0-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 0,
+      "kernel": "shuffle",
+      "task_id": "f50-h205-r0-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 1,
+      "kernel": "candidate",
+      "task_id": "f50-h205-r1-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h205-r1-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 1,
+      "kernel": "balanced",
+      "task_id": "f50-h205-r1-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h205-r1-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 1,
+      "kernel": "identity",
+      "task_id": "f50-h205-r1-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h205-r1-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 1,
+      "kernel": "shuffle",
+      "task_id": "f50-h205-r1-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h205-r1-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h205-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 0,
+      "kernel": "pure_t",
+      "task_id": "f50-h205-r0-q05000-a02500-b02500-TD-pure_t",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 205,
+      "root": 1,
+      "kernel": "pure_d",
+      "task_id": "f50-h205-r1-q05000-a02500-b02500-TD-pure_d",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 0,
+      "kernel": "candidate",
+      "task_id": "f50-h206-r0-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 0,
+      "kernel": "balanced",
+      "task_id": "f50-h206-r0-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 0,
+      "kernel": "identity",
+      "task_id": "f50-h206-r0-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 0,
+      "kernel": "shuffle",
+      "task_id": "f50-h206-r0-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 1,
+      "kernel": "candidate",
+      "task_id": "f50-h206-r1-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h206-r1-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 1,
+      "kernel": "balanced",
+      "task_id": "f50-h206-r1-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h206-r1-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 1,
+      "kernel": "identity",
+      "task_id": "f50-h206-r1-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h206-r1-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 1,
+      "kernel": "shuffle",
+      "task_id": "f50-h206-r1-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h206-r1-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h206-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 0,
+      "kernel": "pure_t",
+      "task_id": "f50-h206-r0-q05000-a02500-b02500-TD-pure_t",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 206,
+      "root": 1,
+      "kernel": "pure_d",
+      "task_id": "f50-h206-r1-q05000-a02500-b02500-TD-pure_d",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 0,
+      "kernel": "candidate",
+      "task_id": "f50-h207-r0-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 0,
+      "kernel": "balanced",
+      "task_id": "f50-h207-r0-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 0,
+      "kernel": "identity",
+      "task_id": "f50-h207-r0-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 0,
+      "kernel": "shuffle",
+      "task_id": "f50-h207-r0-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 1,
+      "kernel": "candidate",
+      "task_id": "f50-h207-r1-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h207-r1-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 1,
+      "kernel": "balanced",
+      "task_id": "f50-h207-r1-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h207-r1-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 1,
+      "kernel": "identity",
+      "task_id": "f50-h207-r1-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h207-r1-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 1,
+      "kernel": "shuffle",
+      "task_id": "f50-h207-r1-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h207-r1-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h207-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 0,
+      "kernel": "pure_t",
+      "task_id": "f50-h207-r0-q05000-a02500-b02500-TD-pure_t",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 207,
+      "root": 1,
+      "kernel": "pure_d",
+      "task_id": "f50-h207-r1-q05000-a02500-b02500-TD-pure_d",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 0,
+      "kernel": "candidate",
+      "task_id": "f50-h208-r0-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 0,
+      "kernel": "balanced",
+      "task_id": "f50-h208-r0-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 0,
+      "kernel": "identity",
+      "task_id": "f50-h208-r0-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 0,
+      "kernel": "shuffle",
+      "task_id": "f50-h208-r0-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 1,
+      "kernel": "candidate",
+      "task_id": "f50-h208-r1-q05000-a02500-b02500-TD-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h208-r1-q05000-a02500-b02500-TD-candidate:CORRUPT",
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 1,
+      "kernel": "balanced",
+      "task_id": "f50-h208-r1-q05000-a02500-b02500-TD-balanced",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h208-r1-q05000-a02500-b02500-TD-balanced:CORRUPT",
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 1,
+      "kernel": "identity",
+      "task_id": "f50-h208-r1-q05000-a02500-b02500-TD-identity",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h208-r1-q05000-a02500-b02500-TD-identity:CORRUPT",
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 1,
+      "kernel": "shuffle",
+      "task_id": "f50-h208-r1-q05000-a02500-b02500-TD-shuffle-candidate",
+      "g1_status": "UNVERIFIED",
+      "g1": {
+        "prerequisites": {
+          "missing": [],
+          "blocked": [],
+          "unverified": [
+            "grow:f50-h208-r1-q05000-a02500-b02500-TD-shuffle-candidate:CORRUPT",
+            "grow:f50-h208-r0-q05000-a02500-b02500-TD-pure_t:CORRUPT"
+          ]
+        }
+      },
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 0,
+      "kernel": "pure_t",
+      "task_id": "f50-h208-r0-q05000-a02500-b02500-TD-pure_t",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    },
+    {
+      "history": 208,
+      "root": 1,
+      "kernel": "pure_d",
+      "task_id": "f50-h208-r1-q05000-a02500-b02500-TD-pure_d",
+      "g1_status": "REFERENCE",
+      "g1": {},
+      "composition": {
+        "6": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        },
+        "7": {
+          "status": "CORRUPT",
+          "active_D_share": null,
+          "cumulative_D_fraction": null
+        }
+      },
+      "f64": {
+        "6": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        },
+        "7": {
+          "base": {
+            "status": "CORRUPT",
+            "F64": null
+          },
+          "10": {
+            "status": "CORRUPT",
+            "F64": null
+          }
+        }
+      }
+    }
+  ],
+  "authorization": {
+    "revision": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+    "growth_tasks": 80,
+    "depth_tasks": 752,
+    "total_tasks": 832,
+    "status_counts": {
+      "CORRUPT": 141,
+      "PENDING": 691
+    }
+  }
+}
