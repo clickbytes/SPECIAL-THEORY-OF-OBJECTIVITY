@@ -405,3 +405,9 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [The NEXT-96 guide](material-time/mg-rel-05/flow-next/README.md) gives geometry, memory and dynamics separate starting tasks, files and stopping conditions. The [full dependency graph](material-time/mg-rel-05/flow-next/all.md) connects their reviews to a conditional transfer test. [The coordinator](material-time/mg-rel-05/flow-next/Q.md) checks current windows and resource availability first. No additional study is released by this plan.
 
 [MG5-WINDOW-pilot-1797793575258823334](material-time/mg-rel-05/window-evidence/pilot-1797793575258823334.json) pilot drained audit at 2026-12-20T19:09:21Z, 11,208 pending. Next stage mixed.
+
+[MG5-WINDOW-history-1797794258337967606](material-time/mg-rel-05/window-evidence/history-1797794258337967606.json) history drained audit at 2026-12-20T19:18:19Z, 391 pending. Next stage history.
+
+### 2026-12-20 · NEXT-96 first results
+
+[Integrated execution checkpoint](material-time/mg-rel-05/runs/NEXT-96/hour1/CHECKPOINT-01.md) records independent geometry diagnostics, conditional validation of the bridge recurrence, exact short-return locality and the negative g3 shared-clock prediction. Original three-band admission remains held after the failed feasibility check. New continuation and feasibility work uses separately frozen designs.

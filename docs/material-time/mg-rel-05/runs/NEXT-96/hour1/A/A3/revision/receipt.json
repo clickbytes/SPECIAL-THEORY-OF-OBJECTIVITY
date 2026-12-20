@@ -1,0 +1,63 @@
+{
+  "code_revision": {
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A3/revision/redesign.py": "cea6bff6bc2dda7958fec735cf4c1611b5acbdb39c6b6ae592deaa21cb64d23e"
+  },
+  "counts": {
+    "0": {
+      "histories": 9,
+      "roots": 41
+    },
+    "0.01": {
+      "histories": 20,
+      "roots": 52
+    },
+    "0.05": {
+      "histories": 31,
+      "roots": 63
+    },
+    "0.1": {
+      "histories": 32,
+      "roots": 64
+    },
+    "controls": 64,
+    "triples": 64
+  },
+  "id": "revision",
+  "input_sha256": {
+    "flow-next/A.md": "d2b2fe77cce6a8969326b6752f10e12c243792b3b031b973514e8d938fd19ba0",
+    "flow-next/README.md": "f525b074cf7a524414340e6f973f7895b5de56259dfc31601b9bdeea80b11a0e",
+    "flow-next/plan.json": "c71b37ae65fa2950944ee9a6e84c173888b2975859125fee02d3fa44c89a3202",
+    "recovery05/PROTOCOL.md": "564462d9636cd85cef9bf265f5060094f4a135b428a0140af835bcc44aaa27e2",
+    "recovery05/snapshots.npz": "f21a5146bcc7d5abe7885703dc7fcbfdd66ea3fb7c4a11fbf042dc7ad3b725be",
+    "review05/selection.py": "9e7b782ae9bcc45ce70bf601ce2562100a2db7202bea87d69e9b20c5837f9208",
+    "runs/NEXT-96/hour1/A/A1/evidence.py": "c385b0c99600486f1bf742b548d337b8f55ce0a97140e41b3911dac6a925037c",
+    "runs/NEXT-96/hour1/A/A3/eligibility.csv": "4b47300670bee3c8d656df5dfa2c309e8251087e6f5354be651c2119f27d1f23",
+    "runs/NEXT-96/hour1/A/A3/fixed.py": "8ef296b646c07b6afc3472c9c529671d2b54af2146a9cc08032e430f33ebfbc4",
+    "runs/NEXT-96/hour1/A/A3/receipt.json": "dde20e17885af9510d82e67571be08f64d74f2d48888f14c8cb821fa68384840",
+    "runs/NEXT-96/hour1/A/A3/search.py": "3b86dc83c0d78037ee43d8694869d5eff663464a06e04ffdd435961fa88ea98c"
+  },
+  "invocation": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python runs/NEXT-96/hour1/A/A3/revision/redesign.py",
+  "limitations": "Archival redesign only. Different 20 slots from REC05. Bounded geometry-only search does not certify optimum or prospective yield.",
+  "missing_ids": [],
+  "next_safe_action": "Review before a prospective release. Hold Q1 if joint support or within-band variation is inadequate.",
+  "output_sha256": "032f3cb0a16f5242e343c079316c3a4cd4b57a9481f742c69fa0df6e696bd82d",
+  "outputs": {
+    "runs/NEXT-96/hour1/A/A3/revision/revised.csv": "032f3cb0a16f5242e343c079316c3a4cd4b57a9481f742c69fa0df6e696bd82d"
+  },
+  "owner": "A",
+  "protocol": "flow-next/A.md",
+  "resources": {
+    "blas_threads": 1,
+    "max_rss_KiB": 92932,
+    "numpy": "2.2.4",
+    "python": "3.13.5",
+    "scipy": "1.15.3",
+    "seconds": 43.48894086800283
+  },
+  "revision": "hour1",
+  "seeds": "Deterministic Python random.Random(5) reset per control, optimization only.",
+  "source_commit": "cb8c14e5871f1e8bfb160f4749f418fc3d3e266e",
+  "tests": "Every accepted prefix connected and simple, both endpoint roles, tags fixed by untouched slots. Alternate Z witnesses recorded.",
+  "uncertainty": "Archival redesign only. Different 20 slots from REC05. Bounded geometry-only search does not certify optimum or prospective yield."
+}
