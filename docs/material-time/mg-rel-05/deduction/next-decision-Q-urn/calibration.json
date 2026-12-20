@@ -1,0 +1,465 @@
+{
+  "seed_namespace": 1363362124,
+  "synthetic_histories": 16000,
+  "levels": [
+    3,
+    5,
+    7
+  ],
+  "tests": [
+    {
+      "n": 8,
+      "groups": 2000,
+      "bootstrap_replicates": 10000,
+      "undefined_binder_replicates": 0,
+      "levels": [
+        {
+          "g": 3,
+          "truth_moments": [
+            0.2769469692808966,
+            0.2591120420531019,
+            0.12062388087506369
+          ],
+          "observed_estimator_bias": [
+            0.005388100163547904,
+            0.0009851105103415025,
+            0.0010850647340024805
+          ],
+          "observed_estimator_sd": [
+            0.1517226677983804,
+            0.08264769455786405,
+            0.06302118473527231
+          ],
+          "pointwise": {
+            "m1": {
+              "covered": 1741,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.8705,
+              "pointwise_mc95": [
+                0.8549909787887788,
+                0.8849135286627188
+              ]
+            },
+            "m2": {
+              "covered": 1763,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.8815,
+              "pointwise_mc95": [
+                0.8665234832929241,
+                0.8953475536173143
+              ]
+            },
+            "m4": {
+              "covered": 1636,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.818,
+              "pointwise_mc95": [
+                0.8003779873522775,
+                0.8346843920939612
+              ]
+            }
+          },
+          "joint_max_deviation": {
+            "covered": 1474,
+            "available": 2000,
+            "missing": 0,
+            "coverage": 0.737,
+            "pointwise_mc95": [
+              0.7171166459518326,
+              0.7561861959907723
+            ]
+          },
+          "truth_binder": 0.40112408367545316,
+          "binder_bias": 0.008797416374580702,
+          "binder_sd": 0.1473917129705338,
+          "binder_percentile": {
+            "covered": 1746,
+            "available": 2000,
+            "missing": 0,
+            "coverage": 0.873,
+            "pointwise_mc95": [
+              0.8576087985407559,
+              0.8872881181106473
+            ]
+          }
+        },
+        {
+          "g": 5,
+          "truth_moments": [
+            0.09473936610622417,
+            0.03569241378527822,
+            0.0026449937175872184
+          ],
+          "observed_estimator_bias": [
+            0.0016534129575618006,
+            0.0001703673173335321,
+            3.7331436462925086e-05
+          ],
+          "observed_estimator_sd": [
+            0.057976486937435255,
+            0.01323672678469699,
+            0.0017894199752230436
+          ],
+          "pointwise": {
+            "m1": {
+              "covered": 1746,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.873,
+              "pointwise_mc95": [
+                0.8576087985407559,
+                0.8872881181106473
+              ]
+            },
+            "m2": {
+              "covered": 1722,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.861,
+              "pointwise_mc95": [
+                0.8450593255704876,
+                0.8758739509579629
+              ]
+            },
+            "m4": {
+              "covered": 1522,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.761,
+              "pointwise_mc95": [
+                0.7416846662921877,
+                0.7795471642766173
+              ]
+            }
+          },
+          "joint_max_deviation": {
+            "covered": 1362,
+            "available": 2000,
+            "missing": 0,
+            "coverage": 0.681,
+            "pointwise_mc95": [
+              0.6600688737495979,
+              0.701399188814356
+            ]
+          },
+          "truth_binder": 0.3079275649862787,
+          "binder_bias": 0.04101402031156176,
+          "binder_sd": 0.18062607163394548,
+          "binder_percentile": {
+            "covered": 1720,
+            "available": 2000,
+            "missing": 0,
+            "coverage": 0.86,
+            "pointwise_mc95": [
+              0.8440153083704836,
+              0.8749209900232537
+            ]
+          }
+        },
+        {
+          "g": 7,
+          "truth_moments": [
+            0.03233465489912999,
+            0.004316058263982306,
+            3.9879349879524986e-05
+          ],
+          "observed_estimator_bias": [
+            0.0005384428803624428,
+            1.4006187146322312e-05,
+            6.317006339254846e-07
+          ],
+          "observed_estimator_sd": [
+            0.02024049301335935,
+            0.0016623557427875384,
+            2.906160227849592e-05
+          ],
+          "pointwise": {
+            "m1": {
+              "covered": 1759,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.8795,
+              "pointwise_mc95": [
+                0.8644238886679372,
+                0.893453248069637
+              ]
+            },
+            "m2": {
+              "covered": 1707,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.8535,
+              "pointwise_mc95": [
+                0.8372354592005367,
+                0.8687204542203142
+              ]
+            },
+            "m4": {
+              "covered": 1498,
+              "available": 2000,
+              "missing": 0,
+              "coverage": 0.749,
+              "pointwise_mc95": [
+                0.7293909982026782,
+                0.7678763569667276
+              ]
+            }
+          },
+          "joint_max_deviation": {
+            "covered": 1376,
+            "available": 2000,
+            "missing": 0,
+            "coverage": 0.688,
+            "pointwise_mc95": [
+              0.6671802049670095,
+              0.7082672332280597
+            ]
+          },
+          "truth_binder": 0.2864043112607466,
+          "binder_bias": 0.047640145393194944,
+          "binder_sd": 0.19084006037791637,
+          "binder_percentile": {
+            "covered": 1705,
+            "available": 2000,
+            "missing": 0,
+            "coverage": 0.8525,
+            "pointwise_mc95": [
+              0.8361933455223196,
+              0.8677655816249799
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "groups": 500,
+      "bootstrap_replicates": 10000,
+      "undefined_binder_replicates": 0,
+      "levels": [
+        {
+          "g": 3,
+          "truth_moments": [
+            0.2769469692808966,
+            0.2591120420531019,
+            0.12062388087506369
+          ],
+          "observed_estimator_bias": [
+            0.005388100163547849,
+            0.000985110510341114,
+            0.001085064734002425
+          ],
+          "observed_estimator_sd": [
+            0.0710546134797682,
+            0.04023977700138807,
+            0.030684719487832537
+          ],
+          "pointwise": {
+            "m1": {
+              "covered": 475,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.95,
+              "pointwise_mc95": [
+                0.927072378349521,
+                0.9673848198506699
+              ]
+            },
+            "m2": {
+              "covered": 473,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.946,
+              "pointwise_mc95": [
+                0.9224025315050628,
+                0.9641157402780663
+              ]
+            },
+            "m4": {
+              "covered": 463,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.926,
+              "pointwise_mc95": [
+                0.89944112525353,
+                0.9473648914510048
+              ]
+            }
+          },
+          "joint_max_deviation": {
+            "covered": 459,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.918,
+            "pointwise_mc95": [
+              0.8904010568890371,
+              0.9405145362644117
+            ]
+          },
+          "truth_binder": 0.40112408367545316,
+          "binder_bias": 0.00021131590784584375,
+          "binder_sd": 0.0694365310887445,
+          "binder_percentile": {
+            "covered": 468,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.936,
+            "pointwise_mc95": [
+              0.9108493724491366,
+              0.9558157890532867
+            ]
+          }
+        },
+        {
+          "g": 5,
+          "truth_moments": [
+            0.09473936610622417,
+            0.03569241378527822,
+            0.0026449937175872184
+          ],
+          "observed_estimator_bias": [
+            0.0016534129575619255,
+            0.00017036731733357374,
+            3.7331436462922484e-05
+          ],
+          "observed_estimator_sd": [
+            0.027765071419939998,
+            0.006169553260723569,
+            0.00085032238511791
+          ],
+          "pointwise": {
+            "m1": {
+              "covered": 467,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.934,
+              "pointwise_mc95": [
+                0.9085571013891337,
+                0.9541366428894122
+              ]
+            },
+            "m2": {
+              "covered": 471,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.942,
+              "pointwise_mc95": [
+                0.9177617791061647,
+                0.9608161312028122
+              ]
+            },
+            "m4": {
+              "covered": 457,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.914,
+              "pointwise_mc95": [
+                0.8859063306539442,
+                0.9370632334338127
+              ]
+            }
+          },
+          "joint_max_deviation": {
+            "covered": 441,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.882,
+            "pointwise_mc95": [
+              0.8504396036842725,
+              0.9089483228272132
+            ]
+          },
+          "truth_binder": 0.3079275649862787,
+          "binder_bias": 0.0036713794618973283,
+          "binder_sd": 0.10604128105263727,
+          "binder_percentile": {
+            "covered": 458,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.916,
+            "pointwise_mc95": [
+              0.8881516987545879,
+              0.9387909413916523
+            ]
+          }
+        },
+        {
+          "g": 7,
+          "truth_moments": [
+            0.03233465489912999,
+            0.004316058263982306,
+            3.9879349879524986e-05
+          ],
+          "observed_estimator_bias": [
+            0.0005384428803624636,
+            1.4006187146322312e-05,
+            6.317006339255253e-07
+          ],
+          "observed_estimator_sd": [
+            0.009641820914752124,
+            0.000790852579956832,
+            1.4235116452192793e-05
+          ],
+          "pointwise": {
+            "m1": {
+              "covered": 470,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.94,
+              "pointwise_mc95": [
+                0.9154514462923999,
+                0.9591558182372231
+              ]
+            },
+            "m2": {
+              "covered": 471,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.942,
+              "pointwise_mc95": [
+                0.9177617791061647,
+                0.9608161312028122
+              ]
+            },
+            "m4": {
+              "covered": 440,
+              "available": 500,
+              "missing": 0,
+              "coverage": 0.88,
+              "pointwise_mc95": [
+                0.8482475022158597,
+                0.9071659902667654
+              ]
+            }
+          },
+          "joint_max_deviation": {
+            "covered": 434,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.868,
+            "pointwise_mc95": [
+              0.8351456881557696,
+              0.8964201810293091
+            ]
+          },
+          "truth_binder": 0.2864043112607466,
+          "binder_bias": 0.0043001655027117835,
+          "binder_sd": 0.11459420543248701,
+          "binder_percentile": {
+            "covered": 454,
+            "available": 500,
+            "missing": 0,
+            "coverage": 0.908,
+            "pointwise_mc95": [
+              0.8791929673892575,
+              0.9318566958433456
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -204,3 +204,63 @@ No E4 pilot data were read.
 OPENBLAS_NUM_THREADS=1 python pair_complement.py | cmp - pair-complement.json
 sha256sum -c PAIR-FREEZE.sha256
 ```
+
+## Secondary archive check and finite-history interval calibration
+
+The [published E2 secondary addendum](ARCHIVE-ADDENDUM.md) at 605cf43c99
+checked every computed symmetric identity root pair in the existing
+complete-656 pilot readout. [Archived result](archive-identity.json)
+verifies exact integer complementarity in all 72 computed pairs,
+including the eight symmetric g7 histories; the unplanned g7 zero-flip
+cells remain missing. At f=.125 and g7, the observed D-root first,
+second and fourth moments are .0382507, .00422867 and .0000246661,
+compared with analytic .0323347, .00431606 and .0000398793. Three of
+the 15 pointwise percentile intervals omit the exact moment (g3 second,
+g6 and g7 fourth). These descriptive intervals share histories and
+are not controlled multiple tests.
+
+This motivated a prospective [synthetic calibration](CALIBRATION-ADDENDUM.md)
+frozen at 0c3e9b5cea. Under the known identity count transition at f=1/8,
+16,000 independently seeded single-root trajectories were generated
+without constructing graphs. [Raw counts](synthetic-counts.csv),
+[generator](synthetic_urn.cpp), [bootstrap](calibrate.py),
+[complete calibration receipt](calibration.json). Each n=8 group
+(2,000 groups) and n=32 group (500 groups) uses 10,000 whole-history
+bootstrap replicates, with all sizes of an original path retained
+together. The two grouping designs use the same synthetic population,
+so comparison is descriptive.
+
+| Histories | Size | First moment coverage | Second moment | Fourth moment | Joint three moments | Binder percentile |
+|---:|---|---:|---:|---:|---:|---:|
+| 8 | g3 | .8705 | .8815 | .818 | .737 | .873 |
+| 8 | g5 | .873 | .861 | .761 | .681 | .860 |
+| 8 | g7 | .8795 | .8535 | .749 | .688 | .8525 |
+| 32 | g3 | .950 | .946 | .926 | .918 | .936 |
+| 32 | g5 | .934 | .942 | .914 | .882 | .916 |
+| 32 | g7 | .940 | .942 | .880 | .868 | .908 |
+
+Nominal pointwise and joint coverage was .95. The empirical percentile
+and fixed-bootstrap-SE simultaneous procedures substantially undercover
+some quantities in this synthetic null, especially fourth moments and
+the joint interval at n=8. Increasing n reduces the deficiency in this
+range but does not restore all nominal coverages at n=32. The result
+does not by itself quantify E4 candidate confidence coverage; it
+identifies a concrete estimator calibration problem with positive skew
+and small samples. A method revision should be tested prospectively on
+independent synthetic controls before using it for an H5 claim. Report
+descriptive pilot moments and limitations independently of release
+decisions. Do not silently relax margins. Exact binomial Monte Carlo
+coverage intervals, estimator bias and SD are in the result.
+The initial C++ build attempt failed before simulation because mixed
+integer types did not match the seed-sequence initializer constructor.
+The literal was made uint32_t, preserving the frozen seed words.
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+python archive_identity.py | cmp - archive-identity.json
+scratch=$(mktemp -d)
+nice -n 10 python calibrate.py "$scratch"
+cmp synthetic-counts.csv "$scratch/synthetic-counts.csv"
+cmp calibration.json "$scratch/calibration.json"
+```
