@@ -50,7 +50,7 @@ This gives, for fixed f>0,
 $$
 E[m^2] =
 \begin{cases}
-\Theta$M^{-24f/5}$, & f<5/24,\\
+\Theta(M^{-24f/5}), & f<5/24,\\
 (\nu/5)\log M/M\,(1+o(1)), & f=5/24,\\
 \nu/(24f-5)\,M^{-1}(1+o(1)), & f>5/24.
 \end{cases}
@@ -300,4 +300,81 @@ scratch=$(mktemp -d)
 nice -n 10 python interval_candidates.py "$scratch"
 cmp interval-counts.csv "$scratch/interval-counts.csv"
 cmp interval-comparison.json "$scratch/interval-comparison.json"
+```
+
+## Independent transfer of interval candidates across fluctuation regimes
+
+A third, independent synthetic population with 16,000 histories each
+at f=1/40, 5/24 and 1/2 tests the frozen candidates from the prior f=1/8
+comparison. [Transfer protocol](INTERVAL-TRANSFER-PROTOCOL.md)
+at 68db16313a, [raw counts](interval-transfer-counts.csv),
+[algorithm](interval_transfer.py), [complete coverage and width receipt](interval-transfer.json).
+At n=64 each regime provides 250 independent groups and 10,000 resamples
+per group.
+
+| f | Fixed-SE max | Studentized max | Bonferroni BCa | Hoeffding |
+|---:|---:|---:|---:|---:|
+| 1/40 | .936 | .968 | .968 | 1.000 |
+| 5/24 | .808 | .904 | .884 | 1.000 |
+| 1/2 | .840 | .900 | .904 | 1.000 |
+
+At f=5/24 the studentized and BCa joint MC 95% upper bounds are
+.9375 and .9209; at f=1/2 they are .9342 and .9375. Both candidates
+can still undercover outside the initial design case. No missing or
+infinite intervals arose. Hoeffding retains its wide distribution-free
+bounds. A single nominal 95% bootstrap procedure has not yet been
+validated across these regimes. Consider model-specific null tests
+for known identity, broader synthetic calibration and increased
+independent sample sizes for general effect estimation. Keep actual
+E4/E5/H5 uncertainty distinct from this estimator study.
+
+## Model-specific global identity trajectory diagnostic
+
+Because the identity finite-size count law is known exactly, it admits
+a simulated null rank test instead of estimating its distribution
+from eight observations. The [prospective null-test design](NULL-TEST-PROTOCOL.md)
+at 025a90188e fixes the maximum standardized moment departure across
+g3, g5 and g7, using first, second and fourth moments and model
+standard errors from moments through order eight. The [eight-moment
+recurrence](moments8.cpp) agrees with the existing first, second and
+fourth moment values. An independent population of 32,000 identity
+trajectories at f=1/8 provides disjoint reference and validation groups.
+The [null statistic code](null_test.py), [counts](null-counts.csv),
+[moments](moments8.csv) and [full rank receipt](null-test.json) preserve
+the fixed scales, reference statistics and validation p-values.
+
+For reference statistics T_i and observed T, the p-value is
+`(1 + count(T_i >= T)) / (1 + B)`. Exchangeability under the exact
+finite identity null makes this rank test conservative with ties,
+unconditionally over the reference and observed samples. Validation
+of the realized finite reference pool shows 91/2,000 rejections at .05
+for n=8 (4.55%) and 17/500 for n=32 (3.4%). The retrospective
+eight-history published E2 symmetric baseline gives global rank
+p=.153923. It was analyzed as a known-model development diagnostic,
+and no claim of prospective success or equivalence is made from it.
+The rank test has a specific null; candidate and other topology
+rules require their own scientific comparisons and uncertainty models.
+It does not replace full E4 coverage requirements.
+
+The independent C reviewer verified the moment recurrence, variance
+orders, balanced symmetry, common-slot complementarity, interval
+weighting and studentization, and found no mathematical or major
+numeric implementation blocker. BCa floating tie-comparison sensitivity
+remains a possible further method check. The original reviewer noted
+that corrected interval candidates still undercover in the additional
+regimes, so no method promotion follows.
+
+Reproduction from this directory:
+
+```bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+ulimit -v 3145728
+scratch=$(mktemp -d)
+nice -n 10 python interval_transfer.py "$scratch"
+cmp interval-transfer-counts.csv "$scratch/interval-transfer-counts.csv"
+cmp interval-transfer.json "$scratch/interval-transfer.json"
+nice -n 10 python null_test.py "$scratch"
+cmp null-counts.csv "$scratch/null-counts.csv"
+cmp moments8.csv "$scratch/moments8.csv"
+cmp null-test.json "$scratch/null-test.json"
 ```
