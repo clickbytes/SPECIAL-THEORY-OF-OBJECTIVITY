@@ -1,0 +1,62 @@
+{
+  "status": "COMPUTED",
+  "output": {
+    "task": {
+      "family": 50,
+      "history": 201,
+      "root": 0,
+      "q": 50,
+      "a": 25,
+      "b": 25,
+      "kernel": "candidate",
+      "match_kernel": null,
+      "grammar": "TD"
+    },
+    "generation": 6,
+    "tag": "random",
+    "kind": "spectrum",
+    "status": "COMPUTED",
+    "seconds": 6.5033567330101505
+  },
+  "output_manifest": [
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-TD-candidate/g6-random-spectrum.json",
+      "size": 90475,
+      "sha256": "8f1c86223a4f9e82ddb18b5bf9ff07c1694b63b4ce80018f27bae8b360e792c6"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-TD-candidate/g6-random-spectrum.npz",
+      "size": 245097,
+      "sha256": "bffd416664e2fb03c5e773ad63825f224f4b2bebd1454c87b734ef0cac42b4d2"
+    }
+  ],
+  "id": "depth:f50-h201-r0-q05000-a02500-b02500-TD-candidate:g6:random:spectrum",
+  "task": {
+    "dependencies": [
+      "grow:f50-h201-r0-q05000-a02500-b02500-TD-candidate"
+    ],
+    "diagnostic": "spectrum",
+    "experiments": [
+      "E1"
+    ],
+    "generation": 6,
+    "id": "depth:f50-h201-r0-q05000-a02500-b02500-TD-candidate:g6:random:spectrum",
+    "kind": "depth",
+    "tag": "random",
+    "task": {
+      "a": 25,
+      "b": 25,
+      "family": 50,
+      "grammar": "TD",
+      "history": 201,
+      "kernel": "candidate",
+      "match_kernel": null,
+      "q": 50,
+      "root": 0
+    }
+  },
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+  "seconds": 6.570834387966897,
+  "maxrss_kib": 523116,
+  "log": "logs/6b3600ef3ea2ea5f45072bcbed04f219564dec67e69f40242aedfa010c149396.log"
+}

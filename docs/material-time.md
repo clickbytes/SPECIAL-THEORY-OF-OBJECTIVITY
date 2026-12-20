@@ -246,3 +246,5 @@ Fresh independent E1 pilot growth reproduces the historical cheap-effect directi
 First native E1 depth window completed 12/752 cells and independently verified eight spectra and eight projector ranks. Actual g7 native solver times are substantially larger than earlier prefix-optimized historical results; exact-prefix transfer requires separate validation.
 
 Sixth historical checkpoint: 752/1,984 computed, 1,232 pending; independent stored audit of 428 extension records passes, including 340 projector ranks.
+
+Pilot depth progressed to 30/752 cells, all independently audited, while historical coverage reached 772/1,984. Exact prefix parity transferred to one verified g7 pilot spectrum, but its runtime was slower on the concurrent host; the native solver remains selected. [Operational trial](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-03.md).
