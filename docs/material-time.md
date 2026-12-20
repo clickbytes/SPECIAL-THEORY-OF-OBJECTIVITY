@@ -447,3 +447,9 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-NEXT96-SIZE-TRANSFER](material-time/mg-rel-05/deduction/size-transfer/README.md) matches the 128 published paired histories across g5 and g6. Ten change strict-order status. A prospective predictor now has a same-history persistence benchmark and a separate adverse-case diagnostic. This reanalysis uses the existing A4r2 evidence.
 
 [MG5-WINDOW-pilot-1797798998803157709](material-time/mg-rel-05/window-evidence/pilot-1797798998803157709.json) pilot drained audit at 2026-12-20T20:39:55Z, 10,211 pending. Next stage mixed.
+
+### NEXT-96 decision experiments (20 December 2026)
+
+- [G — untreated geometry forecasts](material-time/mg-rel-05/deduction/next-decision-G/README.md). Negative result for the cut library on adverse g6 edits, independently checked on the archived small graphs.
+- [M — passive structural memory transfer](material-time/mg-rel-05/deduction/next-decision-M/README.md). New matched starts at g9 and fixed archived-start g10–12 checks. Nineteen of 24 simultaneous intervals meet the planned precision margin.
+- [Q — adverse-event occurrence planning](material-time/mg-rel-05/deduction/next-decision-Q/README.md). Sample-coverage requirements for a future adverse-edit forecast; continuous prediction error and occurrence uncertainty remain separate.
