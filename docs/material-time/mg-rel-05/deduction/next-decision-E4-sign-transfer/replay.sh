@@ -16,6 +16,6 @@ python audit.py --out "$scratch"
 for file in g6-index.json g7-index.json report-g6.json report.json audit.json g6/*.json g7/*.json; do
     cmp "$file" "$scratch/$file"
 done
-find "$scratch" -type f -delete
+rm "$scratch"/g6/*.json "$scratch"/g7/*.json "$scratch"/g6-index.json "$scratch"/g7-index.json "$scratch"/report-g6.json "$scratch"/report.json "$scratch"/audit.json
 rmdir "$scratch"/g6 "$scratch"/g7 "$scratch"
 echo 'Independent targeted sign replay verified'
