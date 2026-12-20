@@ -27,14 +27,20 @@ STAGES=("_graph","_snapshot_metadata","_walk","_ball_counts","_sampled_distance_
         "_tag_geometry_correlation","_atomic")
 
 
-def timed(function,stats):
+def timed(function,stats,name):
+    traced=name in {"_walk","_ball_counts","_sampled_distance_scale","propagation","_relaxation","_ancestry_summary","growing_generation_probe"}
     def measure(*args,**kwargs):
+        if traced:
+            print("stage_start",name,stats["calls"]+1,file=sys.stderr,flush=True)
         start=time.perf_counter()
         try:
             return function(*args,**kwargs)
         finally:
-            stats["seconds"]+=time.perf_counter()-start
+            elapsed=time.perf_counter()-start
+            stats["seconds"]+=elapsed
             stats["calls"]+=1
+            if traced:
+                print("stage_end",name,stats["calls"],round(elapsed,6),file=sys.stderr,flush=True)
     return measure
 
 
@@ -146,7 +152,7 @@ def run(root,case,tag,mode,output):
                 stack.enter_context(patch.object(scaling,"_relaxation",verified_gap))
             for stage in STAGES:
                 stats[stage]=dict(seconds=0.,calls=0)
-                stack.enter_context(patch.object(scaling,stage,timed(getattr(scaling,stage),stats[stage])))
+                stack.enter_context(patch.object(scaling,stage,timed(getattr(scaling,stage),stats[stage],stage)))
             job_start=time.perf_counter()
             status=scaling.job(task,7,tag)
             timing["full_native_job_interface_seconds"]=time.perf_counter()-job_start
