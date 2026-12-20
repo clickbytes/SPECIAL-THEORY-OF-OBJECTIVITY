@@ -34,3 +34,21 @@ until native workers drain, locks are held and failure evidence is
 archived. The original task identities and frozen runtime inputs
 remain intact. Preserve fatal conditions and explicit unresolved
 legacy metrics. No confirmation/blind admission.
+
+## Second live variant validator defect (00:41 CET)
+
+The triangle exact shuffle exposed a separate original assertion in
+TrackedGraph.verify: motif-birth checks tested shared >=2 although
+path_2/triangle have initial_n=3. Shared vertex index 2 is initial,
+has vertex_tags=-1 and lacks a motif birth event. The requirement
+therefore does not apply to it. Independently validate the same
+native star reconstruction with shared >= self.initial_n, retaining
+all other checks and returned native fields. Do not repair initial
+vertex tags or modify the growth rule. Also record that the old
+degree_weighted_total field is 16t, omitting the initial line-graph
+degree sum (2 or 6 for path_2/triangle). This legacy field is
+retained for exact replay and is not interpreted as the total for
+these variants; all actual graph checks and normalized interface
+masses use the native exact counts. Full native source and runtime
+hash remain unchanged. Preserve all second-failure states before
+restarting with the separate validator wrapper version.
