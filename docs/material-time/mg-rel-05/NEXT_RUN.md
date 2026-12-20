@@ -115,3 +115,8 @@ pilot scheduler exited with code 143 before the planned drain. The supervisor
 audited 893 computed rows and resumed pending IDs. Do not interpret an
 outer COMPUTED flag as proof of a valid E6 gap. Confirmation and blind
 remain unreleased.
+
+The publication subset at 896 includes the three remaining E3 tasks.
+Do not rerun them. E2/E3 growth is complete. Continue E1 depth and E4
+through the existing supervisor. [Readout replay](e2-e3-readout/COMPLETE-PILOT-656-REVIEW.md)
+needs no new admissions.

@@ -65,10 +65,10 @@ def update_complete(path):
     original = reader.row_readout
     reused = set()
 
-    def checked(task_id, generation, task, row_path, meta_path):
+    def checked(task_id, task, generation, row_path, meta_path):
         old = tasks[task_id]
         if old['scheduler_status'] != 'COMPUTED':
-            return original(task_id, generation, task, row_path, meta_path)
+            return original(task_id, task, generation, row_path, meta_path)
         # build_readout calls campaign.state before this callback, including fresh
         # validation of all output paths and content against the stored manifest.
         if old['scheduler_state_sha256'] != reader.sha(campaign.state_path(old)):

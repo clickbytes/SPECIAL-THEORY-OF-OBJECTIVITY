@@ -178,3 +178,10 @@ E3 at 141/144. [Repeated admissions](WINDOWS-839.md) are active beyond
 this immutable point. [Controlled B0 comparison](B0-TRANSFER-839.md)
 and [independent review](e5-trace-scratch-d839/REVIEW.md) rule out using
 the bare frozen E6 success flag for inference.
+
+[Complete E2/E3 pilot readout](e2-e3-readout/COMPLETE-PILOT-656-REVIEW.md)
+at the 896-state publication subset. A clean checkout of 42ab85b1 with
+only the three remaining E3 tasks added passed the independent full-state
+audit. The corrected incremental reader reproduced all three JSON hashes.
+215 expanded tests passed with one expected flat-curve covariance warning.
+Pilot scope only. The live supervisor continues beyond this subset.
