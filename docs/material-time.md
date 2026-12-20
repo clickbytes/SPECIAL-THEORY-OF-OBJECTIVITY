@@ -501,3 +501,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-WINDOW-pilot-1797805628747127882](material-time/mg-rel-05/window-evidence/pilot-1797805628747127882.json) pilot drained audit at 2026-12-20T22:31:12Z, 8,838 pending. Next stage mixed.
 
 [MG5-WINDOW-history-1797805945651931762](material-time/mg-rel-05/window-evidence/history-1797805945651931762.json) history drained audit at 2026-12-20T22:33:03Z, 63 pending. Next stage history.
+
+- [Complete E1 pilot and conditional power](material-time/mg-rel-05/deduction/next-decision-Q-e1/README.md) · 20 December 2026. All 832 tasks audited. Matched ordering lowers disturbed F64 by 12.50 and 13.23 percentage points. Shuffle T falls short of the G1 confidence requirement. Priority goes to separating inheritance from neighbour copying. U1 remains inconclusive.
