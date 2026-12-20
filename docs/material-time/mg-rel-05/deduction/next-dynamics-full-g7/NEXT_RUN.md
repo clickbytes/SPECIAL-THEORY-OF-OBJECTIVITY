@@ -35,3 +35,19 @@ nice -n 10 python matrix.py --root "$root" --output evidence-triangle-rerun \
 ```
 
 Do not treat the gap-only references as unmodified original outcomes. The triangle jobs have a 600s individual attempt cap and might require a separate numerical-gap budget; hold failures unless a new protocol is reviewed. Preserve the exact source identities and reference timing if only one member of a pair completed. After any rerun, retain raw observations, compare full invariant and legacy fields, record gap/energy holds, regenerate an evidence manifest, and update the research register.
+
+### Triangle guarded recovery after documented resource failure
+
+The earlier triangle matrix attempt produced a uniform gap-only reference `SUPERLU_MALLOC` failure and a cached timeout at the overall matrix admission deadline. The [guarded recovery protocol](TRIANGLE-GUARD-ADDENDUM.md) supersedes a repeat of that failing reference-gap path. It preserves the same fresh graph and original per-task limit, adds separate identities and catches solver errors in cached mode, while preholding the reference gap. In the earlier commands, use this specific triangle recovery sequence instead of rerunning the failing reference-gap mode:
+
+```bash
+# Generate missing synchronous triangle fixture only if its root does not exist.
+nice -n 10 python fixture.py generate --root "$root" --case 5
+# Run one process at a time; each has the original 600s individual cap.
+timeout 600 nice -n 10 python triangle_guarded.py --root "$root" --case 4 --mode cached --output evidence/triangle-guarded
+timeout 600 nice -n 10 python triangle_guarded.py --root "$root" --case 4 --mode gap_only --output evidence/triangle-guarded
+timeout 600 nice -n 10 python triangle_guarded.py --root "$root" --case 5 --mode cached --output evidence/triangle-guarded
+timeout 600 nice -n 10 python triangle_guarded.py --root "$root" --case 5 --mode gap_only --output evidence/triangle-guarded
+```
+
+A timeout must receive an explicit attempt receipt in a new namespace if the worker has not produced one. Recheck source hashes, compare all unaffected/legacy fields, and retain the numerical candidate gap status separately. Never interpret a preheld reference as a measured gap failure for the synchronous graph.
