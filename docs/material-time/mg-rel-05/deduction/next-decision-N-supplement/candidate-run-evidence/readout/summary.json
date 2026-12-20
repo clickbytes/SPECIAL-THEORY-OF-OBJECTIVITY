@@ -1,0 +1,114 @@
+{
+  "result_count": 8,
+  "pair_count": 4,
+  "incomplete": [],
+  "total_solver_seconds": 155.43448073294712,
+  "max_peak_kib": 259120,
+  "mass_checks": 120,
+  "max_relative_mass_error": 6.661338147750939e-16,
+  "total_clipped_negative_mass": 0.0,
+  "probability_minus_squared_radius": {
+    "n": 288,
+    "negative": 0,
+    "zero": 96,
+    "positive": 192,
+    "max_abs": 2
+  },
+  "paired_probability_radius": {
+    "n": 144,
+    "negative": 2,
+    "zero": 141,
+    "positive": 1,
+    "max_abs": 1
+  },
+  "paired_squared_radius": {
+    "n": 144,
+    "negative": 2,
+    "zero": 139,
+    "positive": 3,
+    "max_abs": 1
+  },
+  "paired_centered_wave_energy_radius": {
+    "n": 864,
+    "negative": 2,
+    "zero": 862,
+    "positive": 0,
+    "max_abs": 1
+  },
+  "centered_minus_legacy_energy_radius": {
+    "n": 1728,
+    "negative": 0,
+    "zero": 1728,
+    "positive": 0,
+    "max_abs": 0
+  },
+  "arrival_count_difference_by_measure": {
+    "heat_amplitude_arrivals": {
+      "n": 36,
+      "negative": 13,
+      "zero": 10,
+      "positive": 13,
+      "max_abs": 9
+    },
+    "heat_probability_arrivals": {
+      "n": 36,
+      "negative": 13,
+      "zero": 9,
+      "positive": 14,
+      "max_abs": 9
+    },
+    "wave_amplitude": {
+      "n": 216,
+      "negative": 59,
+      "zero": 129,
+      "positive": 28,
+      "max_abs": 7
+    }
+  },
+  "energy_error_max_by_dt": {
+    "0.125": {
+      "base_centered_error": 0.010728580043029012,
+      "disturbed_centered_error": 0.01072858018646583,
+      "base_legacy_error": 0.1032514088089127,
+      "disturbed_legacy_error": 0.1032514088089127
+    },
+    "0.0625": {
+      "base_centered_error": 0.002684258394576755,
+      "disturbed_centered_error": 0.002684258435490916,
+      "base_legacy_error": 0.05145919393129317,
+      "disturbed_legacy_error": 0.05145919393129317
+    }
+  },
+  "heat_rows": 180,
+  "tail_rows": 360,
+  "wave_rows": 3240,
+  "energy_diagnostic_rows": 360,
+  "arrival_rows": 288,
+  "manifest_sha256": "571cca73f8d1e24d64a06bb01329c704bd44493a8a68cd1cf0deb770947ff679",
+  "command_receipts": {
+    "run": {
+      "counts": {
+        "COMPUTED": 8
+      },
+      "actions": 8
+    },
+    "audit": {
+      "counts": {
+        "COMPUTED": 8
+      },
+      "actions": null
+    },
+    "resume": {
+      "counts": {
+        "COMPUTED": 8
+      },
+      "actions": 0
+    },
+    "report": {
+      "counts": {
+        "COMPUTED": 8
+      },
+      "actions": null
+    }
+  }
+}
