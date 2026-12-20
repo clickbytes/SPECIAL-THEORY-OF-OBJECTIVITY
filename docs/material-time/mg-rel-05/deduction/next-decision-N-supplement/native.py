@@ -167,6 +167,14 @@ class NativeCatalog:
                 raise ValueError("invalid native edge dtype")
             edges=np.asarray(data["edges"],dtype="<i8")
         degree=check_graph(n,edges)
+        n0,m0={"single_edge":(2,1),"path_2":(3,2),"triangle":(3,3)}[task.initial_graph]
+        count=m0*(6**g-1)//5
+        if n!=n0+4*count or len(edges)!=m0*6**g or meta.get("event_index")!=count:
+            raise ValueError("native generation graph size mismatch")
+        if native_row.get("fraction")!=(0. if tag=="base" else .1):
+            raise ValueError("native disturbance fraction mismatch")
+        if tag=="10" and not native_row.get("perturbation",{}).get("reached"):
+            raise ValueError("native disturbance target not reached")
         graph=graph_hash(edges)
         snapshot_sha=sha(files["snapshot"])
         if (native_row.get("status")!="COMPUTED" or native_row.get("task")!=row["task"]
@@ -196,6 +204,10 @@ class NativeCatalog:
                     raise ValueError("native metadata edge order or tag shape mismatch")
                 if array_hash(data["edges"])!=meta.get("ordered_edges_sha256"):
                     raise ValueError("native metadata ordered edge digest mismatch")
+                event_digest=hashlib.sha256("".join(meta[k] for k in ("events_sha256","event_edges_sha256",
+                            "event_ages_sha256","event_parent_tags_sha256","event_parent_edges_sha256")).encode()).hexdigest()
+                if event_digest!=meta.get("event_history_sha256"):
+                    raise ValueError("native metadata event history digest mismatch")
             paths["metadata_payload"]=rel
         elif status!="BLOCKED_TRANSFER" or tag!="10":
             raise ValueError("unrecognized metadata status")
@@ -213,8 +225,10 @@ class NativeCatalog:
         ref=dict(native_probe_id=probe_id,native_growth_id=growth["id"],
                  native_release_sha256=self.release_hash,native_code_sha256=self.code_hash,
                  growth_state_sha256=growth["state_sha256"],growth_manifest_sha256=growth["output_manifest_sha256"],
-                 growth_parent_digests=[(p["id"],p["state_sha256"],p["output_manifest_sha256"]) for p in growth["parents"]],
+                 growth_parent_digests=[[p["id"],p["state_sha256"],p["output_manifest_sha256"]] for p in growth["parents"]],
                  n=n,m=len(edges),generation=g,tag=tag,graph_sha256=graph,
                  snapshot_sha256=snapshot_sha,ordered_edges_sha256=array_hash(edges),
                  metadata_status=status,source_base_snapshot_sha256=base_sha,inputs=refs)
+        if sha(relative_file(self.root,growth["state_path"]))!=growth["state_sha256"]:
+            raise ValueError("native growth state changed during snapshot verification")
         return n,edges,degree,ref
