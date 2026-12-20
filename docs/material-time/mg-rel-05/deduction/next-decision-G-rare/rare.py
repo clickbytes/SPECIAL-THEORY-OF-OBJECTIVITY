@@ -8,7 +8,7 @@ import sys
 import tempfile
 
 import numpy as np
-from scipy.stats import hypergeom
+from scipy.stats import hypergeom,binomtest
 
 HERE=Path(__file__).resolve().parent
 LAB=HERE.parents[1]
@@ -187,7 +187,7 @@ def finite_count_interval(N,n,k,alpha=.05/3):
 
 def report(output):
     index=json.loads((output/"prediction-index.json").read_text())
-    summaries={};missing=[];weighted_loss={k:0. for k in ("harmonic5","quadratic5","gap3")}
+    summaries={};missing=[];weighted_loss={k:0. for k in ("harmonic5","quadratic5","gap3")};weighted_var={k:0. for k in weighted_loss}
     rows_count=0
     Neligible=sum(s["N"] for s in index["strata"].values())
     for name,s in index["strata"].items():
@@ -209,9 +209,17 @@ def report(output):
                     loss=np.array([(r["scores"][k]-r["actual"])**2 for r in sample])
                     row["stratum_rmse"][k]=float(np.sqrt(loss.mean()))
                     weighted_loss[k]+=float(loss.sum()/s["inclusion_probability"])
+                    if s["n"]<s["N"]:
+                        assert s["n"]>1
+                        weighted_var[k]+=float((s["N"]**2)*(1-s["inclusion_probability"])*loss.var(ddof=1)/s["n"])
         summaries[name]=row
         rows_count+=len(sample)
-    result=dict(attempted=N,eligible_predicted=Neligible,selected=sum(s["n"] for s in index["strata"].values()),
+    all_predictions=[json.loads((output/"predictions"/f"h{h:03d}.json").read_text()) for h in range(1,N+1)]
+    choice_eligible=sum(r["choice_eligible"] for r in all_predictions)
+    technical=[r["h"] for r in all_predictions if any(x["status"]=="TECHNICAL" for x in r["roots"])]
+    ci=binomtest(Neligible,N).proportion_ci(method="exact")
+    result=dict(attempted=N,eligible_predicted=Neligible,choice_eligible=choice_eligible,technical_predictions=technical,
+                eligible_predicted_fraction_interval95=[ci.low,ci.high],selected=sum(s["n"] for s in index["strata"].values()),
                 complete=rows_count,missing=missing,strata=summaries,status="INCOMPLETE" if missing else "EXPLORATORY")
     if not missing:
         tp=summaries["negative"]["HT_adverse"]
@@ -225,7 +233,11 @@ def report(output):
                       finite_population_sensitivity_interval=[low_tp/(low_tp+high_fn) if low_tp+high_fn else None,
                                    high_tp/(high_tp+low_fn) if high_tp+low_fn else None],
                       finite_population_negative_precision_interval=[low_tp/summaries["negative"]["N"],high_tp/summaries["negative"]["N"]] if summaries["negative"]["N"] else None,
-                      HT_rmse={k:float(np.sqrt(v/Neligible)) for k,v in weighted_loss.items()} if Neligible else {})
+                      HT_rmse={k:float(np.sqrt(v/Neligible)) for k,v in weighted_loss.items()} if Neligible else {},
+                      HT_rmse_design_normal_ci95={k:[float(np.sqrt(max(0,(v-1.96*np.sqrt(weighted_var[k]))/Neligible))),
+                                                      float(np.sqrt(max(0,(v+1.96*np.sqrt(weighted_var[k]))/Neligible)))]
+                                                for k,v in weighted_loss.items()} if Neligible else {},
+                      zero_adverse_possible=low_tp+low_fn==0)
     atomic(output/"report.json",result)
 
 
