@@ -288,3 +288,5 @@ Final paused analytical checkpoint: 839/17,680 pilot (209/752 E1 depth), 1,021/1
 [MG5 performance checkpoint](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-06.md) records incremental dispatch, audit parity and a sparse distance prototype on the preserved TD g7 fixture. The real queue remains paused at 839 completed pilot tasks. End-to-end probe profiling is the next optimization priority.
 
 [Full TD scratch profile](material-time/mg-rel-05/OPERATIONAL-ADDENDUM-07.md) found failed relaxation inside a completed g7 probe. The experimental solver passed two shifts at g5–g7. The g7 job ran 11.32× faster with 18% higher peak RSS on one history. Production and scientific decisions remain unchanged.
+
+[Remaining MG-REL work](material-time/mg-rel-05/REMAINING-FLOW-839.md) maps 963 historical and 16,841 distinct pilot IDs to three agents, then separate confirmation and blind gates. [Printable graph](material-time/mg-rel-05/MG-REL-flow-839.pdf).
