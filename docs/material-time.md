@@ -220,3 +220,7 @@ Stage00 completed: independently regenerated 112 cheap/sequence/perturbation art
 Five Luna High roles completed an initial iteration with 562/1,984 historical depth cells computed and 204/204 deterministic archive replays. The new pilot remains unopened pending end-to-end estimator and scheduler integration. [Iteration review and next priorities](material-time/mg-rel-05/ITERATION-REVIEW.md) records the current evidence and explicit limitations.
 
 [Three-agent coordination](material-time/mg-rel-05/THREE-AGENT-COORDINATION.md) now defines the concurrent growth/history, geometry/propagation and independent integrity/statistics lanes. The validated expanded dependency graph retains the existing pilot, confirmatory and blind prerequisites.
+
+An analysis of all 204 deterministic archive replays finds decreasing net interface imbalance while normalized absolute interface mass remains approximately stable across g3–g7. The matched shuffle control shows stronger cancellation than candidate, so the descriptive compensation result does not isolate a causal topology-copying effect. [Stratified analysis](material-time/mg-rel-05/historical-replay-analysis.json) and [decision register](material-time/mg-rel-05/DECISIONS.md).
+
+At the first three-agent execution checkpoint, historical depth coverage is 601/1,984, with native q=.75 ε=.10 candidate and balanced G1 passing 6/6 in each root. The remaining 1,383 historical cells and independently seeded pilot remain open.
