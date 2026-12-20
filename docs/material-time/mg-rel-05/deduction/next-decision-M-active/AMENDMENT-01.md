@@ -1,0 +1,3 @@
+# Amendment 01 — different endpoint degrees
+
+Initial exact readout: the original matched pair has equal marginal T-birth probabilities for every shared tag vector despite frequent pathwise disagreements. Preserve that finding. The swapped heads lie at equal degree (three). To test whether altering head degree at the selected physical slots permits topology forcing, define the second long graph from the same short graph by exchanging the second endpoints of slots 1 and 5, initially (1,2) and (5,3). The new edges are (1,3) and (5,2). All 128 tag assignments, five two-step fixtures and forced motif tests are reused verbatim. Freeze before readout. The test is explanatory and exact for this fixture.

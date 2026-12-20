@@ -447,3 +447,15 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 [MG5-NEXT96-SIZE-TRANSFER](material-time/mg-rel-05/deduction/size-transfer/README.md) matches the 128 published paired histories across g5 and g6. Ten change strict-order status. A prospective predictor now has a same-history persistence benchmark and a separate adverse-case diagnostic. This reanalysis uses the existing A4r2 evidence.
 
 [MG5-WINDOW-pilot-1797798998803157709](material-time/mg-rel-05/window-evidence/pilot-1797798998803157709.json) pilot drained audit at 2026-12-20T20:39:55Z, 10,211 pending. Next stage mixed.
+
+### NEXT-96 decision experiments (20 December 2026)
+
+- [G — untreated geometry forecasts](material-time/mg-rel-05/deduction/next-decision-G/README.md). Negative result for the cut library on adverse g6 edits, independently checked on the archived small graphs.
+- [M — passive structural memory transfer](material-time/mg-rel-05/deduction/next-decision-M/README.md). New matched starts at g9 and fixed archived-start g10–12 checks. Nineteen of 24 simultaneous intervals meet the planned precision margin.
+- [Q — adverse-event occurrence planning](material-time/mg-rel-05/deduction/next-decision-Q/README.md). Sample-coverage requirements for a future adverse-edit forecast; continuous prediction error and occurrence uncertainty remain separate.
+- [M-active — exact forced mean law and coupling counterexamples](material-time/mg-rel-05/deduction/next-decision-M-active/README.md). Active topology contributes a weighted mean source, with an analytic zero-mean control for symmetric doubly stochastic copying.
+- [Q — concurrent queue observation](material-time/mg-rel-05/deduction/next-decision-Q/OPERATIONAL.md). Closed-window summaries during the coordinated experiments.
+- [N01/D01/D02 — gap audit, propagation measurements and source stratification](material-time/mg-rel-05/deduction/next-decision-N/README.md). Independent grounded gap reference on small controls, reproduced omitted-mode/index failures, identified probability-radius and wave synchronization issues, and quantified conditional source-stratification variance gains.
+- [G-prefix — passive inherited cut invariant and later untouched volume](material-time/mg-rel-05/deduction/next-decision-G-prefix/README.md). Later untouched degree masses partly improve the competing-cut forecasts, but do not recover the observed reversals.
+- [D01-R1 — corrected propagation and matched timing prototype](material-time/mg-rel-05/deduction/next-decision-N-correction/README.md). Exact controls, legacy parity, measured subroutine acceleration and a versioned E7 supplement design.
+- [Coordinated NEXT-96 decision readout](material-time/mg-rel-05/deduction/next-decision-Q/READOUT.md). Summary of completed branches, native verification and independent next decisions.
