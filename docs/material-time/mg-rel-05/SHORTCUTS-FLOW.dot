@@ -1,0 +1,30 @@
+digraph plan {
+ graph [rankdir=TB, bgcolor="#f8fafc", pad=.32, nodesep=.32, ranksep=.38, fontname="DejaVu Sans", labelloc=t, label="MG-REL   /   What makes a shortcut effective?\n ", fontsize=21, fontcolor="#132a45"]
+ node [shape=box,style="filled,rounded",fillcolor="white",color="#b6c4d6",fontname="DejaVu Sans",fontsize=11,fontcolor="#122941",margin=".19,.12"]
+ edge [color="#607790",arrowsize=.7,fontname="DejaVu Sans",fontsize=10]
+ start [label="Coordinator  •  Snapshot b3b8cce9\nREC05 long / short = 3.05 at g5",fillcolor="#153653",fontcolor="white"]
+ a [label="A   /   Existing queues\nMG4 left 603   ·   MG5 left 13,167",fillcolor="#d9ecfd"]
+ b [label="B   /   Common deletions\n2–4   ·   5–9   ·   ≥10 original hops",fillcolor="#cdf4ea"]
+ c [label="C   /   Independent review\nCheck swaps and calibrate g6 costs",fillcolor="#ede5ff"]
+ a2 [label="Audit each drained window\nMixed → growth → shared probes"]
+ b2 [label="Test feasibility without gaps\nRecord failures and selection bias"]
+ c2 [label="Check solver error and memory\nDesign intervals and power study"]
+ gate [label="Can we match slots, resolve effects\nand afford the planned sample?",fillcolor="#fce8bb"]
+ block [label="No   /   Document blocker\nRevise design before new data",fillcolor="#ffe2df"]
+ freeze [label="Yes   /   Freeze protocol and code\nNew histories, thresholds, g6 prediction",fillcolor="#d8f4ec"]
+ a3 [label="E1 decision and E4 map\nE5–E7 calibration and readiness"]
+ run [label="B   /   Paired g3–g6 runs\nBoth roots, untreated and passive arms"]
+ audit [label="C   /   Rebuild and verify\nGaps, cycles, bottlenecks, inference"]
+ decision [label="Coordinator   /   Compare held-out g6\nGraded response, threshold or unresolved",fillcolor="#d8f4ec"]
+ end [label="Publish separate verdicts and missing data\nKeep MG5 holdouts sealed until release",fillcolor="#153653",fontcolor="white"]
+ start -> {a b c}
+ a -> a2 -> a3 -> end
+ b -> b2 -> gate
+ c -> c2 -> gate
+ gate -> {block freeze}
+ freeze -> run -> audit -> decision -> end
+ block -> end [style=dashed]
+ {rank=same; a b c}
+ {rank=same; a2 b2 c2}
+ {rank=same; block freeze}
+}
