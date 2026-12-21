@@ -1,0 +1,33 @@
+{
+  "status": "FAILED",
+  "error": "AssertionError()",
+  "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate",
+  "task": {
+    "dependencies": [
+      "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-candidate"
+    ],
+    "experiments": [
+      "E5"
+    ],
+    "gmax": 7,
+    "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-triangle-shuffle-candidate",
+    "kind": "growth",
+    "metrics": "cheap",
+    "task": {
+      "a": 25,
+      "b": 25,
+      "family": 50,
+      "grammar": "TD",
+      "history": 201,
+      "initial_graph": "triangle",
+      "kernel": "shuffle",
+      "match_kernel": "candidate",
+      "q": 50,
+      "root": 1
+    }
+  },
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+  "seconds": 0.020138602994848043,
+  "maxrss_kib": 1190104,
+  "log": "logs/2fe4b93f6882adb46235416326fa391ec76eebed18ffe8d741fd0a92f46fd702.log"
+}

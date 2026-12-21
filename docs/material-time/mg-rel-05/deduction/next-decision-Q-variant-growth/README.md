@@ -128,3 +128,29 @@ existing scheduler lock and adds validator provenance. The first
 direct recovery unit still runs the earlier trap-only wrapper; after
 its drain all newly failed states will be captured again before
 the corrected second wrapper is used.
+
+## First native recovery drained, second variant correction
+
+At 00:55:16 CET the trap-only direct recovery window completed.
+Native scheduler drained audit 9,438 COMPUTED, 8,209 PENDING,
+3 FAILED and 30 BLOCKED among the 17,680 original pilot IDs.
+[Independent first-recovery audit](../next-decision-Q-variant-review/FIRST-DRAIN.md)
+compares all 44 previous FAILED tasks and 605 previous blocked rows.
+All 44 now COMPUTED, 560 blocked reopened to PENDING, 12 became
+COMPUTED, three reached the distinct initial-vertex validator failure
+and 30 direct descendants remain BLOCKED. Every one of the original
+44 retained all 50 pre-failure artifacts and acquired four genuine
+trap files; prior blocked versions have been archived.
+
+[Second failure receipt](failure-second-20261221/receipt.json) captures
+the three uniform-edge triangle matched shuffle validation failures,
+30 dependency-blocked rows, exact underlying partial artifact hashes,
+raw logged exception and full direct recovery window journal.
+All three match the scoped initial-vertex validator diagnosis.
+The versioned second direct recovery unit
+mgrel839-growth-recovery-v2 started at 00:56 CET under the
+original scheduler with three workers, 3 GiB VM per process and
+one BLAS thread, 180-second admission budget. It uses the independently
+validated initial-vertex guard and the genuinely audited variant
+trap artifacts. Both failure archives were captured before this
+new recovery. At this checkpoint it has not yet drained.

@@ -1,0 +1,39 @@
+{
+  "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g6:base",
+  "task": {
+    "dependencies": [
+      "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate"
+    ],
+    "experiments": [
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "generation": 6,
+    "id": "probe:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate:g6:base",
+    "kind": "probe",
+    "tag": "base",
+    "task": {
+      "a": 25,
+      "b": 25,
+      "family": 50,
+      "grammar": "B",
+      "history": 201,
+      "initial_graph": "triangle",
+      "kernel": "shuffle",
+      "match_kernel": "candidate",
+      "q": 50,
+      "root": 0,
+      "schedule": "synchronous_generation"
+    }
+  },
+  "status": "BLOCKED",
+  "reason": "terminal non-COMPUTED prerequisite",
+  "dependencies": [
+    {
+      "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate",
+      "status": "BLOCKED"
+    }
+  ],
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "case": 4,
+    "tag": "base",
+    "attempts": [
+      {
+        "mode": "cached",
+        "status": "COMPUTED",
+        "attempt": {
+          "status": "EXITED",
+          "returncode": 0,
+          "process_wall_seconds": 174.1997656180174,
+          "headroom": {
+            "mem_available": 20902162432,
+            "load": 8.6,
+            "cpus": 16,
+            "disk_free": 242749845504,
+            "ok": true
+          },
+          "log": "case4-base-cached.log",
+          "log_sha256": "dc5acfc676e81001702f9a60c242f246e5ed4c39ecab6dfbbd38fca016c63793"
+        }
+      },
+      {
+        "mode": "gap_only",
+        "status": "COMPUTED",
+        "attempt": {
+          "status": "EXITED",
+          "returncode": 0,
+          "process_wall_seconds": 355.0066480069654,
+          "headroom": {
+            "mem_available": 21235314688,
+            "load": 6.97,
+            "cpus": 16,
+            "disk_free": 242916945920,
+            "ok": true
+          },
+          "log": "case4-base-gap_only.log",
+          "log_sha256": "f4c8e96b41e7e1428a062f47d1226ed2c4eab9e254c3a5b32ab82652f8fbb986"
+        }
+      }
+    ],
+    "original_reference_gap": "HELD_RESOURCE_SCOPE",
+    "status": "HELD",
+    "independent_parity": true
+  },
+  {
+    "case": 5,
+    "tag": "base",
+    "attempts": [
+      {
+        "mode": "cached",
+        "status": "COMPUTED",
+        "attempt": {
+          "status": "EXITED",
+          "returncode": 0,
+          "process_wall_seconds": 225.67474162502913,
+          "headroom": {
+            "mem_available": 21367345152,
+            "load": 5.99,
+            "cpus": 16,
+            "disk_free": 242759315456,
+            "ok": true
+          },
+          "log": "case5-base-cached.log",
+          "log_sha256": "f912cad960863532a1b79775e0c189c450d0578b0b9e2a54833329032cecb795"
+        }
+      },
+      {
+        "mode": "gap_only",
+        "status": "COMPUTED",
+        "attempt": {
+          "status": "EXITED",
+          "returncode": 0,
+          "process_wall_seconds": 218.54544681403786,
+          "headroom": {
+            "mem_available": 20277489664,
+            "load": 8.61,
+            "cpus": 16,
+            "disk_free": 227428446208,
+            "ok": true
+          },
+          "log": "case5-base-gap_only.log",
+          "log_sha256": "71e49c7116a7cba477493827b38db74125c65d0e6afad56badbcc924e8e1690b"
+        }
+      }
+    ],
+    "original_reference_gap": "HELD_RESOURCE_SCOPE",
+    "fixture_attempt": {
+      "status": "EXITED",
+      "returncode": 0,
+      "process_wall_seconds": 16.558665948046837,
+      "headroom": {
+        "mem_available": 20062564352,
+        "load": 5.98,
+        "cpus": 16,
+        "disk_free": 242777182208,
+        "ok": true
+      },
+      "log": "fixture-case5.log",
+      "log_sha256": "c5bc461287cc969684b51f39b22fd2211b8c3f9c92add1cc31cb3e53e0b05936"
+    },
+    "status": "HELD",
+    "independent_parity": true
+  }
+]
