@@ -1,0 +1,25 @@
+{
+  "native_events": [
+    {
+      "event": "startup_dependency_recovery",
+      "reopened": 0
+    },
+    {
+      "event": "drained_full_audit",
+      "reason": "drained",
+      "checked": 17680,
+      "counts": {
+        "COMPUTED": 9450,
+        "PENDING": 8230
+      }
+    }
+  ],
+  "raw_canonical_states": {
+    "COMPUTED": 9450
+  },
+  "absent_pending": 8230,
+  "actual_FAILED": 0,
+  "actual_BLOCKED": 0,
+  "stranded_blocked": 0,
+  "status": "PASS"
+}
