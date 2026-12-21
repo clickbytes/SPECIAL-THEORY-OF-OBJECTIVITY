@@ -6,7 +6,8 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from route_tranche import (ClosedArchive, approved_domains, census, digest_bytes, encoded, growth_metadata, g7_gate,
+from revision_routing import routing
+from route_tranche import (ClosedArchive, approved_domains, apply_domain_pair_cap, census, digest_bytes, engine_contract, encoded, growth_metadata, g7_gate,
                            materialize, partition, state_path)
 
 
@@ -129,6 +130,45 @@ class RoutingTest(unittest.TestCase):
                 deferred=census("fixture","a","receipt",[],0,1,1,2,domains=["TD/uniform_edge/path_2/g7"])
                 self.assertEqual(deferred["selected_batches"],[])
                 self.assertEqual(deferred["status_counts"]["DEFERRED_LOWER_PRIORITY"],668)
+
+    def test_cumulative_pair_cap_is_per_exact_domain(self):
+        rows=[]
+        for g in (3,4):
+            for i in range(4):
+                for row in pair(g,f"growth-{i}"):
+                    row["status"]="PRIOR_OR_RESERVED" if i==0 else "ELIGIBLE_METADATA"
+                    rows.append(row)
+        apply_domain_pair_cap(rows,2)
+        selected=[r for r in rows if r["status"]=="ELIGIBLE_METADATA"]
+        self.assertEqual(len(selected),4)
+        self.assertEqual({r["native_growth_id"] for r in selected},{"growth-1"})
+
+    def test_cross_revision_prior_routes_and_explicit_engine_pin(self):
+        from native import canonical,digest,sha
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            engine=root/"fast_executor.py"
+            engine.write_text('SCHEMA="mgrel05.full-probe.R4-fast-first-v1"\nPREFIX="MG5-PROBE-R4-"\ndef code_manifest(): return {"schema":SCHEMA,"files":{}}\n')
+            pinned=engine_contract(engine)
+            self.assertEqual(pinned["schema"],"mgrel05.full-probe.R4-fast-first-v1")
+            self.assertEqual(pinned["entrypoint_sha256"],sha(engine))
+            engine.write_text(engine.read_text()+"# altered\n")
+            self.assertNotEqual(pinned,engine_contract(engine))
+            def fixture(name,schema,prefix,probe):
+                ws=root/name;ws.mkdir();code={"schema":schema}
+                identity=dict(native_probe_id=probe,native_release_sha256="release",release_code_sha256=digest(code))
+                identifier=prefix+digest(identity)
+                (ws/"tasks.jsonl").write_bytes(canonical(dict(id=identifier,identity=identity))+b"\n")
+                (ws/"coverage.jsonl").write_bytes(canonical(dict(status="READY",final_id=identifier,native_probe_id=probe))+b"\n")
+                header=dict(schema=schema,code=code,code_sha256=digest(code),native_release_sha256="release",ready=1,requested=1,coverage_counts={"READY":1},tasks_sha256=sha(ws/"tasks.jsonl"),coverage_sha256=sha(ws/"coverage.jsonl"))
+                (ws/"manifest.json").write_bytes(encoded(header));(ws/"manifest.sha256").write_text(sha(ws/"manifest.json")+"\n")
+                return ws
+            r3=fixture("r3","mgrel05.full-probe.R3-executor-v1","MG5-PROBE-R3-","probe-x")
+            r4=fixture("r4","mgrel05.full-probe.R4-fast-first-v1","MG5-PROBE-R4-","probe-y")
+            collision=fixture("collision","mgrel05.full-probe.R4-fast-first-v1","MG5-PROBE-R4-","probe-x")
+            self.assertEqual(routing([r3,r4])["assigned"],2)
+            with self.assertRaises(ValueError):
+                routing([r3,collision])
 
     def test_resource_guard_precedes_any_destination_write(self):
         with tempfile.TemporaryDirectory() as temp:

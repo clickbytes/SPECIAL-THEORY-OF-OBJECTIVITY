@@ -6,12 +6,14 @@ import json
 from pathlib import Path
 import subprocess
 import shutil
+import sys
 
 from archive_source import BASE, extract
 from coverage_mapping import projection
-from executor import plan, atomic
-from native import sha
-from routing_audit import routing, source_receipt
+from executor import plan, atomic, code_manifest, SCHEMA as R3_SCHEMA, PREFIX as R3_PREFIX
+from native import sha, digest
+from routing_audit import source_receipt
+from revision_routing import routing, CONTRACTS
 
 GIB = 1024**3
 SCHEMA = "MG5-R3-closed-tranche-v1"
@@ -146,6 +148,46 @@ def partition(rows, batches, cap):
     return partitions
 
 
+def engine_contract(entrypoint=None):
+    default = Path(__file__).with_name("executor.py")
+    path = Path(entrypoint).resolve() if entrypoint else default
+    if path == default:
+        result = dict(schema=R3_SCHEMA,prefix=R3_PREFIX,code=code_manifest())
+    else:
+        script = """import importlib.util,json,sys
+from pathlib import Path
+p=Path(sys.argv[1]);sys.path.insert(0,str(p.parent))
+spec=importlib.util.spec_from_file_location(p.stem,p)
+m=importlib.util.module_from_spec(spec);sys.modules[p.stem]=m;spec.loader.exec_module(m)
+print(json.dumps(dict(schema=m.SCHEMA,prefix=m.PREFIX,code=m.code_manifest()),sort_keys=True))
+"""
+        result = json.loads(subprocess.check_output([sys.executable,"-c",script,str(path)],cwd=path.parent))
+    if CONTRACTS.get(result["schema"]) != result["prefix"] or result["code"]["schema"] != result["schema"]:
+        raise ValueError("unsupported engine runtime contract")
+    return dict(entrypoint=str(path),entrypoint_sha256=sha(path),schema=result["schema"],prefix=result["prefix"],
+                code_sha256=digest(result["code"]),code=result["code"])
+
+
+def apply_domain_pair_cap(rows, cap):
+    if cap is None:
+        return
+    if cap < 1:
+        raise ValueError("domain pair cap must be positive")
+    used = defaultdict(set)
+    candidates = defaultdict(list)
+    for row in rows:
+        key = domain_key(row)
+        if row["status"] == "PRIOR_OR_RESERVED":
+            used[key].add(row["native_growth_id"])
+        elif row["status"] == "ELIGIBLE_METADATA":
+            candidates[key].append(row)
+    for key, group in candidates.items():
+        allowed = set(sorted({r["native_growth_id"] for r in group})[:max(0,cap-len(used[key]))])
+        for row in group:
+            if row["native_growth_id"] not in allowed:
+                row["status"] = "DEFERRED_DOMAIN_PAIR_CAP"
+
+
 def domain_key(proposal):
     return "/".join(proposal[k] for k in ("grammar", "schedule", "initial_graph")) + f"/g{proposal['generation']}"
 
@@ -158,7 +200,7 @@ def approved_domains(requested, proposals):
     return sorted(chosen)
 
 
-def census(repo, revision, receipt_path, prior, expected_prior, seed, batches, cap, allowlist=None, domains=None):
+def census(repo, revision, receipt_path, prior, expected_prior, seed, batches, cap, allowlist=None, domains=None, pair_cap=None, entrypoint=None):
     if seed < 0:
         raise ValueError("negative seed")
     archive = ClosedArchive(repo, revision)
@@ -177,6 +219,7 @@ def census(repo, revision, receipt_path, prior, expected_prior, seed, batches, c
             raise ValueError("prior release or paired seed mismatch")
     approved, gate = g7_gate(allowlist, archive, release_sha, proposals)
     domain_filter = approved_domains(domains, proposals)
+    engine = engine_contract(entrypoint)
     growth = {}
     rows = []
     for p in proposals:
@@ -219,6 +262,7 @@ def census(repo, revision, receipt_path, prior, expected_prior, seed, batches, c
         for r in eligible:
             if r["generation"] == 7:
                 r["status"] = "DEFERRED_LOWER_PRIORITY"
+    apply_domain_pair_cap(rows,pair_cap)
     chosen = partition([r for r in rows if r["status"] == "ELIGIBLE_METADATA"],batches,cap)
     selected = {i for batch in chosen for i in batch}
     for r in rows:
@@ -236,7 +280,7 @@ def census(repo, revision, receipt_path, prior, expected_prior, seed, batches, c
         selected_growth.add(identifier)
     return dict(schema=SCHEMA,stage="METADATA_ONLY",repo=str(archive.repo),commit=archive.commit,
                 receipt=receipt,release_sha256=release_sha,seed=seed,requested_batches=batches,cap=cap,
-                prior=registry["manifests"],expected_prior=expected_prior,g7_gate=gate,approved_domains=domain_filter,
+                prior=registry["manifests"],expected_prior=expected_prior,g7_gate=gate,approved_domains=domain_filter,domain_pair_cap=pair_cap,engine=engine,
                 total=len(rows),growth_counts=dict(Counter(growth[i]["status"] for i in {p["native_growth_id"] for p in proposals})),
                 status_counts=dict(Counter(r["status"] for r in rows)),
                 by_generation={str(g):dict(Counter(r["status"] for r in rows if r["generation"]==g)) for g in range(3,8)},
@@ -258,6 +302,8 @@ def materialize(report, destination):
     manifests = [x["root"] for x in report["prior"]]
     if routing(manifests)["manifests"] != report["prior"]:
         raise ValueError("prior registry changed before prepare")
+    if engine_contract(report["engine"]["entrypoint"]) != report["engine"]:
+        raise ValueError("selected engine changed before prepare")
     root.mkdir(parents=True,exist_ok=False)
     (root/"census.json").write_bytes(encoded(report))
     receipt = extract(repo,report["commit"],root/"source",[i for batch in report["selected_batches"] for i in batch])
@@ -270,8 +316,26 @@ def materialize(report, destination):
         if routing(manifests)["manifests"][:len(report["prior"])] != report["prior"]:
             raise ValueError("prior registry changed during prepare")
         ws = root/f"batch-{index}"
-        result = plan(root/"source",ws,ids,False,report["seed"],None,manifests)
-        if result["ready"] != len(ids) or result["coverage_counts"] != {"READY":len(ids)}:
+        engine = report["engine"]
+        if engine_contract(engine["entrypoint"]) != engine:
+            raise ValueError("engine changed during prepare")
+        if engine["entrypoint"] == str(Path(__file__).with_name("executor.py")):
+            compatible = [m for m in manifests if json.loads((Path(m)/"manifest.json").read_bytes())["schema"] == R3_SCHEMA]
+            result = plan(root/"source",ws,ids,False,report["seed"],None,compatible)
+        else:
+            command = [sys.executable,engine["entrypoint"],"plan","--workspace",str(ws),"--native-root",str(root/"source"),"--seed",str(report["seed"])]
+            for identifier in ids:
+                command.extend(("--probe-id",identifier))
+            for manifest in manifests:
+                manifest_schema=json.loads((Path(manifest)/"manifest.json").read_bytes())["schema"]
+                if engine["schema"] != R3_SCHEMA or manifest_schema == R3_SCHEMA:
+                    command.extend(("--prior-manifest",manifest))
+            result = json.loads(subprocess.check_output(command,cwd=Path(engine["entrypoint"]).parent))
+        header = json.loads((ws/"manifest.json").read_bytes())
+        if header["schema"] != engine["schema"] or header["code_sha256"] != engine["code_sha256"] or header["code"] != engine["code"]:
+            raise ValueError("prepared manifest does not match pinned engine")
+        actual_ids = {json.loads(line)["identity"]["native_probe_id"] for line in (ws/"tasks.jsonl").read_text().splitlines()}
+        if actual_ids != set(ids) or result["ready"] != len(ids) or result["coverage_counts"] != {"READY":len(ids)}:
             raise ValueError("batch source validation incomplete; retain candidate for inspection")
         results.append(dict(workspace=str(ws),ready=len(ids),manifest_sha256=result["manifest_sha256"]))
         manifests.append(str(ws))
@@ -297,10 +361,12 @@ def main():
     parser.add_argument("--cap", type=int, default=128)
     parser.add_argument("--g7-allowlist")
     parser.add_argument("--domain", action="append", default=[], help="exact grammar/schedule/initial_graph/generation; overrides default approved low domains")
+    parser.add_argument("--domain-pair-cap", type=int, help="cumulative pair cap per exact domain including generation; prior/reserved pairs count")
+    parser.add_argument("--executor", help="explicit compatible executor.py or fast_executor.py path; default local R3")
     parser.add_argument("--output", required=True)
     parser.add_argument("--expected-census-sha256")
     a = parser.parse_args()
-    report = census(a.repo,a.commit,a.receipt,a.prior_manifest,a.expected_prior,a.seed,a.batches,a.cap,a.g7_allowlist,a.domain)
+    report = census(a.repo,a.commit,a.receipt,a.prior_manifest,a.expected_prior,a.seed,a.batches,a.cap,a.g7_allowlist,a.domain,a.domain_pair_cap,a.executor)
     value = encoded(report)
     if a.stage == "census":
         output = atomic.safe_workspace(a.output,a.repo)
