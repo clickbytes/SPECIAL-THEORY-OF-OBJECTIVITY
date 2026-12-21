@@ -1,0 +1,329 @@
+{
+  "status": "COMPUTED",
+  "output": {
+    "task": {
+      "family": 50,
+      "history": 201,
+      "root": 0,
+      "q": 50,
+      "a": 25,
+      "b": 25,
+      "kernel": "shuffle",
+      "match_kernel": "candidate",
+      "grammar": "B",
+      "schedule": "synchronous_generation",
+      "initial_graph": "triangle"
+    },
+    "gmax": 7,
+    "metrics": "cheap",
+    "seconds": 33.007733153994195,
+    "variant_trap_augmentation": [
+      "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-base-trap.json",
+      "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-10-trap.json",
+      "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-base-trap.json",
+      "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-10-trap.json"
+    ]
+  },
+  "output_manifest": [
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g3-10.json",
+      "size": 2985,
+      "sha256": "130f33db9a0bba900e8c6ae8e09130d7a2154a6849f74fe627b1f93815057e68"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g3-10.meta-v1.json",
+      "size": 796,
+      "sha256": "b9e640c17233785075f79a0e0a46c3880d9ae5119b28c31d43690b7d2ada826e"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g3-10.npz",
+      "size": 2126,
+      "sha256": "e411aac22c5da9d578fc89c831b0cc92bd6769df72ec013bb1afb45e322c1d6f"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g3-base.json",
+      "size": 2824,
+      "sha256": "bae43e8d4c42e15cc89a634fbc1a3380aea608683e14c5bccb484fe129baa64a"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g3-base.meta-v1.json",
+      "size": 1842,
+      "sha256": "55accbc291bd9e0efec067972f52feed4e50aa8e3dfbc74598ca0d5c72110bd3"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g3-base.meta-v1.npz",
+      "size": 5303,
+      "sha256": "0d828986d596d00303f513ec01fbdf93f400eaa98f35a5d5ad2c9d935edfe589"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g3-base.npz",
+      "size": 2065,
+      "sha256": "185504d138e93839e4e6006656290a6d7244a3fa8a667b97e72c69141a3b2a69"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g3-growth.json",
+      "size": 2472,
+      "sha256": "38da6d240858d91f419897d600287770ef99e3f76b6529e9b6347c0784110635"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g4-10.json",
+      "size": 2988,
+      "sha256": "326c92648ed7af4c11d9c75657b5c3714fcd77982e515dcaf3e8b87c49652434"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g4-10.meta-v1.json",
+      "size": 798,
+      "sha256": "2782fee1935b9b0fa27a17dfcf589863ac054b92c170f249b68d8524bdce7a79"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g4-10.npz",
+      "size": 11298,
+      "sha256": "11fcf7b8ba1cf4f758daf384e35fc57159075a45dbe393dd65b50faeaca617e2"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g4-base.json",
+      "size": 2822,
+      "sha256": "0cf7a88e806d31a5de14304f200f29102dceff8ce62098dc5ce1e98bd178c3cc"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g4-base.meta-v1.json",
+      "size": 1844,
+      "sha256": "b9b26850fcf6aa1d7f4bbfd8a7c64e47b70a16a976682e490dd3272678c01972"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g4-base.meta-v1.npz",
+      "size": 21601,
+      "sha256": "9a5258560820fd7c92f57b4a8acc37dc517f481e8b12fcce43a0e10ddc021fe6"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g4-base.npz",
+      "size": 10816,
+      "sha256": "16bbf8e3daec846ac2e61b45a7439e0ddc79ddf08fc93d67d5b401e927426233"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g4-growth.json",
+      "size": 2470,
+      "sha256": "0de950e179189cbc29a524b0442615b763c44e75c4dbff26b706caa54a53c0ec"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g5-10.json",
+      "size": 3001,
+      "sha256": "9dac6200b550c3d2e9739c4b837d1b9e175fd5c5adbac9493b97a734c6b49443"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g5-10.meta-v1.json",
+      "size": 801,
+      "sha256": "c87fc24f1cfe6b04f047e123506331f2964179be8ac8548f9bf530ee9f15c734"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g5-10.npz",
+      "size": 61895,
+      "sha256": "7ac277893eb367d0a9e410c59db63217a310171f43aaab3166e7621f7c138bf0"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g5-base.json",
+      "size": 2828,
+      "sha256": "1286d08247af39e6aa249bbc5b9c874c3d0cc00d0fb218ce47440753f6e1e95b"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g5-base.meta-v1.json",
+      "size": 1847,
+      "sha256": "c388ea9e552cf94370bf84631ea4f1ddfa3b97e1d0b8d3b5d50a69d4c16bd9b1"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g5-base.meta-v1.npz",
+      "size": 116001,
+      "sha256": "f86651e4692748a8bb6e255b4d9d3413e62389e24fa88d1bf9e70331060d3db3"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g5-base.npz",
+      "size": 59478,
+      "sha256": "a4ca03cdedd00172085d39646e2316fccb33a66f76a2321a65057de3dc21ce1d"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g5-growth.json",
+      "size": 2476,
+      "sha256": "73e3cb412632dbea7a76519f00fc1d8c7bab8e387fc2a9fb1a7fea994b75a9ed"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-10-trap.json",
+      "size": 908,
+      "sha256": "a58db4d1e82ffbeed1c5c25257ae3e8bd01f1653e1d8a4f0127a501176650949"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-10.json",
+      "size": 3022,
+      "sha256": "7d379b77bf91fbdf95288121a5e16df02471346aa906f642eaa53bc3e006b465"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-10.meta-v1.json",
+      "size": 804,
+      "sha256": "2b1658a0dbb632dd7964f26c84f6eaa34c42c107219c5c604fe3fccb49048ab0"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-10.npz",
+      "size": 366336,
+      "sha256": "3b66c59b7fdf5c2ae170a10e128949f439248bf57105d0fe509fae2ecf244de4"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-base-trap.json",
+      "size": 911,
+      "sha256": "0b209e1c0c807c25cd82fb156cd480f3876a81040eb6d4fd429de8b290012605"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-base.json",
+      "size": 2843,
+      "sha256": "7d951d075160017d28fceca4cb819df991ed871d2f094645d70c3d77a04fbda4"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-base.meta-v1.json",
+      "size": 1850,
+      "sha256": "c205bf369ca333dd19e427d9200d03d38f68056374646ed26066e0e711f3fa11"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-base.meta-v1.npz",
+      "size": 672403,
+      "sha256": "f87837212e5bb2a5511c170e86106adb340171366da499e181355759aded5050"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-base.npz",
+      "size": 352166,
+      "sha256": "a0fa6f9fa9effc97bbf138380e95a933eb897736f22c9910d32ad9c580fa75b0"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g6-growth.json",
+      "size": 2491,
+      "sha256": "50e09f9420e6d532249e0324d3e4cb11919ec66054d9464080db0b03b3f0c097"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-10-trap.json",
+      "size": 913,
+      "sha256": "4c7a7ba05af10b6d2df9b92e121c28c02087bdbbe697bdbdd189563823ed33af"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-10.json",
+      "size": 3033,
+      "sha256": "e768e7ea92d7801ea19782133a0019ffb40c7c81c5f09d8e6a790bea48aa3946"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-10.meta-v1.json",
+      "size": 805,
+      "sha256": "a7860e5a515062ab4e6410937d1de4d6736e1a7ad09e93b85c376a64088ee3cf"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-10.npz",
+      "size": 2189941,
+      "sha256": "85416afe224ab29a178aca17b47130b5319b77de4f7756d0fd8f9f588c0b11f6"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-base-trap.json",
+      "size": 917,
+      "sha256": "b6678059820af2895faeaaecda56441aef56ae763a8cac48d60b2fb707d2d12e"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-base.json",
+      "size": 2848,
+      "sha256": "13b55bb8b04391f496cf8174c68af828b4632bfda43d94da80f41df045de855b"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-base.meta-v1.json",
+      "size": 1851,
+      "sha256": "cb75e2692c7b16429b751ec4dbc2e75ab0a273816d431cf8078779e88c889f34"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-base.meta-v1.npz",
+      "size": 4030881,
+      "sha256": "eb9f9c2df9db4c21abba8e447eaf4b40d1cae476e487fb5078931ddcc523c131"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-base.npz",
+      "size": 2107043,
+      "sha256": "2e42d8b325faa54a76c545313379250a148d00be54be8c07b8b9b929ea7e8b9d"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/g7-growth.json",
+      "size": 2496,
+      "sha256": "d76478a483f7dc233ca75538364229372afdafb0df44e8bff37146b76b85e843"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g3.json",
+      "size": 928,
+      "sha256": "aadbb87b332c39e8876e00d5d854efe3602c655f2839a83b365ee22f3af0cfad"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g3.npy",
+      "size": 257,
+      "sha256": "fbade458b9ae864b7fef65cd821a9287304a4ccfd0b0b6a80eea774c4ab9fcc3"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g4.json",
+      "size": 929,
+      "sha256": "c299a05bf350a5c945f66611670119f7251d14f21be979cf4b59504fe396c3ec"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g4.npy",
+      "size": 905,
+      "sha256": "b39e0c6ec1e9eeacef3594ddfaa579f40c9a6c098365fb00eccb4973c3d698ea"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g5.json",
+      "size": 931,
+      "sha256": "46fe3b36cd0a43165bf6713d30bb72a35384894bcfa3c801cff29b91a9ad8716"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g5.npy",
+      "size": 4793,
+      "sha256": "b027e86131cd58206b48ef8d0d44c23fe1c7131646b42781de8a737e1b2dab47"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g6.json",
+      "size": 933,
+      "sha256": "0500f8c6a4dc5bed7cddd44f4a02fa6db39aeda08ba97befcf9c7a92cb9a35b7"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g6.npy",
+      "size": 28121,
+      "sha256": "94754eb847f4a0ed1fcb86f693059eba4b53c9e811abd36bc113a383f1c92e62"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g7.json",
+      "size": 934,
+      "sha256": "19ff512a925fa095d835340583c7107e5fe8f9bb85dcde3b27b052943d19f524"
+    },
+    {
+      "path": "data/f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate/sequence-g7.npy",
+      "size": 168089,
+      "sha256": "b8e95a374883746f44b2c45bc1c5e64f887d34ddd95e45127d313a529ff9a459"
+    }
+  ],
+  "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate",
+  "task": {
+    "dependencies": [
+      "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-candidate"
+    ],
+    "experiments": [
+      "E5"
+    ],
+    "gmax": 7,
+    "id": "grow:f50-h201-r0-q05000-a02500-b02500-B-sched-synchronous_generation-init-triangle-shuffle-candidate",
+    "kind": "growth",
+    "metrics": "cheap",
+    "task": {
+      "a": 25,
+      "b": 25,
+      "family": 50,
+      "grammar": "B",
+      "history": 201,
+      "initial_graph": "triangle",
+      "kernel": "shuffle",
+      "match_kernel": "candidate",
+      "q": 50,
+      "root": 0,
+      "schedule": "synchronous_generation"
+    }
+  },
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766",
+  "seconds": 57.349719126999844,
+  "maxrss_kib": 1396312,
+  "log": "logs/c548ca9277d2343e2d800ee630e3f1dabd36cd3d739c4790656789edea25de02.log"
+}
