@@ -1,0 +1,38 @@
+{
+  "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g3:10",
+  "task": {
+    "dependencies": [
+      "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity"
+    ],
+    "experiments": [
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "generation": 3,
+    "id": "probe:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity:g3:10",
+    "kind": "probe",
+    "tag": "10",
+    "task": {
+      "a": 25,
+      "b": 25,
+      "family": 50,
+      "grammar": "TD",
+      "history": 201,
+      "initial_graph": "path_2",
+      "kernel": "identity",
+      "match_kernel": null,
+      "q": 50,
+      "root": 1
+    }
+  },
+  "status": "BLOCKED",
+  "reason": "terminal non-COMPUTED prerequisite",
+  "dependencies": [
+    {
+      "id": "grow:f50-h201-r1-q05000-a02500-b02500-TD-sched-uniform_edge-init-path_2-identity",
+      "status": "FAILED"
+    }
+  ],
+  "code_sha256": "a7109966eada4f2e544ecac801783fce8d08d19c5f6997e65f84529851aa3766"
+}
