@@ -1,0 +1,86 @@
+{
+  "source_sha256": "00092907565170567a52770f6540463c7aadb4ae2c3231bec063fb6c08135156",
+  "final_code_sha256": "b96673998a99c1f02dc93dfbe8c9a2229595c236dfdbd48fb23563cb3a924241",
+  "rows": [
+    {
+      "name": "K2",
+      "final_gate": false,
+      "exact_interval": null
+    },
+    {
+      "name": "path17",
+      "final_gate": true,
+      "exact_interval": {
+        "exact_ok": true,
+        "lower": [
+          1,
+          0
+        ],
+        "upper": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "name": "cycle24",
+      "final_gate": true,
+      "exact_interval": {
+        "exact_ok": true,
+        "lower": [
+          1,
+          0
+        ],
+        "upper": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "name": "star32",
+      "final_gate": true,
+      "exact_interval": {
+        "exact_ok": true,
+        "lower": [
+          1,
+          0
+        ],
+        "upper": [
+          31,
+          0
+        ]
+      }
+    },
+    {
+      "name": "barbell24",
+      "final_gate": true,
+      "exact_interval": {
+        "exact_ok": true,
+        "lower": [
+          1,
+          0
+        ],
+        "upper": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "name": "D",
+      "final_gate": true,
+      "exact_interval": {
+        "exact_ok": true,
+        "lower": [
+          1,
+          0
+        ],
+        "upper": [
+          2,
+          0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Large triangle fast numerical gap replay
+
+21 December 2026. **Both large triangle finite numerical gap controls agree with the independently screened N02 reference while using much less time.** The protocol [FAST-VARIANT-PROTOCOL.md](FAST-VARIANT-PROTOCOL.md) was frozen at `814220349d`, and dependency-code pinning was finalized at `7b31f3d232` before execution. [Raw candidate receipts](evidence/fast-triangle/) are at `0b0b9b9f125dc7b87283f2f629fe64f9de3703d3`. The fixed linked cached receipts retain full N02 calculations and exact graph/snapshot refs. Both graphs have 671847 vertices, 839808 edges and the same fresh candidate/root0 grammar B start size, with different fixed schedules.
+
+| Schedule | N02 numerical gap | N02 s | Fast candidate s | Gap-cost ratio | Candidate RSS KiB | Relative gap difference | Two-shift agreement |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| uniform | 6.2417545707e-8 | 79.315 | 12.372 | 6.41 | 546524 | 1.16e-9 | 2.77e-10 |
+| synchronous | 1.0609182484e-8 | 166.810 | 11.778 | 14.16 | 551116 | 5.09e-9 | 2.39e-9 |
+
+Both candidates independently performed original-operator residual and null-overlap checks, two negative-shift eigensolves, and dual-order numeric inertia counts one and two at the bracketing thresholds. Both passed the registered <=1e-7 relative scalar criterion. Every raw run and numerical bracket is retained. The candidate runs used one worker, one BLAS thread, 3 GiB VM cap, nice>=10 and independent 600s individual attempts. The standalone peak RSS is separate from cached full-job peak. Timings are descriptive, with nonrandomized host load.
+
+These two large numeric successes supplement the earlier two same-size single-edge fresh B controls with separate exact N03 endpoint certificates. They do not establish an exact triangle index certificate. They also do not qualify the entire TD/B native release distribution. The next candidate validation should use paired actual native g7 TD/B roots, kernels and base/10 controls, including failures and small-gap/near-degeneracy cases. A future fast-first solver may retain original N02 as fallback when candidate residual, alignment, shift agreement or bracket checks fail, and preserve explicit holds if both fail. This would require new versioned code identity, route admission and recovery/compatibility evidence. The active R3 native manifests continue using the full N02 numerical method.
