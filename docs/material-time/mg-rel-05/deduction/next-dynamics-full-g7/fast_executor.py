@@ -69,6 +69,7 @@ def fast_gate(candidate):
             numbers=(a,b,r0,r1,row['null_alignment_error'],row['positive_null_overlap'])
             if (not all(finite_number(x) for x in numbers) or row['valid'] is not True or b<=1e-12
                     or abs(a)>=min(1e-12,1e-4*b) or min(r0,r1)<0 or max(r0,r1)>=min(1e-10,1e-4*b)
+                    or r0>min(1e-12,1e-4*b)
                     or not 0<=row['null_alignment_error']<=1e-10 or not 0<=row['positive_null_overlap']<=1e-10):return False
         agreement=abs(runs[1]['values'][1]/gap-1)
         reported=candidate['relative_agreement']
@@ -140,7 +141,7 @@ def selected_gate(result,n):
 
 def code_manifest():
     result=ORIGINAL_MANIFEST();result['schema']=SCHEMA
-    paths=(Path(__file__).resolve(),HERE/'FAST-EXECUTOR-PROTOCOL.md',HERE/'gap_bench.py',
+    paths=(Path(__file__).resolve(),HERE/'FAST-EXECUTOR-PROTOCOL.md',HERE/'FAST-EXECUTOR-GATE-REVISION.md',HERE/'gap_bench.py',
            HERE.parent/'next-decision-N-supplement/bigbench.py',HERE.parent/'next-decision-N-supplement/certificate.py',
            HERE.parent/'next-decision-N-supplement/certificate_extension.py')
     result['files'].update({str(path.relative_to(engine.LAB)):sha(path) for path in paths})

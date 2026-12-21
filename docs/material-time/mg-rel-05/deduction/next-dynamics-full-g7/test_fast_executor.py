@@ -25,9 +25,10 @@ def test_numeric_gate_and_fallback():
     assert r4.fast_gate(fast) and r4.n02_gate(n02)
     selected=r4.fast_first(671847,[],candidate_solver=lambda n,e:fast,fallback_solver=lambda n,e:pytest.fail('fallback called'))
     assert selected['fast_first']['selected']=='fast' and r4.selected_gate(selected,671847)
-    for key in ('residual','null','count','threshold','congruence','nonfinite','shift'):
+    for key in ('residual','null_residual','null','count','threshold','congruence','nonfinite','shift'):
         bad=deepcopy(fast)
         if key=='residual':bad['runs'][0]['residuals'][1]=1.
+        elif key=='null_residual':bad['runs'][0]['residuals'][0]=2e-12
         elif key=='null':bad['runs'][0]['null_alignment_error']=.1
         elif key=='count':bad['brackets'][-1]['lower_counts'][1]['count']=2
         elif key=='threshold':bad['brackets'][-1]['lower']*=.9
