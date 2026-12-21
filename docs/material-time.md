@@ -545,3 +545,5 @@ The [MG-REL deduction report](material-time/mg-rel-05/deduction/README.md) gives
 - [Corrected g5/g6 safety sample](material-time/mg-rel-05/deduction/next-dynamics-full-g7/EXECUTOR-READOUT.md): 32/32 independently audited numerical gap and corrected dynamics outputs, 16 paired source contexts, original native probe state unchanged.
 
 - [First recovery drain and second validator handoff](material-time/mg-rel-05/deduction/next-decision-Q-variant-growth/README.md). Original 44/44 failed tasks recovered with all prior artifact hashes unchanged; three separately diagnosed triangle shuffles and 30 dependent states captured and second wrapper started.
+
+[21 December 2026 · Recovery and R4 checkpoint](material-time/mg-rel-05/deduction/DRAIN-R4.md) records 9,450 completed pilot tasks, all 47 failures recovered, 832 separate corrected probes and a 24-case numerical calibration. Local geometric universality remains unresolved. The proposed next test checks the faster gap calculation on a different history.
