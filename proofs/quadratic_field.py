@@ -37,6 +37,8 @@ QF4 The energy of the field at onset, as a fraction of the matter density (const
     [91, 92] on ultralight axions, NOT an axi-Higgs result: they write that it "could be relaxed in the axi-Higgs
     model"; the windows here run to 1e-28 eV, beyond the stated mass range; V185 F5) this needs
     C >= xi^2 dv_rec / 0.09: 0.11 for xi = 1, 0.25 for xi = 1.5, 1.0 for xi = 3 (dv_rec = 1 percent).
+    Noted 2026-12-25: newer limits give about 0.85 percent, so C of 0.7 to 1.2, and free fall is computed;
+    see proofs/quadratic_medium.py and the third note of row N12.
 QF5 The window. For dv_rec = 1 percent, the masses allowed lie between m_lo(xi), where QF2 saturates, and
     m_hi(xi) = xi H(z_rec), where the onset reaches recombination. Computed below by `window`.
 Not computed (stated as limits of this module): oscillation during recombination (m > xi H_rec: the CMB then

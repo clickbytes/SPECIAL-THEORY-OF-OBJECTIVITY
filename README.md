@@ -117,6 +117,7 @@ How the new axis depends on the old ones is not fixed by the picture, so three d
 |:-:|---|---|
 | 1 | [The theory on one page](docs/summary.md) | the principle, what follows, the form of the closure, how it can fail |
 | 2 | [The theory in full](docs/theory.md) | postulates, every proposition with its proof, the table of bounds, what is not proved |
+| 2a | [What would refute it](docs/what-would-refute.md) | each statement or open possibility, what would count against it, where it stands |
 | 3 | [Correspondence](docs/correspondence.md) | the dictionary between Einstein and objectivity, and its edges (singularities, the Planck regime, quantum states) |
 | 4 | [The space of theories](docs/theory-space.md) | the cGh cube, objectivity's axis ε, three dependency models, the desert as the missing coordinate μ |
 | 5 | [Decision O5](docs/decision-o5.md) | the form of the closure, local with an optional global form |
@@ -143,6 +144,7 @@ Each proposition is a Python function in [`proofs/`](proofs/) that fails if the 
 | L1–L16 | the space of theories: limits, dependency models, the desert as an edge and what can fill it | [`theory_space.py`](proofs/theory_space.py) |
 | N1–N11 | the numbers behind the observable O6 | [`core_numbers.py`](proofs/core_numbers.py) |
 | N12 | a field with a coupling quadratic in v can carry a percent-level shift at recombination (the window in mass) | [`quadratic_field.py`](proofs/quadratic_field.py) |
+| QM (row N12) | what cosmic matter and the electron-positron plasma do to that field | [`quadratic_medium.py`](proofs/quadratic_medium.py) |
 | D1–D4 | the Higgs foundation and the desert | [`desert.py`](proofs/desert.py) |
 | B1–B7 | bridges to established results | [`bridges.py`](proofs/bridges.py) |
 
@@ -198,6 +200,7 @@ SPECIAL-THEORY-OF-OBJECTIVITY/
 │   ├── README.md             the reading order
 │   ├── summary.md            1  the theory on one page
 │   ├── theory.md             2  the theory in full
+│   ├── what-would-refute.md  2a what would count against it
 │   ├── correspondence.md     3  Einstein ↔ objectivity, and its edges
 │   ├── theory-space.md       4  Newton, Einstein, quantum theory, objectivity on one map
 │   ├── decision-o5.md        5  the form of the closure

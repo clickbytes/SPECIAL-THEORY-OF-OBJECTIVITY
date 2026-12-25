@@ -172,7 +172,10 @@ def o6_bounds(out):
     ax.text(1.15, free / 3.2, "free field, linear coupling, oscillating since recombination: the shift is below %.1f × 10⁻⁶ (N7)" % (free * 1e6),
             fontsize=7.5, color=INK)
     ax.axhspan(1e-3, 3e-2, xmin=0.0, xmax=1.0, color=STATUS["postulate"], alpha=0.10, lw=0)
-    ax.text(1.15, 3.2e-3, "linear coupling: a percent-level shift needs a field that decays invisibly (N9 to N11)", fontsize=7.5, color=INK)
+    ax.text(1.15, 1.35e-3, "percent level, linear long-range coupling, no screening: a decaying field\n"
+            "is not enough (N9 to N11), since free fall toward the Sun excludes the coupling\n"
+            "it needs (N4, N10). A quadratic coupling is not covered (N12).",
+            fontsize=7.5, color=INK, linespacing=1.3)
     ax.set_xlim(1, 3000), ax.set_ylim(1e-9, 0.3)
     ax.set_xlabel("1 + z  (today on the left)")
     ax.set_ylabel("|Δ ln(v/Λ_QCD)| allowed since then")
