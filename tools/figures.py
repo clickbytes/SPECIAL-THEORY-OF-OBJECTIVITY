@@ -435,7 +435,7 @@ def theory_space_shape(out):
             ha="left", va="center")
     ax.text(x0 + 3.1, y0 + 1.0, "singlet with a vacuum value:\nF1 met at any mass\n1 TeV to M_Pl", fontsize=6.8, color=INK,
             ha="left", va="center")
-    ax.text(x0 + 0.3, y1 + 0.95, "O4 at M_Pl: F1 reachable (bosons), F2 missed by\nevery resident studied, +7·10⁻⁵ (L7)",
+    ax.text(x0 + 0.3, y1 + 0.95, "O4 at M_Pl: F1 reachable (bosons), F2 missed by\nevery single resident studied, +7·10⁻⁵ (L7)",
             fontsize=7.0, color=INK, ha="left", va="bottom")
     ax.text(x0 + 0.3, y0 - 0.75, "O6 below v: the ratio v/Λ_QCD\n(objectivity's ε, at the foot of μ)", fontsize=7.0,
             color=INK, ha="left", va="top")
