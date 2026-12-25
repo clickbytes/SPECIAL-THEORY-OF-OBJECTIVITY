@@ -212,6 +212,7 @@ O6 speaks of differences between kinds of matter. A change common to all masses,
   - f is the share of a universal, composition-independent scale variation that acts as a conformal factor. A screened or scale-dependent slip, as in modified-gravity models, is not covered; on cluster scales it is degenerate with non-thermal pressure (SIRA S84).
   - The Cassini number is used at the level of a search summary, and a published critique of its error budget would weaken E8b about fivefold.
   - E8c's curvature is first order. E9b assumes one species at zero temperature.
+- **How the strong scale follows v** (*added 2026-12-25*): the number c = d ln(Λ_QCD/M_Pl) / d ln(v/Λ_QCD) says whether Λ_QCD moves when v/Λ_QCD does. The theory does not fix it. c = 0 means that v alone moves; c = 2/7 is what a high-scale QCD coupling held fixed gives at one loop. The measurements used here do not choose between them (N12). By the author's decision c stays open, and results that depend on it are given for both values.
 - **The hierarchy v/M_Pl**: an input everywhere; new heavy fields make it worse (naturalness).
 - **Dynamics of general relativity, the limiting speed, three dimensions**: none of the sibling projects derives them.
 - **An arrow of time from the irreversibility of renormalisation-group flow**: the a-theorem orders theories by scale, not states by time; as stated it inherits its asymmetry from the expansion.
