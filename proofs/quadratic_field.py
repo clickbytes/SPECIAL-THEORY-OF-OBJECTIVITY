@@ -49,7 +49,8 @@ reviewer (V185 F4: universal charge 0.083, N2's bound, quasi-static, unverified 
 needed coupling about 3 to 6 times above N2's bound, uncertain by a factor of a few. So this module shows that
 the window passes the clock and quasar bounds and the energy condition; it does NOT show that the field passes
 every test (SIRA M187 is the node for the missing one). Big bang nucleosynthesis (dv_BBN = dv_rec when the
-field is frozen): see SIRA M180.
+field is frozen; noted 2026-12-25: electron-positron annihilation moves the field, see the note at N12 in
+docs/theory.md): see SIRA M180.
 
 Prior art: all of QF1 to QF4 is the axi-Higgs analysis of Fung et al. (2021) and Luu (2022) restated in this
 repository's N5 bounds; what is the repository's own is the general statement of QF2 (the exponent), that

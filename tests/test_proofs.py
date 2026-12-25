@@ -106,6 +106,34 @@ def test_tuning_price():
     assert g < 2e-10 and c < 1e-7
 
 
+def _one_digit(x):
+    """_printed with one significant digit, as the dated notes give their limits: 5 × 10⁻⁵."""
+    return _printed(float("%.0e" % x))
+
+
+def test_solar_source_notes():
+    s = cn.n4_solar_source()
+    n4, n10 = _theory_row("| N4 |"), _theory_row("| N10 |")
+    assert abs(s["charges"]["Earth"] - 0.081) < 5e-4 and "Q_E ≈ %.3f" % s["charges"]["Earth"] in n4
+    assert "about −%.2f (d_h − d_g)" % -s["dq_sun_earth"] in n4
+    ratios = [t["ratio"] for t in s["tests"].values()]
+    assert "by %.0f to %.0f × 10⁵ in η" % (min(ratios) / 1e5, max(ratios) / 1e5) in n4
+    assert "below about %s per reduced Planck mass (%.1f × 10⁻⁵ from the strongest single limit, %.1f × 10⁻⁵ from" % (
+        _one_digit(s["beta_hard"]), s["beta_hard"] * 1e5, s["beta_joint"] * 1e5) in n4
+    floor = cn.n10_min_coupling()
+    assert "d > %.3f per reduced Planck mass is about %.0f times the free-fall limit (about %s)" % (
+        floor, round(floor / s["beta_hard"], -2), _one_digit(s["beta_hard"])) in n10
+    assert "up to about %s;" % _one_digit(s["decaying_shift_max"]) in n10
+
+
+@pytest.mark.parametrize("factor", (1 / 3, 3.0))
+def test_solar_exclusion_with_the_sun_earth_difference_rescaled(factor):
+    """Rescales one number, Q_Sun - Q_Earth; it does not vary compositions or binding (EUREKA R481 does)."""
+    s = cn.n4_solar_source(sun_factor=factor)
+    assert all(t["ratio"] > 1e4 for t in s["tests"].values())
+    assert s["beta_hard"] < 0.02 / 100 and s["beta_joint"] < 0.02 / 100
+
+
 def test_closure_order_of_magnitude():
     t0, I, r = closure.c4_order_of_magnitude()
     assert abs(t0 - 0.951) < 0.002          # the age of flat Lambda-CDM in units of 1/H0
