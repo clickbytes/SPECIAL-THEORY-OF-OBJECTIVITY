@@ -140,10 +140,12 @@ def n4_tuning(delta=0.02, delta_phi=1.0):
 
 # --- N4 against free fall toward the Sun (added 2026-12-25) ------------------------------------------------------
 # Measured values, |central| and one standard error, the Sun being the source:
-# Wagner et al. 2012, arXiv:1207.2442, table 3 (torsion balance); Viswanathan et al. 2018, arXiv:1710.09167,
-# eq. 5 (lunar laser ranging, Earth against Moon). The Earth-source value is MICROSCOPE's, above.
+# Be-Ti: Wagner et al. 2012, arXiv:1207.2442, table 3 (torsion balance). Be-Al: Ross et al. 2026, arXiv:2602.02815,
+# eq. 2, 0.66 +- 0.61 fm/s^2 over the Sun's 5.9 mm/s^2 (it prints eta <= 2.1e-13 at 95 %; the 2012 value of the same
+# group was (-5.2 +- 4.0)e-13 and is not used as well). Viswanathan et al. 2018, arXiv:1710.09167, eq. 5 (lunar
+# laser ranging, Earth against Moon). The Earth-source value is MICROSCOPE's, above.
 ETA_SUN_BE_TI = (-3.1e-13, 4.7e-13)
-ETA_SUN_BE_AL = (-5.2e-13, 4.0e-13)
+ETA_SUN_BE_AL = (0.66e-15 / 5.9e-3, 0.61e-15 / 5.9e-3)
 ETA_SUN_EARTH_MOON = (-3.8e-14, 7.1e-14)
 
 

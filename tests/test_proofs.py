@@ -117,7 +117,7 @@ def test_solar_source_notes():
     assert abs(s["charges"]["Earth"] - 0.081) < 5e-4 and "Q_E ≈ %.3f" % s["charges"]["Earth"] in n4
     assert "about −%.2f (d_h − d_g)" % -s["dq_sun_earth"] in n4
     ratios = [t["ratio"] for t in s["tests"].values()]
-    assert 10 ** 4.5 < min(ratios) and max(ratios) < 10 ** 5.5 and "about 10⁵ in η" in n4
+    assert "by %.0f to %.0f × 10⁵ in η" % (min(ratios) / 1e5, max(ratios) / 1e5) in n4
     assert "below about %s per reduced Planck mass (joint fit %s)" % (
         _one_digit(s["beta_hard"]), _one_digit(s["beta_joint"])) in n4
     floor = cn.n10_min_coupling()
