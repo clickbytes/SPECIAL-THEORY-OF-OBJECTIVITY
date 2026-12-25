@@ -118,8 +118,8 @@ def test_solar_source_notes():
     assert "about −%.2f (d_h − d_g)" % -s["dq_sun_earth"] in n4
     ratios = [t["ratio"] for t in s["tests"].values()]
     assert "by %.0f to %.0f × 10⁵ in η" % (min(ratios) / 1e5, max(ratios) / 1e5) in n4
-    assert "below about %s per reduced Planck mass (joint fit %s)" % (
-        _one_digit(s["beta_hard"]), _one_digit(s["beta_joint"])) in n4
+    assert "below about %s per reduced Planck mass (%.1f × 10⁻⁵ from the strongest single limit, %.1f × 10⁻⁵ from" % (
+        _one_digit(s["beta_hard"]), s["beta_hard"] * 1e5, s["beta_joint"] * 1e5) in n4
     floor = cn.n10_min_coupling()
     assert "d > %.3f per reduced Planck mass is about %.0f times the free-fall limit (about %s)" % (
         floor, round(floor / s["beta_hard"], -2), _one_digit(s["beta_hard"])) in n10
