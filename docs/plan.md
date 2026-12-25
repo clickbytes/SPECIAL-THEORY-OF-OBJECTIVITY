@@ -285,7 +285,7 @@ The next iteration, in order. Each step is a branch.
 3. **Done (2026-12-07): Lombriser's framework sits on the free side of the C5 fork.** D'Amico et al. 2017 (their eqs. 15, 16) show that a theory whose Λ counterterm is an integration constant must be retuned at every loop order. Lombriser (2019, read in full) states that the one-loop residual of his eq. (7) has "no guarantee" of radiative stability. To fix that he adds a classical counterterm, his eq. (8), and is left with "a free classical cosmological constant that is radiatively stable and determined by measurement". That is the analogue of ΔΛ. So his positive cell-wise Λ belongs to the branch where Λ is not predicted. Under the global choice (ΔΛ = 0), the sign of the residual Λ stays negative for ordinary matter (C3, H7).
 4. **Prior art still unread** (KP 2014, arXiv:1406.0711, now read in full: it holds the sign rule w ≷ 1/3 and the need for compact space; H5 contradicts its k ≤ 0 existence sentence): Kaloper, Padilla, Stefanyszyn and Zahariade 2016 (arXiv:1505.01492), Kaloper, Padilla and Stefanyszyn 2016 (arXiv:1604.04000). Needed before G3 and the Compton-phase reading of C3 may be called ours.
 5. **H10 widened**: done in mass (m = 0.3 to 10: only a light field makes the residual positive) and in the cutoff (H11: a cutoff-independent bound). The bang is already inside H10, whose history is integrated backwards to the bang with kinetic domination there too. Quartic and exponential (λ = 1) done, both tested. A second initial state (φ₀ = 0.6) done, tested. Still open: an inflaton that starts potential-dominated, as Kaloper and Padilla assume.
-6. **A dynamics of v/Λ_QCD** priced by N4, the one remaining demand of the selection rule (G3).
+6. **A dynamics of v/Λ_QCD** priced by N4, the one remaining demand of the selection rule (G3). *Noted (2026-12-25): for a linear, long-range, unscreened field N4's price cannot be paid (note at N4 in [theory.md](theory.md)).*
 
 ## Next: bridges still missing
 
@@ -312,7 +312,7 @@ Each is a reading first, then a re-derivation. None needs a new instrument.
 
 | If bridge 3 finds | Then |
 |---|---|
-| one fixed scale, M_Pl | derive: the dynamics of v/Λ consistent with N4's tuning, as the first result of our own |
+| one fixed scale, M_Pl | derive: the dynamics of v/Λ consistent with N4's tuning, as the first result of our own (*noted 2026-12-25: excluded for a linear, long-range, unscreened field, see N4*) |
 | a second fixed scale | restate the principle with a named exception, then return to the derivations |
 | no workable definition of absolute object | the principle stays a heuristic; the theory is O6 plus O2 plus O3, which are proved |
 

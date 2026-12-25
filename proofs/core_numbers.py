@@ -138,6 +138,73 @@ def n4_tuning(delta=0.02, delta_phi=1.0):
     return g_star_max, cancellation
 
 
+# --- N4 against free fall toward the Sun (added 2026-12-25) ------------------------------------------------------
+# Measured values, |central| and one standard error, the Sun being the source:
+# Wagner et al. 2012, arXiv:1207.2442, table 3 (torsion balance); Viswanathan et al. 2018, arXiv:1710.09167,
+# eq. 5 (lunar laser ranging, Earth against Moon). The Earth-source value is MICROSCOPE's, above.
+ETA_SUN_BE_TI = (-3.1e-13, 4.7e-13)
+ETA_SUN_BE_AL = (-5.2e-13, 4.0e-13)
+ETA_SUN_EARTH_MOON = (-3.8e-14, 7.1e-14)
+
+
+def solar_charges():
+    """Charges Q of alpha = d_g + (d_h - d_g) Q for the Sun, the Earth and the Moon (DD, arXiv:1007.2792).
+
+    The compositions are ASSUMED round numbers (EUREKA R481, outside this repository, checked them against
+    published compositions: with sourced ranges each limit is still exceeded by more than 10^4): Sun 73.5 % hydrogen, 25 % helium, 1.5 %
+    counted as oxygen (by mass); Earth 32 % iron, 68 % SiO2; Moon SiO2. Hydrogen is DD eq. 64 without binding
+    (eq. 73 does not hold at A = 1); the other nuclei are eqs. 73 to 75, a semi-empirical formula that is
+    doubtful for helium."""
+    q_h = P_HIGGS_FRACTION - 0.0017 + 5.5e-4
+    q_si, q_o = q_higgs(28.09, 14), q_higgs(16.0, 8)
+    q_sio2 = (28.09 * q_si + 32.0 * q_o) / 60.09
+    sun = 0.735 * q_h + 0.25 * q_higgs(4.0026, 2) + 0.015 * q_o
+    earth = 0.32 * q_higgs(*MATERIALS["Fe"]) + 0.68 * q_sio2
+    return {"Sun": sun, "Earth": earth, "Moon": q_sio2}
+
+
+def n4_solar_source(delta=0.02, delta_phi=1.0, sun_factor=1.0):
+    """N4's coupling with the Earth's charge tuned to zero, tested with the Sun as source.
+
+    A linear, unscreened coupling with a range well above 1 au, alpha and the Yukawa couplings fixed. With
+    d_q = d_h - d_g = sqrt2 delta/delta_phi (as in n4_tuning) the Sun keeps alpha_Sun = d_q (Q_Sun - Q_Earth).
+    `ratio` is |predicted eta| over |central| + 2 sigma; `beta_max` is the largest shift per unit excursion
+    (per reduced Planck mass) each limit allows alone. `beta_joint` frees the Earth's charge g as well and fits
+    the four measurements, taken as uncorrelated, to Delta chi^2 = 4. `sun_factor` rescales Q_Sun - Q_Earth,
+    to test how much the result depends on the assumed compositions."""
+    q = solar_charges()
+    dq_sun = sun_factor * (q["Sun"] - q["Earth"])
+    beta = delta / delta_phi
+    d_q = math.sqrt(2) * beta
+    alpha_sun = d_q * dq_sun
+    pairs = {"Be-Ti": (charge_difference("Be", "Ti"), ETA_SUN_BE_TI),
+             "Be-Al": (charge_difference("Be", "Al"), ETA_SUN_BE_AL),
+             "Earth-Moon": (q["Earth"] - q["Moon"], ETA_SUN_EARTH_MOON)}
+    tests = {}
+    for name, (dq_pair, (value, sigma)) in pairs.items():
+        eta = alpha_sun * d_q * dq_pair
+        ratio = abs(eta) / (abs(value) + 2 * sigma)
+        tests[name] = {"eta": eta, "ratio": ratio, "beta_max": beta / math.sqrt(ratio)}
+    beta_hard = min(t["beta_max"] for t in tests.values())
+
+    # Joint fit. Every eta is linear in x = g d_q and y = alpha_Sun d_q, and u = d_q^2 = (y - x)/(Q_Sun - Q_Earth),
+    # so u is Gaussian with the value and variance below. Delta chi^2 is counted from the best point with u >= 0.
+    data = [(charge_difference("Ti", "Pt"), 0.0, ETA_TI_PT, math.hypot(SIGMA_STAT, SIGMA_SYST))]
+    data += [(0.0, dq_pair, value, sigma) for dq_pair, (value, sigma) in pairs.values()]
+    rows = sp.Matrix([[a / s, b / s] for a, b, _, s in data])
+    obs = sp.Matrix([v / s for _, _, v, s in data])
+    cov = (rows.T * rows).inv()
+    best = cov * rows.T * obs
+    c = sp.Matrix([-1 / dq_sun, 1 / dq_sun])
+    u, var = float((c.T * best)[0]), float((c.T * cov * c)[0])
+    d_q2 = u + math.sqrt(var * (4.0 + min(u, 0.0) ** 2 / var))
+
+    return {"charges": q, "dq_sun_earth": dq_sun, "tests": tests, "beta_hard": beta_hard,
+            "beta_joint": math.sqrt(d_q2 / 2),
+            # N10's floor grows with the shift, d > n10_min_coupling(Delta); free fall caps d at beta_hard
+            "decaying_shift_max": beta_hard / n10_min_coupling(delta=1.0)}
+
+
 # --- N5: the epochs, from other measurements (abstracts read 2026-12-07) --------------------------------
 # Higgs-made fraction of the proton mass from quark masses, DD eq. 64 per nucleon (0.048); the electron is
 # all Higgs-made. So d ln(m_e/m_p) = (1 - 0.048) d ln(v/Lambda) in the two-origin model.
@@ -436,3 +503,11 @@ if __name__ == "__main__":
     for dphi in (1.0, 0.1):
         g, c = n4_tuning(0.02, dphi)
         print("N4 Delta = 0.02, Delta_phi = %.1f: |d_g*| < %.1e, cancellation to %.1e" % (dphi, g, c))
+    s = n4_solar_source()
+    print("N4 toward the Sun: Q_Sun = %.4f, Q_Earth = %.4f, difference %+.4f (compositions assumed)" % (
+        s["charges"]["Sun"], s["charges"]["Earth"], s["dq_sun_earth"]))
+    for name, t in s["tests"].items():
+        print("   %-10s eta = %+.2e, %.1e times the limit, shift per unit excursion < %.1e" % (
+            name, t["eta"], t["ratio"], t["beta_max"]))
+    print("   shift per unit excursion < %.1e (single limits), < %.1e (joint fit); decaying field with N10: < %.1e" % (
+        s["beta_hard"], s["beta_joint"], s["decaying_shift_max"]))
