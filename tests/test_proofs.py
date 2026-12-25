@@ -69,6 +69,38 @@ def test_epochs_order():
     assert cmb / quasar > 3000          # a recombination-era shift must switch off by z ~ 4
 
 
+def _theory_row(start):
+    text = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "theory.md"), encoding="utf-8").read()
+    rows = [line.strip() for line in text.split("\n") if line.strip().startswith(start)]
+    assert len(rows) == 1, (start, rows)
+    return rows[0]
+
+
+def _printed(x):
+    """A number as docs/theory.md prints it, with two significant digits at most: 4.2 × 10⁻⁷."""
+    mantissa, exponent = ("%.1e" % x).split("e")
+    powers = str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹")
+    return "%s × 10%s" % (mantissa.removesuffix(".0"), str(int(exponent)).translate(powers))
+
+
+def test_methanol_row():
+    u = cn.methanol_bound()
+    assert abs(u - 4.2e-7) < 0.01e-7
+    assert "| %s |" % _printed(u) in _theory_row("| methanol, z = 0.89")
+    assert "methanol (z = 0.89) < %s" % _printed(u) in _theory_row("| N5 |")
+
+
+def test_oklo_row():
+    u, n5 = cn.oklo_bound(), _theory_row("| N5 |")
+    assert "| %s |" % _printed(u) in _theory_row("| Oklo")
+    assert "< %s, the second for the u and d quarks only" % _printed(u) in n5
+    assert "about %s)" % _printed(cn.oklo_second_solution()) in n5
+    assert "less than %s per year" % _printed(cn.oklo_mean_rate()) in n5
+    assert "%.0f times below the clock bound" % (cn.drift_bound() / cn.oklo_mean_rate()) in n5
+    single = cn.oklo_single_analyses()
+    assert min(single) <= u <= max(single) and 1.9e-9 < min(single) and max(single) < 7.5e-9
+
+
 def test_tuning_price():
     g, c = cn.n4_tuning(0.02, 1.0)
     assert g < 2e-10 and c < 1e-7
