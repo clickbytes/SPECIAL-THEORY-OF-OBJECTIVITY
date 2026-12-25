@@ -24,7 +24,7 @@ C4  (ours, order of magnitude) Averaging only over the history so far (a flat La
         |Lambda_res| / Lambda_obs = (Omega_m / (4 Omega_L)) * t0 / integral_0^t0 a^3 dt,
     computed below. It is of order one: the coincidence that the matter ticks of the observable universe
     (1.1e121) are close to the inverse of Lambda l_P^2 (3.3e122), recorded in mass-confusion as C-0002,
-    is what sequestering plus O2 predicts, up to the factor computed here and the unknown future of the
+    is what sequestering plus P1 and P2 predict, up to the factor computed here and the unknown future of the
     history. Not a prediction of the value: the average over the future is not known.
 
 PRIOR ART (found and read in full on 2026-12-07):

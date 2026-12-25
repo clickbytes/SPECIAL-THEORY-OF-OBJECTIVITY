@@ -203,9 +203,9 @@ def test_nuclear_clock_passes_n5():
     eps = cn.n6_ratio_precision()
     n5 = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
     assert 1.0e-12 < eps < 1.1e-12                                       # Zhang et al. 2024
-    assert 2.9 < cn.n6_drift_bound(eps, 1.0) / n5 < 3.1        # a repeat ~3 years later reaches N5
+    assert 2.3 < cn.n6_drift_bound(eps, 1.0) / n5 < 2.5        # a repeat ~2.4 years later reaches N5
     floor = cn.n6_alpha_floor()
-    assert 35 < n5 / floor < 41                                          # alpha-limited: ~38 times below N5
+    assert 45 < n5 / floor < 49                                          # alpha-limited: ~47 times below N5
     assert cn.n6_drift_bound(1e-15, 1.0) < floor / 9           # at 1e-15 the clock is no longer the limit
 
 
@@ -213,7 +213,7 @@ def test_free_field_cannot_carry_a_recombination_shift():
     n5 = [r for r in cn.n5_epochs() if "drift" in r[0]][0][2]
     h_rec = cn.n7_h_rec()
     assert 1.5e-6 < h_rec < 1.7e-6                                       # per year
-    assert 1.8e-6 < cn.n7_max_shift(n5, h_rec) < 2.0e-6                  # the worst case of regime (a)
+    assert 2.2e-6 < cn.n7_max_shift(n5, h_rec) < 2.4e-6                  # the worst case of regime (a)
     assert cn.n7_max_shift(n5, 0.1) < 1e-10
 
 
@@ -223,7 +223,7 @@ def test_a_stopping_field_needs_more_than_hubble_friction():
     assert cn.n8_attractor_roots()
     assert 1.25 < cn.n8_required_decay_index(1e-2, n5) < 1.32           # p needed for a 1e-2 shift
     attractor = cn.n8_max_shift(n5, 0.75, math.sqrt(15) / 4 * cn.H0_PER_YEAR)
-    assert 2.3e-4 < attractor < 2.5e-4                                   # Damour-Nordtvedt, beta = 1
+    assert 2.9e-4 < attractor < 3.1e-4                                   # Damour-Nordtvedt, beta = 1
 
 
 def test_a_decaying_field_has_a_lifetime_window():
@@ -237,7 +237,7 @@ def test_decay_products_set_a_minimum_coupling():
     d = cn.n10_min_coupling()
     assert 0.025 < d < 0.027
     _, cancellation = cn.n4_tuning(1e-2, 1e-2 / d)
-    assert 3.5e-8 < cancellation < 4.2e-8                              # the universal coupling must cancel to ~4e-8
+    assert 1.7e-8 < cancellation < 2.2e-8                              # the universal coupling must cancel to ~2e-8
 
 
 def test_gravitational_decay_is_far_too_slow():
@@ -259,7 +259,7 @@ def test_h10_pattern_holds_for_a_second_initial_state():
 
 
 def _sci(x, digits=1):
-    """Format x as the prose does: '8.4 × 10⁻¹⁷' (digits after the point), or '2 × 10⁻⁶' with digits=0."""
+    """Format x as the prose does: '1.0 × 10⁻¹⁶' (digits after the point), or '2 × 10⁻⁶' with digits=0."""
     sup = str.maketrans("-0123456789", "⁻⁰¹²³⁴⁵⁶⁷⁸⁹")
     e = int(math.floor(math.log10(abs(x))))
     m = x / 10 ** e
@@ -279,8 +279,8 @@ def test_prose_numbers_match_the_proofs():
     shortest, longest = cn.n9_lifetime_window()
     floor = cn.n6_alpha_floor()
     expected = {
-        _sci(drift) + " per year": (summary, readme),                                 # N5
-        "about %s since recombination" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0): (summary,),   # N7
+        _sci(drift, 2) + " per year": (summary, readme),                                 # N5
+        "about 2 to %s since recombination" % _sci(drift / (cn.H0_PER_YEAR * math.sqrt(cn.OMEGA_M)), 0): (summary,),   # N7
         "between about %.2f Myr and %.1f Gyr" % (shortest / 1e6, longest / 1e9): (summary,),          # N9
         "d > %.3f" % cn.n10_min_coupling(): (summary,),                                 # N10
         "about %s (N9, N10)" % _sci(cn.n4_tuning(1e-2, 1e-2 / cn.n10_min_coupling())[1], 0): (summary,),
@@ -290,7 +290,7 @@ def test_prose_numbers_match_the_proofs():
     corresp = open(os.path.join(root, "docs", "correspondence.md"), encoding="utf-8").read()
     m_sun, m_pl = 1.989e30, math.sqrt(1.054571817e-34 * 2.99792458e8 / 6.6743e-11)   # kg
     expected["about %s for a solar mass" % _sci(3840 * math.pi * (m_sun / m_pl) ** 4, 0)] = (corresp,)  # E5
-    expected["above about %s (N7)" % _sci(cn.n7_max_shift(drift, cn.n7_h_rec()), 0)] = (corresp,)
+    expected["above about 2 to %s (N7)" % _sci(drift / (cn.H0_PER_YEAR * math.sqrt(cn.OMEGA_M)), 0)] = (corresp,)
     for text, docs in expected.items():
         for doc in docs:
             assert text in doc, text

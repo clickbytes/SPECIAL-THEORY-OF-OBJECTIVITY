@@ -146,8 +146,8 @@ def e1b_units_general():
 def e5_black_hole_lifetime_in_ticks():
     """E5. A horizon, translated. Imported: the standard estimate of evaporation with a mass loss
     dM/dt = -K / M^2, K = hbar c^4 / (15360 pi G^2), which gives t_ev = M0^3 / (3K) = 5120 pi G^2 M0^3 / (hbar c^4)
-    (emission into massless quanta only, greybody factors ignored). The radiation has T = 0 and carries no
-    duration (O2); the hole's own clock is its Compton phase. Its lifetime in its own ticks is
+    (emission into massless quanta only, greybody factors ignored). The radiation has T = 0 and adds nothing
+    to the trace (P3); the hole's own clock is its Compton phase. Its lifetime in its own ticks is
         Phi = integral M c^2 dt / hbar = (3/4) M0 c^2 t_ev / hbar = 3840 pi (M0 / m_Pl)^4,
     a pure number, unchanged by change 2 (all masses and m_Pl scale together) and by change 1."""
     M0, G, hbar, c, t = sp.symbols("M0 G hbar c t", positive=True)
@@ -246,7 +246,7 @@ def e6c_isolation_is_the_condition():
     volume V is stationary and divergence-free, T^ij = p delta^ij with p = rho/3, yet the stresses integrate to
     3pV = rho V, not zero: von Laue's step, integrating d_k(T^ik x^j), needs the flux through the boundary to
     vanish, and on a torus x^j is not periodic. The integral of -T is then rho V - 3pV = 0: the box of light
-    reads no mass, as P3 says light carries no duration. So E6 and P3 agree, and E6's condition is isolation."""
+    reads no mass, as P3 says a massless particle adds nothing to the trace. So E6 and P3 agree, and E6's condition is isolation."""
     rho, V = sp.symbols("rho V", positive=True)
     p = rho / 3
     stress_trace_integral = 3 * p * V
@@ -411,8 +411,8 @@ def e10_bound_clock_with_gravity():
     and E6's step fails by the virial. For a static spherical star (G = c = 1): (a) the field equation gives
     (r^2 e^(-lambda/2) N')' = 4 pi r^2 e^(lambda/2) N (eps + 3P), so the Tolman integral of (eps + 3P) N over
     proper volume is the flux at the surface, which is M: what gravitates is eps + 3P. (b) The trace
-    integral, what keeps time by O2, is then M - 6 integral P N dV: a self-gravitating clock reads less than
-    its mass. (c) Weak field: for the uniform sphere 6 integral P dV = 2|W| with W = -3M^2/(5R), so the
+    integral is then M - 6 integral P N dV, less than the mass of the self-gravitating body; O2 does not
+    cover this case. (c) Weak field: for the uniform sphere 6 integral P dV = 2|W| with W = -3M^2/(5R), so the
     deficit is 2|W|/M = (6/5) M/R, of order 1e-9 for the Earth and tens of percent for a neutron star.
     E6 therefore holds when gravitational binding is negligible, and E6b to E6d (atoms) are unaffected."""
     r = sp.symbols("r", positive=True)

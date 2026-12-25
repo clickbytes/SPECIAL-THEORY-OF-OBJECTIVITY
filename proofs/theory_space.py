@@ -30,7 +30,7 @@ L4  Model B: every order of the three limits kappa -> 0, G -> 0, eps -> 0 gives 
     eps = 0.
 L5  Carrying time between corners. The tick count is N = m tau / (hbar kappa^2) (P1). As kappa -> 0 or
     hbar -> 0 it diverges while N times the Compton time hbar kappa^2 / m stays tau: time is carried between
-    corners as count times Compton time, not as a count. For m = 0 this is 0 times infinity: light carries no time
+    corners as count times Compton time, not as a count. For m = 0 this is 0 times infinity: no proper time
     (P3). Between two kinds of matter the transfer is exact iff (f_A - f_B) eps d U does not vary (S2, L4).
 """
 import itertools

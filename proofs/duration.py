@@ -1,4 +1,4 @@
-"""Bridge 5: duration as accumulated scale breaking (postulate O2), for classical point matter.
+"""Bridge 5: accumulated scale breaking particle by particle, for classical point matter (see postulate O2).
 
 P1  A point particle of mass m on a worldline x(t) has T^{mu nu}(t, x) = m u^mu u^nu / u^0 delta^3(x - x(t))
     (c = 1, signature -+++). Its trace is -(m / gamma) delta^3, so integrated over space at fixed t it is
@@ -8,10 +8,10 @@ P1  A point particle of mass m on a worldline x(t) has T^{mu nu}(t, x) = m u^mu 
     motion, not only at rest: the pressure of moving matter lowers the trace exactly by time dilation.
 P2  For a gas of N such particles the integrated trace is the sum of m_i tau_i: the total number of
     Compton ticks times h. It is independent of the coordinates (each tau_i is an invariant).
-P3  For a massless particle the same construction gives zero for every trajectory: light carries no
-    duration, in agreement with T1 and T3.
-So O2 holds as a theorem for classical point matter: objective duration, read as accumulated scale
-breaking, is Compton phase. With A1 (the hadron mass is the trace anomaly), the same holds with m the
+P3  For a massless particle the same construction gives zero for every trajectory: it adds nothing
+    to the trace, in agreement with T1 and T3.
+So for classical point matter each particle's accumulated scale breaking is its Compton phase. O2 itself
+is worded for whole isolated bodies of bounded size (finite-time E6, docs/moving-calorimeter.md). With A1 (the hadron mass is the trace anomaly), the same holds with m the
 full hadron mass. Not shown: fields in a quantum state (the trace then has the anomaly term at every
 point, A3), and whether a clock built of bound matter reads the sum of its parts.
 """

@@ -34,8 +34,9 @@ N2  MICROSCOPE (Touboul et al. 2022, arXiv:2209.15487, abstract): eta(Ti, Pt) = 
 N3  At the Earth's surface (U = 7.0e-10) and in the Sun's field at 1 au (U = 9.9e-9) the ratio v/Lambda
     therefore differs from its value far away by less than D_q U.
 N4  A cosmological shift. If ln(v/Lambda) changed by Delta between recombination and today because phi
-    moved by Delta_phi (in units of the reduced Planck mass, DD's normalisation), then d_q = Delta/Delta_phi
-    and N2 requires |d_g*| < bound * Delta_phi / Delta. For the few-percent electron of C-0011
+    moved by Delta_phi (in units of the reduced Planck mass M), then, DD's field being
+    phi_DD = chi / (sqrt2 M) with chi the canonical field, d_q = sqrt2 Delta/Delta_phi
+    and N2 requires |d_g*| < bound * Delta_phi / (sqrt2 Delta). For the few-percent electron of C-0011
     (mass-confusion), the universal coupling must be tuned to zero; that tuning is the price, stated as a number.
 """
 import math
@@ -131,7 +132,7 @@ def n4_tuning(delta=0.02, delta_phi=1.0):
     """Largest |d_g*| allowed if ln(v/Lambda) moved by `delta` while phi moved by `delta_phi`.
     Also the relative cancellation it implies inside d_g* = d_g + 0.093 d_q (eq. 86, d_q = d_h - d_g)."""
     D, _ = n2_bound_on_Dq()
-    d_q = delta / delta_phi
+    d_q = math.sqrt(2) * delta / delta_phi          # delta_phi in reduced Planck masses; DD's unit is sqrt2 of them
     g_star_max = D / d_q
     cancellation = g_star_max / (0.093 * d_q)       # d_g must equal -0.093 d_q to this relative precision
     return g_star_max, cancellation
@@ -141,7 +142,11 @@ def n4_tuning(delta=0.02, delta_phi=1.0):
 # Higgs-made fraction of the proton mass from quark masses, DD eq. 64 per nucleon (0.048); the electron is
 # all Higgs-made. So d ln(m_e/m_p) = (1 - 0.048) d ln(v/Lambda) in the two-origin model.
 P_HIGGS_FRACTION = 0.048
-CLOCK_MU_DRIFT = (-8e-18, 36e-18)        # d ln(m_p/m_e)/dt per year, Lange et al. 2021, arXiv:2010.06620
+# The drift row starts from the measured frequency ratio. The same paper's mass-ratio limit, -8(36)e-18 per
+# year, has an alpha drift and a freely fitted quark-mass term of the caesium nucleus taken out; this model
+# holds alpha and the Yukawa couplings fixed, so both are undone by using the ratio itself.
+CLOCK_E3_CS_DRIFT = (-3.1e-17, 3.4e-17)  # d ln(f Yb+ E3 / f Cs)/dt per year, Lange et al. 2021, arXiv:2010.06620
+KAPPA_Q_CS = 0.002                       # d ln f_Cs / d ln X_q beyond m_e/m_p (Dinh et al. 2009, arXiv:0903.2090)
 CLOCK_MU_POTENTIAL = (7e-8, 45e-8)       # (c^2/mu) d mu / d Phi, same source
 QUASAR_MU = 5e-6                         # |Delta mu/mu| < 5e-6 (3 sigma), z = 2.0-4.2, Ubachs et al. 2016, arXiv:1511.04476
 CMB_ME = (0.0039, 0.0074)                # m_e/m_e0 - 1 with BAO, Planck 2015, Hart and Chluba 2018, arXiv:1705.03925
@@ -151,6 +156,12 @@ def to_delta(dln_mu):
     return dln_mu / (1 - P_HIGGS_FRACTION)
 
 
+def drift_bound(n_sigma=2.0):
+    """Bound on |d ln(v/Lambda)/dt| per year: the ratio moves as -(1 - 0.048 + KAPPA_Q_CS) d ln(v/Lambda)."""
+    value, sigma = CLOCK_E3_CS_DRIFT
+    return (abs(value) + n_sigma * sigma) / (1 - P_HIGGS_FRACTION + KAPPA_Q_CS)
+
+
 def n5_epochs(n_sigma=2.0):
     """Bounds on |ln(v/Lambda)| shifts, each from one kind of measurement, in the two-origin model."""
     D, _ = n2_bound_on_Dq()
@@ -158,8 +169,7 @@ def n5_epochs(n_sigma=2.0):
         ("free fall, Ti-Pt (MICROSCOPE)", "per unit potential U", D),
         ("clocks, Yb+ vs Cs: coupling to potential", "per unit potential U",
          to_delta(abs(CLOCK_MU_POTENTIAL[0]) + n_sigma * CLOCK_MU_POTENTIAL[1])),
-        ("clocks, Yb+ vs Cs: drift today", "per year",
-         to_delta(abs(CLOCK_MU_DRIFT[0]) + n_sigma * CLOCK_MU_DRIFT[1])),
+        ("clocks, Yb+ vs Cs: drift today", "per year", drift_bound(n_sigma)),
         ("quasar H2 absorption, z = 2.0-4.2 (3 sigma)", "total shift", to_delta(QUASAR_MU)),
         ("CMB + BAO, recombination z ~ 1100 (m_e alone varied)", "total shift",
          abs(CMB_ME[0]) + n_sigma * CMB_ME[1]),
@@ -172,11 +182,13 @@ def n5_epochs(n_sigma=2.0):
 # Expected outcome, written before computing (PLAN step 2): the 229Th clock's enhanced sensitivity lets it pass
 # N5's drift bound. Inputs, all read or quoted from abstracts:
 TH_KQ = -1.19e4                 # d ln f / d ln X_q, X_q = m_q / Lambda_QCD; Fadeev, Berengut, Flambaum 2021, Table 1
+# Superseded input: both values below rest on K_alpha = -0.82e4, since revised (arXiv:2407.17300, 2611.21807).
+# Sign and size are not established. The arithmetic of N6 is kept as a record.
 TH_KALPHA = -0.82e4             # d ln f / d ln alpha, same table
 TH_SR_RATIO = (4.707072615078, 5e-12)   # f(229mTh)/f(87Sr), Zhang et al. 2024, Nature 633, arXiv:2406.18719
 # Read in the paper (2026-12-07): "4.707 072 615 078(5) nu_Sr for 229Th nuclei embedded in a CaF2 host crystal at
 # 150(1) K. Systematic uncertainty of this frequency ratio will be explored in future studies." So 1.06e-12 is not
-# a full uncertainty; N6's "about 3 years" assumes the systematics of a repeat stay at or below it.
+# a full uncertainty; N6's "about 2.4 years" assumes the systematics of a repeat stay at or below it.
 CLOCK_ALPHA_DRIFT = (1.0e-18, 1.1e-18)  # d ln alpha / dt per year, Lange et al. 2021, arXiv:2010.06620
 # With fixed Yukawa couplings, d ln X_q = d ln(v/Lambda_QCD). The Sr optical clock's own sensitivity to X_q is
 # neglected (an electronic transition; of order 1e-2 or less against 1e4).
@@ -207,14 +219,14 @@ def n6_alpha_floor(n_sigma=2.0):
 # the clocks see; the window should close. Model: ln(v/Lambda_QCD) = d * phi, phi free with mass m, oscillating
 # since before recombination (m > H_rec), amplitude proportional to a^(-3/2) (WKB). The type of model is known
 # (ultralight scalar searches); this is only the calculation for our ratio, and no search was made for it.
-# Three regimes, with the drift bound of N5 (8.4e-17 per year):
-#   (a) m > H_rec, oscillating since before recombination: Delta < drift/m * ((1+z)^1.5 + 1), at most 1.9e-6
+# Three regimes, with the drift bound of N5 (1.04e-16 per year):
+#   (a) m > H_rec, oscillating since before recombination: Delta < drift/m * ((1+z)^1.5 + 1), at most 2.3e-6
 #       (at m = H_rec); computed exactly below. Valid while the period exceeds the span of the clock data
 #       (m below about 0.1 per year); faster fields need oscillation searches, not drift bounds.
 #   (b) H0 < m < H_rec, frozen at recombination, oscillating later from z_osc with H(z_osc) = m: in the matter
-#       era drift today ~ m Delta (1+z_osc)^-1.5 = H0 sqrt(Omega_m) Delta, so Delta < 2.2e-6 (an estimate).
-#   (c) m < H0, still rolling: drift ~ Delta / age, so Delta < ~1.2e-6 (an estimate).
-# So a free field cannot carry a shift since recombination above about 2e-6. A shift of order 1e-2, the
+#       era drift today ~ m Delta (1+z_osc)^-1.5 = H0 sqrt(Omega_m) Delta, so Delta < 2.7e-6 (an estimate).
+#   (c) m < H0, still rolling: drift ~ Delta / age, so Delta < ~1.4e-6 (an estimate).
+# So a free field cannot carry a shift since recombination above about 3e-6. A shift of order 1e-2, the
 # level CMB data test, needs a field whose motion stops, faster than Hubble friction stops it; N4 prices
 # such a field. The expectation holds.
 H0_PER_YEAR = 67.4 / 977.8e9          # 67.4 km/s/Mpc in 1/yr (1 km/s/Mpc = 1/(977.8 Gyr)); Planck 2018
@@ -240,12 +252,12 @@ def n7_max_shift(drift_bound, m_per_year):
 #     Delta < drift_bound * (1+z_rec)^p / omega_0.
 # (A bound on the amplitude of the drift: an oscillating field measured near a turning point shows less, so
 # the bound holds up to the phase today, as N7's does.)
-# A shift of 1e-2 with motion today on the Hubble time (omega_0 = H0) needs p >= 1.29: the amplitude must fall
-# faster than a^(-1.29) while the motion slows to the Hubble rate.
+# A shift of 1e-2 with motion today on the Hubble time (omega_0 = H0) needs p >= 1.26: the amplitude must fall
+# faster than a^(-1.26) while the motion slows to the Hubble rate.
 # - The free field (N7) has p = 3/2 but omega_0 = m >= H_rec: fails.
 # - The attractor of Damour and Nordtvedt 1993 (imported: in the matter era, (2/3) phi'' + phi' = -beta phi in
 #   e-folds, the phi'^2 term neglected) has roots r = -3/4 +- i (3/4) sqrt(8 beta/3 - 1) for beta > 3/8:
-#   p = 3/4 and omega_0 = (3/4) sqrt(8 beta/3 - 1) H0. With beta = 1, Delta < 2.4e-4: fails for 1e-2 too.
+#   p = 3/4 and omega_0 = (3/4) sqrt(8 beta/3 - 1) H0. With beta = 1, Delta < 3.0e-4: fails for 1e-2 too.
 # This bound is general for linear damped motion. A shift of order 1e-2 needs damping faster than Hubble
 # friction and faster than the attractor, which means energy leaving the field (decay into radiation or
 # particles). No such model is in the repository. Expected outcome, written before computing (in the PLAN entry
@@ -279,8 +291,8 @@ def n8_attractor_roots():
 # compatible with today's drift bound if
 #     Gamma > 2/(t0 - t_rec) * ln(m Delta / (drift (1+z_rec)^1.5)),
 # and the field must still be there at recombination, Gamma < ~1/t_rec. For Delta = 1e-2 at m = H_rec the
-# lifetime must lie between about 3.7e5 years and 8.0e8 years; the quasar epoch (z = 2 to 4.2) then sees at most
-# 1.3e-6, below its bound of 5.3e-6. An estimate: flat Lambda-CDM ages, no back-reaction of the field on the
+# lifetime must lie between about 3.7e5 years and 8.2e8 years; the quasar epoch (z = 2 to 4.2) then sees at most
+# 1.4e-6, below its bound of 5.3e-6. An estimate: flat Lambda-CDM ages, no back-reaction of the field on the
 # expansion, and the decay products not checked (their energy depends on the coupling d of the field to
 # ln(v/Lambda_QCD), which N2 bounds only in combination with the universal coupling, N4). No expected outcome
 # was written beforehand; PLAN.md only named the question. The window exists; the products are the open part.
@@ -317,9 +329,9 @@ def n9_amplitude_at(z, delta=1e-2):
 # field's energy at recombination is rho_phi = m^2 phi_rec^2 / 2 against rho_tot = 3 H_rec^2 M_Pl^2. As a
 # fraction of the dark matter (64 % of the total at z = 1100; Omega_b = 0.0493, Planck 2018):
 #     f = (m/H_rec)^2 Delta^2 / (6 d^2 * 0.64) < 0.038   =>   d > 0.026 (m/H_rec) for Delta = 1e-2.
-# Then N4 (with d_q = Delta/Delta_phi = d) requires the universal coupling to cancel to 3.9e-8 or better.
+# Then N4 (with DD's d_q = sqrt2 Delta/Delta_phi = sqrt2 d) requires the universal coupling to cancel to 2.0e-8 or better.
 # So the full price of a percent-level shift since recombination is: a field with lifetime 0.37 Myr to
-# 0.8 Gyr (N9), coupled with d > 0.026 (N10), whose universal coupling cancels to about 4e-8 (N4).
+# 0.8 Gyr (N9), coupled with d > 0.026 (N10), whose universal coupling cancels to about 2e-8 (N4).
 # No expected outcome was written beforehand.
 OMEGA_B = 0.0493
 DCDM_FRACTION_MAX = 0.038           # Poulin, Serpico, Lesgourgues 2016, 95 % CL, CMB only

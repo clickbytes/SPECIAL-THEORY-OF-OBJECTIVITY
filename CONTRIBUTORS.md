@@ -20,7 +20,7 @@ Compiled 2026-12-08 from every author the repository cites (`docs/`, `proofs/`),
 | 8 | **Magdalena Zych, Fabio Costa, Igor Pikovski, Časlav Brukner** | 2011 | A clock's proper time as a quantum observable; the two-path visibility. | row 3; time-matters D3-015 | 3 |
 | 9 | **Michael Duff; Lev Okun; Gabriele Veneziano** | 2002 | Variation of dimensional constants has no operational meaning. | row 2, B2 | 2 |
 | 10 | **David Rideout, Rafael Sorkin** | 2000 | Causal sets; a discrete form of general covariance. | row 4, B5 | 4 |
-| 11 | **Victor Flambaum** and co-authors (**Pavel Fadeev, Julian Berengut**) | 2020; 2021 | Sensitivity of the ²²⁹Th nuclear clock to varying constants: K_α = −0.82 × 10⁴ (arXiv:2007.00408, 2020) and K_q = −1.19 × 10⁴ (arXiv:2112.13195, 2021, read). | N6; the test of O6 | 2, 5 |
+| 11 | **Victor Flambaum** and co-authors (**Pavel Fadeev, Julian Berengut**) | 2020; 2021 | Sensitivity of the ²²⁹Th nuclear clock to varying constants: K_α = −0.82 × 10⁴ (arXiv:2007.00408, 2020) and K_q = −1.19 × 10⁴ (arXiv:2112.13195, 2021, read). K_α since revised (arXiv:2407.17300); K_q not established, see N6. | N6; the test of O6 | 2, 5 |
 | 12 | **Max von Laue** | 1911† | Virial condition on the trace for stable bodies. | E6 | — |
 | 13 | **Curtis Callan, Kurt Symanzik** | 1970† | RG equation; dimensional transmutation. | row 5, B6 [textbook] | 5 |
 | 14 | **Alexander Friedmann**, with **Georges Lemaître**, **Howard P. Robertson** and **Arthur G. Walker** (FLRW) [textbook; the original papers not read] | 1922, 1924; 1927; 1935–1936† | The equations of a homogeneous universe whose scale changes in time. Every cosmological statement here is computed in them: the units map E1 is worked through on the Friedmann equation, T5 checks them against T4's identity, B3 puts a field on a Friedmann background, L16 extends them to a varying ratio of scales, and the self-consistent histories H1–H10 are Friedmann histories under sequestering. | T5, E1, B3, L16, H1–H10; plan II3 (FLRW with ε ≠ 0) | 2, 5 |
@@ -72,7 +72,7 @@ Compiled 2026-12-08 from every author the repository cites (`docs/`, `proofs/`),
 | 9 | **Don Page, William Wootters** [memory] | 1983 | Time as correlation inside a stationary state: a clock is a relation between subsystems. | row 3; time-matters D1-053 | 3 |
 | 10 | **Carlo Rovelli** (relational QM; thermal time with Connes) [memory] | 1996; 1994 | No privileged observer; time from the state. | rows 3, 4 | 3, 4 |
 | 11 | **Julian Barbour** [memory] | 1982–2014† | Time as an abstraction from change of configuration; Machian dynamics with no fixed scale (shape dynamics). | rows 2, 4; O1 | 2, 4 |
-| 12 | **Ernst Mach** [memory] | 1883 | Time abstracted from change; inertia from relations to matter. The source of Dicke and Brans–Dicke. | O2 ("duration is accumulated scale breaking") | 2, 3 |
+| 12 | **Ernst Mach** [memory] | 1883 | Time abstracted from change; inertia from relations to matter. The source of Dicke and Brans–Dicke. | O2 | 2, 3 |
 | 13 | **Carl Brans** with Dicke [memory] | 1961 | Scalar–tensor gravity; the comparison model for a scale field that matter carries. | S2, S3; E8 | 2 |
 | 14 | **Leonard Schiff; Kenneth Nordtvedt; Mark Haugan** [memory in this repo; screened in time-matters] | 1960†; 1968†; 1979 | Non-universal coupling of an energy breaks free fall and makes the red shift clock-dependent. | O6; S2, S3 | 2 |
 | 15 | **Daniel Greenberger** [memory] | 1970† | Proper time conjugate to mass. | P1–P3 (time as accumulated scale breaking) | 3 |
