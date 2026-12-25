@@ -450,6 +450,7 @@ def n9_amplitude_at(z, delta=1e-2):
 # Then N4 (with DD's d_q = sqrt2 Delta/Delta_phi = sqrt2 d) requires the universal coupling to cancel to 2.0e-8 or better.
 # So the full price of a percent-level shift since recombination is: a field with lifetime 0.37 Myr to
 # 0.8 Gyr (N9), coupled with d > 0.026 (N10), whose universal coupling cancels to about 2e-8 (N4).
+# Noted 2026-12-25: necessary, not sufficient; free fall toward the Sun excludes it (n4_solar_source).
 # No expected outcome was written beforehand.
 OMEGA_B = 0.0493
 DCDM_FRACTION_MAX = 0.038           # Poulin, Serpico, Lesgourgues 2016, 95 % CL, CMB only

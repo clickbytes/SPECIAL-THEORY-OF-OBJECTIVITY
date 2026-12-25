@@ -127,7 +127,8 @@ def test_solar_source_notes():
 
 
 @pytest.mark.parametrize("factor", (1 / 3, 3.0))
-def test_solar_exclusion_survives_a_factor_three_in_the_charge(factor):
+def test_solar_exclusion_with_the_sun_earth_difference_rescaled(factor):
+    """Rescales one number, Q_Sun - Q_Earth; it does not vary compositions or binding (EUREKA R481 does)."""
     s = cn.n4_solar_source(sun_factor=factor)
     assert all(t["ratio"] > 1e4 for t in s["tests"].values())
     assert s["beta_hard"] < 0.02 / 100 and s["beta_joint"] < 0.02 / 100
