@@ -151,7 +151,8 @@ def solar_charges():
     """Charges Q of alpha = d_g + (d_h - d_g) Q for the Sun, the Earth and the Moon (DD, arXiv:1007.2792).
 
     The compositions are ASSUMED round numbers (EUREKA R481, outside this repository, checked them against
-    published compositions: with sourced ranges each limit is still exceeded by more than 10^4): Sun 73.5 % hydrogen, 25 % helium, 1.5 %
+    published compositions: with those, and all binding terms scaled by one common factor from 0.5 to
+    1.7, each limit is still exceeded by more than 10^4): Sun 73.5 % hydrogen, 25 % helium, 1.5 %
     counted as oxygen (by mass); Earth 32 % iron, 68 % SiO2; Moon SiO2. Hydrogen is DD eq. 64 without binding
     (eq. 73 does not hold at A = 1); the other nuclei are eqs. 73 to 75, a semi-empirical formula that is
     doubtful for helium."""
