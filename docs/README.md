@@ -4,7 +4,7 @@ These files are the theory. The released document ([HTML](https://clickbytes.git
 
 1. [The theory on one page](summary.md)
 2. [The theory in full](theory.md)
-3. [What would refute it](what-would-refute.md)
+3. [What would refute it](what-would-refute.md) (2a in the README)
 4. [Correspondence: Einstein ↔ objectivity](correspondence.md)
 5. [The space of theories](theory-space.md)
 6. [Decision O5](decision-o5.md)

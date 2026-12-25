@@ -109,7 +109,7 @@ def test_third_note_local_tests(row):
 
 def test_third_note_nucleosynthesis(row):
     shifts = [100 * qm.least_bbn_shift(qm.least_coupling(m, 0.0)) for m in qm.MASSES]
-    assert "is then at least 1.6 to 1.9 %" in row
+    assert "is then at least 1.6 to 1.9 % at that least C" in row
     assert (round(min(shifts), 1), round(max(shifts), 1)) == (1.6, 1.9)
 
 

@@ -117,6 +117,7 @@ How the new axis depends on the old ones is not fixed by the picture, so three d
 |:-:|---|---|
 | 1 | [The theory on one page](docs/summary.md) | the principle, what follows, the form of the closure, how it can fail |
 | 2 | [The theory in full](docs/theory.md) | postulates, every proposition with its proof, the table of bounds, what is not proved |
+| 2a | [What would refute it](docs/what-would-refute.md) | each statement or open possibility, what would count against it, where it stands |
 | 3 | [Correspondence](docs/correspondence.md) | the dictionary between Einstein and objectivity, and its edges (singularities, the Planck regime, quantum states) |
 | 4 | [The space of theories](docs/theory-space.md) | the cGh cube, objectivity's axis ε, three dependency models, the desert as the missing coordinate μ |
 | 5 | [Decision O5](docs/decision-o5.md) | the form of the closure, local with an optional global form |
@@ -199,6 +200,7 @@ SPECIAL-THEORY-OF-OBJECTIVITY/
 │   ├── README.md             the reading order
 │   ├── summary.md            1  the theory on one page
 │   ├── theory.md             2  the theory in full
+│   ├── what-would-refute.md  2a what would count against it
 │   ├── correspondence.md     3  Einstein ↔ objectivity, and its edges
 │   ├── theory-space.md       4  Newton, Einstein, quantum theory, objectivity on one map
 │   ├── decision-o5.md        5  the form of the closure
