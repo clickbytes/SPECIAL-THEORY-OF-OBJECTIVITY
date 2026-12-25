@@ -16,8 +16,8 @@ PRIOR ART: closed self-consistent histories for one fluid of constant w were com
 "Vacuum energy sequestering and cosmic dynamics", arXiv:1410.4555 (2014), read in full on 2026-12-07; his
 Fig. 5 plots (Lambda/3)/(-k/a_max^2) against w with the analytic limits 3 (w -> -1/3) and -2/3 (w -> 1).
 `avelino_ratio(w)` below reproduces that curve as a gate; H3 is his result at w = 0. What is ours is only H1
-(the exact flat value x = 2, which he does not state for closed-only models) and the reading through O2.
-So within this theory (sequestering + dust), **space must be closed**, and at the moment of maximum
+(the exact flat value x = 2, which he does not state for closed-only models) and the reading through P2.
+So with DeltaLambda = 0 (global sequestering + dust), **space must be closed**, and at the moment of maximum
 expansion the vacuum term and the curvature term stand in a fixed ratio u*. Radiation, a transient dark
 energy and inflation are not included; the statement is about the simplest history only.
 """

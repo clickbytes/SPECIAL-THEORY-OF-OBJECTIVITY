@@ -26,7 +26,7 @@ F4  The principle stated as a selection rule: "an objective theory contains no a
     except the causal (conformal) class" requires v/M_Pl and Lambda/M_Pl to be values of fields.
     Then N2 to N5 bound those fields' couplings. The rule is not refutable by a null result (a field
     may couple arbitrarily weakly), only confirmable; this is Kretschmann's objection in a new place,
-    and it is recorded as such. What is refutable is O6 with its numbers.
+    and it is recorded as such. What can be tested is O6, and its numbers bound it.
 """
 import sympy as sp
 

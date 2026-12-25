@@ -24,13 +24,13 @@ How the new axis depends on the others is not fixed by the picture. It depends o
 
 ![Left: whether the two orders of the limits agree on each face of the classical cube (1/c, G, ε), in each model. Right: what each corner sees in Model B. In the Newtonian corner of objectivity, clocks of different matter agree but the matter falls differently.](figures/theory-space-limits.svg)
 
-**Model B follows from a coupling to the trace, with one condition (L8).** A light scalar coupled to the trace T of matter, which the principle singles out (T1 to T5), gives a field proportional to 1/r, hence to U, with the factor c⁻² that U carries. That shape is forced. The strength is not: it is d = 2M_Pl²/M_*², where M_* is the scale of the coupling. If M_* is tied to the Planck mass, d is a pure number and the effect vanishes with G, so the corners without gravity fold. If M_* is an independent scale, the field survives G → 0 as a fifth force of its own strength, and the corners do not fold. So "objectivity needs gravity" is a statement about where M_* comes from, not about the principle. The free-fall bound sharpens this (L15): d < 2.5·10⁻¹² needs M_* > 9·10⁵ M_Pl, so the tie to the Planck mass holds only with an unexplained factor of a million, or with small charges. *Expected before computing:* a coupling of order one is allowed. It is not.
+**Model B follows from a coupling to the trace, with one condition (L8).** A light scalar coupled to the trace T of matter, which the principle singles out (T1 to T5), gives a field proportional to 1/r, hence to U, with the factor c⁻² that U carries. That shape is forced. The strength is not: it is d = 2M_Pl²/M_\*², where M_\* is the scale of the coupling. If M_\* is tied to the Planck mass, d is a pure number and the effect vanishes with G, so the corners without gravity fold. If M_\* is an independent scale, the field survives G → 0 as a fifth force of its own strength, and the corners do not fold. So "objectivity needs gravity" is a statement about where M_\* comes from, not about the principle. The free-fall bound sharpens this (L15): d < 2.5·10⁻¹² needs M_\* > 9·10⁵ M_Pl, so the tie to the Planck mass holds only with an unexplained factor of a million, or with small charges. *Expected before computing:* a coupling of order one is allowed. It is not.
 
 **Model B is the form this theory uses.** The O6 bounds are stated per unit potential U = GM/rc² (N2, after Damour and Donoghue). In it, objectivity depends on every other axis. It needs G, or it vanishes (L4). It carries the factor c⁻², or its limits fail (L3). It counts time in units of ħ (L5), and it is defined at the bottom of a flow whose top needs ħ and G (L6).
 
 ## 3. The gap in every model: the corners are points, a quantum corner is a flow
 
-Each model above treats a corner as one theory. A quantum corner is not one theory. Its couplings run with the renormalisation scale μ, change 5 of the principle, so it is a line of theories. The edge from quantum field theory to quantum gravity is that line, from the electroweak scale to M_Pl = √(ħc/G). It is 16.7 decades long, and it is the desert. Its length diverges as G → 0 and collapses as ħ → 0, so the foundation O4 (λ = β_λ = 0 at M_Pl) can stand only where ħ, G and 1/c are all non-zero: on the edge into the quantum-gravity corner (L6).
+Each model above treats a corner as one theory. A quantum corner is not one theory. Its couplings run with the renormalisation scale μ, change 5 of the principle, so it is a line of theories. The edge from quantum field theory to quantum gravity is that line, from the electroweak scale to M_Pl = √(ħc/G). It is 16.7 decades long, and it is the desert. Its length diverges as G → 0 and collapses as ħ → 0, so the foundation O4 (λ and β_λ close to zero at M_Pl) can stand only where ħ, G and 1/c are all non-zero: on the edge into the quantum-gravity corner (L6).
 
 ![Inside the quantum corners: the Higgs self-coupling λ(μ) along the desert, with SEED's three-loop Standard Model flow. At the measured top mass λ(M_Pl) = −0.0103 (D3). The foundation λ(M_Pl) = 0 needs m_t = 170.97 GeV in the Standard Model alone, or a contribution from the desert: the dashed line is a boson with a vacuum value at 10⁹ GeV whose jump meets F1 but leaves β_λ(M_Pl) ≠ 0 (L7); DESSERT's budget for an empty desert is |D| < 0.0019. Objectivity's ratio v/Λ_QCD sits at the bottom of the same axis.](figures/theory-space-flow.svg)
 
@@ -95,7 +95,7 @@ A tick count N = mc²τ/ħ diverges as c → ∞ or ħ → 0, but N times the Co
 
 ![The hypotheses of the theory as a graph: the selection rule, O1 to O3 and O6 (proved in the models stated), the postulates O4 and O5, and the tests that bound or would refute them. O4 hangs on a separate branch: it does not follow from the rule.](figures/hypothesis-map.svg)
 
-One root, the selection rule. Three results follow from it in the models stated and meet in O6, the refutable core for local physics, which free fall bounds four hundred thousand times harder than clocks (L9). O5 is a postulate, with its own refuter in cosmology. O4 is a postulate on a separate branch: nothing in the rule implies it, and on the desert edge it splits into a half that can be met and a half that cannot (L7, L10, L11).
+One root, the selection rule. Three results follow from it in the models stated and meet in O6, the testable core for local physics, which free fall bounds four hundred thousand times harder than clocks (L9). O5 is a postulate; its optional form ΔΛ = 0 has its own refuter in cosmology. O4 is a postulate on a separate branch: nothing in the rule implies it, and on the desert edge it splits: F1 can be met by one resident, F2 by none of the single residents studied, and both by two residents together (L7, L10, L11).
 
 ## 6c. A fifth level: indefinite causal order (literature, 2026-12-08)
 
@@ -116,10 +116,10 @@ One list, from the postulate table of chapter 2. "Needs" means: the proposition 
 |---|---|---|
 | Selection rule (no absolute structure except the causal class) | nothing | the root; E7 shows GR is its frozen sector |
 | O1 two invariant structures | the rule | follows from T1 to T3 plus an import from time-matters (D3-001, D3-003) |
-| O2 time is broken scale | O1, classical point matter | a theorem there (P1 to P3); light carries none (P3) |
+| O2 time is broken scale | O1, flat space, isolated classical bodies of bounded size | a theorem there (finite-time E6); particle by particle P1 to P3 |
 | O3 two origins of mass | the Standard Model's scales | proved in a one-scale model (A1, A2) |
-| O6 observability | O2, O3 | proved in the two-origin model (S1 to S4); its size needs a source for the variation (Model B, L8) and a scale M* (L15) |
-| O5 closure Λ = κ⟨T⟩/4 | O2; global or local sequestering (C1, C5) | **independent**: the rule does not decide it (C5); the global form is refutable (H8) |
+| O6 observability | E6, O3 | proved in the two-origin model (S1 to S4); its size needs a source for the variation (Model B, L8) and a scale M* (L15) |
+| O5 closure Λ = κ⟨T⟩/4 + ΔΛ (ΔΛ = 0 optional) | P1, P2 (not O2: the universe is not an isolated body); global or local sequestering (C1, C5) | **independent**: the rule does not decide it (C5); the global form is refutable (H8) |
 | O4 Higgs foundation F1, F2 | nothing in the rule | **independent**: F2 does not follow from the trace (L14); F1 needs a boson on the desert edge (L7) |
 
 Two choices are not axioms but must be stated with the theory: the sourcing of the variation (Model B, with the scale M* of L8 and its price in L15) and the form of O5. The test suite checks that every proposition quoted in the README has a proof; it does not check this table, which a reader should re-derive from chapter 2 before relying on it.

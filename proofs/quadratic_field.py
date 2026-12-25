@@ -5,7 +5,10 @@ in docs/theory.md on 2026-12-16 after SIRA R178).
 Prediction written before computing (SIRA graph, M179, 2026-12-16 14:12): a window exists, narrower than one
 decade in m, its lower edge set by the clock bound and its upper edge by onset after recombination; the energy
 condition forces C >= 0.1; at the clock edge the drift is within a factor 3 of the N5 bound. Kill: no window
-for any xi in [1, 3], or C needed below 0.1. The result is in QF5 and in the tests.
+for any xi in [1, 3], or C needed below 0.1. The result is in QF5 and in the tests. The prediction was registered with the clock bound 8.4e-17 per year as input, and its score on that input
+stays. Rescored on 2026-12-24 with the corrected 1.04e-16: the free field (xi = 1.5) window is 0.84 decades; the
+sudden switch xi = 1 gives 1.02, so "narrower than one decade" no longer holds there (by 0.02, at dv = 1 percent
+exactly); the union over xi is 1.5 decades, as before above one. Neither kill condition is met.
 
 Model (imported, not new: the axi-Higgs model of Fung, Li, Liu, Luu, Qiu and Tye, arXiv:2102.11257, and Luu,
 arXiv:2111.01347; their equations were read through a fetch agent, text level, SIRA R178). A light real field
@@ -27,7 +30,7 @@ QF1 What oscillates. dv = (C A^2 / 4 M^2)(1 + cos 2 m t): the time-varying part 
 QF2 The clock bound (N5, drift today, 2 sigma, Yb+ against Cs) allows, for a field frozen at recombination
     (z_osc <= z_rec),   dv_rec <= drift * (1 + z_osc)^3 / m.   Linear coupling (N7): drift * (1 + z_osc)^(3/2) / m.
     The power of (1 + z_osc) doubles; that is the whole difference.
-QF3 The quasar bound (5.3e-6, z 2 to 4.2) is satisfied wherever QF2 is, by a margin of about 80 or more.
+QF3 The quasar bound (5.3e-6, z 2 to 4.2) is satisfied wherever QF2 is, by a margin of about 50 or more.
 QF4 The energy of the field at onset, as a fraction of the matter density (constant afterwards, the field then
     dilutes as matter): x = xi^2 dv_rec / (3 C) in the matter era. With the bound x <= 3 percent (imported:
     Fung et al. Sec. 6, "x <~ (2.2 - 3.0) percent at 95 percent C.L. for m_a ~ 1e-30 - 1e-29 eV", from their refs
@@ -67,8 +70,8 @@ X_MAX = 0.03                                    # Planck bound on the field's sh
 
 
 def drift_bound():
-    """N5, drift today of ln(v/Lambda), 2 sigma, per year (8.4e-17)."""
-    return cn.to_delta(abs(cn.CLOCK_MU_DRIFT[0]) + 2.0 * cn.CLOCK_MU_DRIFT[1])
+    """N5, drift today of ln(v/Lambda), 2 sigma, per year (1.04e-16)."""
+    return cn.drift_bound()
 
 
 def quasar_bound():
@@ -206,8 +209,8 @@ def qf6_free_field_has_xi_three_halves():
 
 
 def qf5_window_exists_for_small_xi():
-    """A window exists for xi up to about 7 (top shift 0.070/xi), none for xi = 8."""
-    return window(1.0) is not None and window(3.0) is not None and window(8.0) is None
+    """A window exists for xi up to about 8.5 (top shift 0.085/xi), none for xi = 9."""
+    return window(1.0) is not None and window(3.0) is not None and window(9.0) is None
 
 
 ALL = [qf2_exponent_is_the_difference, qf3_quasars_pass, qf4_energy_needs_coupling_of_order_one,
@@ -218,7 +221,7 @@ if __name__ == "__main__":
     print("drift bound N5 = %.2e per year, quasar bound = %.2e" % (drift_bound(), quasar_bound()))
     print("H_rec = %.2e eV" % m_ev(hubble_per_year(cn.Z_REC)))
     print("xi | m_lo (eV) | m_hi (eV) | hi/lo | top shift at m_hi | z_osc(lo) | drift at lo / N5 bound | C_min | phi/M_Pl(C_min)")
-    for xi in (1.0, XI_FREE, 2.0, 3.0, 5.0, 7.0):
+    for xi in (1.0, XI_FREE, 2.0, 3.0, 5.0, 8.0):
         w = window(xi)
         if w is None:
             print("%.0f | none" % xi)

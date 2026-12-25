@@ -10,7 +10,7 @@
 
 The bar counts the leaves of the [plan tree](docs/plan.md): done, partly done, can start now, waits for a full text, the author's decision, needs an outside party. It is **hypothetical**: every leaf weighs the same and "partly done" counts half, which is our choice, not a measurement. The bar is redrawn from [`docs/progress.json`](docs/progress.json) on every build and committed back to `main` by the workflow. A leaf backed by a proof turns itself green when that proof is merged and passes; the others are moved by hand.
 
-**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics. What is proposed is how the pieces fit together. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
+**Status: a proposal, not a confirmed theory.** Unpublished and not peer reviewed. Every ingredient is known physics. What is proposed is how the pieces fit together, plus one optional hypothesis that can be left out: ΔΛ = 0, which needs a closed universe. This repository states the proposal, proves what can be proved, and says of everything else whether it is imported, postulated or open.
 
 **Read it as one document:** [HTML](https://clickbytes.github.io/SPECIAL-THEORY-OF-OBJECTIVITY/) · [PDF](https://clickbytes.github.io/SPECIAL-THEORY-OF-OBJECTIVITY/objectivity.pdf) · [all releases](https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY/releases). The document is rebuilt from [`docs/`](docs/) on every push to `main`, after the proofs pass.
 
@@ -32,7 +32,7 @@ Einstein's relativity is this principle for one change of description, the chang
 | 4 | the labelling of a history | the order of records |
 | 5 | the renormalisation scale | physical amplitudes; the flow itself |
 
-Read as a selection rule: **an objective theory contains no absolute structure except the causal class.** General relativity is this theory with changes 2 to 5 frozen. The theory departs from it in one observable (a composition-dependent drift of v/Λ_QCD, "O6"), which current experiments bound and a ²²⁹Th nuclear clock will test. It has one open choice, the form of the closure for Λ ([O5](docs/decision-o5.md)).
+Read as a selection rule: **an objective theory contains no absolute structure except the causal class.** General relativity is this theory with changes 2 to 5 frozen. The theory departs from it in one observable (a composition-dependent drift of v/Λ_QCD, "O6"), which current experiments bound and a ²²⁹Th nuclear clock is expected to test. Its closure for Λ is taken in the local form, with the global form as an optional hypothesis ([O5](docs/decision-o5.md)).
 
 ![The principle, its five changes, general relativity inside it, and where the correspondence stops](docs/figures/correspondence-map.svg)
 
@@ -48,14 +48,14 @@ Every row is proved in [`proofs/`](proofs/) unless its status says otherwise. Th
 | free fall on geodesics | free fall a = −c²∇ln m; a universal m(x) is a change of metric (Dicke) | ✅ exact | S3, E2 |
 | the equivalence principle | every scale ratio between kinds of matter is constant | ≠ differs: O6 allows a drift, now bounded | S2, N2 to N11 |
 | proper time τ | accumulated scale breaking, ∫(−T)d⁴x = Σmτ = ħΦ | ✅ exact (classical point matter) | P1, P2, E3 |
-| null curves have no proper time | matter with T = 0 carries no duration | ✅ exact | P3, T1, T3 |
+| null curves have no proper time | a massless particle adds nothing to the trace | ✅ exact | P3, T1, T3 |
 | light bending, Shapiro delay (γ = 1) | light reads the optical geometry, matter the rate field; a universal scale share f gives γ = 1 − 2f, Cassini: f ≤ 1.25 × 10⁻⁵ | ✅ exact, one measured input | E8, E8b |
 | space and time | time (the rate N) is carried by matter; space keeps the optical geometry, which fixes the causal order with no clock and is curved by matter, 32π(1 − f)Gρ/c² | ✅ exact (weak field) | E8c |
 | photon sphere 3M, innermost stable orbit 6M | the photon sphere belongs to the optical geometry alone; the innermost stable orbit needs the rate field (the rest-mass term of matter) | ✅ exact (Schwarzschild exterior) | E8d |
 | cosmological redshift | light sees flat space; 1 + z is the ratio of the scale of matter at observation and emission (expansion or growing masses: one number) | ✅ exact (flat FRW) | E11 |
 | g₀₀ inside a static star | the rate ratio inside matter follows from P and ε alone; across vacuum only geometry reads it; in a cold star the clock rate is the inverse energy per particle | ✅ exact | E9, E9b |
-| a clock measures proper time | a bound clock reads its whole mass, binding included | ✅ exact (stationary, isolated; Dirac–Coulomb; without self-gravity: then it reads Mc² − 6∫PN dV, E10) | E6, E6b, E6c, E6d; E10 |
-| Λ, a constant | Λ = κ⟨T⟩/4 + ΔΛ: GR is the local form; the global form adds ΔΛ = 0 | ⚖ open choice (O5) | C5, E4 |
+| a clock measures proper time | a bound clock reads its whole mass, binding included | ✅ exact (stationary, isolated; Dirac–Coulomb; without self-gravity: then the trace integral is Mc² − 6∫PN dV, E10) | E6, E6b, E6c, E6d; E10 |
+| Λ, a constant | Λ = κ⟨T⟩/4 + ΔΛ: GR is the local form; the global form adds ΔΛ = 0 | local form taken; global optional (O5) | C5, E4 |
 | spatial curvature, free | closed space required, in the global form | ≠ differs (global form only) | H5, H6, H8 |
 | G, v, Λ_QCD: constants | the ratios v/M_Pl and Λ_QCD/M_Pl, frozen in GR | ✅ GR = the frozen sector | E7, F3 |
 | Hawking lifetime ∝ M³ | a pure number of the hole's own ticks, S²/(64π²g) | ✅ exact (given the imported loss law) | E5, E5b, E5c |
@@ -72,10 +72,10 @@ What of relativity, and of the physics around it, has no proved counterpart here
 |---|---|---|
 | Singularities (bang, crunch) | stops | only a cutoff-independent bound is objective (H11); in one model the cutoff is physics, a bounce at 4ρ_c (H12); a repeating bounce conflicts with a finite 4-volume |
 | Black-hole interiors | stops | nothing beyond the horizon; the lifetime outside is proved (E5 to E5c) |
-| The Planck regime | stops | a postulate about its boundary (O4: λ = β_λ = 0 at M_Pl), not a description |
+| The Planck regime | stops | a postulate about its boundary (O4: λ and β_λ close to zero at M_Pl), not a description |
 | Quantum fields in a general state | open | whether ⟨T⟩ counts ticks is not shown; energy eigenstates of closed systems follow E6's argument; frame equivalence (E2) may fail quantum mechanically |
 | Relativistic bound states beyond Dirac–Coulomb, non-stationary systems | open | E6d covers the Dirac ground state with an external nucleus, without radiative corrections |
-| Which form of Λ | open (the author's choice) | both forms are worked out; [docs/decision-o5.md](docs/decision-o5.md) |
+| Which form of Λ | local form taken; global optional | both forms are worked out; [docs/decision-o5.md](docs/decision-o5.md) |
 | Einstein's field equation itself, the limiting speed c, three dimensions | not derived | taken from GR; no sibling project derives them |
 | The hierarchy v/M_Pl | open | an input everywhere |
 | Microscopic origin of black-hole entropy | open | the entropy is imported; it needs no correspondence rule, being a pure number |
@@ -88,7 +88,7 @@ Newton, special relativity, general relativity and quantum theory sit on the cor
 
 ![The shape of the space of theories after L4, L6 and L7: the cGh cube with objectivity's layer built only on the face with gravity (twelve corners, not sixteen), the ladder Newton → SR → GR → objectivity, the edge from quantum field theory to quantum gravity drawn as the desert in the scale μ with what can fill it, and the region with both ħ and G where every open question lies](docs/figures/theory-space-shape.svg)
 
-**The shape.** In the form the bounds use (Model B), objectivity's axis grows only out of the face with gravity: the corners without G have no layer of their own. That makes twelve corners, not sixteen: a cube with a storey on its top face. One edge is not an edge at all. From quantum field theory to quantum gravity runs the desert, 16.7 decades of the scale μ. O6 sits at its foot and the foundation O4 at its head, where F1 can be reached and F2 cannot (L7). Every open question sits in the shaded region where ħ and G act together. The unfolded view with all sixteen corners (Model A′) is in the [chapter](docs/theory-space.md).
+**The shape.** In the form the bounds use (Model B), objectivity's axis grows only out of the face with gravity: the corners without G have no layer of their own. That makes twelve corners, not sixteen: a cube with a storey on its top face. One edge is not an edge at all. From quantum field theory to quantum gravity runs the desert, 16.7 decades of the scale μ. O6 sits at its foot and the foundation O4 at its head, where no single resident studied meets F2 although F1 can be met (L7); two together meet both (L11). Every open question sits in the shaded region where ħ and G act together. The unfolded view with all sixteen corners (Model A′) is in the [chapter](docs/theory-space.md).
 
 How the new axis depends on the old ones is not fixed by the picture, so three dependency models were computed (L3, L4). An independent variation per unit length is **inconsistent**: as c → ∞ it gives an infinite force. The same variation per unit c⁻² is consistent, and then all sixteen corners are distinct. A variation sourced through gravity is consistent, and it is the form the bounds use (Model B). In it the corners without gravity **fold** onto ε = 0.
 
@@ -115,11 +115,11 @@ How the new axis depends on the old ones is not fixed by the picture, so three d
 
 | | Chapter | What it holds |
 |:-:|---|---|
-| 1 | [The theory on one page](docs/summary.md) | the principle, what follows, the open choice, how it can fail |
-| 2 | [The theory in full](docs/theory.md) | postulates, every proposition with its proof, the falsifier table, what is not proved |
+| 1 | [The theory on one page](docs/summary.md) | the principle, what follows, the form of the closure, how it can fail |
+| 2 | [The theory in full](docs/theory.md) | postulates, every proposition with its proof, the table of bounds, what is not proved |
 | 3 | [Correspondence](docs/correspondence.md) | the dictionary between Einstein and objectivity, and its edges (singularities, the Planck regime, quantum states) |
 | 4 | [The space of theories](docs/theory-space.md) | the cGh cube, objectivity's axis ε, three dependency models, the desert as the missing coordinate μ |
-| 5 | [Decision O5](docs/decision-o5.md) | the one open choice, global or local, laid out for the author |
+| 5 | [Decision O5](docs/decision-o5.md) | the form of the closure, local with an optional global form |
 | 5a | [Vacuum discharge](docs/discharge-plan.md) | can the transient dark energy of the global form be a vacuum that steps down by membrane nucleation: tree, results, literature ([notes](docs/discharge-literature.md)) |
 | 6 | [Bridges](docs/bridges.md) | how each result connects to established physics, and what is new |
 | 7 | [Plan](docs/plan.md) | the order of work, with expected outcomes written before computing |
@@ -200,7 +200,7 @@ SPECIAL-THEORY-OF-OBJECTIVITY/
 │   ├── theory.md             2  the theory in full
 │   ├── correspondence.md     3  Einstein ↔ objectivity, and its edges
 │   ├── theory-space.md       4  Newton, Einstein, quantum theory, objectivity on one map
-│   ├── decision-o5.md        5  the one open choice
+│   ├── decision-o5.md        5  the form of the closure
 │   ├── discharge-plan.md     5a vacuum discharge: plan, tree, results
 │   ├── bridges.md            6  connections to established physics; novelty
 │   ├── plan.md               7  the order of work

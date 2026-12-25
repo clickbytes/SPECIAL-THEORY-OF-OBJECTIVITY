@@ -169,15 +169,15 @@ def o6_bounds(out):
     ax.plot([1101, 1101], [1e-9, cmb], color=SERIES[1], lw=1)
     ax.text(1101 / 1.15, cmb * 1.7, "CMB + BAO\n< %.1f × 10⁻² (N5)" % (cmb * 100), fontsize=7.5, color=INK, ha="right")
     ax.plot([1, 1101], [free, free], color=SERIES[2], ls=(0, (5, 3)))
-    ax.text(1.15, free / 3.2, "any free field: the shift since recombination is below %.1f × 10⁻⁶ (N7)" % (free * 1e6),
+    ax.text(1.15, free / 3.2, "free field, linear coupling, oscillating since recombination: the shift is below %.1f × 10⁻⁶ (N7)" % (free * 1e6),
             fontsize=7.5, color=INK)
     ax.axhspan(1e-3, 3e-2, xmin=0.0, xmax=1.0, color=STATUS["postulate"], alpha=0.10, lw=0)
-    ax.text(1.15, 3.2e-3, "a percent-level shift needs a field that decays invisibly (N9 to N11)", fontsize=7.5, color=INK)
+    ax.text(1.15, 3.2e-3, "linear coupling: a percent-level shift needs a field that decays invisibly (N9 to N11)", fontsize=7.5, color=INK)
     ax.set_xlim(1, 3000), ax.set_ylim(1e-9, 0.3)
     ax.set_xlabel("1 + z  (today on the left)")
     ax.set_ylabel("|Δ ln(v/Λ_QCD)| allowed since then")
-    ax.set_title("O6: today the drift is below %.1f × 10⁻¹⁷ per year (N5); the ²²⁹Th clock is ~10⁴ times more sensitive (N6)"
-                 % (drift * 1e17), fontsize=8.5, loc="left", color=INK)
+    ax.set_title("O6: today the drift is below %.2f × 10⁻¹⁶ per year (N5); the ²²⁹Th clock's sensitivity is not established (N6)"
+                 % (drift * 1e16), fontsize=8.5, loc="left", color=INK)
     _save(fig, out, "o6-bounds")
 
 
@@ -435,7 +435,7 @@ def theory_space_shape(out):
             ha="left", va="center")
     ax.text(x0 + 3.1, y0 + 1.0, "singlet with a vacuum value:\nF1 met at any mass\n1 TeV to M_Pl", fontsize=6.8, color=INK,
             ha="left", va="center")
-    ax.text(x0 + 0.3, y1 + 0.95, "O4 at M_Pl: F1 reachable (bosons), F2 missed by\nevery resident studied, +7·10⁻⁵ (L7)",
+    ax.text(x0 + 0.3, y1 + 0.95, "O4 at M_Pl: F1 reachable (bosons), F2 missed by\nevery single resident studied, +7·10⁻⁵ (L7)",
             fontsize=7.0, color=INK, ha="left", va="bottom")
     ax.text(x0 + 0.3, y0 - 0.75, "O6 below v: the ratio v/Λ_QCD\n(objectivity's ε, at the foot of μ)", fontsize=7.0,
             color=INK, ha="left", va="top")
@@ -509,13 +509,13 @@ def hypothesis_map(out):
     nodes = {
         "rule": (1.6, 3.5, "selection rule\nno absolute structure\nexcept the causal class", "postulate"),
         "O1": (4.7, 6.0, "O1  two invariant\nstructures", "proved"),
-        "O2": (4.7, 4.7, "O2  time is broken\nscale (P1 to P3)", "proved"),
+        "O2": (4.7, 4.7, "O2  time is broken\nscale (finite-time E6)", "proved"),
         "O3": (4.7, 3.4, "O3  two origins\nof mass (A1, A2)", "proved"),
         "O4": (4.7, 1.3, "O4  Higgs foundation\nF1 and F2", "postulate"),
         "O6": (8.0, 4.0, "O6  observable only\nwhere kinds differ\n(S1 to S4, L4, L8)", "proved"),
-        "O5": (8.0, 1.9, "O5  closure\nΛ = κ⟨T⟩/4", "postulate"),
+        "O5": (8.0, 1.9, "O5  closure\nΛ = κ⟨T⟩/4 + ΔΛ", "postulate"),
         "T6": (11.3, 5.4, "free fall (MICROSCOPE):\n4·10⁵ tighter than\nclocks (L9)", "bound"),
-        "T5": (11.3, 3.7, "a percent shift since\nrecombination:\nruled out (N7, N8)", "bound"),
+        "T5": (11.3, 3.7, "percent shift since\nrecombination, linear\nfree field: ruled out\n(N7, N8; see N12)", "bound"),
         "T4": (11.3, 1.9, "dark energy still constant\nat the turnaround\nwould refute global O5", "open"),
         "D": (8.0, 0.3, "one resident: F1 yes, F2 no;\ntwo: y_N = 0.27 (L7, L11)", "bound"),
     }
@@ -524,7 +524,7 @@ def hypothesis_map(out):
         ax.add_patch(FancyBboxPatch((x - 1.3, y - 0.5), 2.6, 1.0, boxstyle="round,pad=0.02,rounding_size=0.12",
                                     facecolor=c, alpha=0.14, edgecolor=c, lw=1.6))
         ax.text(x, y, text, fontsize=7.4, ha="center", va="center", color=INK)
-    edges = [("rule", "O1"), ("rule", "O2"), ("rule", "O3"), ("O1", "O6"), ("O2", "O6"), ("O3", "O6"), ("O2", "O5"),
+    edges = [("rule", "O1"), ("rule", "O2"), ("rule", "O3"), ("O1", "O6"), ("O2", "O6"), ("O3", "O6"),
              ("O6", "T6"), ("O6", "T5"), ("O5", "T4"), ("O4", "D")]
     for a, b in edges:
         (x0, y0), (x1, y1) = nodes[a][:2], nodes[b][:2]

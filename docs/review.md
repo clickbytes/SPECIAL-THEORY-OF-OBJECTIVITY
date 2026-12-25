@@ -158,7 +158,7 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 ## Round 17 (2026-12-08, evening): A1, Model B derived
 
-- Expected before computing: Model B is forced by a coupling to the trace. Result: half. The shape (φ ∝ 1/r ∝ U, with c⁻²) is forced; the amplitude d = 2M_Pl²/M_*² is not, and L4's "no gravity, no objectivity" holds only if M_* ∝ M_Pl. **Finding R29:** L4 and conclusion 1 of the chapter read as if the fold followed from the principle; it follows from an extra assumption. Fixed in L8, the chapter and the README; the old wording is kept in the Round 15 entry.
+- Expected before computing: Model B is forced by a coupling to the trace. Result: half. The shape (φ ∝ 1/r ∝ U, with c⁻²) is forced; the amplitude d = 2M_Pl²/M_\*² is not, and L4's "no gravity, no objectivity" holds only if M_\* ∝ M_Pl. **Finding R29:** L4 and conclusion 1 of the chapter read as if the fold followed from the principle; it follows from an extra assumption. Fixed in L8, the chapter and the README; the old wording is kept in the Round 15 entry.
 - Consequence for the graph plan: A2 to A4 stay valid for the shape; the size of the effect in A4 now carries d as a free parameter.
 
 ## Round 18 (2026-12-08, evening): A4, free fall against clocks
@@ -188,7 +188,7 @@ Read: N. Kaloper and A. Padilla, "'The End'", arXiv:1409.7073v3 (2015), the part
 
 ## Round 23 (2026-12-08, night): III3, the coupling scale
 
-- Expected: M_* tied to M_Pl with a coupling of order one is allowed. Result: M_* > 9·10⁵ M_Pl (L15). **Finding R31:** the fold of the corners without gravity (L4) rests on a tie that needs α > 9·10⁵ or small charges; L8 had left the charges at one, a simplification. Stated in the chapter next to L8.
+- Expected: M_\* tied to M_Pl with a coupling of order one is allowed. Result: M_\* > 9·10⁵ M_Pl (L15). **Finding R31:** the fold of the corners without gravity (L4) rests on a tie that needs α > 9·10⁵ or small charges; L8 had left the charges at one, a simplification. Stated in the chapter next to L8.
 
 ## Round 24 (2026-12-08, night): II3, the cosmological case
 
