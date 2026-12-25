@@ -178,6 +178,56 @@ def n5_epochs(n_sigma=2.0):
 
 
 
+# --- N5, the two points between today and the quasars (added 2026-12-25) ------------------------------------
+# Methanol: Kanekar et al., arXiv:1412.7757 (abstract): |Delta mu/mu| <~ 4e-7 (2 sigma), z = 0.886, one sight
+# line. Converted with the same proton share as the quasar row.
+METHANOL_MU = 4e-7
+# Oklo: Flambaum and Wiringa 2008, arXiv:0807.4943 (passages read in EUREKA R309 and R438, outside this
+# repository). Their 149Sm resonance moves by dE_r = 10 MeV (dX_q/X_q - 0.1 d alpha/alpha), X_q = (m_u + m_d) /
+# (2 Lambda_QCD), and their summary is |dX_q/X_q| < 4e-9, alpha term dropped. The summary is their printed number;
+# it is not derived here from one shift limit. The single shift limits they quote give 2 to 7e-9.
+OKLO_XQ = 4e-9
+OKLO_AGE_YEARS = 1.8e9
+OKLO_EV_PER_XQ = 10e6                                   # eV of resonance shift per unit dX_q/X_q
+OKLO_SHIFT_LIMITS_EV = ((-0.020, 0.020), (-0.073, 0.062), (-0.0116, 0.026))  # compatible with no shift
+OKLO_SHIFT_SECOND_EV = (-0.1019, -0.0796)                # the other solution, away from zero
+
+
+def methanol_bound():
+    """Bound on |ln(v/Lambda)| between z = 0.89 and today (2 sigma, one sight line).
+
+    Kanekar et al.'s limit on the proton-electron mass ratio, with the proton's quark-mass share taken from the u
+    and d quarks only, as in the quasar row; with the strange quark it is weaker."""
+    return to_delta(METHANOL_MU)
+
+
+def oklo_bound():
+    """Bound on the net |ln(v/Lambda_QCD)| change since the Oklo reactor, 1.8 billion years ago.
+
+    With the Yukawa couplings fixed, v moves m_u and m_d together, so dln X_q = dln(v/Lambda_QCD) and no
+    conversion factor enters. Caveats: u and d quarks only (no strange-quark term, and no rigorous upper limit
+    with it); the solution with no shift (see oklo_second_solution); a shift that does not oscillate, since only
+    the difference between then and now is measured; alpha held fixed."""
+    return OKLO_XQ
+
+
+def oklo_single_analyses():
+    """|dln X_q| from each quoted shift limit and the 10 MeV coefficient: a check on the size of OKLO_XQ."""
+    return [max(abs(lo), abs(hi)) / OKLO_EV_PER_XQ for lo, hi in OKLO_SHIFT_LIMITS_EV]
+
+
+def oklo_second_solution():
+    """Size of dln X_q on the other solution of the resonance shift (about 1e-8), u and d quarks only."""
+    lo, hi = OKLO_SHIFT_SECOND_EV
+    return max(abs(lo), abs(hi)) / OKLO_EV_PER_XQ
+
+
+def oklo_mean_rate():
+    """The Oklo bound spread over 1.8 billion years, per year. An average, not a measurement of today's rate."""
+    return oklo_bound() / OKLO_AGE_YEARS
+
+
+
 # --- N6: the nuclear clock as O6's next test (2026-12-07) ---------------------------------------------------
 # Expected outcome, written before computing (PLAN step 2): the 229Th clock's enhanced sensitivity lets it pass
 # N5's drift bound. Inputs, all read or quoted from abstracts:
@@ -379,6 +429,8 @@ if __name__ == "__main__":
     print("N5 bounds on the shift of ln(v/Lambda), 2 sigma unless stated:")
     for name, unit, b in n5_epochs():
         print("   %-55s %-22s < %.1e" % (name, unit, b))
+    print("   %-55s %-22s < %.1e" % ("methanol, z = 0.89 (one sight line)", "total shift", methanol_bound()))
+    print("   %-55s %-22s < %.1e" % ("Oklo 149Sm, 1.8 Gyr (u, d only, no-shift solution)", "net change", oklo_bound()))
     print("N6 Th/Sr precision %.2e; one-year repeat: < %.1e /yr (alpha fixed); alpha floor %.1e /yr" % (
         n6_ratio_precision(), n6_drift_bound(n6_ratio_precision(), 1.0), n6_alpha_floor()))
     for dphi in (1.0, 0.1):
