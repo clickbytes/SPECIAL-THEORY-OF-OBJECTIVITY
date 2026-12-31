@@ -1,0 +1,3 @@
+# R03G · Finite extension by collision classes
+
+31 December 2026. After n=18 first showed a fourth-coefficient split, apply the R03F collision algorithm to length 21, without changing the resistance values or admissible triples. No prediction of a new split order. Retain all labelled ordered triples, reconstructed from exact weights. Check the word and triple denominators, and compare the algorithm to the n=3..18 data before interpreting n=21. Report the first witness for every nonempty split at or beyond order four, and classify exact non-dihedral ties if found. Exclude no bad cases. Stop at 21 because of memory and the bound on integer polynomial coefficients. No statement about other lengths.
