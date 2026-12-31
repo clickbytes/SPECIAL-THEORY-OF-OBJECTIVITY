@@ -1,0 +1,5 @@
+# R03H supplement · A tilted reflection
+
+Exploratory follow-up, after finding the nine reflected doublets and three fifth-order splits for the direction (1,2,3). Preserve the six stiffness eigenvalue triples and the left-cyclic labelling of MIXED-PLAN. Change only the inter-triad basis matrix to I−2vvᵀ/(vᵀv), with v=(1,2,s) and s=3+ε real. Every bond remains positive and the mean compliance stays scalar.
+
+Determine the order-four degeneracy discriminant as an exact polynomial of s after removing a known positive denominator. For each of the 60 classes, count generic ties, classify the order of its zero at s=3 where finite, and check a nearby rational orientation 301/100. Where affordable, isolate all real exceptional orientations and report a certified neighbourhood of 3 with stable classification away from 3. If an identically vanishing discriminant occurs, check the exact reflection offsets or the skew projection before claiming protection. A finite set of exceptional tilts is not a generic proof for all orthogonal mixings. No new laboratory data.
