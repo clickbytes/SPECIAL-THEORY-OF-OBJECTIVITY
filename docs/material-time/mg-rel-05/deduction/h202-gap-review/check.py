@@ -1,0 +1,85 @@
+"""Audit saved or newly computed observations. No changes to the archive."""
+import json
+from pathlib import Path
+import sys
+from collections import Counter
+import math
+
+from review import CASES, CENSUS_SHA, HERE, check, graph
+
+
+def difference(a,b):
+    return 100*(b/a-1)
+
+
+def audit(results, paired):
+    inventory = results["inventory"]
+    results = results["results"]
+    check(inventory["census"]==CENSUS_SHA and inventory["seed"]==3043235587,"inventory")
+    check(set(inventory["inputs"])==set(results)==set(CASES),"missing g7")
+    check(set(paired)=={"g"+g+"-"+c for c in CASES for g in ("6","7")},"missing matched record")
+    transitions, mismatch = Counter(), []
+    errors, heat, wave = [], [], []
+    for case in CASES:
+        case_data = results[case]
+        vol = case_data["volume"]
+        x = case_data["gap"]
+        y = case_data["conservation"]
+        check(x["status"]==y["status"]=="PASS" and x["route"]=="fast",case+" hold or failure")
+        check(x["rejects_corruption"] and x["overlap"],"gate controls")
+        check(max(x["fast_interval"][0],x["n02_interval"][0]) <=
+              min(x["fast_interval"][1],x["n02_interval"][1]),"interval mismatch")
+        for key in ("fast","n02"):
+            lo,hi = x[key+"_interval"]
+            check(0<lo<x[key]<hi and math.isfinite(hi),"bad interval")
+        rel = abs(x["fast"]/x["n02"]-1)
+        check(rel==x["relative_difference"] and rel<=1e-7,"numerical gap disagreement")
+        check(0<=y["heat_error"]<=1e-10 and 0<=y["wave_error"]<=.02,"propagation")
+        check((y["heat_count"], y["wave_count"])==(15,90),"propagation row count")
+        errors.append(rel)
+        heat.append(y["heat_error"])
+        wave.append(y["wave_error"])
+        flags = []
+        for g in (6,7):
+            label = f"g{g}-{case}"
+            record = paired[label]
+            n,_,_,identity = graph(case,g)
+            check(record["n"]==n and record["graph"]==identity["graph"]
+                  and record["snapshot"]==identity["snapshot"],"input mismatch")
+            sums = record["sums"]
+            check(len(sums)==4 and sums==sorted(sums) and
+                  all(n<=s<=n*n and (s-n)%2==0 for s in sums),"undirected pair counts")
+            ok = 10*sums[3]<=n*n
+            sample_ok = 10*record["sample_sums"][3]<=32*n
+            check(ok==record["pass_exact"] and sample_ok==record["pass_sample"],"decision")
+            flags.append("pass" if ok else "fail")
+            if ok!=sample_ok:
+                mismatch.append(label)
+            if g==7:
+                check(inventory["inputs"][case]==identity,"input receipt")
+                check(vol["lower_pairs_64"]<=sums[3] and ok==vol["four_radii"],"BFS decision")
+                if vol["method"]=="exact":
+                    check(vol["sources"]==n and sums==vol["sums"],"bit/frontier disagreement")
+        transitions["/".join(flags)] += 1
+        print(case,flags,"mean V64",*[round(paired[f"g{g}-{case}"]["sums"][3] /
+                 paired[f"g{g}-{case}"]["n"],3) for g in (6,7)])
+    print("transitions",dict(transitions),"sample mismatches",mismatch)
+    print("maxima (relative gap difference, heat, wave)",max(errors),max(heat),max(wave))
+    # Exploratory comparison after seeing the first pair. Exclude no group.
+    for stem in ("B0","B1","TD0","TD1"):
+        a,b = [stem+"-"+tag for tag in ("base","10")]
+        check(results[a]["conservation"]["sources"]==results[b]["conservation"]["sources"],
+              "source mismatch")
+        first,second = [results[t]["gap"] for t in (a,b)]
+        lower = min(second[k+"_interval"][0] for k in ("fast","n02"))
+        upper = max(second[k+"_interval"][1] for k in ("fast","n02"))
+        interval = (difference(max(first[k+"_interval"][1] for k in ("fast","n02")),lower),
+                    difference(min(first[k+"_interval"][0] for k in ("fast","n02")),upper))
+        print(stem, "edited vs base (%)", "V64",
+              difference(*[paired["g7-"+t]["sums"][3] for t in (a,b)]),
+              "gap",difference(first["fast"],second["fast"]),"bracket envelope", interval)
+
+
+if __name__=="__main__":
+    paths = [Path(p) for p in sys.argv[1:]] or [HERE/"results.json",HERE/"paired.json"]
+    audit(*(json.loads(p.read_bytes()) for p in paths))

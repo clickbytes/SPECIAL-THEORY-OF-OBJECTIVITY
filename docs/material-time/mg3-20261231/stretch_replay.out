@@ -1,0 +1,11 @@
+PASS order 0 0
+PASS order 1 0
+PASS order 2 0
+PASS order 3 0
+PASS order 4 4*m**8*(5*x**2 + 7*x*y - 5*x*z + 5*y**2 - 5*y*z - 7*z**2)**2
+order 5 powers [(10,), (8,)]
+difference vs pure scaling -4*m**8*(m - 1)*(m + 1)*(5*x**2 + 7*x*y - 5*x*z + 5*y**2 - 5*y*z - 7*z**2)*(9*x**3 + 5*x**2*y - 5*x**2*z + 5*x*y**2 + x*y*z - 3*x*z**2 + 9*y**3 - 5*y**2*z - 3*y*z**2 - 13*z**3)/3
+on conic 2985984*m**10*u**2*(u - 1)**2*(u + 1)**2*(u**2 - u + 1)/(5*u**2 + 7*u + 5)**5
+PASS held out m=13 symbolic stretch, periodic tiling at degree four
+PASS rational check (1, 1/4, 1/25)
+PASS rational check (31/19, 23/95, 1)

@@ -1,0 +1,7 @@
+# R05E · Uniform fourth-order control near rest
+
+31 December 2026 UTC. Exploratory extension of R05D after its analytical review. The proof idea precedes this computational plan. Fix 0<m<M, R>0 and a known C>0 independent of the tolerance. Test whether a uniform pointwise bound |E_m(P)−S_m(P)|≤C |P|⁴ on the ball changes the leading coefficient to 1/[4 log(M/m)]. The constraint concerns a remainder, not a bound on all fourth derivatives. Keep separate statements on the baseline, this smaller class, fixed budget allocation and the radius conditional on one record.
+
+For the upper comparison iterate the trial splits to a small momentum. For the lower comparison aggregate the conventional split cost about the endpoint Z and compare |Z|≤2a^k R with its complement. Use the existing quadratic estimate on the complement. For matching signs take normalized energy units, y=M/m, d=δ/m, ε=d/(2 log y), C₀=C m³, L=max(80y,8/C₀) and A=(ε/2) ψ((r s)^4/(εL)), with the ψ of R05D. Verify both derivatives, rest behavior, uniform bound, admissible composition of the two error budgets and the asymptotic separation. Keep changes and failed checks explicit.
+
+Check symbolic identities, then compare normalized controls (y, R/m, C₀) = (4/3,1,1), (2,1/2,1/1000), (301/300,1,1). Use d=10^(−j) for j=3,6,12,24,50,100. Probe zero momentum, the scaling region, the chosen radius and high momenta. Test the fixed-P error, quartic constraint, sign, recurrence bounds and representative budget splits. No empirical conclusion or novelty claim.
