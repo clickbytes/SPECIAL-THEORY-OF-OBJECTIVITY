@@ -49,4 +49,3 @@ for ax,heading in zip(axs,['A   /   Common limit','B   /   Persistent difference
 fig.text(.035,.04,'Spread = (fastest − slowest) / mean speed. Lines show means, shading covers the 5th–95th percentiles. Dashed lines show nonzero limits.',
          fontsize=9,color='#405368')
 fig.savefig('walk.svg',metadata={'Date':None})
-fig.savefig('/tmp/walk.png',dpi=92)
