@@ -1,0 +1,3 @@
+# R05D · Vanishing light-speed offset control
+
+An analytical variation identified after the first witness. Check whether the same leading coefficient survives when the common extra lag vanishes at the limiting speed. Use the same normalizations as OPTIMAL-PLAN, set the lighter energy unit to one and replace t by |β|²(1−|β|²)/ε inside ψ(t)=log(1+t)−t/(1+t). Examine the sign reversal of the lag derivative, strict concavity including transverse directions, and the conventional large-momentum leading term. Keep both versions separate. Primary check is proof, supplemented by an independent computational review. No assertions about interacting completions or precision attainable in a laboratory.
