@@ -1,0 +1,8 @@
+# R01 / R05B · Critical review of dispersion and composition
+
+31 December 2026 UTC. This follow-up was proposed after reading PHASE-PLAN.md and phase.py. It is an adversarial review of a known example. No independent discovery or blind replication is claimed.
+
+1. For a strict pair of rest energies, test whether the same-worldline edge law plus the exact finite gap at each common momentum forces the standard mass shells. Use the infimal convolution with a standard shell of rest energy equal to the gap. Test common momentum offset, disconnected and equal-energy cases and restricted support. Identify when fixed momentum observations would be circular.
+2. Check whether ordinary additive energy and momentum of noninteracting comoving systems remove the degeneracy. Compare a composition-independent offset with an extensive charge-dependent offset. Distinguish threshold composition from an interacting composite and from a lab-fixed relative momentum. Test a bound-state or charge-conversion constraint, and the strength of the required transfer assumption.
+3. For the published example derive the sign of the fixed-momentum difference over its full claimed domain. Use a second numerical method independent of the explicit momentum derivative in the supplied test, and verify both root phase.json and threshold composition. Include nonzero momentum and zero-bias controls. Check if a restricted momentum sample can miss a smooth compactly supported perturbation.
+4. Screen literature and the repository for convex duality, standard composite kinematics, mass clocks and fixed-momentum pitfalls. Separate mathematics from empirical or novelty claims. Preserve failed controls.
