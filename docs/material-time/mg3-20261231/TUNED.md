@@ -1,6 +1,6 @@
 # R03F · A fine tuning delays the split by one order
 
-[Scope](RARE-PLAN.md) · [Symbolic certificate](tuned_replay.py) · [Run](tuned_replay.out) · [Original compliance test](low_replay.py) · [All-band checks](bands_replay.py)
+[Exploratory worksheet, archived after the calculation](TUNED-PLAN.md) · [Scope](RARE-PLAN.md) · [Symbolic certificate](tuned_replay.py) · [Run](tuned_replay.out) · [Original compliance test](low_replay.py) · [All-band checks](bands_replay.py)
 
 **Conditional result for the first selected 18-link triple.** Every non-uniform positive choice of the three bond compliances splits the transfer polynomials of these fields. The first difference normally appears at the fourth power of squared frequency. There is a curve of positive, pairwise distinct compliances where it appears at the fifth power. This curve was studied after inspecting the fourth-order witness. It changes neither the original stiffnesses nor the count of 540. The result is a statement about one lattice motif. It is not a classification of all 18-link motifs or a hypothesis about physical clocks.
 
