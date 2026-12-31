@@ -1,0 +1,13 @@
+offset 0 signs (1, 1, 1) 7J Matrix([[6, -2, -3], [-2, 3, -6], [-3, -6, -2]])
+offset 1 signs (-1, 1, -1) 7J Matrix([[3, 6, 2], [6, -2, -3], [2, -3, 6]])
+offset 2 signs (1, -1, -1) 7J Matrix([[-2, 3, -6], [3, 6, 2], [-6, 2, 3]])
+012345 as 012345 offset 0
+012453 as 012453 offset 1
+012534 as 012534 offset 2
+013452 as 201345 offset 1
+014532 as 201453 offset 2
+015342 as 201534 offset 0
+021354 as 021354 offset 0
+021435 as 021435 offset 1
+021543 as 021543 offset 2
+PASS nine two-triad classes and transfer versus full determinant
